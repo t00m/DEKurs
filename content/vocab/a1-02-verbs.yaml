@@ -1,0 +1,163 @@
+# Unit a1-02 "Kaffee und Kuchen beim Handball" — verbs
+# Reused from a1-01: verb.nehmen, verb.bezahlen, verb.kosten
+# present: er = er/sie/es, sie = sie/Sie
+- id: verb.verkaufen
+  type: verb
+  level: A1
+  infinitive: verkaufen
+  auxiliary: haben
+  partizip2: verkauft
+  praeteritum: verkaufte
+  governs: akk
+  present: {ich: verkaufe, du: verkaufst, er: verkauft, wir: verkaufen, ihr: verkauft, sie: verkaufen}
+  translations: {en: to sell}
+  examples:
+    - de: Wir verkaufen Kaffee und Kuchen.
+      en: We are selling coffee and cake.
+
+- id: verb.kaufen
+  type: verb
+  level: A1
+  infinitive: kaufen
+  auxiliary: haben
+  partizip2: gekauft
+  praeteritum: kaufte
+  governs: akk
+  present: {ich: kaufe, du: kaufst, er: kauft, wir: kaufen, ihr: kauft, sie: kaufen}
+  translations: {en: to buy}
+
+- id: verb.backen
+  type: verb
+  level: A1
+  infinitive: backen
+  auxiliary: haben
+  partizip2: gebacken
+  praeteritum: backte
+  irregular: true
+  governs: akk
+  present: {ich: backe, du: backst, er: backt, wir: backen, ihr: backt, sie: backen}
+  translations: {en: to bake}
+  notes: The older forms *du bäckst*, *er bäckt* are also correct.
+  examples:
+    - de: Meine Frau backt einen Apfelkuchen.
+      en: My wife is baking an apple cake.
+
+- id: verb.moechten
+  type: verb
+  level: A1
+  infinitive: möchten
+  auxiliary: haben
+  partizip2: gemocht
+  praeteritum: wollte
+  irregular: true
+  governs: akk
+  present: {ich: möchte, du: möchtest, er: möchte, wir: möchten, ihr: möchtet, sie: möchten}
+  translations: {en: would like}
+  notes: |
+    *möchten* is the polite form of *mögen*. It has no past of its own: for the past use *wollte* (from *wollen*).
+    Note: *er/sie/es möchte* has no *-t*.
+  examples:
+    - de: Was möchten Sie?
+      en: What would you like?
+    - de: Möchtest du einen Kakao?
+      en: Would you like a hot chocolate?
+
+- id: verb.geben
+  type: verb
+  level: A1
+  infinitive: geben
+  auxiliary: haben
+  partizip2: gegeben
+  praeteritum: gab
+  irregular: true
+  governs: dat + akk
+  present: {ich: gebe, du: gibst, er: gibt, wir: geben, ihr: gebt, sie: geben}
+  translations: {en: to give}
+  examples:
+    - de: Geben Sie mir bitte zwei Brezeln.
+      en: Please give me two pretzels.
+
+- id: verb.zurueckgeben
+  type: verb
+  level: A2
+  infinitive: zurückgeben
+  separable_prefix: zurück
+  auxiliary: haben
+  partizip2: zurückgegeben
+  praeteritum: gab zurück
+  irregular: true
+  governs: dat + akk
+  present: {ich: gebe zurück, du: gibst zurück, er: gibt zurück, wir: geben zurück, ihr: gebt zurück, sie: geben zurück}
+  translations: {en: to give back}
+  examples:
+    - de: Ich gebe Ihnen drei Euro zurück.
+      en: Here are three euros change.
+
+- id: verb.bekommen
+  type: verb
+  level: A1
+  infinitive: bekommen
+  auxiliary: haben
+  partizip2: bekommen
+  praeteritum: bekam
+  irregular: true
+  governs: akk
+  present: {ich: bekomme, du: bekommst, er: bekommt, wir: bekommen, ihr: bekommt, sie: bekommen}
+  translations: {en: "to get, to receive"}
+  notes: False friend — *bekommen* does **not** mean "to become" (that is *werden*).
+  examples:
+    - de: Sie bekommen sechs Euro fünfzig zurück.
+      en: You get six euros fifty back.
+    - de: Was bekommen Sie?
+      en: What can I get you?
+
+- id: verb.wechseln
+  type: verb
+  level: A2
+  infinitive: wechseln
+  auxiliary: haben
+  partizip2: gewechselt
+  praeteritum: wechselte
+  governs: akk
+  present: {ich: wechsle, du: wechselst, er: wechselt, wir: wechseln, ihr: wechselt, sie: wechseln}
+  translations: {en: "to change (money)"}
+  examples:
+    - de: Können Sie fünfzig Euro wechseln?
+      en: Can you change fifty euros?
+
+- id: verb.koennen
+  type: verb
+  level: A1
+  infinitive: können
+  auxiliary: haben
+  partizip2: gekonnt
+  praeteritum: konnte
+  irregular: true
+  present: {ich: kann, du: kannst, er: kann, wir: können, ihr: könnt, sie: können}
+  translations: {en: "can, to be able to"}
+  notes: Modal verb — the second verb goes to the **end** in the infinitive — *Kann ich mit Karte **bezahlen**?*
+
+- id: verb.spielen
+  type: verb
+  level: A1
+  infinitive: spielen
+  auxiliary: haben
+  partizip2: gespielt
+  praeteritum: spielte
+  governs: akk
+  present: {ich: spiele, du: spielst, er: spielt, wir: spielen, ihr: spielt, sie: spielen}
+  translations: {en: to play}
+
+- id: verb.brauchen
+  type: verb
+  level: A1
+  infinitive: brauchen
+  auxiliary: haben
+  partizip2: gebraucht
+  praeteritum: brauchte
+  governs: akk
+  present: {ich: brauche, du: brauchst, er: braucht, wir: brauchen, ihr: braucht, sie: brauchen}
+  translations: {en: to need}
+  examples:
+    - de: Brauchen Sie eine Serviette?
+      en: Do you need a napkin?

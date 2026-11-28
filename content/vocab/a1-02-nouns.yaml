@@ -1,0 +1,345 @@
+# Unit a1-02 "Kaffee und Kuchen beim Handball" — nouns
+# Reused from a1-01: noun.kaffee, noun.tee, noun.milch, noun.zucker, noun.wasser,
+# noun.kuchen, noun.stueck, noun.tasse, noun.euro
+
+# --- At the stand: food and drinks -------------------------------------------
+- id: noun.stand
+  type: noun
+  level: A1
+  lemma: Stand
+  gender: m
+  plural: Stände
+  translations: {en: "stand, stall"}
+  examples:
+    - de: Unser Stand ist neben dem Eingang.
+      en: Our stand is next to the entrance.
+
+- id: noun.gebaeck
+  type: noun
+  level: A2
+  lemma: Gebäck
+  gender: n
+  plural: null
+  translations: {en: "pastries, baked goods"}
+
+- id: noun.waffel
+  type: noun
+  level: A1
+  lemma: Waffel
+  gender: f
+  plural: Waffeln
+  translations: {en: waffle}
+  examples:
+    - de: Eine Waffel kostet einen Euro fünfzig.
+      en: A waffle costs one euro fifty.
+
+- id: noun.muffin
+  type: noun
+  level: A1
+  lemma: Muffin
+  gender: m
+  plural: Muffins
+  translations: {en: muffin}
+
+- id: noun.brezel
+  type: noun
+  level: A1
+  lemma: Brezel
+  gender: f
+  plural: Brezeln
+  translations: {en: pretzel}
+
+- id: noun.croissant
+  type: noun
+  level: A1
+  lemma: Croissant
+  gender: n
+  plural: Croissants
+  translations: {en: croissant}
+
+- id: noun.apfelkuchen
+  type: noun
+  level: A1
+  lemma: Apfelkuchen
+  gender: m
+  plural: Apfelkuchen
+  translations: {en: apple cake}
+  notes: Compound noun — the **last** part decides the article — *der Apfel* + *der Kuchen* → *der Apfelkuchen*.
+
+- id: noun.kaesekuchen
+  type: noun
+  level: A1
+  lemma: Käsekuchen
+  gender: m
+  plural: Käsekuchen
+  translations: {en: cheesecake}
+
+- id: noun.schokoladenkuchen
+  type: noun
+  level: A1
+  lemma: Schokoladenkuchen
+  gender: m
+  plural: Schokoladenkuchen
+  translations: {en: chocolate cake}
+  notes: "*die Schokolade* + *der Kuchen* → *der Schokoladenkuchen* (the last part decides the article)."
+
+- id: noun.puderzucker
+  type: noun
+  level: A2
+  lemma: Puderzucker
+  gender: m
+  plural: null
+  translations: {en: "powdered sugar, icing sugar"}
+  examples:
+    - de: Möchtest du die Waffel mit Puderzucker?
+      en: Would you like the waffle with powdered sugar?
+
+- id: noun.sahne
+  type: noun
+  level: A1
+  lemma: Sahne
+  gender: f
+  plural: null
+  translations: {en: "cream, whipped cream"}
+
+- id: noun.kakao
+  type: noun
+  level: A1
+  lemma: Kakao
+  gender: m
+  plural: Kakaos
+  translations: {en: "hot chocolate, cocoa"}
+
+- id: noun.limonade
+  type: noun
+  level: A1
+  lemma: Limonade
+  gender: f
+  plural: Limonaden
+  translations: {en: "lemonade, soft drink"}
+  notes: Often shortened to *die Limo*.
+
+- id: noun.becher
+  type: noun
+  level: A1
+  lemma: Becher
+  gender: m
+  plural: Becher
+  translations: {en: "cup (paper or plastic), mug"}
+
+- id: noun.serviette
+  type: noun
+  level: A1
+  lemma: Serviette
+  gender: f
+  plural: Servietten
+  translations: {en: napkin}
+
+- id: noun.pfand
+  type: noun
+  level: A2
+  lemma: Pfand
+  gender: n
+  plural: null
+  translations: {en: deposit}
+  notes: At German events you often pay a deposit for the cup or bottle and get it back when you return it.
+  examples:
+    - de: Der Becher kostet einen Euro Pfand.
+      en: There is a one-euro deposit on the cup.
+
+# --- Money ---------------------------------------------------------------------
+- id: noun.geld
+  type: noun
+  level: A1
+  lemma: Geld
+  gender: n
+  plural: null
+  translations: {en: money}
+
+- id: noun.kleingeld
+  type: noun
+  level: A1
+  lemma: Kleingeld
+  gender: n
+  plural: null
+  translations: {en: "small change, coins"}
+  examples:
+    - de: Haben Sie Kleingeld?
+      en: Do you have small change?
+
+- id: noun.wechselgeld
+  type: noun
+  level: A2
+  lemma: Wechselgeld
+  gender: n
+  plural: null
+  translations: {en: "change (money you give back)"}
+
+- id: noun.schein
+  type: noun
+  level: A1
+  lemma: Schein
+  gender: m
+  plural: Scheine
+  translations: {en: "banknote, note"}
+  notes: Also *der Geldschein*. *Ein Zehner* / *ein Zwanziger* = a ten / twenty euro note (colloquial).
+
+- id: noun.muenze
+  type: noun
+  level: A1
+  lemma: Münze
+  gender: f
+  plural: Münzen
+  translations: {en: coin}
+
+- id: noun.cent
+  type: noun
+  level: A1
+  lemma: Cent
+  gender: m
+  plural: Cents
+  translations: {en: cent}
+  notes: After a number the singular is used — *fünfzig Cent*.
+
+- id: noun.karte
+  type: noun
+  level: A1
+  lemma: Karte
+  gender: f
+  plural: Karten
+  translations: {en: "card (bank card); ticket; map"}
+  examples:
+    - de: Kann ich mit Karte bezahlen?
+      en: Can I pay by card?
+
+- id: noun.kasse
+  type: noun
+  level: A1
+  lemma: Kasse
+  gender: f
+  plural: Kassen
+  translations: {en: "cash box, till"}
+  notes: "*Die Mannschaftskasse* = the team's kitty."
+
+# --- The match -----------------------------------------------------------------
+- id: noun.handball
+  type: noun
+  level: A1
+  lemma: Handball
+  gender: m
+  plural: Handbälle
+  translations: {en: handball}
+  notes: The plural *Handbälle* means the balls; the sport has no plural. *Er spielt Handball* (no article).
+
+- id: noun.spiel
+  type: noun
+  level: A1
+  lemma: Spiel
+  gender: n
+  plural: Spiele
+  translations: {en: "game, match"}
+
+- id: noun.mannschaft
+  type: noun
+  level: A1
+  lemma: Mannschaft
+  gender: f
+  plural: Mannschaften
+  translations: {en: team}
+
+- id: noun.verein
+  type: noun
+  level: A2
+  lemma: Verein
+  gender: m
+  plural: Vereine
+  translations: {en: "club, association"}
+
+- id: noun.halbzeit
+  type: noun
+  level: A2
+  lemma: Halbzeit
+  gender: f
+  plural: Halbzeiten
+  translations: {en: "half-time; half (of a match)"}
+  examples:
+    - de: In der Halbzeit kommen viele Leute an den Stand.
+      en: At half-time a lot of people come to the stand.
+
+- id: noun.tor
+  type: noun
+  level: A1
+  lemma: Tor
+  gender: n
+  plural: Tore
+  translations: {en: goal}
+
+- id: noun.turnier
+  type: noun
+  level: A2
+  lemma: Turnier
+  gender: n
+  plural: Turniere
+  translations: {en: tournament}
+
+- id: noun.sohn
+  type: noun
+  level: A1
+  lemma: Sohn
+  gender: m
+  plural: Söhne
+  translations: {en: son}
+  examples:
+    - de: Mein Sohn spielt Handball.
+      en: My son plays handball.
+
+- id: noun.tochter
+  type: noun
+  level: A1
+  lemma: Tochter
+  gender: f
+  plural: Töchter
+  translations: {en: daughter}
+
+- id: noun.spende
+  type: noun
+  level: A2
+  lemma: Spende
+  gender: f
+  plural: Spenden
+  translations: {en: donation}
+
+- id: noun.allergie
+  type: noun
+  level: A2
+  lemma: Allergie
+  gender: f
+  plural: Allergien
+  translations: {en: allergy}
+
+- id: noun.nuss
+  type: noun
+  level: A2
+  lemma: Nuss
+  gender: f
+  plural: Nüsse
+  translations: {en: nut}
+
+- id: noun.ei
+  type: noun
+  level: A1
+  lemma: Ei
+  gender: n
+  plural: Eier
+  translations: {en: egg}
+
+- id: noun.toilette
+  type: noun
+  level: A1
+  lemma: Toilette
+  gender: f
+  plural: Toiletten
+  translations: {en: "toilet, restroom"}
+  examples:
+    - de: Wo ist die Toilette?
+      en: Where is the toilet?

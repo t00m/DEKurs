@@ -66,3 +66,143 @@ levels:
               - exercise.a1-01-choice-1
               - exercise.a1-01-choice-2
               - exercise.a1-01-write-1
+
+      - id: a1-02
+        title: {de: Kaffee und Kuchen beim Handball, en: Coffee and cake at the handball match}
+        lessons:
+          - id: a1-02-l1
+            title: {de: Am Verkaufsstand, en: At the sales stand}
+            items:
+              - noun.stand
+              - noun.kaffee
+              - noun.tee
+              - noun.kakao
+              - noun.limonade
+              - noun.wasser
+              - noun.milch
+              - noun.zucker
+              - noun.sahne
+              - noun.puderzucker
+              - noun.gebaeck
+              - noun.kuchen
+              - noun.stueck
+              - noun.apfelkuchen
+              - noun.kaesekuchen
+              - noun.schokoladenkuchen
+              - noun.waffel
+              - noun.muffin
+              - noun.brezel
+              - noun.croissant
+              - noun.becher
+              - noun.tasse
+              - noun.serviette
+              - noun.pfand
+              - verb.verkaufen
+              - verb.kaufen
+              - verb.backen
+              - word.mit
+              - word.ohne
+              - word.gross
+              - word.klein
+              - word.heiss
+              - word.lecker
+              - word.selbst-gebacken
+              - grammar.mit-und-ohne
+              - exercise.a1-02-cloze-1
+              - exercise.a1-02-cloze-2
+              - exercise.a1-02-choice-1
+
+          - id: a1-02-l2
+            title: {de: Kunden bedienen, en: Serving customers}
+            items:
+              - verb.moechten
+              - verb.geben
+              - verb.nehmen
+              - word.was-darf-es-sein
+              - word.was-moechten-sie
+              - word.was-moechtest-du
+              - word.was-moechtet-ihr
+              - word.sonst-noch-etwas
+              - word.bitte-schoen
+              - word.einen-moment-bitte
+              - word.vorsicht-heiss
+              - word.leider
+              - word.ausverkauft
+              - word.schade
+              - word.kein-problem
+              - word.guten-appetit
+              - word.viel-spass
+              - word.tschuess
+              - grammar.du-oder-sie
+              - text.a1-02-ein-kind-am-stand
+              - exercise.a1-02-cloze-3
+              - exercise.a1-02-cloze-4
+              - exercise.a1-02-cloze-5
+              - exercise.a1-02-choice-2
+              - exercise.a1-02-choice-3
+              - exercise.a1-02-write-1
+
+          - id: a1-02-l3
+            title: {de: Bezahlen und Wechselgeld, en: Paying and giving change}
+            items:
+              - noun.geld
+              - noun.euro
+              - noun.cent
+              - noun.schein
+              - noun.muenze
+              - noun.kleingeld
+              - noun.wechselgeld
+              - noun.karte
+              - noun.kasse
+              - verb.kosten
+              - verb.bezahlen
+              - verb.bekommen
+              - verb.zurueckgeben
+              - verb.wechseln
+              - verb.koennen
+              - word.das-macht
+              - word.zusammen
+              - word.haben-sie-es-kleiner
+              - word.bar
+              - word.stimmt-so
+              - grammar.preise-sagen
+              - text.a1-02-kaffee-und-kuchen
+              - exercise.a1-02-cloze-6
+              - exercise.a1-02-cloze-7
+              - exercise.a1-02-cloze-8
+              - exercise.a1-02-choice-4
+              - exercise.a1-02-choice-5
+              - exercise.a1-02-choice-6
+              - exercise.a1-02-write-2
+
+          - id: a1-02-l4
+            title: {de: Smalltalk beim Spiel (A2), en: Small talk during the match (A2)}
+            items:
+              - noun.handball
+              - noun.spiel
+              - noun.mannschaft
+              - noun.verein
+              - noun.halbzeit
+              - noun.tor
+              - noun.turnier
+              - noun.sohn
+              - noun.tochter
+              - noun.spende
+              - noun.allergie
+              - noun.nuss
+              - noun.ei
+              - noun.toilette
+              - verb.spielen
+              - verb.brauchen
+              - word.wie-steht-es
+              - word.vegan
+              - word.da-hinten
+              - text.a1-02-smalltalk-am-stand
+              - exercise.a1-02-choice-7
+              - exercise.a1-02-write-3
+              - exercise.a1-02-write-4
+
+          - id: a1-02-l5
+            title: {de: Alles auf einen Blick, en: Everything at a glance}
+            items:
+              - text.a1-02-spickzettel

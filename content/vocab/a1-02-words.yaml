@@ -1,0 +1,230 @@
+# Unit a1-02 "Kaffee und Kuchen beim Handball" — other words and phrases
+# Reused from a1-01: word.bitte, word.danke, word.gern, word.zusammen,
+# word.was-darf-es-sein, word.ich-haette-gern, word.sonst-noch-etwas, word.stimmt-so
+
+# --- Serving -------------------------------------------------------------------
+- id: word.was-moechten-sie
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Was möchten Sie?
+  translations: {en: "What would you like? (formal)"}
+
+- id: word.was-moechtest-du
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Was möchtest du?
+  translations: {en: "What would you like? (to one child or friend)"}
+
+- id: word.was-moechtet-ihr
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Was möchtet ihr?
+  translations: {en: "What would you like? (to a group of children or friends)"}
+
+- id: word.bitte-schoen
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Bitte schön!
+  translations: {en: "Here you are! / You're welcome!"}
+  notes: Say it when you hand something over, or as an answer to *Danke!*
+
+- id: word.einen-moment-bitte
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Einen Moment, bitte.
+  translations: {en: "Just a moment, please."}
+
+- id: word.vorsicht-heiss
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Vorsicht, heiß!
+  translations: {en: "Careful, it's hot!"}
+
+- id: word.selbst-gebacken
+  type: word
+  pos: phrase
+  level: A2
+  lemma: selbst gebacken
+  translations: {en: home-made (baked at home)}
+  examples:
+    - de: Alle Kuchen sind selbst gebacken.
+      en: All the cakes are home-made.
+
+- id: word.leider
+  type: word
+  pos: adverb
+  level: A1
+  lemma: leider
+  translations: {en: unfortunately}
+  examples:
+    - de: Leider nicht.
+      en: I'm afraid not.
+
+- id: word.ausverkauft
+  type: word
+  pos: adjective
+  level: A2
+  lemma: ausverkauft
+  translations: {en: sold out}
+  notes: In everyday speech also *Der Kuchen ist aus.* or *Der Kuchen ist alle.*
+  examples:
+    - de: Der Käsekuchen ist leider ausverkauft.
+      en: I'm afraid the cheesecake is sold out.
+
+- id: word.schade
+  type: word
+  pos: interjection
+  level: A1
+  lemma: Schade!
+  translations: {en: "What a pity! / Too bad!"}
+
+- id: word.kein-problem
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Kein Problem.
+  translations: {en: No problem.}
+
+- id: word.guten-appetit
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Guten Appetit!
+  translations: {en: Enjoy your meal!}
+
+- id: word.viel-spass
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Viel Spaß!
+  translations: {en: "Have fun!"}
+  examples:
+    - de: Viel Spaß beim Spiel!
+      en: Enjoy the game!
+
+- id: word.tschuess
+  type: word
+  pos: interjection
+  level: A1
+  lemma: Tschüss!
+  translations: {en: "Bye!"}
+
+# --- Describing --------------------------------------------------------------
+- id: word.mit
+  type: word
+  pos: preposition
+  level: A1
+  lemma: mit
+  governs: dat
+  translations: {en: with}
+  examples:
+    - de: Einen Kaffee mit Milch, bitte.
+      en: A coffee with milk, please.
+
+- id: word.ohne
+  type: word
+  pos: preposition
+  level: A1
+  lemma: ohne
+  governs: akk
+  translations: {en: without}
+  examples:
+    - de: Der Apfelkuchen ist ohne Nüsse.
+      en: The apple cake has no nuts.
+
+- id: word.lecker
+  type: word
+  pos: adjective
+  level: A1
+  lemma: lecker
+  comparison: {comparative: leckerer, superlative: am leckersten}
+  translations: {en: "tasty, delicious"}
+
+- id: word.heiss
+  type: word
+  pos: adjective
+  level: A1
+  lemma: heiß
+  comparison: {comparative: heißer, superlative: am heißesten}
+  translations: {en: hot}
+
+- id: word.gross
+  type: word
+  pos: adjective
+  level: A1
+  lemma: groß
+  comparison: {comparative: größer, superlative: am größten}
+  translations: {en: "big, large"}
+
+- id: word.klein
+  type: word
+  pos: adjective
+  level: A1
+  lemma: klein
+  comparison: {comparative: kleiner, superlative: am kleinsten}
+  translations: {en: "small, little"}
+
+- id: word.vegan
+  type: word
+  pos: adjective
+  level: A2
+  lemma: vegan
+  translations: {en: vegan}
+  examples:
+    - de: Ist der Kuchen vegan?
+      en: Is the cake vegan?
+
+# --- Paying --------------------------------------------------------------------
+- id: word.das-macht
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Das macht … Euro.
+  translations: {en: "That's … euros."}
+  examples:
+    - de: Das macht zusammen drei Euro fünfzig.
+      en: That's three euros fifty altogether.
+
+- id: word.haben-sie-es-kleiner
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Haben Sie es kleiner?
+  translations: {en: "Do you have anything smaller? (a smaller note or coins)"}
+
+- id: word.bar
+  type: word
+  pos: adverb
+  level: A1
+  lemma: bar
+  translations: {en: in cash}
+  examples:
+    - de: Sie können leider nur bar bezahlen.
+      en: I'm afraid you can only pay in cash.
+
+# --- Small talk ----------------------------------------------------------------
+- id: word.wie-steht-es
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Wie steht's?
+  translations: {en: "What's the score?"}
+  notes: |
+    Short for *Wie steht es?* Answer with the score — *Vierzehn zu zwölf.* (14:12).
+    *Unentschieden* = a draw. The same words also mean "How are things?" between friends.
+
+- id: word.da-hinten
+  type: word
+  pos: phrase
+  level: A1
+  lemma: da hinten
+  translations: {en: over there (at the back)}
+  examples:
+    - de: Die Toiletten sind da hinten links.
+      en: The toilets are over there on the left.
