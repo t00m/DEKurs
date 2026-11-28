@@ -138,7 +138,7 @@
   irregular: true
   present: {ich: darf, du: darfst, er: darf, wir: dürfen, ihr: dürft, sie: dürfen}
   translations: {en: "may, to be allowed to"}
-  notes: Modal verb — the second verb goes to the end — *Man darf drei Schritte **laufen**.*
+  notes: "Modal verb — the second verb goes to the end — *Man darf drei Schritte **laufen**.* *nicht dürfen* = must not: *Die Kinder dürfen nicht allein ins Meer.*"
 
 - id: verb.beginnen
   type: verb

@@ -1,0 +1,182 @@
+# Unit a2-01 "Elternabend: Fußballturnier in Spanien" — verbs
+# Reused: verb.fahren, verb.mitnehmen, verb.mitbringen, verb.abholen, verb.kosten,
+# verb.bezahlen, verb.spielen, verb.muessen, verb.koennen, verb.brauchen
+# present: er = er/sie/es, sie = sie/Sie
+- id: verb.teilnehmen
+  type: verb
+  level: A2
+  infinitive: teilnehmen
+  separable_prefix: teil
+  auxiliary: haben
+  partizip2: teilgenommen
+  praeteritum: nahm teil
+  irregular: true
+  governs: an + dat
+  present: {ich: nehme teil, du: nimmst teil, er: nimmt teil, wir: nehmen teil, ihr: nehmt teil, sie: nehmen teil}
+  translations: {en: "to take part (in)"}
+  examples:
+    - de: Unsere Mannschaft nimmt an einem Turnier in Spanien teil.
+      en: Our team is taking part in a tournament in Spain.
+
+- id: verb.fliegen
+  type: verb
+  level: A2
+  infinitive: fliegen
+  auxiliary: sein
+  partizip2: geflogen
+  praeteritum: flog
+  irregular: true
+  present: {ich: fliege, du: fliegst, er: fliegt, wir: fliegen, ihr: fliegt, sie: fliegen}
+  translations: {en: to fly}
+  examples:
+    - de: Wir fliegen von Frankfurt nach Barcelona.
+      en: We're flying from Frankfurt to Barcelona.
+
+- id: verb.abfahren
+  type: verb
+  level: A2
+  infinitive: abfahren
+  separable_prefix: ab
+  auxiliary: sein
+  partizip2: abgefahren
+  praeteritum: fuhr ab
+  irregular: true
+  present: {ich: fahre ab, du: fährst ab, er: fährt ab, wir: fahren ab, ihr: fahrt ab, sie: fahren ab}
+  translations: {en: "to depart, to leave"}
+  examples:
+    - de: Der Bus fährt um halb sechs ab.
+      en: The bus leaves at half past five.
+
+- id: verb.ankommen
+  type: verb
+  level: A2
+  infinitive: ankommen
+  separable_prefix: an
+  auxiliary: sein
+  partizip2: angekommen
+  praeteritum: kam an
+  irregular: true
+  present: {ich: komme an, du: kommst an, er: kommt an, wir: kommen an, ihr: kommt an, sie: kommen an}
+  translations: {en: to arrive}
+  examples:
+    - de: Wann kommen die Kinder in Salou an?
+      en: When do the children arrive in Salou?
+
+- id: verb.uebernachten
+  type: verb
+  level: A2
+  infinitive: übernachten
+  auxiliary: haben
+  partizip2: übernachtet
+  praeteritum: übernachtete
+  present: {ich: übernachte, du: übernachtest, er: übernachtet, wir: übernachten, ihr: übernachtet, sie: übernachten}
+  translations: {en: "to stay overnight"}
+  notes: "*über-* here is not separable and there is no *ge-*: *Wir haben im Hotel übernachtet.*"
+
+- id: verb.packen
+  type: verb
+  level: A2
+  infinitive: packen
+  auxiliary: haben
+  partizip2: gepackt
+  praeteritum: packte
+  present: {ich: packe, du: packst, er: packt, wir: packen, ihr: packt, sie: packen}
+  translations: {en: to pack}
+  examples:
+    - de: Bitte packt nicht zu viel in den Koffer!
+      en: Please don't pack too much in the suitcase!
+
+- id: verb.anmelden
+  type: verb
+  level: A2
+  infinitive: anmelden
+  separable_prefix: an
+  auxiliary: haben
+  partizip2: angemeldet
+  praeteritum: meldete an
+  governs: akk
+  present: {ich: melde an, du: meldest an, er: meldet an, wir: melden an, ihr: meldet an, sie: melden an}
+  translations: {en: "to register, to sign up (someone)"}
+  examples:
+    - de: Ich melde meinen Sohn für das Turnier an.
+      en: I'm signing my son up for the tournament.
+
+- id: verb.ausfuellen
+  type: verb
+  level: A2
+  infinitive: ausfüllen
+  separable_prefix: aus
+  auxiliary: haben
+  partizip2: ausgefüllt
+  praeteritum: füllte aus
+  governs: akk
+  present: {ich: fülle aus, du: füllst aus, er: füllt aus, wir: füllen aus, ihr: füllt aus, sie: füllen aus}
+  translations: {en: "to fill in (a form)"}
+
+- id: verb.unterschreiben
+  type: verb
+  level: A2
+  infinitive: unterschreiben
+  auxiliary: haben
+  partizip2: unterschrieben
+  praeteritum: unterschrieb
+  irregular: true
+  governs: akk
+  present: {ich: unterschreibe, du: unterschreibst, er: unterschreibt, wir: unterschreiben, ihr: unterschreibt, sie: unterschreiben}
+  translations: {en: to sign}
+  notes: "Not separable, no *ge-*: *Haben Sie das Formular schon unterschrieben?*"
+
+- id: verb.ueberweisen
+  type: verb
+  level: A2
+  infinitive: überweisen
+  auxiliary: haben
+  partizip2: überwiesen
+  praeteritum: überwies
+  irregular: true
+  governs: akk
+  present: {ich: überweise, du: überweist, er: überweist, wir: überweisen, ihr: überweist, sie: überweisen}
+  translations: {en: "to transfer (money)"}
+  examples:
+    - de: Bitte überweisen Sie die Anzahlung bis zum 15. Dezember.
+      en: Please transfer the deposit by 15 December.
+
+- id: verb.sollen
+  type: verb
+  level: A2
+  infinitive: sollen
+  auxiliary: haben
+  partizip2: gesollt
+  praeteritum: sollte
+  irregular: true
+  present: {ich: soll, du: sollst, er: soll, wir: sollen, ihr: sollt, sie: sollen}
+  translations: {en: "should, to be supposed to"}
+  notes: "Modal verb for what *another person* wants: *Der Trainer sagt, wir sollen Sonnencreme mitnehmen.*"
+
+- id: verb.begleiten
+  type: verb
+  level: B1
+  infinitive: begleiten
+  auxiliary: haben
+  partizip2: begleitet
+  praeteritum: begleitete
+  governs: akk
+  present: {ich: begleite, du: begleitest, er: begleitet, wir: begleiten, ihr: begleitet, sie: begleiten}
+  translations: {en: "to accompany"}
+  examples:
+    - de: Zwei Eltern begleiten die Mannschaft.
+      en: Two parents are accompanying the team.
+
+- id: verb.erreichen
+  type: verb
+  level: B1
+  infinitive: erreichen
+  auxiliary: haben
+  partizip2: erreicht
+  praeteritum: erreichte
+  governs: akk
+  present: {ich: erreiche, du: erreichst, er: erreicht, wir: erreichen, ihr: erreicht, sie: erreichen}
+  translations: {en: "to reach (someone by phone)"}
+  examples:
+    - de: Wie können wir die Betreuer in Spanien erreichen?
+      en: How can we reach the supervisors in Spain?
