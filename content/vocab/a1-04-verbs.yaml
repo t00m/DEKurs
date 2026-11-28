@@ -1,0 +1,169 @@
+# Unit a1-04 "Ein Handballspiel" — verbs
+# Reused: verb.spielen, verb.werfen, verb.halten, verb.gewinnen, verb.verlieren
+# present: er = er/sie/es, sie = sie/Sie
+- id: verb.passen
+  type: verb
+  level: A1
+  infinitive: passen
+  auxiliary: haben
+  partizip2: gepasst
+  praeteritum: passte
+  present: {ich: passe, du: passt, er: passt, wir: passen, ihr: passt, sie: passen}
+  translations: {en: "to pass (the ball); to fit"}
+  examples:
+    - de: Daniel passt den Ball zu Jonas.
+      en: Daniel passes the ball to Jonas.
+
+- id: verb.fangen
+  type: verb
+  level: A1
+  infinitive: fangen
+  auxiliary: haben
+  partizip2: gefangen
+  praeteritum: fing
+  irregular: true
+  governs: akk
+  present: {ich: fange, du: fängst, er: fängt, wir: fangen, ihr: fangt, sie: fangen}
+  translations: {en: to catch}
+  examples:
+    - de: Leon fängt den Ball.
+      en: Leon catches the ball.
+
+- id: verb.laufen
+  type: verb
+  level: A1
+  infinitive: laufen
+  auxiliary: sein
+  partizip2: gelaufen
+  praeteritum: lief
+  irregular: true
+  present: {ich: laufe, du: läufst, er: läuft, wir: laufen, ihr: lauft, sie: laufen}
+  translations: {en: "to run; to walk"}
+  examples:
+    - de: Die Spieler laufen schnell.
+      en: The players run fast.
+
+- id: verb.prellen
+  type: verb
+  level: A2
+  infinitive: prellen
+  auxiliary: haben
+  partizip2: geprellt
+  praeteritum: prellte
+  governs: akk
+  present: {ich: prelle, du: prellst, er: prellt, wir: prellen, ihr: prellt, sie: prellen}
+  translations: {en: "to bounce, to dribble (the ball)"}
+  notes: "Three steps — bounce the ball — three more steps. That is allowed."
+
+- id: verb.pfeifen
+  type: verb
+  level: A2
+  infinitive: pfeifen
+  auxiliary: haben
+  partizip2: gepfiffen
+  praeteritum: pfiff
+  irregular: true
+  present: {ich: pfeife, du: pfeifst, er: pfeift, wir: pfeifen, ihr: pfeift, sie: pfeifen}
+  translations: {en: "to whistle; to referee"}
+  examples:
+    - de: Der Schiedsrichter pfeift.
+      en: The referee blows the whistle.
+
+- id: verb.verteidigen
+  type: verb
+  level: A2
+  infinitive: verteidigen
+  auxiliary: haben
+  partizip2: verteidigt
+  praeteritum: verteidigte
+  present: {ich: verteidige, du: verteidigst, er: verteidigt, wir: verteidigen, ihr: verteidigt, sie: verteidigen}
+  translations: {en: to defend}
+  examples:
+    - de: Wir verteidigen gut.
+      en: We're defending well.
+
+- id: verb.angreifen
+  type: verb
+  level: A2
+  infinitive: angreifen
+  separable_prefix: an
+  auxiliary: haben
+  partizip2: angegriffen
+  praeteritum: griff an
+  irregular: true
+  present: {ich: greife an, du: greifst an, er: greift an, wir: greifen an, ihr: greift an, sie: greifen an}
+  translations: {en: to attack}
+  examples:
+    - de: Jetzt greift unsere Mannschaft an.
+      en: Now our team is attacking.
+
+- id: verb.anfeuern
+  type: verb
+  level: A2
+  infinitive: anfeuern
+  separable_prefix: an
+  auxiliary: haben
+  partizip2: angefeuert
+  praeteritum: feuerte an
+  governs: akk
+  present: {ich: feuere an, du: feuerst an, er: feuert an, wir: feuern an, ihr: feuert an, sie: feuern an}
+  translations: {en: "to cheer (on)"}
+  examples:
+    - de: Die Eltern feuern die Kinder an.
+      en: The parents cheer the children on.
+
+- id: verb.auswechseln
+  type: verb
+  level: A2
+  infinitive: auswechseln
+  separable_prefix: aus
+  auxiliary: haben
+  partizip2: ausgewechselt
+  praeteritum: wechselte aus
+  governs: akk
+  present: {ich: wechsle aus, du: wechselst aus, er: wechselt aus, wir: wechseln aus, ihr: wechselt aus, sie: wechseln aus}
+  translations: {en: "to substitute (a player)"}
+  notes: In handball you can substitute players as often as you like, without stopping the game.
+  examples:
+    - de: Die Trainerin wechselt Daniel aus.
+      en: The coach takes Daniel off.
+
+- id: verb.duerfen
+  type: verb
+  level: A1
+  infinitive: dürfen
+  auxiliary: haben
+  partizip2: gedurft
+  praeteritum: durfte
+  irregular: true
+  present: {ich: darf, du: darfst, er: darf, wir: dürfen, ihr: dürft, sie: dürfen}
+  translations: {en: "may, to be allowed to"}
+  notes: Modal verb — the second verb goes to the end — *Man darf drei Schritte **laufen**.*
+
+- id: verb.beginnen
+  type: verb
+  level: A1
+  infinitive: beginnen
+  auxiliary: haben
+  partizip2: begonnen
+  praeteritum: begann
+  irregular: true
+  present: {ich: beginne, du: beginnst, er: beginnt, wir: beginnen, ihr: beginnt, sie: beginnen}
+  translations: {en: "to begin, to start"}
+  examples:
+    - de: Das Spiel beginnt um elf Uhr.
+      en: The game starts at eleven o'clock.
+
+- id: verb.dauern
+  type: verb
+  level: A1
+  infinitive: dauern
+  auxiliary: haben
+  partizip2: gedauert
+  praeteritum: dauerte
+  present: {ich: dauere, du: dauerst, er: dauert, wir: dauern, ihr: dauert, sie: dauern}
+  translations: {en: "to last, to take (time)"}
+  notes: Almost always in the 3rd person — *Wie lange dauert das Spiel?*
+  examples:
+    - de: Eine Halbzeit dauert dreißig Minuten.
+      en: One half lasts thirty minutes.

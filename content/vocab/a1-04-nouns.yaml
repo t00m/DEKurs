@@ -1,0 +1,359 @@
+# Unit a1-04 "Ein Handballspiel" — nouns
+# Reused: noun.tor, noun.halle, noun.trikot, noun.mannschaft, noun.spieler, noun.spielerin,
+# noun.torwart, noun.trainer, noun.schiedsrichter, noun.foul, noun.siebenmeter,
+# noun.zeitstrafe, noun.halbzeit, noun.ergebnis, noun.spiel
+
+# --- The hall and the court ----------------------------------------------------
+- id: noun.ball
+  type: noun
+  level: A1
+  lemma: Ball
+  gender: m
+  plural: Bälle
+  translations: {en: ball}
+  examples:
+    - de: Der Ball ist klein und rund.
+      en: The ball is small and round.
+
+- id: noun.spielfeld
+  type: noun
+  level: A1
+  lemma: Spielfeld
+  gender: n
+  plural: Spielfelder
+  translations: {en: "court, pitch, playing field"}
+  notes: A handball court is 40 metres long and 20 metres wide.
+  examples:
+    - de: Das Spielfeld ist vierzig Meter lang.
+      en: The court is forty metres long.
+
+- id: noun.linie
+  type: noun
+  level: A1
+  lemma: Linie
+  gender: f
+  plural: Linien
+  translations: {en: line}
+  examples:
+    - de: Der Ball ist über der Linie.
+      en: The ball is over the line.
+
+- id: noun.mittellinie
+  type: noun
+  level: A1
+  lemma: Mittellinie
+  gender: f
+  plural: Mittellinien
+  translations: {en: "halfway line, centre line"}
+  notes: Compound noun — *die Mitte* + *die Linie*. The last part decides the article.
+
+- id: noun.torraum
+  type: noun
+  level: A2
+  lemma: Torraum
+  gender: m
+  plural: Torräume
+  translations: {en: "goal area (the 6-metre zone)"}
+  notes: "Only the goalkeeper may stand in the *Torraum*. People also say *der Kreis* (the circle) or *der Sechser*."
+
+- id: noun.bank
+  type: noun
+  level: A1
+  lemma: Bank
+  gender: f
+  plural: Bänke
+  translations: {en: "bench (substitutes' bench)"}
+  notes: "Careful: *die Bank* (money) has the plural *Banken*. The bench: *die Bänke*."
+  examples:
+    - de: Die Trainerin sitzt auf der Bank.
+      en: The coach is sitting on the bench.
+
+- id: noun.anzeigetafel
+  type: noun
+  level: A2
+  lemma: Anzeigetafel
+  gender: f
+  plural: Anzeigetafeln
+  translations: {en: scoreboard}
+  examples:
+    - de: Auf der Anzeigetafel steht zwölf zu zehn.
+      en: The scoreboard says twelve–ten.
+
+- id: noun.harz
+  type: noun
+  level: A2
+  lemma: Harz
+  gender: n
+  plural: null
+  translations: {en: "resin (sticky wax for the ball)"}
+  notes: Handball players put *Harz* on their hands, so the ball does not slip. Many halls do not allow it.
+
+- id: noun.schuh
+  type: noun
+  level: A1
+  lemma: Schuh
+  gender: m
+  plural: Schuhe
+  translations: {en: shoe}
+  notes: For the hall you need *Hallenschuhe* (indoor shoes).
+  examples:
+    - de: Hast du deine Schuhe?
+      en: Have you got your shoes?
+
+# --- Team and positions --------------------------------------------------------
+- id: noun.position
+  type: noun
+  level: A1
+  lemma: Position
+  gender: f
+  plural: Positionen
+  translations: {en: position}
+  examples:
+    - de: Auf welcher Position spielt Daniel?
+      en: Which position does Daniel play?
+
+- id: noun.angriff
+  type: noun
+  level: A2
+  lemma: Angriff
+  gender: m
+  plural: Angriffe
+  translations: {en: "attack, offence"}
+  examples:
+    - de: Im Angriff spielt Daniel links.
+      en: In attack Daniel plays on the left.
+
+- id: noun.abwehr
+  type: noun
+  level: A2
+  lemma: Abwehr
+  gender: f
+  plural: null
+  translations: {en: defence}
+  examples:
+    - de: Die Abwehr steht gut.
+      en: The defence is solid.
+
+- id: noun.linksaussen
+  type: noun
+  level: A2
+  lemma: Linksaußen
+  gender: m
+  plural: Linksaußen
+  translations: {en: left wing (player)}
+  notes: The wing players stand near the side line, far left or far right.
+
+- id: noun.rechtsaussen
+  type: noun
+  level: A2
+  lemma: Rechtsaußen
+  gender: m
+  plural: Rechtsaußen
+  translations: {en: right wing (player)}
+
+- id: noun.rueckraum
+  type: noun
+  level: A2
+  lemma: Rückraum
+  gender: m
+  plural: null
+  translations: {en: "back court (the area 9 metres or more from goal)"}
+  notes: "Three positions: *Rückraum links*, *Rückraum Mitte* and *Rückraum rechts*. The player in the middle is the *Spielmacher* (playmaker)."
+
+- id: noun.kreislaeufer
+  type: noun
+  level: A2
+  lemma: Kreisläufer
+  gender: m
+  plural: Kreisläufer
+  translations: {en: "pivot, line player"}
+  notes: "The *Kreisläufer* plays at the 6-metre line, between the defenders. Female: *die Kreisläuferin*."
+
+- id: noun.mitte
+  type: noun
+  level: A1
+  lemma: Mitte
+  gender: f
+  plural: null
+  translations: {en: "middle, centre"}
+  examples:
+    - de: Jonas spielt in der Mitte.
+      en: Jonas plays in the centre.
+
+- id: noun.nummer
+  type: noun
+  level: A1
+  lemma: Nummer
+  gender: f
+  plural: Nummern
+  translations: {en: number}
+  examples:
+    - de: Daniel hat die Nummer elf.
+      en: Daniel is number eleven.
+
+# --- Referee and rules ---------------------------------------------------------
+- id: noun.schiedsrichterin
+  type: noun
+  level: A2
+  lemma: Schiedsrichterin
+  gender: f
+  plural: Schiedsrichterinnen
+  translations: {en: "referee (female)"}
+  notes: In handball there are always **two** referees. Together they are *das Schiedsrichtergespann*.
+
+- id: noun.zeitnehmer
+  type: noun
+  level: A2
+  lemma: Zeitnehmer
+  gender: m
+  plural: Zeitnehmer
+  translations: {en: timekeeper}
+  notes: "The timekeeper sits at a table at the halfway line. Female: *die Zeitnehmerin*."
+
+- id: noun.pfeife
+  type: noun
+  level: A1
+  lemma: Pfeife
+  gender: f
+  plural: Pfeifen
+  translations: {en: whistle}
+
+- id: noun.pfiff
+  type: noun
+  level: A2
+  lemma: Pfiff
+  gender: m
+  plural: Pfiffe
+  translations: {en: "whistle (the sound)"}
+  notes: "*Der Anpfiff* = the start whistle, *der Abpfiff* = the final whistle."
+
+- id: noun.freiwurf
+  type: noun
+  level: A2
+  lemma: Freiwurf
+  gender: m
+  plural: Freiwürfe
+  translations: {en: free throw}
+
+- id: noun.schritt
+  type: noun
+  level: A1
+  lemma: Schritt
+  gender: m
+  plural: Schritte
+  translations: {en: step}
+  notes: "With the ball you may take three steps. More is a foul — the referee calls *Schritte!* (travelling)."
+
+- id: noun.fehler
+  type: noun
+  level: A1
+  lemma: Fehler
+  gender: m
+  plural: Fehler
+  translations: {en: "mistake, error"}
+
+- id: noun.sekunde
+  type: noun
+  level: A1
+  lemma: Sekunde
+  gender: f
+  plural: Sekunden
+  translations: {en: second}
+  examples:
+    - de: Man darf den Ball drei Sekunden halten.
+      en: You may hold the ball for three seconds.
+
+# --- The game ------------------------------------------------------------------
+- id: noun.anwurf
+  type: noun
+  level: A2
+  lemma: Anwurf
+  gender: m
+  plural: Anwürfe
+  translations: {en: "throw-off (restart from the centre)"}
+  notes: After every goal the other team restarts with the *Anwurf* at the halfway line.
+
+- id: noun.auszeit
+  type: noun
+  level: A2
+  lemma: Auszeit
+  gender: f
+  plural: Auszeiten
+  translations: {en: "time-out"}
+  notes: "People also say *das Timeout*. A team time-out lasts one minute; the coach shows a green card."
+
+- id: noun.minute
+  type: noun
+  level: A1
+  lemma: Minute
+  gender: f
+  plural: Minuten
+  translations: {en: minute}
+  examples:
+    - de: Noch zehn Minuten!
+      en: Ten more minutes!
+
+- id: noun.pass
+  type: noun
+  level: A2
+  lemma: Pass
+  gender: m
+  plural: Pässe
+  translations: {en: pass}
+  notes: "Same word as *der Pass* (passport)."
+  examples:
+    - de: Super Pass, Jonas!
+      en: Great pass, Jonas!
+
+- id: noun.wurf
+  type: noun
+  level: A2
+  lemma: Wurf
+  gender: m
+  plural: Würfe
+  translations: {en: "throw, shot"}
+  examples:
+    - de: Guter Wurf!
+      en: Good shot!
+
+- id: noun.sieg
+  type: noun
+  level: A2
+  lemma: Sieg
+  gender: m
+  plural: Siege
+  translations: {en: "win, victory"}
+
+- id: noun.niederlage
+  type: noun
+  level: A2
+  lemma: Niederlage
+  gender: f
+  plural: Niederlagen
+  translations: {en: "defeat, loss"}
+
+- id: noun.punkt
+  type: noun
+  level: A1
+  lemma: Punkt
+  gender: m
+  plural: Punkte
+  translations: {en: point}
+  notes: In the league table a win gives two points, a draw one point.
+
+- id: noun.zuschauer
+  type: noun
+  level: A1
+  lemma: Zuschauer
+  gender: m
+  plural: Zuschauer
+  translations: {en: spectator}
+  notes: Female *die Zuschauerin*. All of them together — *die Zuschauer*.
+
+- id: noun.fan
+  type: noun
+  level: A1
+  lemma: Fan
+  gender: m
+  plural: Fans
+  translations: {en: fan}
