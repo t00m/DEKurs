@@ -1,0 +1,242 @@
+# Unit a1-03 "Mit anderen Eltern beim Handball" — verbs
+# Reused: verb.spielen, verb.mitnehmen, verb.backen, verb.koennen
+# present: er = er/sie/es, sie = sie/Sie
+- id: verb.heissen
+  type: verb
+  level: A1
+  infinitive: heißen
+  auxiliary: haben
+  partizip2: geheißen
+  praeteritum: hieß
+  irregular: true
+  present: {ich: heiße, du: heißt, er: heißt, wir: heißen, ihr: heißt, sie: heißen}
+  translations: {en: to be called}
+  examples:
+    - de: Mein Sohn heißt Daniel.
+      en: My son is called Daniel.
+
+- id: verb.kommen
+  type: verb
+  level: A1
+  infinitive: kommen
+  auxiliary: sein
+  partizip2: gekommen
+  praeteritum: kam
+  irregular: true
+  present: {ich: komme, du: kommst, er: kommt, wir: kommen, ihr: kommt, sie: kommen}
+  translations: {en: to come}
+  examples:
+    - de: Woher kommen Sie?
+      en: Where are you from?
+
+- id: verb.wohnen
+  type: verb
+  level: A1
+  infinitive: wohnen
+  auxiliary: haben
+  partizip2: gewohnt
+  praeteritum: wohnte
+  present: {ich: wohne, du: wohnst, er: wohnt, wir: wohnen, ihr: wohnt, sie: wohnen}
+  translations: {en: to live (somewhere)}
+  examples:
+    - de: Wir wohnen seit einem Jahr hier.
+      en: We have been living here for a year.
+
+- id: verb.lernen
+  type: verb
+  level: A1
+  infinitive: lernen
+  auxiliary: haben
+  partizip2: gelernt
+  praeteritum: lernte
+  governs: akk
+  present: {ich: lerne, du: lernst, er: lernt, wir: lernen, ihr: lernt, sie: lernen}
+  translations: {en: "to learn, to study"}
+  examples:
+    - de: Ich lerne Deutsch.
+      en: I'm learning German.
+
+- id: verb.sprechen
+  type: verb
+  level: A1
+  infinitive: sprechen
+  auxiliary: haben
+  partizip2: gesprochen
+  praeteritum: sprach
+  irregular: true
+  present: {ich: spreche, du: sprichst, er: spricht, wir: sprechen, ihr: sprecht, sie: sprechen}
+  translations: {en: "to speak, to talk"}
+  examples:
+    - de: Können Sie bitte langsam sprechen?
+      en: Could you speak slowly, please?
+
+- id: verb.finden
+  type: verb
+  level: A1
+  infinitive: finden
+  auxiliary: haben
+  partizip2: gefunden
+  praeteritum: fand
+  irregular: true
+  governs: akk
+  present: {ich: finde, du: findest, er: findet, wir: finden, ihr: findet, sie: finden}
+  translations: {en: "to find; to think of"}
+  examples:
+    - de: Wie findest du den Trainer?
+      en: What do you think of the coach?
+
+- id: verb.trainieren
+  type: verb
+  level: A1
+  infinitive: trainieren
+  auxiliary: haben
+  partizip2: trainiert
+  praeteritum: trainierte
+  present: {ich: trainiere, du: trainierst, er: trainiert, wir: trainieren, ihr: trainiert, sie: trainieren}
+  translations: {en: "to train, to practise"}
+  notes: Verbs ending in *-ieren* have no *ge-* in the Partizip II — *trainiert*.
+
+- id: verb.gewinnen
+  type: verb
+  level: A2
+  infinitive: gewinnen
+  auxiliary: haben
+  partizip2: gewonnen
+  praeteritum: gewann
+  irregular: true
+  governs: akk
+  present: {ich: gewinne, du: gewinnst, er: gewinnt, wir: gewinnen, ihr: gewinnt, sie: gewinnen}
+  translations: {en: to win}
+  examples:
+    - de: Wir haben gewonnen!
+      en: We won!
+
+- id: verb.verlieren
+  type: verb
+  level: A2
+  infinitive: verlieren
+  auxiliary: haben
+  partizip2: verloren
+  praeteritum: verlor
+  irregular: true
+  governs: akk
+  present: {ich: verliere, du: verlierst, er: verliert, wir: verlieren, ihr: verliert, sie: verlieren}
+  translations: {en: to lose}
+  examples:
+    - de: Letzte Woche haben wir verloren.
+      en: We lost last week.
+
+- id: verb.werfen
+  type: verb
+  level: A2
+  infinitive: werfen
+  auxiliary: haben
+  partizip2: geworfen
+  praeteritum: warf
+  irregular: true
+  governs: akk
+  present: {ich: werfe, du: wirfst, er: wirft, wir: werfen, ihr: werft, sie: werfen}
+  translations: {en: to throw}
+  notes: "In handball you *throw* a goal — *ein Tor werfen* (in football: *ein Tor schießen*)."
+  examples:
+    - de: Daniel hat fünf Tore geworfen.
+      en: Daniel scored five goals.
+
+- id: verb.halten
+  type: verb
+  level: A2
+  infinitive: halten
+  auxiliary: haben
+  partizip2: gehalten
+  praeteritum: hielt
+  irregular: true
+  governs: akk
+  present: {ich: halte, du: hältst, er: hält, wir: halten, ihr: haltet, sie: halten}
+  translations: {en: "to hold; to save (a shot)"}
+  examples:
+    - de: Der Torwart hält den Siebenmeter!
+      en: The goalkeeper saves the penalty!
+
+- id: verb.fahren
+  type: verb
+  level: A1
+  infinitive: fahren
+  auxiliary: sein
+  partizip2: gefahren
+  praeteritum: fuhr
+  irregular: true
+  present: {ich: fahre, du: fährst, er: fährt, wir: fahren, ihr: fahrt, sie: fahren}
+  translations: {en: "to drive, to go (by vehicle)"}
+  examples:
+    - de: Fährst du mit dem Auto?
+      en: Are you going by car?
+
+- id: verb.abholen
+  type: verb
+  level: A1
+  infinitive: abholen
+  separable_prefix: ab
+  auxiliary: haben
+  partizip2: abgeholt
+  praeteritum: holte ab
+  governs: akk
+  present: {ich: hole ab, du: holst ab, er: holt ab, wir: holen ab, ihr: holt ab, sie: holen ab}
+  translations: {en: to pick up (someone)}
+  examples:
+    - de: Ich hole Leon um zehn Uhr ab.
+      en: I'll pick Leon up at ten o'clock.
+
+- id: verb.mitbringen
+  type: verb
+  level: A1
+  infinitive: mitbringen
+  separable_prefix: mit
+  auxiliary: haben
+  partizip2: mitgebracht
+  praeteritum: brachte mit
+  irregular: true
+  governs: akk
+  present: {ich: bringe mit, du: bringst mit, er: bringt mit, wir: bringen mit, ihr: bringt mit, sie: bringen mit}
+  translations: {en: to bring (along)}
+  examples:
+    - de: Kannst du einen Kuchen mitbringen?
+      en: Can you bring a cake?
+
+- id: verb.waschen
+  type: verb
+  level: A1
+  infinitive: waschen
+  auxiliary: haben
+  partizip2: gewaschen
+  praeteritum: wusch
+  irregular: true
+  governs: akk
+  present: {ich: wasche, du: wäschst, er: wäscht, wir: waschen, ihr: wascht, sie: waschen}
+  translations: {en: to wash}
+  examples:
+    - de: Wer wäscht diese Woche die Trikots?
+      en: Who is washing the jerseys this week?
+
+- id: verb.muessen
+  type: verb
+  level: A1
+  infinitive: müssen
+  auxiliary: haben
+  partizip2: gemusst
+  praeteritum: musste
+  irregular: true
+  present: {ich: muss, du: musst, er: muss, wir: müssen, ihr: müsst, sie: müssen}
+  translations: {en: "must, to have to"}
+  notes: Modal verb — the second verb goes to the end — *Ich muss am Samstag **arbeiten**.*
+
+- id: verb.duzen
+  type: verb
+  level: A2
+  infinitive: duzen
+  auxiliary: haben
+  partizip2: geduzt
+  praeteritum: duzte
+  governs: akk
+  present: {ich: duze, du: duzt, er: duzt, wir: duzen, ihr: duzt, sie: duzen}
+  translations: {en: to say "du" to someone}
+  notes: The opposite is *siezen* (to say *Sie*). *Wollen wir uns duzen?* = Shall we use *du*?

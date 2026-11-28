@@ -206,3 +206,150 @@ levels:
             title: {de: Alles auf einen Blick, en: Everything at a glance}
             items:
               - text.a1-02-spickzettel
+
+      - id: a1-03
+        title: {de: Mit anderen Eltern beim Handball, en: Talking with other parents at handball}
+        lessons:
+          - id: a1-03-l1
+            title: {de: Kennenlernen, en: Getting to know each other}
+            items:
+              - noun.vater
+              - noun.mutter
+              - noun.kind
+              - noun.verein
+              - noun.jahr
+              - verb.heissen
+              - verb.kommen
+              - verb.wohnen
+              - verb.sprechen
+              - verb.lernen
+              - verb.duzen
+              - word.freut-mich
+              - word.wer-ist-ihr-kind
+              - word.woher-kommen-sie
+              - word.ein-bisschen
+              - word.noch-einmal-bitte
+              - word.sag-ruhig-du
+              - word.seit
+              - grammar.possessivartikel
+              - grammar.seit-wann
+              - text.a1-03-neu-im-verein
+              - exercise.a1-03-cloze-1
+              - exercise.a1-03-cloze-2
+              - exercise.a1-03-cloze-3
+              - exercise.a1-03-choice-1
+              - exercise.a1-03-choice-2
+              - exercise.a1-03-write-1
+
+          - id: a1-03-l2
+            title: {de: Über die Kinder, en: Talking about the children}
+            items:
+              - noun.sohn
+              - noun.tochter
+              - noun.junge
+              - noun.maedchen
+              - noun.klasse
+              - noun.training
+              - noun.trainer
+              - noun.trainerin
+              - verb.spielen
+              - verb.trainieren
+              - verb.finden
+              - word.wie-alt
+              - word.nett
+              - word.streng
+              - text.a1-03-unsere-kinder
+              - exercise.a1-03-cloze-4
+              - exercise.a1-03-cloze-5
+              - exercise.a1-03-choice-3
+              - exercise.a1-03-choice-4
+
+          - id: a1-03-l3
+            title: {de: Auf der Tribüne, en: In the stands}
+            items:
+              - noun.tribuene
+              - noun.spieler
+              - noun.spielerin
+              - noun.torwart
+              - noun.schiedsrichter
+              - noun.tor
+              - noun.foul
+              - noun.siebenmeter
+              - noun.zeitstrafe
+              - noun.halbzeit
+              - verb.halten
+              - word.los
+              - word.weiter-so
+              - word.super
+              - word.toll
+              - word.knapp
+              - word.unentschieden
+              - word.wie-steht-es
+              - word.wir-liegen-vorne
+              - text.a1-03-auf-der-tribuene
+              - exercise.a1-03-cloze-6
+              - exercise.a1-03-cloze-7
+              - exercise.a1-03-choice-5
+              - exercise.a1-03-choice-6
+
+          - id: a1-03-l4
+            title: {de: Fahrten und Aufgaben organisieren, en: Organising lifts and tasks}
+            items:
+              - noun.heimspiel
+              - noun.auswaertsspiel
+              - noun.halle
+              - noun.fahrgemeinschaft
+              - noun.auto
+              - noun.trikot
+              - noun.dienstag
+              - noun.samstag
+              - noun.sonntag
+              - noun.wochenende
+              - noun.uhr
+              - noun.handynummer
+              - noun.adresse
+              - noun.gruppe
+              - verb.fahren
+              - verb.muessen
+              - verb.mitnehmen
+              - verb.abholen
+              - verb.mitbringen
+              - verb.waschen
+              - word.hast-du-kurz-zeit
+              - word.klar
+              - word.natuerlich
+              - word.zu-hause
+              - word.auswaerts
+              - grammar.tage-und-uhrzeit
+              - text.a1-03-fahrgemeinschaft
+              - exercise.a1-03-cloze-8
+              - exercise.a1-03-cloze-9
+              - exercise.a1-03-choice-7
+              - exercise.a1-03-write-2
+
+          - id: a1-03-l5
+            title: {de: Nach dem Spiel (A2), en: After the game (A2)}
+            items:
+              - noun.ergebnis
+              - noun.hunger
+              - verb.gewinnen
+              - verb.verlieren
+              - verb.werfen
+              - word.gut-gespielt
+              - word.herzlichen-glueckwunsch
+              - word.beim-naechsten-mal
+              - word.hoffentlich
+              - word.muede
+              - word.bis-dann
+              - word.schoenes-wochenende
+              - grammar.perfekt-beim-sport
+              - text.a1-03-nach-dem-spiel
+              - exercise.a1-03-cloze-10
+              - exercise.a1-03-cloze-11
+              - exercise.a1-03-choice-8
+              - exercise.a1-03-write-3
+
+          - id: a1-03-l6
+            title: {de: Alles auf einen Blick, en: Everything at a glance}
+            items:
+              - text.a1-03-spickzettel

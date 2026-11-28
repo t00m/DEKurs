@@ -1,0 +1,314 @@
+# Unit a1-03 "Mit anderen Eltern beim Handball" — nouns
+# Reused from a1-02: noun.sohn, noun.tochter, noun.spiel, noun.mannschaft, noun.verein,
+# noun.halbzeit, noun.tor, noun.turnier, noun.handball, noun.kuchen
+
+# --- People --------------------------------------------------------------------
+- id: noun.vater
+  type: noun
+  level: A1
+  lemma: Vater
+  gender: m
+  plural: Väter
+  translations: {en: father}
+  notes: Father and mother together are *die Eltern* (plural only) — *Die Eltern sitzen auf der Tribüne.*
+  examples:
+    - de: Ich bin der Vater von Daniel.
+      en: I'm Daniel's father.
+
+- id: noun.mutter
+  type: noun
+  level: A1
+  lemma: Mutter
+  gender: f
+  plural: Mütter
+  translations: {en: mother}
+  examples:
+    - de: Ich bin die Mutter von Leon.
+      en: I'm Leon's mother.
+
+- id: noun.kind
+  type: noun
+  level: A1
+  lemma: Kind
+  gender: n
+  plural: Kinder
+  translations: {en: child}
+  examples:
+    - de: Wer ist Ihr Kind?
+      en: Which one is your child?
+
+- id: noun.junge
+  type: noun
+  level: A1
+  lemma: Junge
+  gender: m
+  plural: Jungen
+  translations: {en: boy}
+  notes: "In everyday speech the plural is often *Jungs* — *Los, Jungs!* (Come on, boys!)"
+
+- id: noun.maedchen
+  type: noun
+  level: A1
+  lemma: Mädchen
+  gender: n
+  plural: Mädchen
+  translations: {en: girl}
+  notes: Neuter! All nouns ending in *-chen* are *das*.
+
+- id: noun.trainer
+  type: noun
+  level: A1
+  lemma: Trainer
+  gender: m
+  plural: Trainer
+  translations: {en: coach}
+
+- id: noun.trainerin
+  type: noun
+  level: A1
+  lemma: Trainerin
+  gender: f
+  plural: Trainerinnen
+  translations: {en: "coach (female)"}
+
+- id: noun.spieler
+  type: noun
+  level: A1
+  lemma: Spieler
+  gender: m
+  plural: Spieler
+  translations: {en: player}
+
+- id: noun.spielerin
+  type: noun
+  level: A1
+  lemma: Spielerin
+  gender: f
+  plural: Spielerinnen
+  translations: {en: "player (female)"}
+
+- id: noun.torwart
+  type: noun
+  level: A2
+  lemma: Torwart
+  gender: m
+  plural: Torwarte
+  translations: {en: goalkeeper}
+  notes: Also *der Torhüter* / *die Torhüterin*.
+
+- id: noun.schiedsrichter
+  type: noun
+  level: A2
+  lemma: Schiedsrichter
+  gender: m
+  plural: Schiedsrichter
+  translations: {en: referee}
+
+# --- Club and match ------------------------------------------------------------
+- id: noun.training
+  type: noun
+  level: A1
+  lemma: Training
+  gender: n
+  plural: Trainings
+  translations: {en: "training, practice"}
+  examples:
+    - de: Das Training ist dienstags und donnerstags.
+      en: Practice is on Tuesdays and Thursdays.
+
+- id: noun.trikot
+  type: noun
+  level: A2
+  lemma: Trikot
+  gender: n
+  plural: Trikots
+  translations: {en: "jersey, team shirt"}
+  notes: In many youth teams the parents take turns washing the team's jerseys.
+
+- id: noun.halle
+  type: noun
+  level: A1
+  lemma: Halle
+  gender: f
+  plural: Hallen
+  translations: {en: "sports hall, gym"}
+  notes: Also *die Sporthalle*.
+
+- id: noun.tribuene
+  type: noun
+  level: A2
+  lemma: Tribüne
+  gender: f
+  plural: Tribünen
+  translations: {en: "stand, stands (seats for spectators)"}
+
+- id: noun.heimspiel
+  type: noun
+  level: A2
+  lemma: Heimspiel
+  gender: n
+  plural: Heimspiele
+  translations: {en: home game}
+
+- id: noun.auswaertsspiel
+  type: noun
+  level: A2
+  lemma: Auswärtsspiel
+  gender: n
+  plural: Auswärtsspiele
+  translations: {en: away game}
+
+- id: noun.ergebnis
+  type: noun
+  level: A2
+  lemma: Ergebnis
+  gender: n
+  plural: Ergebnisse
+  translations: {en: "result, score"}
+
+- id: noun.foul
+  type: noun
+  level: A2
+  lemma: Foul
+  gender: n
+  plural: Fouls
+  translations: {en: foul}
+
+- id: noun.siebenmeter
+  type: noun
+  level: A2
+  lemma: Siebenmeter
+  gender: m
+  plural: Siebenmeter
+  translations: {en: "seven-metre throw (penalty in handball)"}
+
+- id: noun.zeitstrafe
+  type: noun
+  level: A2
+  lemma: Zeitstrafe
+  gender: f
+  plural: Zeitstrafen
+  translations: {en: "time penalty (two minutes off)"}
+  notes: People usually just say *zwei Minuten* — *Zwei Minuten für die Nummer fünf!*
+
+- id: noun.fahrgemeinschaft
+  type: noun
+  level: A2
+  lemma: Fahrgemeinschaft
+  gender: f
+  plural: Fahrgemeinschaften
+  translations: {en: carpool}
+  examples:
+    - de: Wir machen eine Fahrgemeinschaft.
+      en: We're sharing a car.
+
+- id: noun.auto
+  type: noun
+  level: A1
+  lemma: Auto
+  gender: n
+  plural: Autos
+  translations: {en: car}
+
+# --- Time ----------------------------------------------------------------------
+- id: noun.dienstag
+  type: noun
+  level: A1
+  lemma: Dienstag
+  gender: m
+  plural: Dienstage
+  translations: {en: Tuesday}
+
+- id: noun.samstag
+  type: noun
+  level: A1
+  lemma: Samstag
+  gender: m
+  plural: Samstage
+  translations: {en: Saturday}
+  examples:
+    - de: Am Samstag ist das nächste Spiel.
+      en: The next game is on Saturday.
+
+- id: noun.sonntag
+  type: noun
+  level: A1
+  lemma: Sonntag
+  gender: m
+  plural: Sonntage
+  translations: {en: Sunday}
+
+- id: noun.wochenende
+  type: noun
+  level: A1
+  lemma: Wochenende
+  gender: n
+  plural: Wochenenden
+  translations: {en: weekend}
+
+- id: noun.uhr
+  type: noun
+  level: A1
+  lemma: Uhr
+  gender: f
+  plural: Uhren
+  translations: {en: "clock, watch; o'clock"}
+  examples:
+    - de: Das Spiel beginnt um zehn Uhr.
+      en: The game starts at ten o'clock.
+
+- id: noun.jahr
+  type: noun
+  level: A1
+  lemma: Jahr
+  gender: n
+  plural: Jahre
+  translations: {en: year}
+
+# --- Contact and school --------------------------------------------------------
+- id: noun.handynummer
+  type: noun
+  level: A1
+  lemma: Handynummer
+  gender: f
+  plural: Handynummern
+  translations: {en: mobile phone number}
+
+- id: noun.adresse
+  type: noun
+  level: A1
+  lemma: Adresse
+  gender: f
+  plural: Adressen
+  translations: {en: address}
+
+- id: noun.gruppe
+  type: noun
+  level: A1
+  lemma: Gruppe
+  gender: f
+  plural: Gruppen
+  translations: {en: group}
+  examples:
+    - de: Bist du in der WhatsApp-Gruppe?
+      en: Are you in the WhatsApp group?
+
+- id: noun.klasse
+  type: noun
+  level: A1
+  lemma: Klasse
+  gender: f
+  plural: Klassen
+  translations: {en: "class, school year"}
+  examples:
+    - de: Daniel geht in die sechste Klasse.
+      en: Daniel is in sixth grade.
+
+- id: noun.hunger
+  type: noun
+  level: A1
+  lemma: Hunger
+  gender: m
+  plural: null
+  translations: {en: hunger}
+  notes: "*Ich habe Hunger* = I'm hungry (literally: I have hunger)."

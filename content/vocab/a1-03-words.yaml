@@ -1,0 +1,244 @@
+# Unit a1-03 "Mit anderen Eltern beim Handball" — other words and phrases
+# Reused: word.wie-steht-es, word.leider, word.kein-problem, word.schade, word.viel-spass, word.tschuess
+
+# --- Getting to know each other ------------------------------------------------
+- id: word.freut-mich
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Freut mich!
+  translations: {en: "Nice to meet you!"}
+
+- id: word.wer-ist-ihr-kind
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Wer ist Ihr Kind?
+  translations: {en: "Which one is your child?"}
+  notes: "With *du*: *Wer ist dein Kind?* Answer: *Mein Sohn hat die Nummer elf.*"
+
+- id: word.woher-kommen-sie
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Woher kommen Sie?
+  translations: {en: "Where are you from?"}
+  notes: "With *du*: *Woher kommst du?* Answer: *Ich komme aus …*"
+
+- id: word.ein-bisschen
+  type: word
+  pos: phrase
+  level: A1
+  lemma: ein bisschen
+  translations: {en: "a little, a bit"}
+  examples:
+    - de: Ich spreche ein bisschen Deutsch.
+      en: I speak a little German.
+
+- id: word.noch-einmal-bitte
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Noch einmal, bitte.
+  translations: {en: "Once more, please."}
+  notes: "Also useful: *Langsamer, bitte.* (Slower, please.) — *Was bedeutet …?* (What does … mean?)"
+
+- id: word.sag-ruhig-du
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Sag ruhig du!
+  translations: {en: "Feel free to say du!"}
+  notes: The usual way to offer *du*. Answer — *Gern! Ich bin …*
+
+- id: word.wie-alt
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Wie alt ist er?
+  translations: {en: "How old is he?"}
+  notes: "Answer: *Er ist zwölf (Jahre alt).* For a girl: *Wie alt ist sie?*"
+
+- id: word.seit
+  type: word
+  pos: preposition
+  level: A1
+  lemma: seit
+  governs: dat
+  translations: {en: "since; for (a period of time)"}
+  examples:
+    - de: Er spielt seit drei Jahren Handball.
+      en: He has been playing handball for three years.
+
+- id: word.hast-du-kurz-zeit
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Hast du kurz Zeit?
+  translations: {en: "Have you got a minute?"}
+
+- id: word.klar
+  type: word
+  pos: interjection
+  level: A1
+  lemma: Klar!
+  translations: {en: "Sure! / Of course!"}
+
+- id: word.natuerlich
+  type: word
+  pos: adverb
+  level: A1
+  lemma: natürlich
+  translations: {en: of course}
+
+- id: word.nett
+  type: word
+  pos: adjective
+  level: A1
+  lemma: nett
+  comparison: {comparative: netter, superlative: am nettesten}
+  translations: {en: "nice, kind"}
+
+- id: word.streng
+  type: word
+  pos: adjective
+  level: A2
+  lemma: streng
+  comparison: {comparative: strenger, superlative: am strengsten}
+  translations: {en: strict}
+
+- id: word.muede
+  type: word
+  pos: adjective
+  level: A1
+  lemma: müde
+  comparison: {comparative: müder, superlative: am müdesten}
+  translations: {en: tired}
+
+# --- During the match ----------------------------------------------------------
+- id: word.los
+  type: word
+  pos: interjection
+  level: A1
+  lemma: Los!
+  translations: {en: "Come on! / Go!"}
+  examples:
+    - de: Los, Jungs!
+      en: Come on, boys!
+
+- id: word.weiter-so
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Weiter so!
+  translations: {en: "Keep it up!"}
+
+- id: word.super
+  type: word
+  pos: adjective
+  level: A1
+  lemma: super
+  translations: {en: "great, super"}
+  examples:
+    - de: Super, Leon!
+      en: Great, Leon!
+
+- id: word.toll
+  type: word
+  pos: adjective
+  level: A1
+  lemma: toll
+  comparison: {comparative: toller, superlative: am tollsten}
+  translations: {en: "great, fantastic"}
+
+- id: word.knapp
+  type: word
+  pos: adjective
+  level: A2
+  lemma: knapp
+  comparison: {comparative: knapper, superlative: am knappsten}
+  translations: {en: "close, narrow"}
+  examples:
+    - de: Das war knapp!
+      en: That was close!
+
+- id: word.unentschieden
+  type: word
+  pos: adjective
+  level: A2
+  lemma: unentschieden
+  translations: {en: "drawn, a draw"}
+  examples:
+    - de: Es steht elf zu elf — unentschieden.
+      en: It's eleven all — a draw.
+
+- id: word.wir-liegen-vorne
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Wir liegen vorne.
+  translations: {en: "We're ahead."}
+  notes: "The opposite: *Wir liegen hinten.* (We're behind.) Also: *Wir führen.* (We're leading.)"
+
+# --- After the match -----------------------------------------------------------
+- id: word.gut-gespielt
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Gut gespielt!
+  translations: {en: "Well played!"}
+
+- id: word.herzlichen-glueckwunsch
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Herzlichen Glückwunsch!
+  translations: {en: "Congratulations!"}
+
+- id: word.beim-naechsten-mal
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Beim nächsten Mal klappt's!
+  translations: {en: "It'll work out next time!"}
+  notes: What you say to comfort someone after a lost game.
+
+- id: word.hoffentlich
+  type: word
+  pos: adverb
+  level: A2
+  lemma: hoffentlich
+  translations: {en: hopefully}
+
+- id: word.bis-dann
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Bis dann!
+  translations: {en: "See you!"}
+  notes: "With a day: *Bis Dienstag!* *Bis Samstag!* (See you on Tuesday / Saturday!)"
+
+- id: word.schoenes-wochenende
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Schönes Wochenende!
+  translations: {en: "Have a nice weekend!"}
+
+- id: word.auswaerts
+  type: word
+  pos: adverb
+  level: A2
+  lemma: auswärts
+  translations: {en: "away (not at home)"}
+  examples:
+    - de: Am Samstag spielen wir auswärts.
+      en: On Saturday we're playing away.
+
+- id: word.zu-hause
+  type: word
+  pos: phrase
+  level: A1
+  lemma: zu Hause
+  translations: {en: at home}
+  notes: "*zu Hause* = at home; *nach Hause* = (going) home — *Wir fahren nach Hause.*"

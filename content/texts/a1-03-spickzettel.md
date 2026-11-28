@@ -1,0 +1,111 @@
+---
+id: text.a1-03-spickzettel
+type: text
+level: A1
+title:
+  de: "Spickzettel: Gespräche mit anderen Eltern"
+  en: "Cheat sheet: talking with other parents"
+glossary:
+  - word.freut-mich
+  - word.wer-ist-ihr-kind
+  - word.woher-kommen-sie
+  - word.ein-bisschen
+  - word.noch-einmal-bitte
+  - word.sag-ruhig-du
+  - word.wie-alt
+  - word.los
+  - word.weiter-so
+  - word.wie-steht-es
+  - word.wir-liegen-vorne
+  - word.gut-gespielt
+  - word.beim-naechsten-mal
+  - word.bis-dann
+  - verb.duzen
+  - noun.maedchen
+  - noun.trainerin
+  - noun.spieler
+  - noun.spielerin
+  - noun.ergebnis
+  - noun.sonntag
+  - grammar.possessivartikel
+translations:
+  en: |
+    ### Getting to know each other
+    - Hello, I'm … — Nice to meet you!
+    - I'm Daniel's father / mother.
+    - Which one is your child? — My son is number eleven.
+    - Where are you from? — I'm from …
+    - We've been living here for a year.
+    - Shall we say du? / Feel free to say du!
+
+    ### When you don't understand
+    - I speak a little German. I'm still learning.
+    - Once more, please. / Slower, please.
+    - What does "…" mean?
+    - Sorry, I don't understand.
+
+    ### Talking about the children
+    - How old is your son / daughter? — He / She is twelve.
+    - How long has he been playing handball? — For three years.
+    - Which grade is she in? — In sixth grade.
+    - Who is your daughter's coach?
+
+    ### During the game
+    - Come on, boys! / Come on, girls! / Keep it up!
+    - What's the score? — Fourteen–twelve. We're ahead / behind.
+    - That was close! / That was a foul!
+    - Great goal! / Great save!
+
+    ### Organising
+    - When is the next game? — On Saturday at eleven.
+    - Are we playing at home or away?
+    - Can you take my son along? — Yes, of course.
+    - I'll pick you up at ten.
+    - Who is washing the jerseys? — I can do that.
+    - Are you in the WhatsApp group?
+
+    ### After the game
+    - Well played! / Congratulations!
+    - We won. / We lost.
+    - It'll work out next time!
+    - See you on Tuesday! / Have a nice weekend!
+---
+### Kennenlernen
+- Hallo, ich bin … — Freut mich!
+- Ich bin der Vater / die Mutter von Daniel.
+- Wer ist Ihr Kind? — Mein Sohn hat die Nummer elf.
+- Woher kommen Sie? — Ich komme aus …
+- Wir wohnen seit einem Jahr hier.
+- Wollen wir uns duzen? / Sag ruhig du!
+
+### Wenn Sie nicht verstehen
+- Ich spreche ein bisschen Deutsch. Ich lerne noch.
+- Noch einmal, bitte. / Langsamer, bitte.
+- Was bedeutet „…“?
+- Entschuldigung, das verstehe ich nicht.
+
+### Über die Kinder
+- Wie alt ist dein Sohn / deine Tochter? — Er / Sie ist zwölf.
+- Seit wann spielt er Handball? — Seit drei Jahren.
+- In welche Klasse geht sie? — In die sechste Klasse.
+- Wer ist die Trainerin von deiner Tochter?
+
+### Während des Spiels
+- Los, Jungs! / Los, Mädels! / Weiter so!
+- Wie steht's? — Vierzehn zu zwölf. Wir liegen vorne / hinten.
+- Das war knapp! / Das war Foul!
+- Super Tor! / Toll gehalten!
+
+### Organisieren
+- Wann ist das nächste Spiel? — Am Samstag um elf.
+- Spielen wir zu Hause oder auswärts?
+- Kannst du meinen Sohn mitnehmen? — Ja, natürlich.
+- Ich hole dich um zehn ab.
+- Wer wäscht die Trikots? — Das kann ich machen.
+- Bist du in der WhatsApp-Gruppe?
+
+### Nach dem Spiel
+- Gut gespielt! / Herzlichen Glückwunsch!
+- Wir haben gewonnen. / Wir haben verloren.
+- Beim nächsten Mal klappt's!
+- Bis Dienstag! / Schönes Wochenende!
