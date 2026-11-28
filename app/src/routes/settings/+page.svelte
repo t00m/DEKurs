@@ -1,0 +1,135 @@
+<script lang="ts">
+  import { onMount } from 'svelte';
+  import { m } from '$lib/paraglide/messages.js';
+  import { getLocale, locales, setLocale } from '$lib/paraglide/runtime.js';
+  import { db } from '$lib/content/db';
+  import { DEFAULT_HELPER, HELPER_NAMES } from '$lib/content/i18n';
+  import { clearContent, storageInfo, type StorageInfo } from '$lib/content/sync';
+  import { platform } from '$lib/platform';
+  import { app, DEFAULT_CONTENT_URL } from '$lib/state.svelte';
+
+  // Language names are written in their own language and not translated.
+  const UI_NAMES: Record<string, string> = { en: 'English', de: 'Deutsch' };
+
+  let contentUrl = $state(app.settings.contentUrl);
+  let saved = $state(false);
+  let info = $state<StorageInfo | null>(null);
+
+  const helperLocales = $derived(
+    [...new Set([DEFAULT_HELPER, ...(app.manifest?.course.helper_locales ?? [])])].filter((l) => l !== 'de')
+  );
+
+  async function refreshInfo() {
+    info = await storageInfo(db());
+  }
+
+  onMount(() => {
+    void refreshInfo();
+  });
+
+  $effect(() => {
+    // keep the field in sync once settings have been loaded from storage
+    if (app.ready) contentUrl = app.settings.contentUrl;
+  });
+
+  async function saveSource(event: SubmitEvent) {
+    event.preventDefault();
+    await app.saveSettings({ contentUrl: contentUrl.trim() });
+    saved = true;
+    setTimeout(() => (saved = false), 2000);
+  }
+
+  async function clearAll() {
+    if (!confirm(m.settings_clear_confirm())) return;
+    await clearContent(db());
+    await app.refresh();
+    await refreshInfo();
+  }
+
+  function formatBytes(bytes: number): string {
+    const fmt = new Intl.NumberFormat(getLocale(), { maximumFractionDigits: 1 });
+    if (bytes < 1024 * 1024) return `${fmt.format(bytes / 1024)} KB`;
+    return `${fmt.format(bytes / 1024 / 1024)} MB`;
+  }
+</script>
+
+<svelte:head><title>{m.settings_title()} – DEKurs</title></svelte:head>
+
+<h1>{m.settings_title()}</h1>
+
+<section class="card">
+  <label for="ui-lang">{m.settings_ui_language()}</label>
+  <p class="hint muted">{m.settings_ui_language_hint()}</p>
+  <select id="ui-lang" value={getLocale()} onchange={(e) => setLocale(e.currentTarget.value as (typeof locales)[number])}>
+    {#each locales as locale (locale)}
+      <option value={locale} lang={locale}>{UI_NAMES[locale] ?? locale}</option>
+    {/each}
+  </select>
+</section>
+
+<section class="card">
+  <label for="helper-lang">{m.settings_helper_language()}</label>
+  <p class="hint muted">{m.settings_helper_language_hint()}</p>
+  <select
+    id="helper-lang"
+    value={app.settings.helperLocale}
+    onchange={(e) => app.saveSettings({ helperLocale: e.currentTarget.value })}
+  >
+    {#each helperLocales as locale (locale)}
+      <option value={locale} lang={locale}>{HELPER_NAMES[locale] ?? locale}</option>
+    {/each}
+  </select>
+</section>
+
+<section class="card">
+  <form onsubmit={saveSource}>
+    <label for="source">{m.settings_content_url()}</label>
+    <p class="hint muted">{m.settings_content_url_hint({ url: DEFAULT_CONTENT_URL })}</p>
+    <input id="source" type="url" inputmode="url" placeholder={DEFAULT_CONTENT_URL} bind:value={contentUrl} />
+    <p class="row">
+      <button class="primary" type="submit">{m.settings_save()}</button>
+      {#if saved}<span class="badge ok" role="status">✓ {m.settings_saved()}</span>{/if}
+    </p>
+  </form>
+</section>
+
+<section class="card">
+  <h2>{m.settings_storage()}</h2>
+  {#if info}
+    <p>
+      {m.storage_units({ count: info.units })} · {m.storage_media({ count: info.mediaFiles })}
+      {#if info.mediaBytes}({formatBytes(info.mediaBytes)}){/if}
+    </p>
+  {/if}
+  <button class="danger" disabled={!info?.units} onclick={clearAll}>{m.settings_clear()}</button>
+</section>
+
+<section class="card">
+  <h2>{m.settings_about()}</h2>
+  <p class="muted">
+    {m.about_content_version({ version: app.manifest?.content_version ?? m.about_none() })}<br />
+    {m.about_platform({ platform: platform.kind })}
+  </p>
+</section>
+
+<style>
+  section {
+    margin: var(--space-4) 0;
+  }
+  section h2 {
+    margin-top: 0;
+  }
+  label {
+    font-weight: 600;
+  }
+  .hint {
+    margin: var(--space-1) 0 var(--space-2);
+    font-size: 0.9rem;
+  }
+  .row {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    margin-bottom: 0;
+  }
+</style>

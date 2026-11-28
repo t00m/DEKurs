@@ -1,6 +1,6 @@
 # DEKurs — Architecture
 
-Status: **phase 0 implemented** (content model + compiler); app not started
+Status: **phases 0–1 implemented** (content model, compiler, app shell); Android APK not yet built
 
 ## 1. Goals and constraints
 
@@ -122,12 +122,15 @@ Runs locally (`dekurs-compile`) and in GitHub Actions on every push.
 
 ## 5. App (SvelteKit + TypeScript PWA)
 
-- **Static build** (`adapter-static`), no server-side code.
+- **Static build** (`adapter-static`, SPA fallback, absolute asset paths), no server-side code.
+- **Styling**: plain CSS with design tokens (`app/src/app.css`), light/dark from the system; noun articles coloured by gender (der/die/das) but always shown as text.
 - **Offline**: Service Worker caches the app shell; a *Download unit* action
   stores its bundle in IndexedDB and its media in Cache Storage. Updates are
   detected by comparing `manifest.json` hashes (download only what changed).
-- **Storage**: IndexedDB (via Dexie) — content tables, progress tables, and
-  settings. Progress is never touched by "clear cache".
+- **Storage**: IndexedDB (via Dexie) — content (units, media blobs, last
+  manifest) and settings; progress tables follow in phase 2. Media is kept in
+  IndexedDB too (not Cache Storage), so web and Tauri use the same code.
+  Progress is never touched by "delete downloaded content".
 - **External media**: `youtube-nocookie.com` embeds / oEmbed HTML; offline
   shows a placeholder with cached title + thumbnail. **No downloading** of
   third-party videos (terms of service).
@@ -138,7 +141,7 @@ Runs locally (`dekurs-compile`) and in GitHub Actions on every push.
 
 | Layer | What | How |
 |---|---|---|
-| UI | menus, buttons, messages | Paraglide (inlang) or svelte-i18n, ICU MessageFormat (plurals, gender). Source locale `en`. No hard-coded strings. |
+| UI | menus, buttons, messages | **Paraglide 2** (inlang message format, plurals via `Intl.PluralRules`). Source locale `en`, `de` included. Messages in `app/messages/*.json`; a missing key is a build error. No hard-coded strings. |
 | Content | translations of German items | Per-locale fields in content; chosen by the *helper language* setting, independent of the UI language. Missing translation → fall back to `en`, then show German only. |
 
 ### 5.2 Exercises

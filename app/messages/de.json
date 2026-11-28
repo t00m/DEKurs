@@ -1,0 +1,160 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "nav_course": "Kurs",
+  "nav_settings": "Einstellungen",
+  "skip_to_content": "Zum Inhalt springen",
+  "status_offline": "Offline – heruntergeladene Inhalte werden angezeigt",
+  "status_stale": "Die Inhaltsquelle ist nicht erreichbar. Der letzte bekannte Stand wird angezeigt.",
+  "loading": "Wird geladen …",
+  "retry": "Erneut versuchen",
+  "error_no_content": "Keine Kursinhalte verfügbar. Prüfe die Inhaltsquelle in den Einstellungen.",
+  "error_details": "Details: {message}",
+  "course_intro": "Lade eine Einheit herunter, um sie offline zu lernen.",
+  "level": "Niveau {level}",
+  "unit_items": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} Eintrag",
+        "countPlural=other": "{count} Einträge"
+      }
+    }
+  ],
+  "unit_lessons": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} Lektion",
+        "countPlural=other": "{count} Lektionen"
+      }
+    }
+  ],
+  "unit_missing": "Nicht heruntergeladen",
+  "unit_current": "Offline verfügbar",
+  "unit_outdated": "Aktualisierung verfügbar",
+  "action_download": "Herunterladen",
+  "action_update": "Aktualisieren",
+  "action_remove": "Entfernen",
+  "action_open": "Öffnen",
+  "downloading": "Wird heruntergeladen … {done}/{total}",
+  "unit_not_downloaded": "Diese Einheit ist noch nicht auf diesem Gerät.",
+  "unit_unknown": "Diese Einheit gibt es nicht.",
+  "section_vocabulary": "Wortschatz",
+  "section_grammar": "Grammatik",
+  "section_texts": "Texte",
+  "section_media": "Medien",
+  "section_exercises": "Übungen",
+  "back_to_unit": "Zurück zu {unit}",
+  "item_not_found": "Dieser Eintrag ist nicht in der heruntergeladenen Einheit. Aktualisiere die Einheit.",
+  "gender_m": "maskulin",
+  "gender_f": "feminin",
+  "gender_n": "neutral",
+  "noun_plural": "Plural",
+  "noun_no_plural": "kein Plural",
+  "noun_declension": "Deklination",
+  "case_nom": "Nominativ",
+  "case_akk": "Akkusativ",
+  "case_dat": "Dativ",
+  "case_gen": "Genitiv",
+  "number_sg": "Singular",
+  "number_pl": "Plural",
+  "verb_present": "Präsens",
+  "verb_forms": "Stammformen",
+  "verb_praeteritum": "Präteritum",
+  "verb_partizip2": "Partizip II",
+  "verb_perfekt": "Perfekt",
+  "verb_separable": "trennbar",
+  "verb_irregular": "unregelmäßig",
+  "verb_reflexive": "reflexiv",
+  "verb_governs": "mit {case}",
+  "pos_adjective": "Adjektiv",
+  "pos_adverb": "Adverb",
+  "pos_preposition": "Präposition",
+  "pos_conjunction": "Konjunktion",
+  "pos_pronoun": "Pronomen",
+  "pos_particle": "Partikel",
+  "pos_numeral": "Zahlwort",
+  "pos_interjection": "Interjektion",
+  "pos_phrase": "Redewendung",
+  "type_noun": "Nomen",
+  "type_verb": "Verb",
+  "type_word": "Wort",
+  "type_grammar": "Grammatik",
+  "type_text": "Text",
+  "type_media": "Medien",
+  "type_exercise": "Übung",
+  "word_comparison": "Steigerung",
+  "examples": "Beispiele",
+  "notes": "Hinweise",
+  "related": "Siehe auch",
+  "show_translation": "Übersetzung zeigen",
+  "hide_translation": "Übersetzung ausblenden",
+  "glossary": "Wörter im Text",
+  "questions": "Fragen",
+  "show_answer": "Antwort zeigen",
+  "hide_answer": "Antwort ausblenden",
+  "media_open": "Link öffnen",
+  "media_offline": "Braucht eine Internetverbindung",
+  "media_segments": "Abschnitte",
+  "exercise_preview": "Interaktives Üben folgt bald. Vorschau:",
+  "exercise_answer": "Lösung",
+  "exercise_model_answer": "Musterlösung",
+  "settings_title": "Einstellungen",
+  "settings_ui_language": "Sprache der App",
+  "settings_ui_language_hint": "Menüs und Schaltflächen. Beim Wechsel wird die App neu geladen.",
+  "settings_helper_language": "Übersetzungssprache",
+  "settings_helper_language_hint": "Wird neben dem deutschen Text angezeigt. Fehlt eine Übersetzung, wird Englisch verwendet.",
+  "settings_content_url": "Inhaltsquelle",
+  "settings_content_url_hint": "Adresse des kompilierten Kurses. Leer lassen für die Standardquelle: {url}",
+  "settings_save": "Speichern",
+  "settings_saved": "Gespeichert",
+  "settings_storage": "Heruntergeladene Inhalte",
+  "storage_units": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} Einheit",
+        "countPlural=other": "{count} Einheiten"
+      }
+    }
+  ],
+  "storage_media": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} Mediendatei",
+        "countPlural=other": "{count} Mediendateien"
+      }
+    }
+  ],
+  "settings_clear": "Heruntergeladene Inhalte löschen",
+  "settings_clear_confirm": "Alle heruntergeladenen Einheiten und Medien von diesem Gerät löschen? Deine Einstellungen bleiben erhalten.",
+  "settings_about": "Über DEKurs",
+  "about_content_version": "Inhaltsversion: {version}",
+  "about_platform": "Plattform: {platform}",
+  "about_none": "keine"
+}

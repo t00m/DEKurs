@@ -1,0 +1,114 @@
+<script lang="ts">
+  import '../app.css';
+  import { onMount } from 'svelte';
+  import { page } from '$app/state';
+  import { dev } from '$app/environment';
+  import { m } from '$lib/paraglide/messages.js';
+  import { getLocale } from '$lib/paraglide/runtime.js';
+  import { app } from '$lib/state.svelte';
+  import { platform } from '$lib/platform';
+
+  let { children } = $props();
+
+  onMount(() => {
+    document.documentElement.lang = getLocale();
+    void app.init();
+    // Offline app shell for the web build only; Tauri ships the shell in the package.
+    if (!dev && platform.supportsServiceWorker) {
+      navigator.serviceWorker.register('/service-worker.js').catch(() => {});
+    }
+  });
+
+  const isSettings = $derived(page.url.pathname.startsWith('/settings'));
+</script>
+
+<a class="visually-hidden skip" href="#main">{m.skip_to_content()}</a>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="/"><span class="flag" aria-hidden="true"></span>DEKurs</a>
+    <nav>
+      <a href="/" aria-current={!isSettings ? 'page' : undefined}>{m.nav_course()}</a>
+      <a href="/settings" aria-current={isSettings ? 'page' : undefined}>{m.nav_settings()}</a>
+    </nav>
+  </div>
+  {#if !app.online}
+    <p class="offline" role="status">{m.status_offline()}</p>
+  {/if}
+</header>
+
+<main id="main">
+  {@render children()}
+</main>
+
+<style>
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding-top: env(safe-area-inset-top);
+  }
+  .bar {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: var(--space-2) var(--space-4);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+  }
+  .brand {
+    font-weight: 700;
+    font-size: 1.15rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+  }
+  .flag {
+    width: 0.5rem;
+    height: 1.2rem;
+    border-radius: 2px;
+    background: linear-gradient(#000 0 33%, #dd0000 33% 66%, #ffce00 66%);
+  }
+  nav {
+    display: flex;
+    gap: var(--space-1);
+  }
+  nav a {
+    text-decoration: none;
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius);
+    color: var(--text-muted);
+  }
+  nav a[aria-current='page'] {
+    color: var(--text);
+    background: var(--surface-2);
+  }
+  .offline {
+    margin: 0;
+    padding: var(--space-1) var(--space-4);
+    text-align: center;
+    font-size: 0.85rem;
+    background: var(--surface-2);
+    color: var(--warn);
+  }
+  main {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: var(--space-2) var(--space-4) calc(var(--space-6) + env(safe-area-inset-bottom));
+  }
+  .skip:focus {
+    position: fixed !important;
+    top: var(--space-2);
+    left: var(--space-2);
+    width: auto;
+    height: auto;
+    clip: auto;
+    z-index: 20;
+    padding: var(--space-2) var(--space-3);
+    background: var(--surface);
+  }
+</style>

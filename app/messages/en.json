@@ -1,0 +1,160 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "nav_course": "Course",
+  "nav_settings": "Settings",
+  "skip_to_content": "Skip to content",
+  "status_offline": "Offline – showing downloaded content",
+  "status_stale": "Could not reach the content source. Showing the last known course.",
+  "loading": "Loading…",
+  "retry": "Try again",
+  "error_no_content": "No course content is available. Check the content source in Settings.",
+  "error_details": "Details: {message}",
+  "course_intro": "Download a unit to study it offline.",
+  "level": "Level {level}",
+  "unit_items": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} item",
+        "countPlural=other": "{count} items"
+      }
+    }
+  ],
+  "unit_lessons": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} lesson",
+        "countPlural=other": "{count} lessons"
+      }
+    }
+  ],
+  "unit_missing": "Not downloaded",
+  "unit_current": "Available offline",
+  "unit_outdated": "Update available",
+  "action_download": "Download",
+  "action_update": "Update",
+  "action_remove": "Remove",
+  "action_open": "Open",
+  "downloading": "Downloading… {done}/{total}",
+  "unit_not_downloaded": "This unit is not on this device yet.",
+  "unit_unknown": "This unit does not exist.",
+  "section_vocabulary": "Vocabulary",
+  "section_grammar": "Grammar",
+  "section_texts": "Texts",
+  "section_media": "Media",
+  "section_exercises": "Exercises",
+  "back_to_unit": "Back to {unit}",
+  "item_not_found": "This entry is not in the downloaded unit. Try updating the unit.",
+  "gender_m": "masculine",
+  "gender_f": "feminine",
+  "gender_n": "neuter",
+  "noun_plural": "Plural",
+  "noun_no_plural": "no plural",
+  "noun_declension": "Declension",
+  "case_nom": "Nominative",
+  "case_akk": "Accusative",
+  "case_dat": "Dative",
+  "case_gen": "Genitive",
+  "number_sg": "Singular",
+  "number_pl": "Plural",
+  "verb_present": "Present tense",
+  "verb_forms": "Principal parts",
+  "verb_praeteritum": "Simple past",
+  "verb_partizip2": "Past participle",
+  "verb_perfekt": "Present perfect",
+  "verb_separable": "separable",
+  "verb_irregular": "irregular",
+  "verb_reflexive": "reflexive",
+  "verb_governs": "takes {case}",
+  "pos_adjective": "adjective",
+  "pos_adverb": "adverb",
+  "pos_preposition": "preposition",
+  "pos_conjunction": "conjunction",
+  "pos_pronoun": "pronoun",
+  "pos_particle": "particle",
+  "pos_numeral": "numeral",
+  "pos_interjection": "interjection",
+  "pos_phrase": "phrase",
+  "type_noun": "noun",
+  "type_verb": "verb",
+  "type_word": "word",
+  "type_grammar": "grammar",
+  "type_text": "text",
+  "type_media": "media",
+  "type_exercise": "exercise",
+  "word_comparison": "Comparison",
+  "examples": "Examples",
+  "notes": "Notes",
+  "related": "See also",
+  "show_translation": "Show translation",
+  "hide_translation": "Hide translation",
+  "glossary": "Words in this text",
+  "questions": "Questions",
+  "show_answer": "Show answer",
+  "hide_answer": "Hide answer",
+  "media_open": "Open link",
+  "media_offline": "Needs an internet connection",
+  "media_segments": "Sections",
+  "exercise_preview": "Interactive practice is coming soon. Preview:",
+  "exercise_answer": "Answer",
+  "exercise_model_answer": "Model answer",
+  "settings_title": "Settings",
+  "settings_ui_language": "App language",
+  "settings_ui_language_hint": "Menus and buttons. Changing it reloads the app.",
+  "settings_helper_language": "Translation language",
+  "settings_helper_language_hint": "Shown next to the German text. English is used when a translation is missing.",
+  "settings_content_url": "Content source",
+  "settings_content_url_hint": "Address of the compiled course. Leave empty to use the default: {url}",
+  "settings_save": "Save",
+  "settings_saved": "Saved",
+  "settings_storage": "Downloaded content",
+  "storage_units": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} unit",
+        "countPlural=other": "{count} units"
+      }
+    }
+  ],
+  "storage_media": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} media file",
+        "countPlural=other": "{count} media files"
+      }
+    }
+  ],
+  "settings_clear": "Delete downloaded content",
+  "settings_clear_confirm": "Delete all downloaded units and media from this device? Your settings are kept.",
+  "settings_about": "About",
+  "about_content_version": "Content version: {version}",
+  "about_platform": "Platform: {platform}",
+  "about_none": "none"
+}
