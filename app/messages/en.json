@@ -156,5 +156,7 @@
   "settings_about": "About",
   "about_content_version": "Content version: {version}",
   "about_platform": "Platform: {platform}",
-  "about_none": "none"
+  "about_none": "none",
+  "storage_persistent": "Protected: the browser will not delete it automatically.",
+  "storage_not_persistent": "The browser may delete downloaded content when the device runs low on space. Installing the app usually prevents this."
 }

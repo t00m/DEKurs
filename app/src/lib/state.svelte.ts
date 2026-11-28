@@ -14,9 +14,15 @@ import {
   type UnitStatus
 } from '$lib/content/sync';
 import type { Manifest } from '$lib/content/types';
+import { base } from '$app/paths';
 import { platform } from '$lib/platform';
 
-export const DEFAULT_CONTENT_URL: string = import.meta.env.VITE_CONTENT_URL ?? '/content-dev/';
+/**
+ * Content is published next to the app (<base>/content/), on GitHub Pages and
+ * in `vite dev` / `vite preview`. VITE_CONTENT_URL overrides it at build time
+ * (used for the Tauri build, which has no content of its own).
+ */
+export const DEFAULT_CONTENT_URL: string = import.meta.env.VITE_CONTENT_URL || `${base}/content/`;
 
 export interface Settings {
   /** Empty string = use the build's default content source. */
@@ -38,6 +44,8 @@ class AppState {
   statuses = $state<Record<string, UnitStatus>>({});
   progress = $state<Record<string, Progress>>({});
   ready = $state(false);
+  /** true/false in a browser, undefined in Tauri (data kept until uninstall) */
+  persisted = $state<boolean | undefined>(undefined);
 
   get contentUrl(): string {
     return this.settings.contentUrl.trim() || DEFAULT_CONTENT_URL;
@@ -57,6 +65,7 @@ class AppState {
     });
     window.addEventListener('offline', () => (this.online = false));
     this.ready = true;
+    this.persisted = await platform.isStoragePersisted();
     await this.refresh();
   }
 
@@ -95,6 +104,8 @@ class AppState {
       await downloadUnit(db(), this.source, $state.snapshot(this.manifest) as Manifest, unitId, (p) => {
         this.progress = { ...this.progress, [unitId]: p };
       });
+      // Once there is something worth keeping, ask the browser not to evict it.
+      if (this.persisted === false) this.persisted = await platform.persistStorage();
     } catch (err) {
       this.error = err instanceof ContentError ? err.message : String(err);
     } finally {

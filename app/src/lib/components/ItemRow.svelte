@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { resolve } from '$app/paths';
   import type { Item } from '$lib/content/types';
   import Headword from './Headword.svelte';
   import Tr from './Tr.svelte';
@@ -15,7 +16,7 @@
 </script>
 
 <li>
-  <a href="/unit/{unitId}/item/{item.id}">
+  <a href={resolve('/unit/[unit]/item/[id]', { unit: unitId, id: item.id })}>
     <Headword {item} />
     <Tr texts={translations} />
   </a>

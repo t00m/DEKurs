@@ -7,13 +7,13 @@ import { resolve, normalize, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 /**
- * Serves the compiler output (../dist) under /content-dev/ during `vite dev`
- * and `vite preview`, so the app can be tried without publishing content.
+ * Serves the compiler output (../dist) under <base>/content/ during `vite dev`
+ * and `vite preview` — the same place it has on GitHub Pages.
  * Build it first with `npm run content`.
  */
 function devContent(): Plugin {
   const root = fileURLToPath(new URL('../dist', import.meta.url));
-  const prefix = '/content-dev/';
+  const prefix = `${process.env.BASE_PATH ?? ''}/content/`;
   const types: Record<string, string> = {
     json: 'application/json; charset=utf-8',
     ogg: 'audio/ogg', mp3: 'audio/mpeg', png: 'image/png', jpg: 'image/jpeg',

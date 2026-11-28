@@ -27,31 +27,6 @@ jobs:
         run: pytest compiler
 
       - name: Validate and build content
-        run: dekurs-compile --content content --out dist --online
+        run: dekurs-compile --content content --out dist --strict
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: content-dist
-          path: dist
-
-  publish:
-    # Only content on main is published; feature branches are validated only.
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          name: content-dist
-          path: dist
-
-      - name: Publish to content-dist branch
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_branch: content-dist
-          publish_dir: dist
-          force_orphan: true
-          commit_message: "content ${{ github.sha }}"
+  # Publishing happens in pages.yml (content is deployed together with the app).

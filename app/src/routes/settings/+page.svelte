@@ -101,6 +101,11 @@
       {#if info.mediaBytes}({formatBytes(info.mediaBytes)}){/if}
     </p>
   {/if}
+  {#if app.persisted === true}
+    <p class="hint ok">✓ {m.storage_persistent()}</p>
+  {:else if app.persisted === false}
+    <p class="hint muted">{m.storage_not_persistent()}</p>
+  {/if}
   <button class="danger" disabled={!info?.units} onclick={clearAll}>{m.settings_clear()}</button>
 </section>
 
@@ -125,6 +130,9 @@
   .hint {
     margin: var(--space-1) 0 var(--space-2);
     font-size: 0.9rem;
+  }
+  .ok {
+    color: var(--ok);
   }
   .row {
     display: flex;

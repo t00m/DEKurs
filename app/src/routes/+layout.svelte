@@ -3,6 +3,7 @@
   import { onMount } from 'svelte';
   import { page } from '$app/state';
   import { dev } from '$app/environment';
+  import { base, resolve } from '$app/paths';
   import { m } from '$lib/paraglide/messages.js';
   import { getLocale } from '$lib/paraglide/runtime.js';
   import { app } from '$lib/state.svelte';
@@ -15,21 +16,21 @@
     void app.init();
     // Offline app shell for the web build only; Tauri ships the shell in the package.
     if (!dev && platform.supportsServiceWorker) {
-      navigator.serviceWorker.register('/service-worker.js').catch(() => {});
+      navigator.serviceWorker.register(`${base}/service-worker.js`, { scope: `${base}/` }).catch(() => {});
     }
   });
 
-  const isSettings = $derived(page.url.pathname.startsWith('/settings'));
+  const isSettings = $derived(page.route.id === '/settings');
 </script>
 
 <a class="visually-hidden skip" href="#main">{m.skip_to_content()}</a>
 
 <header>
   <div class="bar">
-    <a class="brand" href="/"><span class="flag" aria-hidden="true"></span>DEKurs</a>
+    <a class="brand" href={resolve('/')}><span class="flag" aria-hidden="true"></span>DEKurs</a>
     <nav>
-      <a href="/" aria-current={!isSettings ? 'page' : undefined}>{m.nav_course()}</a>
-      <a href="/settings" aria-current={isSettings ? 'page' : undefined}>{m.nav_settings()}</a>
+      <a href={resolve('/')} aria-current={!isSettings ? 'page' : undefined}>{m.nav_course()}</a>
+      <a href={resolve('/settings')} aria-current={isSettings ? 'page' : undefined}>{m.nav_settings()}</a>
     </nav>
   </div>
   {#if !app.online}

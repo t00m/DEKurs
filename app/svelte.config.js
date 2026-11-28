@@ -1,6 +1,10 @@
 import adapter from '@sveltejs/adapter-static';
 import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 
+// GitHub Pages serves the app under /<repository>/; set BASE_PATH=/DEKurs for that build.
+// Empty (the default) for local use and Tauri.
+const base = process.env.BASE_PATH ?? '';
+
 /** @type {import('@sveltejs/kit').Config} */
 const config = {
   preprocess: vitePreprocess(),
@@ -10,7 +14,7 @@ const config = {
     adapter: adapter({ pages: 'build', assets: 'build', fallback: 'index.html', strict: true }),
     // Absolute asset URLs (/_app/…): the fallback page is served for every deep link,
     // also from the Service Worker cache when offline.
-    paths: { relative: false },
+    paths: { base, relative: false },
     // Registered by hand in +layout.svelte: production web build only, never in Tauri.
     serviceWorker: { register: false }
   }

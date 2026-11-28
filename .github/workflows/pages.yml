@@ -1,0 +1,74 @@
+name: pages
+
+# Builds the course content and the app, and deploys both to GitHub Pages:
+#   https://<owner>.github.io/<repo>/          the app (PWA)
+#   https://<owner>.github.io/<repo>/content/  the compiled course
+# One-time setup: repository Settings → Pages → Source: "GitHub Actions".
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Never cancel a running deployment; queue the next one instead.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      # ---- content -------------------------------------------------------
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -e './compiler[test]'
+      - run: pytest compiler
+      - run: dekurs-compile --content content --out dist --online
+
+      # ---- app -----------------------------------------------------------
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - working-directory: app
+        run: |
+          npm ci
+          npm run check
+          npm test
+          BASE_PATH="${{ steps.pages.outputs.base_path }}" npm run build
+
+      # ---- site ----------------------------------------------------------
+      - name: Assemble site
+        run: |
+          cp -r dist app/build/content
+          # GitHub Pages serves 404.html for unknown paths: let the SPA handle deep links
+          cp app/build/index.html app/build/404.html
+          touch app/build/.nojekyll
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: app/build
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { resolve } from '$app/paths';
   import { m } from '$lib/paraglide/messages.js';
   import { app } from '$lib/state.svelte';
   import Tr from '$lib/components/Tr.svelte';
@@ -33,7 +34,7 @@
         {@const unit = units.get(unitId)}
         {#if unit}
           <li class="card">
-            <a class="title" href="/unit/{unit.id}">
+            <a class="title" href={resolve('/unit/[unit]', { unit: unit.id })}>
               <span lang="de">{unit.title.de}</span>
             </a>
             <Tr texts={unit.title} block />
@@ -52,7 +53,7 @@
     {#if app.error}<p class="muted small">{m.error_details({ message: app.error })}</p>{/if}
     <p>
       <button onclick={() => app.refresh()}>{m.retry()}</button>
-      <a class="button" href="/settings">{m.nav_settings()}</a>
+      <a class="button" href={resolve('/settings')}>{m.nav_settings()}</a>
     </p>
   </div>
 {/if}

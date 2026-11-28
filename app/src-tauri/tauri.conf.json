@@ -7,7 +7,7 @@
     "frontendDist": "../build",
     "devUrl": "http://localhost:5173",
     "beforeDevCommand": "npm run dev",
-    "beforeBuildCommand": "npm run build"
+    "beforeBuildCommand": "VITE_CONTENT_URL=https://t00m.github.io/DEKurs/content/ npm run build"
   },
   "app": {
     "windows": [

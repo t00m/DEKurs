@@ -1,6 +1,6 @@
 # DEKurs — Architecture
 
-Status: **phases 0–1 implemented** (content model, compiler, app shell); Android APK not yet built
+Status: **phases 0–1 implemented** (content model, compiler, app shell); deployed with **GitHub Pages** once merged to `main`
 
 ## 1. Goals and constraints
 
@@ -14,7 +14,7 @@ Status: **phases 0–1 implemented** (content model, compiler, app shell); Andro
 | Helper (translation) language | English by default; independent of the UI language. |
 | Content | New format, stored in `content/` inside this repository (public). |
 | Progress | Stored locally per device; synced through a **private** GitHub repo. |
-| Hosting | No GitHub Pages. Linux desktop: local PWA on `localhost`. Android: **Tauri 2** app. See §7. |
+| Hosting | **GitHub Pages**: the PWA and the compiled content at `https://t00m.github.io/DEKurs/`, installed from the browser on Linux and Android. Tauri 2 kept as an optional packaging. See §7. |
 
 ## 2. Overview
 
@@ -24,19 +24,22 @@ Status: **phases 0–1 implemented** (content model, compiler, app shell); Andro
  ├── compiler/       ← Python: validate + build content bundle
  └── app/            ← SvelteKit + TypeScript PWA
         │
-        │ git push → GitHub Actions runs the compiler
+        │ push to main → GitHub Actions (pages.yml):
+        │   compile content, check/test/build app, deploy both
         ▼
- branch "content-dist" (generated, never edited by hand)
-   ├── manifest.json        (version, units, hashes)
-   ├── units/<id>.json      (one bundle per unit)
-   └── media/…              (images, audio, PDF)
+ GitHub Pages  https://t00m.github.io/DEKurs/
+   ├── index.html, _app/…   the app (PWA)
+   ├── 404.html             SPA fallback for deep links
+   └── content/
+       ├── manifest.json    (version, units, hashes)
+       ├── units/<id>.json  (one bundle per unit)
+       └── media/…          (images, audio, PDF)
         │
-        │ fetched over HTTPS (raw.githubusercontent.com, CORS-enabled)
+        │ same origin — no CORS, one HTTPS site
         ▼
- DEKurs PWA (on each device)
+ DEKurs PWA (installed on Linux and Android)
    ├── Service Worker   → offline app shell
-   ├── IndexedDB        → content + progress
-   └── Cache Storage    → media files
+   └── IndexedDB        → content, media, settings (+ progress, phase 2)
         │
         │ progress sync (fine-grained token, one repo only)
         ▼
@@ -118,15 +121,21 @@ Runs locally (`dekurs-compile`) and in GitHub Actions on every push.
    wins over generated audio.
 5. **Emit** `manifest.json` (content version + per-file SHA-256) and one JSON
    bundle per unit, plus a search index.
-6. **Publish** to the `content-dist` branch.
+6. **Publish**: the Pages workflow copies the output to `content/` of the site.
 
 ## 5. App (SvelteKit + TypeScript PWA)
 
 - **Static build** (`adapter-static`, SPA fallback, absolute asset paths), no server-side code.
 - **Styling**: plain CSS with design tokens (`app/src/app.css`), light/dark from the system; noun articles coloured by gender (der/die/das) but always shown as text.
 - **Offline**: Service Worker caches the app shell; a *Download unit* action
-  stores its bundle in IndexedDB and its media in Cache Storage. Updates are
-  detected by comparing `manifest.json` hashes (download only what changed).
+  stores its bundle and media in IndexedDB. Updates are detected by comparing
+  `manifest.json` hashes (download only what changed).
+- **Base path**: on GitHub Pages the app lives under `/DEKurs/`
+  (`BASE_PATH`, set by the workflow). All links use SvelteKit's `resolve()`;
+  content is always at `<base>/content/` (also in `vite dev`/`vite preview`).
+- **Persistent storage**: after the first download the app calls
+  `navigator.storage.persist()` so the browser does not evict downloaded
+  content under storage pressure; Settings shows the result.
 - **Storage**: IndexedDB (via Dexie) — content (units, media blobs, last
   manifest) and settings; progress tables follow in phase 2. Media is kept in
   IndexedDB too (not Cache Storage), so web and Tauri use the same code.
@@ -167,42 +176,44 @@ wrong umlaut silently (mark as "almost correct").
   `logs/<device_id>/<YYYY-MM>.jsonl`. Each device writes only its own files
   → **no merge conflicts**.
 - Access: GitHub **fine-grained personal access token**, restricted to that
-  single repo, permission *Contents: read/write* only. Stored in the
-  browser's IndexedDB on each device; revocable at any time.
+  single repo, permission *Contents: read/write* only. Stored in IndexedDB
+  on each device (Tauri: secure storage); revocable at any time.
 - Sync works through the GitHub REST API (CORS-enabled) — no server needed.
 - Fallback: manual export/import of the log as a file.
 
 ## 7. Distribution
 
-Decision: **no GitHub Pages; Android via Tauri 2.** The same Svelte build is
-used everywhere; only packaging differs.
+Decision (revised): **GitHub Pages is the main distribution**; the Tauri 2
+project stays in `app/src-tauri` as an optional native packaging.
 
 | Target | How | Notes |
 |---|---|---|
-| Linux desktop | Built app served on `http://localhost` (static server or systemd user service), installed as a PWA from the browser. | Service Workers are allowed on `localhost`, so offline mode works. A Tauri Linux build (AppImage/deb/rpm) is possible later with no app changes. |
-| Android | **Tauri 2** APK wrapping the static build. | The app shell is inside the APK, so no HTTPS hosting and no Service Worker are needed. Content and media are still downloaded and kept in IndexedDB / app storage for offline use. |
+| Android | Open `https://t00m.github.io/DEKurs/` in Chrome → *Install app*. | HTTPS from Pages, so the Service Worker and installation work. No SDK or APK needed. |
+| Linux desktop | Same URL in Chromium/Chrome/Firefox → install. | For development: `npm run dev` / `npm run preview` on `localhost`. |
+| Android (optional) | **Tauri 2** APK (`npm run tauri android build`). | Built on a machine with the Android SDK/NDK. Its build points `VITE_CONTENT_URL` at the Pages content (`tauri.conf.json` → `beforeBuildCommand`); GitHub Pages allows cross-origin requests. |
+
+Why Pages first: automatic updates on every push to `main`, no toolchain on
+the phone side, one origin for app + content. Trade-offs: the site is public
+(as is the repository), and browser storage can in principle be evicted —
+mitigated by persistent storage and by installing the app.
+
+One-time setup: repository **Settings → Pages → Source: GitHub Actions**.
 
 Consequences for the app code:
 
-- **Platform layer**: a small TypeScript interface (`storage`, `secrets`,
-  `http`, `audio recording`) with a *web* implementation and a *Tauri*
-  implementation. Exercise and course logic never call Tauri or browser APIs
-  directly.
-- **Secrets**: the sync token goes into IndexedDB on the web build and into
-  Tauri's secure storage (e.g. Stronghold plugin) on Android.
-- **Network**: `raw.githubusercontent.com` and the GitHub REST API both allow
-  cross-origin requests, so the same `fetch` code works from `localhost` and
-  from the Tauri WebView. Tauri's HTTP plugin is the fallback if needed.
-- **Microphone**: Android needs the `RECORD_AUDIO` permission declared in the
-  Tauri Android project (phase 6).
-- **Building**: the APK needs Rust, the Android SDK and NDK. It is built on
-  the developer machine first; a CI job can come later.
+- **Platform layer** (`app/src/lib/platform`): `fetch`, Service Worker
+  support and persistent storage, with *web* and *Tauri* behaviour. Course
+  and exercise code never call browser or Tauri APIs directly.
+- **Secrets** (phase 5): IndexedDB on the web, Tauri secure storage
+  (e.g. Stronghold) in the APK.
+- **Microphone** (phase 6): `getUserMedia` in the browser; the APK needs the
+  `RECORD_AUDIO` permission.
 
 ## 8. Repository layout (proposal)
 
 ```
 DEKurs/
-├── app/            SvelteKit PWA (+ src-tauri/ for the Android build)
+├── app/            SvelteKit PWA (+ src-tauri/, optional Tauri packaging)
 ├── compiler/       Python package (pyproject.toml, pydantic)
 ├── content/        course source
 ├── docs/           this documentation

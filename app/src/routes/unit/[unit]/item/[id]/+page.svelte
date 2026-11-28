@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { resolve } from '$app/paths';
   import { page } from '$app/state';
   import { m } from '$lib/paraglide/messages.js';
   import { useUnit } from '$lib/unit.svelte';
@@ -41,7 +42,7 @@
 <svelte:head><title>{item?.headword ?? itemId} – DEKurs</title></svelte:head>
 
 <p class="back">
-  <a href="/unit/{unitId}">← {m.back_to_unit({ unit: unit.bundle?.unit.title.de ?? unitId })}</a>
+  <a href={resolve('/unit/[unit]', { unit: unitId })}>← {m.back_to_unit({ unit: unit.bundle?.unit.title.de ?? unitId })}</a>
 </p>
 
 {#if item}

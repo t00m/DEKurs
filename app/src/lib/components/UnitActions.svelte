@@ -1,5 +1,6 @@
 <!-- Download / update / remove buttons and status of one unit. -->
 <script lang="ts">
+  import { resolve } from '$app/paths';
   import { m } from '$lib/paraglide/messages.js';
   import { app } from '$lib/state.svelte';
 
@@ -33,7 +34,7 @@
         </button>
       {/if}
       {#if showOpen}
-        <a class="button" href="/unit/{unitId}">{m.action_open()}</a>
+        <a class="button" href={resolve('/unit/[unit]', { unit: unitId })}>{m.action_open()}</a>
       {:else}
         <button class="danger" disabled={!!progress} onclick={() => app.remove(unitId)}>{m.action_remove()}</button>
       {/if}

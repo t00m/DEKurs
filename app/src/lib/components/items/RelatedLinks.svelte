@@ -1,5 +1,6 @@
 <!-- Links to other items of the same unit (glossary, related, …). -->
 <script lang="ts">
+  import { resolve } from '$app/paths';
   import type { Item } from '$lib/content/types';
   import Headword from '../Headword.svelte';
 
@@ -13,7 +14,7 @@
   <h2>{title}</h2>
   <ul>
     {#each linked as item (item.id)}
-      <li><a class="badge" href="/unit/{unitId}/item/{item.id}"><Headword {item} /></a></li>
+      <li><a class="badge" href={resolve('/unit/[unit]/item/[id]', { unit: unitId, id: item.id })}><Headword {item} /></a></li>
     {/each}
   </ul>
 {/if}
