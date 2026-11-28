@@ -4,10 +4,12 @@ name: automerge-content
 # merges such a branch into main automatically and redeploys GitHub Pages,
 # but only when:
 #   1. the branch changes nothing outside content/ (code changes need a human),
-#   2. it merges without conflicts (content/course.yaml uses a union merge,
-#      see .gitattributes, so units appended in parallel are kept),
+#   2. it merges without conflicts (each unit has its own folder,
+#      content/units/<id>/, so parallel units do not touch the same files),
 #   3. the merged content passes the strict compiler check (valid YAML,
-#      unique IDs, all references resolve, no warnings).
+#      agreeing duplicate words are combined, all references resolve,
+#      no warnings).
+# Rules for content sessions: CLAUDE.md.
 # Otherwise the run fails, nothing is pushed, and GitHub notifies the owner.
 
 on:

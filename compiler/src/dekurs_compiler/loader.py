@@ -11,10 +11,11 @@ import yaml
 from pydantic import TypeAdapter, ValidationError
 
 from .diagnostics import Diagnostics
-from .models import Course, Item
+from .models import Course, Item, UnitFile
 
 ITEM_ADAPTER: TypeAdapter = TypeAdapter(Item)
-SKIP_NAMES = {"course.yaml", "readme.md"}
+SKIP_NAMES = {"course.yaml", "unit.yaml", "readme.md"}
+UNIT_FILE = "unit.yaml"
 BODY_FIELD = {"text": "body", "grammar": "body"}
 
 
@@ -65,11 +66,13 @@ def split_front_matter(text: str) -> tuple[str, str] | None:
     return None
 
 
-def _skip(path: Path, content_dir: Path) -> bool:
+def _skip_dir(path: Path, content_dir: Path) -> bool:
     rel = path.relative_to(content_dir)
-    if rel.parts[0] == "media":
-        return True
-    if any(part.startswith((".", "_")) for part in rel.parts):
+    return rel.parts[0] == "media" or any(part.startswith((".", "_")) for part in rel.parts)
+
+
+def _skip(path: Path, content_dir: Path) -> bool:
+    if _skip_dir(path, content_dir):
         return True
     name = path.name.lower()
     return name in SKIP_NAMES or name.startswith("license")
@@ -138,9 +141,45 @@ def load_course(content_dir: Path, diag: Diagnostics) -> Course | None:
     raw = _yaml_load(file.read_text(encoding="utf-8"), file, diag)
     if raw is None:
         return None
+    if isinstance(raw, dict) and any(isinstance(lv, dict) for lv in raw.get("levels") or []):
+        diag.error(file, "old format: units are no longer listed in course.yaml. Each unit is "
+                   "content/units/<unit-id>/unit.yaml with 'level' and 'order' (see CLAUDE.md). "
+                   "Update your branch from main and move the unit there.")
+        return None
     try:
         return Course.model_validate(nfc(raw))
     except ValidationError as exc:
         for msg in _format_validation(exc):
             diag.error(file, msg)
         return None
+
+
+@dataclass
+class LoadedUnit:
+    unit: UnitFile
+    file: Path
+
+
+def load_units(content_dir: Path, diag: Diagnostics) -> list[LoadedUnit]:
+    """Every content/**/unit.yaml (normally content/units/<id>/unit.yaml)."""
+    units: list[LoadedUnit] = []
+    for file in sorted(content_dir.rglob(UNIT_FILE)):
+        if _skip_dir(file, content_dir):
+            continue
+        raw = _yaml_load(file.read_text(encoding="utf-8"), file, diag)
+        if raw is None:
+            continue
+        if not isinstance(raw, dict):
+            diag.error(file, "unit.yaml must be a mapping (key: value pairs)")
+            continue
+        try:
+            unit = UnitFile.model_validate(nfc(raw))
+        except ValidationError as exc:
+            for msg in _format_validation(exc):
+                diag.error(file, f"{raw.get('id', '<no id>')}: {msg}")
+            continue
+        if file.parent.name != unit.id:
+            diag.error(file, f"unit id {unit.id!r} must match its folder name {file.parent.name!r}")
+            continue
+        units.append(LoadedUnit(unit, file))
+    return units

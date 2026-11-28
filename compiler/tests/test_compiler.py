@@ -14,18 +14,21 @@ from dekurs_compiler.oembed import fetch_meta
 
 REPO_CONTENT = Path(__file__).resolve().parents[2] / "content"
 
-COURSE = """\
+COURSE_META = """\
 id: test
 title: {de: Test}
-levels:
-  - id: A1
-    units:
-      - id: u1
-        title: {de: Eins}
-        lessons:
-          - id: l1
-            title: {de: Lektion}
-            items: [noun.tisch]
+levels: [A1, A2]
+"""
+
+# content/units/u1/unit.yaml
+COURSE = """\
+id: u1
+level: A1
+title: {de: Eins}
+lessons:
+  - id: l1
+    title: {de: Lektion}
+    items: [noun.tisch]
 """
 
 TISCH = """\
@@ -40,8 +43,10 @@ TISCH = """\
 
 def make_content(tmp_path: Path, files: dict[str, str], course: str = COURSE) -> Path:
     content = tmp_path / "content"
-    content.mkdir()
-    (content / "course.yaml").write_text(course, encoding="utf-8")
+    content.mkdir(parents=True)
+    (content / "course.yaml").write_text(COURSE_META, encoding="utf-8")
+    (content / "units" / "u1").mkdir(parents=True)
+    (content / "units" / "u1" / "unit.yaml").write_text(course, encoding="utf-8")
     for name, text in files.items():
         path = content / name
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -51,8 +56,8 @@ def make_content(tmp_path: Path, files: dict[str, str], course: str = COURSE) ->
 
 def run(content: Path):
     diag = Diagnostics(root=content.parent)
-    course, by_id = compile_content(content, diag)
-    return diag, course, by_id
+    course, result = compile_content(content, diag)
+    return diag, course, (result.by_id if result else None)
 
 
 VERB = {
@@ -195,13 +200,11 @@ def test_text_is_normalised_to_nfc(tmp_path):
     assert by_id["noun.tisch"].item.plural == "Brötchen"
 
 
-def test_duplicate_ids_and_unknown_references(tmp_path):
+def test_unknown_references(tmp_path):
     course = COURSE.replace("[noun.tisch]", "[noun.tisch, noun.stuhl]")
-    content = make_content(tmp_path, {"a.yaml": TISCH, "b.yaml": TISCH}, course)
+    content = make_content(tmp_path, {"a.yaml": TISCH}, course)
     diag, _, _ = run(content)
-    messages = " ".join(d.message for d in diag.errors)
-    assert "duplicate id 'noun.tisch'" in messages
-    assert "unknown item 'noun.stuhl'" in messages
+    assert "unknown item 'noun.stuhl'" in " ".join(d.message for d in diag.errors)
 
 
 def test_id_prefix_must_match_type(tmp_path):
@@ -258,9 +261,10 @@ def test_refuses_to_overwrite_foreign_directory(tmp_path):
     out = tmp_path / "precious"
     out.mkdir()
     (out / "keep.txt").write_text("x")
-    diag, course, by_id = run(content)
+    diag = Diagnostics(root=content.parent)
+    course, result = compile_content(content, diag)
     with pytest.raises(OutputDirError):
-        build(course, by_id, content, out)
+        build(course, result, content, out)
     assert (out / "keep.txt").exists()
 
 
@@ -275,3 +279,141 @@ def test_oembed_with_fake_fetcher():
     assert meta == {"title": "Video", "thumbnail_url": "https://i.example/x.jpg"}
     assert seen[0].startswith("https://www.youtube.com/oembed?") and "watch%3Fv%3Dabc" in seen[0]
     assert fetch_meta("web", "https://example.org", fetch=fake) == {}
+
+
+# ------------------------------------------------------------------ units (one folder per unit)
+
+
+def unit_yaml(uid: str, level: str, items: str, order: int | None = None) -> str:
+    o = f"order: {order}\n" if order is not None else ""
+    return (f"id: {uid}\nlevel: {level}\n{o}title: {{de: {uid}}}\n"
+            f"lessons:\n  - id: {uid}-l1\n    title: {{de: L}}\n    items: [{items}]\n")
+
+
+def test_units_are_ordered_by_level_then_order(tmp_path):
+    content = make_content(tmp_path, {
+        "units/zz/unit.yaml": unit_yaml("zz", "A1", "noun.tisch", order=5),
+        "units/b2-x/unit.yaml": unit_yaml("b2-x", "A2", "noun.tisch"),
+        "a.yaml": TISCH,
+    })
+    out = tmp_path / "dist"
+    assert main(["--content", str(content), "--out", str(out)]) == 0
+    levels = json.loads((out / "manifest.json").read_text())["course"]["levels"]
+    assert levels == [{"id": "A1", "units": ["zz", "u1"]}, {"id": "A2", "units": ["b2-x"]}]
+    bundle = json.loads((out / "units/zz.json").read_text())
+    assert set(bundle["unit"]) == {"id", "title", "lessons"}  # level/order are not sent to the app
+
+
+def test_unit_folder_must_match_id(tmp_path):
+    content = make_content(tmp_path, {"units/other/unit.yaml": unit_yaml("u2", "A1", "noun.tisch"), "a.yaml": TISCH})
+    diag, _, _ = run(content)
+    assert any("must match its folder name" in d.message for d in diag.errors)
+
+
+def test_unit_level_must_be_listed(tmp_path):
+    content = make_content(tmp_path, {"units/u2/unit.yaml": unit_yaml("u2", "B1", "noun.tisch"), "a.yaml": TISCH})
+    diag, _, _ = run(content)
+    assert any("level B1 is not listed" in d.message for d in diag.errors)
+
+
+def test_unit_yaml_is_not_an_item(tmp_path):
+    content = make_content(tmp_path, {"a.yaml": TISCH})
+    diag, _, by_id = run(content)
+    assert diag.errors == [] and set(by_id) == {"noun.tisch"}
+
+
+# ------------------------------------------------------------------ merging duplicate definitions
+
+DUERFEN_A1 = """\
+- id: verb.duerfen
+  type: verb
+  level: A1
+  infinitive: dürfen
+  auxiliary: haben
+  partizip2: gedurft
+  praeteritum: durfte
+  irregular: true
+  present: {ich: darf, du: darfst, er: darf, wir: dürfen, ihr: dürft, sie: dürfen}
+  translations: {en: may}
+  notes: Modal verb.
+  examples:
+    - {de: Man darf das., en: You may do that.}
+"""
+
+
+def test_agreeing_duplicates_are_combined(tmp_path):
+    a2 = (DUERFEN_A1.replace("level: A1", "level: A2")
+          .replace("{en: may}", "{en: 'may, to be allowed to'}")
+          .replace("notes: Modal verb.", "notes: nicht dürfen = must not.")
+          .replace("Man darf das.", "Man darf hier nicht parken."))
+    course = COURSE.replace("[noun.tisch]", "[noun.tisch, verb.duerfen]")
+    content = make_content(tmp_path, {"a.yaml": TISCH, "units/u1/verbs.yaml": DUERFEN_A1, "x/verbs.yaml": a2}, course)
+    diag, _, by_id = run(content)
+    assert diag.errors == [], [str(d) for d in diag.errors]
+    verb = by_id["verb.duerfen"].item
+    assert verb.level == "A1"
+    assert verb.translations["en"] == "may, to be allowed to"  # longer wording contains the shorter
+    assert "Modal verb." in verb.notes and "must not" in verb.notes
+    assert [e.de for e in verb.examples] == ["Man darf das.", "Man darf hier nicht parken."]
+
+
+def test_identical_duplicates_are_combined(tmp_path):
+    content = make_content(tmp_path, {"a.yaml": TISCH, "b.yaml": TISCH})
+    diag, _, by_id = run(content)
+    assert diag.errors == [] and by_id["noun.tisch"].item.translations == {"en": "table"}
+
+
+def test_different_translations_are_joined(tmp_path):
+    other = TISCH.replace("{en: table}", "{en: desk}")
+    content = make_content(tmp_path, {"a.yaml": TISCH, "b.yaml": other})
+    _, _, by_id = run(content)
+    assert by_id["noun.tisch"].item.translations["en"] == "table; desk"
+
+
+@pytest.mark.parametrize("change, field", [
+    (("gender: m", "gender: f"), "gender"),
+    (("plural: Tische", "plural: Tischen"), "plural"),
+])
+def test_contradicting_duplicates_are_errors(tmp_path, change, field):
+    content = make_content(tmp_path, {"a.yaml": TISCH, "b.yaml": TISCH.replace(*change)})
+    diag, _, _ = run(content)
+    msg = " ".join(d.message for d in diag.errors)
+    assert "cannot be combined" in msg and f"'{field}' differs" in msg
+
+
+def test_verb_form_contradiction_is_an_error(tmp_path):
+    wrong = DUERFEN_A1.replace("partizip2: gedurft", "partizip2: gedürft")
+    course = COURSE.replace("[noun.tisch]", "[noun.tisch, verb.duerfen]")
+    content = make_content(tmp_path, {"a.yaml": TISCH, "v1.yaml": DUERFEN_A1, "v2.yaml": wrong}, course)
+    diag, _, _ = run(content)
+    assert any("'partizip2' differs" in d.message for d in diag.errors)
+
+
+def test_duplicate_texts_are_not_combined(tmp_path):
+    text = "---\nid: text.t1\ntype: text\ntitle: {de: T}\ntranslations: {en: T}\n---\nText.\n"
+    course = COURSE.replace("[noun.tisch]", "[noun.tisch, text.t1]")
+    content = make_content(tmp_path, {"a.yaml": TISCH, "t1.md": text, "t2.md": text}, course)
+    diag, _, _ = run(content)
+    assert any("belongs to one unit" in d.message for d in diag.errors)
+
+
+def test_merge_order_is_by_level_then_path(tmp_path):
+    other = TISCH.replace("{en: table}", "{en: desk}")
+    c1 = make_content(tmp_path / "one", {"a.yaml": TISCH, "b.yaml": other})
+    c2 = make_content(tmp_path / "two", {"a.yaml": other, "b.yaml": TISCH})
+    t1 = run(c1)[2]["noun.tisch"].item.translations["en"]
+    t2 = run(c2)[2]["noun.tisch"].item.translations["en"]
+    assert {t1, t2} == {"table; desk", "desk; table"}  # same level → ordered by file path
+
+
+# ------------------------------------------------------------------ lookup
+
+
+def test_lookup_finds_by_german_english_and_ascii_spelling(tmp_path, capsys):
+    course = COURSE.replace("[noun.tisch]", "[noun.tisch, verb.duerfen]")
+    content = make_content(tmp_path, {"a.yaml": TISCH, "v.yaml": DUERFEN_A1}, course)
+    for query in ("dürfen", "DUERFEN", "may", "verb.duerfen"):
+        assert main(["--content", str(content), "--lookup", query]) == 0
+        assert "verb.duerfen" in capsys.readouterr().out
+    main(["--content", str(content), "--lookup", "Kuchen"])
+    assert "No item matches" in capsys.readouterr().out

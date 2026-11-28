@@ -328,6 +328,8 @@ class Lesson(Strict):
 
 
 class Unit(Strict):
+    """What the app receives for a unit (no level/order: those place it in the course)."""
+
     id: SlugId
     title: dict[str, str]
     lessons: list[Lesson]
@@ -335,16 +337,30 @@ class Unit(Strict):
     _v_title = field_validator("title")(lambda cls, v: _localized(v))
 
 
-class LevelEntry(Strict):
-    id: Level
-    units: list[Unit]
+class UnitFile(Unit):
+    """content/units/<id>/unit.yaml — one per unit, so parallel units never edit the same file."""
+
+    level: Level
+    order: Annotated[int, Field(ge=0)] = 1000
+
+    def as_unit(self) -> Unit:
+        return Unit(id=self.id, title=self.title, lessons=self.lessons)
 
 
 class Course(Strict):
+    """content/course.yaml — course metadata and the order of the levels only."""
+
     id: SlugId
     title: dict[str, str]
     source_locale: Literal["de"] = "de"
     helper_locales: list[str] = ["en"]
-    levels: list[LevelEntry]
+    levels: list[Level]
 
     _v_title = field_validator("title")(lambda cls, v: _localized(v))
+
+    @field_validator("levels")
+    @classmethod
+    def _unique_levels(cls, v: list[str]) -> list[str]:
+        if len(set(v)) != len(v):
+            raise ValueError("each level may appear only once")
+        return v

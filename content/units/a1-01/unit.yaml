@@ -1,0 +1,62 @@
+id: a1-01
+level: A1
+order: 10   # position within the level (10, 20, 30 …)
+title: {de: Im Café, en: At the café}
+lessons:
+  - id: a1-01-l1
+    title: {de: Getränke und Essen, en: Drinks and food}
+    items:
+      - noun.kaffee
+      - noun.tee
+      - noun.wasser
+      - noun.milch
+      - noun.zucker
+      - noun.saft
+      - noun.brot
+      - noun.broetchen
+      - noun.kuchen
+      - noun.stueck
+      - verb.trinken
+      - verb.essen
+
+  - id: a1-01-l2
+    title: {de: Im Café bestellen, en: Ordering in the café}
+    items:
+      - noun.cafe
+      - noun.tisch
+      - noun.stuhl
+      - noun.speisekarte
+      - noun.tasse
+      - noun.glas
+      - noun.kellner
+      - noun.kellnerin
+      - verb.nehmen
+      - verb.mitnehmen
+      - verb.bestellen
+      - word.bitte
+      - word.danke
+      - word.gern
+      - word.was-darf-es-sein
+      - word.ich-haette-gern
+      - word.sonst-noch-etwas
+      - grammar.akkusativ-unbestimmter-artikel
+      - exercise.a1-01-cloze-1
+      - exercise.a1-01-cloze-2
+      - exercise.a1-01-cloze-3
+
+  - id: a1-01-l3
+    title: {de: Bezahlen, en: Paying}
+    items:
+      - noun.rechnung
+      - noun.euro
+      - verb.bezahlen
+      - verb.kosten
+      - word.zusammen
+      - word.getrennt
+      - word.zahlen-bitte
+      - word.stimmt-so
+      - text.a1-01-im-cafe
+      - media.dw-learn-german
+      - exercise.a1-01-choice-1
+      - exercise.a1-01-choice-2
+      - exercise.a1-01-write-1

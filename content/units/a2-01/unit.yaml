@@ -1,0 +1,169 @@
+id: a2-01
+level: A2
+order: 10   # position within the level (10, 20, 30 …)
+title: {de: "Elternabend: Fußballturnier in Spanien", en: "Parents' meeting: football tournament in Spain"}
+lessons:
+  - id: a2-01-l1
+    title: {de: Die Einladung zum Elternabend, en: The invitation to the parents' meeting}
+    items:
+      - noun.elternabend
+      - noun.einladung
+      - noun.reise
+      - noun.turnier
+      - noun.fussball
+      - noun.mannschaft
+      - noun.trainer
+      - noun.fruehling
+      - noun.spanien
+      - verb.teilnehmen
+      - verb.dauern
+      - word.im-fruehling
+      - word.in-den-osterferien
+      - word.vom-bis-zum
+      - word.spaetestens
+      - grammar.datum-und-zeitraum
+      - text.a2-01-einladung
+      - exercise.a2-01-cloze-1
+      - exercise.a2-01-cloze-2
+      - exercise.a2-01-cloze-3
+      - exercise.a2-01-choice-1
+      - exercise.a2-01-write-1
+
+  - id: a2-01-l2
+    title: {de: Reise und Unterkunft, en: Travel and accommodation}
+    items:
+      - noun.flug
+      - noun.flughafen
+      - noun.bus
+      - noun.hotel
+      - noun.zimmer
+      - noun.unterkunft
+      - noun.vollpension
+      - noun.abfahrt
+      - noun.rueckfahrt
+      - noun.koffer
+      - noun.gepaeck
+      - noun.programm
+      - noun.ausflug
+      - noun.strand
+      - noun.training
+      - verb.fliegen
+      - verb.fahren
+      - verb.abfahren
+      - verb.ankommen
+      - verb.uebernachten
+      - verb.packen
+      - verb.mitnehmen
+      - text.a2-01-reiseplan
+      - exercise.a2-01-cloze-4
+      - exercise.a2-01-cloze-5
+      - exercise.a2-01-cloze-6
+      - exercise.a2-01-choice-2
+      - exercise.a2-01-choice-3
+
+  - id: a2-01-l3
+    title: {de: Kosten und Anmeldung, en: Costs and registration}
+    items:
+      - word.die-kosten
+      - noun.preis
+      - noun.anzahlung
+      - noun.ueberweisung
+      - noun.konto
+      - noun.frist
+      - noun.anmeldung
+      - noun.formular
+      - noun.zuschuss
+      - noun.taschengeld
+      - noun.versicherung
+      - verb.kosten
+      - verb.bezahlen
+      - verb.ueberweisen
+      - verb.anmelden
+      - verb.ausfuellen
+      - verb.unterschreiben
+      - word.inklusive
+      - word.pro-person
+      - word.wenn
+      - text.a2-01-kosten
+      - exercise.a2-01-cloze-7
+      - exercise.a2-01-cloze-8
+      - exercise.a2-01-cloze-9
+      - exercise.a2-01-choice-4
+      - exercise.a2-01-write-2
+
+  - id: a2-01-l4
+    title: {de: "Dokumente, Gesundheit und Regeln", en: "Documents, health and rules"}
+    items:
+      - noun.personalausweis
+      - noun.reisepass
+      - noun.krankenversicherungskarte
+      - noun.einverstaendniserklaerung
+      - noun.medikament
+      - noun.allergie
+      - noun.notfall
+      - noun.betreuer
+      - noun.betreuerin
+      - noun.trainerin
+      - noun.handy
+      - noun.regel
+      - noun.nachtruhe
+      - verb.muessen
+      - verb.duerfen
+      - verb.sollen
+      - verb.koennen
+      - verb.begleiten
+      - verb.brauchen
+      - word.erlaubt
+      - word.verboten
+      - word.das-ist-pflicht
+      - word.freiwillig
+      - grammar.modalverben-regeln
+      - text.a2-01-regeln
+      - exercise.a2-01-cloze-10
+      - exercise.a2-01-cloze-11
+      - exercise.a2-01-cloze-12
+      - exercise.a2-01-choice-5
+      - exercise.a2-01-choice-6
+
+  - id: a2-01-l5
+    title: {de: Höflich fragen in der Fragerunde (B1), en: Asking politely at question time (B1)}
+    items:
+      - noun.frage
+      - noun.antwort
+      - verb.erreichen
+      - word.ich-haette-eine-frage
+      - word.darf-ich-etwas-fragen
+      - word.koennten-sie-das-wiederholen
+      - word.ist-das-im-preis-inbegriffen
+      - word.was-passiert-wenn
+      - word.gute-frage
+      - word.das-weiss-ich-noch-nicht
+      - word.ich-melde-mich
+      - word.ob
+      - word.falls
+      - grammar.indirekte-fragen
+      - grammar.hoefliche-bitten
+      - text.a2-01-fragerunde
+      - exercise.a2-01-cloze-13
+      - exercise.a2-01-cloze-14
+      - exercise.a2-01-cloze-15
+      - exercise.a2-01-cloze-16
+      - exercise.a2-01-choice-7
+      - exercise.a2-01-choice-8
+      - exercise.a2-01-write-3
+      - exercise.a2-01-write-4
+
+  - id: a2-01-l6
+    title: {de: Nach dem Elternabend (B1), en: After the parents' meeting (B1)}
+    items:
+      - word.ich-bin-dabei
+      - word.aufgeregt
+      - word.rechtzeitig
+      - text.a2-01-zusammenfassung
+      - exercise.a2-01-choice-9
+      - exercise.a2-01-write-5
+
+  - id: a2-01-l7
+    title: {de: "Spickzettel: Fragen und Antworten", en: "Cheat sheet: questions and answers"}
+    items:
+      - text.a2-01-spickzettel

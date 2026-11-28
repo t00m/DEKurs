@@ -51,25 +51,24 @@ Markdown/YAML; it downloads validated JSON bundles produced by the compiler.
 
 ## 3. Content model (`content/`)
 
-### 3.1 Layout (proposal)
+### 3.1 Layout
 
 ```
 content/
-├── course.yaml                 # levels → units → lessons (order, titles)
-├── i18n/                       # helper-language translations (optional split)
-├── vocab/                      # one file per item (.md) or lists (.yaml)
-│   ├── a1-01-nouns.yaml
-│   ├── a1-01-verbs.yaml
-│   └── a1-01-words.yaml
-├── grammar/dativ.md
-├── texts/a1-01-im-cafe.md
-├── links/dw-learn-german.yaml  # external media (YouTube, web, …)
-├── exercises/a1-01.yaml
-└── media/
-    ├── img/…
-    ├── audio/…
-    └── pdf/…
+├── course.yaml                 # course metadata + order of levels
+├── units/
+│   ├── a1-01/
+│   │   ├── unit.yaml           # level, order, lessons → item IDs
+│   │   ├── nouns.yaml  verbs.yaml  words.yaml  exercises.yaml
+│   │   ├── grammar/*.md  texts/*.md  links/*.yaml
+│   └── a2-01/ …
+└── media/                      # audio, images, PDF (binary only)
 ```
+
+One folder per unit, so units written in parallel (several sessions/branches)
+never edit the same file. Item IDs are global; when two units define the same
+word, the compiler combines the definitions if the grammar agrees
+(see CONTENT_FORMAT.md §7).
 
 ### 3.2 Principles
 

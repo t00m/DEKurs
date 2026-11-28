@@ -11,7 +11,7 @@ from typing import Any
 from . import SCHEMA_VERSION
 from .loader import LoadedItem
 from .models import Course, Noun
-from .validate import _references
+from .validate import CheckResult, _references
 
 
 class OutputDirError(Exception):
@@ -55,21 +55,23 @@ def _prepare_out(out_dir: Path) -> None:
     out_dir.mkdir(parents=True)
 
 
-def build(course: Course, by_id: dict[str, LoadedItem], content_dir: Path, out_dir: Path) -> dict[str, Any]:
+def build(course: Course, result: CheckResult, content_dir: Path, out_dir: Path) -> dict[str, Any]:
+    by_id = result.by_id
     _prepare_out(out_dir)
     (out_dir / "units").mkdir()
 
     units_meta = []
     item_units: dict[str, list[str]] = {}
-    for level in course.levels:
-        for unit in level.units:
+    for level_id, units in result.levels.items():
+        for unit_file in units:
+            unit = unit_file.as_unit()
             lesson_items = [i for lesson in unit.lessons for i in lesson.items]
             ids = _closure(lesson_items, by_id)
             for item_id in ids:
                 item_units.setdefault(item_id, []).append(unit.id)
             bundle = {
                 "schema_version": SCHEMA_VERSION,
-                "level": level.id,
+                "level": level_id,
                 "unit": unit.model_dump(mode="json"),
                 "items": {i: item_json(by_id[i].item) for i in ids},
             }
@@ -78,7 +80,7 @@ def build(course: Course, by_id: dict[str, LoadedItem], content_dir: Path, out_d
             (out_dir / rel).write_bytes(data)
             units_meta.append({
                 "id": unit.id,
-                "level": level.id,
+                "level": level_id,
                 "title": unit.title,
                 "file": rel,
                 "sha256": _sha(data),
@@ -119,7 +121,7 @@ def build(course: Course, by_id: dict[str, LoadedItem], content_dir: Path, out_d
             "title": course.title,
             "source_locale": course.source_locale,
             "helper_locales": course.helper_locales,
-            "levels": [{"id": lv.id, "units": [u.id for u in lv.units]} for lv in course.levels],
+            "levels": [{"id": lv, "units": [u.id for u in result.levels[lv]]} for lv in course.levels],
         },
         "index": {"file": "index.json", "sha256": _sha(index_data), "size": len(index_data)},
         "units": units_meta,

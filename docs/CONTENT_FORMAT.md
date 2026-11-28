@@ -17,9 +17,11 @@ JSON bundles by the compiler (`compiler/`, command `dekurs-compile`).
   freely instead.
 - **Unknown fields are errors** (catches typos such as `plurl:`).
 - **Paths** to media are relative to `content/` (e.g. `media/audio/kaffee.ogg`).
-- **Folders**: `content/media/` holds binary files only (audio, images, PDF).
-  Item files can live in any other folder; the sample unit uses `vocab/`,
-  `grammar/`, `texts/`, `links/` (external media) and `exercises/`.
+- **Folders**: one folder per unit, `content/units/<unit-id>/`, holding its
+  `unit.yaml` and all its item files (`nouns.yaml`, `verbs.yaml`,
+  `words.yaml`, `exercises.yaml`, `grammar/`, `texts/`, `links/`).
+  `content/media/` holds binary files only (audio, images, PDF).
+  Items are global: a unit may use any item defined in another unit.
 
 ### YAML pitfall: quote text with `,` `?` `:` or quotes
 
@@ -38,7 +40,8 @@ The compiler reports these as YAML errors with line and column.
 
 | File | Contains |
 |---|---|
-| `course.yaml` | Course structure: levels → units → lessons → item IDs. |
+| `course.yaml` | Course metadata and the order of the levels. |
+| `units/<id>/unit.yaml` | One unit: level, position, lessons → item IDs. |
 | `*.md` | **One** item: YAML front matter between `---` lines, then a Markdown body. |
 | `*.yaml` / `*.yml` | **One or more** items: a single mapping, or a list of mappings. Handy for vocabulary lists. |
 
@@ -64,27 +67,38 @@ translations:
 
 A missing `en` translation is a **warning**, not an error.
 
-## 4. `course.yaml`
+## 4. `course.yaml` and `unit.yaml`
+
+`content/course.yaml` — rarely changes (only for a new level):
 
 ```yaml
 id: dekurs
 title: {de: Deutschkurs, en: German course}
 source_locale: de
 helper_locales: [en]
-levels:
-  - id: A1
-    units:
-      - id: a1-01
-        title: {de: Im Café, en: At the café}
-        lessons:
-          - id: a1-01-l1
-            title: {de: Wörter im Café, en: Words in the café}
-            items: [noun.kaffee, noun.tee, verb.trinken]
+levels: [A1, A2]
+```
+
+`content/units/a1-01/unit.yaml` — one per unit; the folder name must equal `id`:
+
+```yaml
+id: a1-01
+level: A1        # must be listed in course.yaml
+order: 10        # position within the level (10, 20, 30 …); ties sorted by id
+title: {de: Im Café, en: At the café}
+lessons:
+  - id: a1-01-l1
+    title: {de: Wörter im Café, en: Words in the café}
+    items: [noun.kaffee, noun.tee, verb.trinken]
 ```
 
 Level IDs are CEFR levels: `A1`, `A2`, `B1`, `B2`, `C1`, `C2`.
-Every ID listed in `items` must exist. Items that no lesson uses produce a
-warning.
+Every ID listed in `items` must exist (in any unit). Items that no lesson
+uses produce a warning. Lesson IDs must be unique across the course —
+prefix them with the unit id.
+
+Because every unit lives in its own folder and nothing lists all units,
+units written in parallel never edit the same file.
 
 ## 5. Item types
 
@@ -270,7 +284,35 @@ dist/
 changes; every unit and media file is listed with its SHA-256 and size.
 The output is deterministic: the same content always gives the same files.
 
-## 7. Publishing new content
+## 7. Same word in several units
+
+Item IDs are global, and each unit defines the words it needs. When two
+files define the same ID, the compiler **combines** them if the grammar
+agrees:
+
+| Field | Rule |
+|---|---|
+| noun: `lemma`, `gender`, `plural`; verb: `infinitive`, `separable_prefix`, `auxiliary`, `partizip2`, `praeteritum`, `present`, `reflexive`; word: `pos`, `lemma` | must be equal |
+| `declension`, `comparison`, `governs`, `audio`, `image` | must be equal when both give them |
+| `translations` | per language, different wordings joined with "; " (a wording contained in another is dropped) |
+| `notes` | distinct notes joined |
+| `examples`, `tags` | union |
+| `level` | the lowest |
+
+A contradiction (e.g. `gender: m` vs `gender: f`) is an error that names both
+files. Grammar topics, texts, media and exercises belong to one unit: a
+duplicate ID there is always an error.
+
+Look up existing words before adding new ones:
+
+```bash
+PYTHONPATH=compiler/src python3 -m dekurs_compiler.cli --lookup dürfen
+```
+
+(searches IDs, German headwords and translations; `duerfen` finds `dürfen`).
+`--verbose` lists the items that were combined.
+
+## 8. Publishing new content
 
 Every push to `main` deploys app + content to GitHub Pages (`pages.yml`).
 Content written on a separate `ccr-*` branch (e.g. by a cloud session) is
@@ -278,15 +320,10 @@ merged into `main` automatically by `automerge-content.yml`, and then
 deployed, when:
 
 1. the branch changes **only** files under `content/`,
-2. it merges without conflicts — `content/course.yaml` uses git's *union*
-   merge (`.gitattributes`), so units appended in parallel by different
-   branches are all kept,
+2. it merges without conflicts (a new unit in its own folder never
+   conflicts),
 3. the merged course passes `dekurs-compile --check --strict`.
 
 If any of these fails, nothing is pushed and GitHub notifies you
-(Actions → *automerge-content*). Typical cause: two branches defined the same
-item ID (e.g. `verb.duerfen`). Fix: keep one definition — normally the one
-at the lower level — and let the other unit reference it by ID.
-
-Tip for content sessions: before adding a word, check whether its ID already
-exists (`grep -rn "id: verb.duerfen" content/`) and reuse it.
+(Actions → *automerge-content*). The rules for content sessions are in
+`CLAUDE.md` at the repository root.
