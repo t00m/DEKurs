@@ -1,0 +1,293 @@
+# Unit wf-schreiben "Wortfamilie: schreiben" — nouns
+# Three patterns: das Schreiben (infinitive as noun), die …schrift (result), die …schreibung (action)
+
+# --- A1–A2 ---------------------------------------------------------------------
+- id: noun.kugelschreiber
+  type: noun
+  level: A1
+  lemma: Kugelschreiber
+  gender: m
+  plural: Kugelschreiber
+  translations: {en: ballpoint pen}
+  tags: [wortfamilie-schreiben]
+  notes: "Everyday word: *der Kuli* (pl. *die Kulis*). Also *der Stift* (pen, pencil)."
+  examples:
+    - de: Hast du mal einen Kuli für mich?
+      en: Have you got a pen for me?
+
+- id: noun.schreibtisch
+  type: noun
+  level: A1
+  lemma: Schreibtisch
+  gender: m
+  plural: Schreibtische
+  translations: {en: desk}
+  tags: [wortfamilie-schreiben]
+  examples:
+    - de: Der Laptop liegt auf dem Schreibtisch.
+      en: The laptop is on the desk.
+
+- id: noun.unterschrift
+  type: noun
+  level: A2
+  lemma: Unterschrift
+  gender: f
+  plural: Unterschriften
+  translations: {en: signature}
+  tags: [wortfamilie-schreiben]
+  notes: "From *unterschreiben*. On forms: *Ort, Datum, Unterschrift*."
+  examples:
+    - de: Hier fehlt noch Ihre Unterschrift.
+      en: Your signature is still missing here.
+
+- id: noun.beschreibung
+  type: noun
+  level: A2
+  lemma: Beschreibung
+  gender: f
+  plural: Beschreibungen
+  translations: {en: description}
+  tags: [wortfamilie-schreiben]
+  notes: "From *beschreiben*. *Stellenbeschreibung* = job description; *Produktbeschreibung* = product description."
+  examples:
+    - de: Die Beschreibung im Internet war sehr gut.
+      en: The description on the internet was very good.
+
+- id: noun.schrift
+  type: noun
+  level: A2
+  lemma: Schrift
+  gender: f
+  plural: Schriften
+  translations: {en: "writing, handwriting; script; font"}
+  tags: [wortfamilie-schreiben]
+  notes: "*die lateinische / kyrillische Schrift* (alphabet), *eine schöne Schrift haben* (nice handwriting), *die Schriftart* (font). *in Schrift und Wort* = written and spoken."
+  examples:
+    - de: Deine Schrift kann ich nicht lesen.
+      en: I can't read your handwriting.
+
+- id: noun.handschrift
+  type: noun
+  level: A2
+  lemma: Handschrift
+  gender: f
+  plural: Handschriften
+  translations: {en: "handwriting; manuscript"}
+  tags: [wortfamilie-schreiben]
+  examples:
+    - de: Bitte in Druckschrift, nicht in Handschrift.
+      en: Please in block capitals, not in handwriting.
+
+- id: noun.ueberschrift
+  type: noun
+  level: A2
+  lemma: Überschrift
+  gender: f
+  plural: Überschriften
+  translations: {en: "heading, headline, title"}
+  tags: [wortfamilie-schreiben]
+  examples:
+    - de: Lesen Sie zuerst die Überschrift.
+      en: Read the heading first.
+
+- id: noun.zeitschrift
+  type: noun
+  level: A2
+  lemma: Zeitschrift
+  gender: f
+  plural: Zeitschriften
+  translations: {en: magazine}
+  tags: [wortfamilie-schreiben]
+  notes: "*die Zeitung* = newspaper; *die Zeitschrift* = magazine."
+  examples:
+    - de: Im Wartezimmer liegen viele Zeitschriften.
+      en: There are lots of magazines in the waiting room.
+
+- id: noun.schreibfehler
+  type: noun
+  level: A2
+  lemma: Schreibfehler
+  gender: m
+  plural: Schreibfehler
+  translations: {en: "spelling mistake, typo"}
+  tags: [wortfamilie-schreiben]
+  notes: "In typing also *der Tippfehler*."
+  examples:
+    - de: In der E-Mail sind zwei Schreibfehler.
+      en: There are two typos in the email.
+
+- id: noun.krankschreibung
+  type: noun
+  level: A2
+  lemma: Krankschreibung
+  gender: f
+  plural: Krankschreibungen
+  translations: {en: sick note}
+  tags: [wortfamilie-schreiben]
+  notes: "Official: *die Arbeitsunfähigkeitsbescheinigung (AU)*. Since 2023 employers usually get it electronically (*eAU*)."
+  examples:
+    - de: Ich brauche eine Krankschreibung für die Schule.
+      en: I need a sick note for school.
+
+- id: noun.schreiben
+  type: noun
+  level: B1
+  lemma: Schreiben
+  gender: n
+  plural: Schreiben
+  translations: {en: "letter (formal), document; writing"}
+  tags: [wortfamilie-schreiben]
+  notes: "Infinitive used as a noun. 1. the activity: *Lesen und Schreiben*. 2. a formal letter: *Ihr Schreiben vom 3. Mai* (your letter of 3 May)."
+  examples:
+    - de: Vielen Dank für Ihr Schreiben vom 12. November.
+      en: Thank you for your letter of 12 November.
+
+# --- B1 ------------------------------------------------------------------------
+- id: noun.rechtschreibung
+  type: noun
+  level: B1
+  lemma: Rechtschreibung
+  gender: f
+  plural: null
+  translations: {en: "spelling, orthography"}
+  tags: [wortfamilie-schreiben]
+  notes: "*recht* = right/correct + *Schreibung*. *die neue Rechtschreibung* = the 1996 spelling reform."
+  examples:
+    - de: Achte bitte auf die Rechtschreibung.
+      en: Please pay attention to the spelling.
+
+- id: noun.schreibweise
+  type: noun
+  level: B1
+  lemma: Schreibweise
+  gender: f
+  plural: Schreibweisen
+  translations: {en: "spelling (of a word), way of writing"}
+  tags: [wortfamilie-schreiben]
+  examples:
+    - de: Für „Portemonnaie“ gibt es zwei Schreibweisen.
+      en: There are two spellings of "Portemonnaie".
+
+- id: noun.anschrift
+  type: noun
+  level: B1
+  lemma: Anschrift
+  gender: f
+  plural: Anschriften
+  translations: {en: "address (postal)"}
+  tags: [wortfamilie-schreiben]
+  notes: "Formal word for *die Adresse*, typical on forms."
+  examples:
+    - de: "Bitte geben Sie Ihre Anschrift an."
+      en: Please state your address.
+
+- id: noun.vorschrift
+  type: noun
+  level: B1
+  lemma: Vorschrift
+  gender: f
+  plural: Vorschriften
+  translations: {en: "rule, regulation"}
+  tags: [wortfamilie-schreiben]
+  notes: "From *vorschreiben*. *Dienst nach Vorschrift* = work-to-rule. *Das ist Vorschrift.* = Those are the rules."
+  examples:
+    - de: In der Halle sind Straßenschuhe laut Vorschrift verboten.
+      en: According to the rules, outdoor shoes are not allowed in the hall.
+
+- id: noun.mitschrift
+  type: noun
+  level: B1
+  lemma: Mitschrift
+  gender: f
+  plural: Mitschriften
+  translations: {en: "notes (taken in a class or meeting)"}
+  tags: [wortfamilie-schreiben]
+  examples:
+    - de: Kannst du mir deine Mitschrift schicken?
+      en: Can you send me your notes?
+
+- id: noun.abschrift
+  type: noun
+  level: B1
+  lemma: Abschrift
+  gender: f
+  plural: Abschriften
+  translations: {en: "copy (of a document)"}
+  tags: [wortfamilie-schreiben]
+  notes: "*beglaubigte Abschrift* = certified copy. Today often *die Kopie*."
+  examples:
+    - de: Bitte schicken Sie eine beglaubigte Abschrift Ihres Zeugnisses.
+      en: Please send a certified copy of your certificate.
+
+- id: noun.einschreiben
+  type: noun
+  level: B1
+  lemma: Einschreiben
+  gender: n
+  plural: Einschreiben
+  translations: {en: registered letter}
+  tags: [wortfamilie-schreiben]
+  notes: "*etwas per Einschreiben schicken*. *Einschreiben mit Rückschein* = with proof of delivery."
+  examples:
+    - de: Die Kündigung schicke ich per Einschreiben.
+      en: I'll send the notice of termination by registered mail.
+
+- id: noun.lastschrift
+  type: noun
+  level: B1
+  lemma: Lastschrift
+  gender: f
+  plural: Lastschriften
+  translations: {en: direct debit}
+  tags: [wortfamilie-schreiben]
+  notes: "*das SEPA-Lastschriftmandat* = direct debit mandate (clubs, gyms, phone contracts). *per Lastschrift bezahlen*."
+  examples:
+    - de: Der Vereinsbeitrag wird per Lastschrift eingezogen.
+      en: The club fee is collected by direct debit.
+
+- id: noun.schriftsteller
+  type: noun
+  level: B1
+  lemma: Schriftsteller
+  gender: m
+  plural: Schriftsteller
+  translations: {en: writer}
+  tags: [wortfamilie-schreiben]
+  examples:
+    - de: Thomas Mann ist ein berühmter Schriftsteller.
+      en: Thomas Mann is a famous writer.
+
+- id: noun.schriftstellerin
+  type: noun
+  level: B1
+  lemma: Schriftstellerin
+  gender: f
+  plural: Schriftstellerinnen
+  translations: {en: "writer (female)"}
+  tags: [wortfamilie-schreiben]
+
+# --- B2 ------------------------------------------------------------------------
+- id: noun.ausschreibung
+  type: noun
+  level: B2
+  lemma: Ausschreibung
+  gender: f
+  plural: Ausschreibungen
+  translations: {en: "job advertisement; call for tenders"}
+  tags: [wortfamilie-schreiben]
+  examples:
+    - de: Unsere Firma hat an der Ausschreibung teilgenommen.
+      en: Our company took part in the call for tenders.
+
+- id: noun.gutschrift
+  type: noun
+  level: B2
+  lemma: Gutschrift
+  gender: f
+  plural: Gutschriften
+  translations: {en: "credit; credit note"}
+  tags: [wortfamilie-schreiben]
+  notes: "From *gutschreiben*. Opposite of *die Lastschrift*. In invoicing: *Rechnung* ↔ *Gutschrift*."
+  examples:
+    - de: Sie bekommen eine Gutschrift über 20 Euro.
+      en: You'll get a credit note for 20 euros.
