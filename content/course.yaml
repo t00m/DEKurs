@@ -354,6 +354,143 @@ levels:
             items:
               - text.a1-03-spickzettel
 
+      - id: a1-04
+        title: {de: Ein Handballspiel, en: A handball match}
+        lessons:
+          - id: a1-04-l1
+            title: {de: Die Halle und das Spielfeld, en: The hall and the court}
+            items:
+              - noun.halle
+              - noun.spielfeld
+              - noun.tor
+              - noun.linie
+              - noun.mittellinie
+              - noun.torraum
+              - noun.bank
+              - noun.anzeigetafel
+              - noun.ball
+              - noun.harz
+              - noun.schuh
+              - noun.trikot
+              - word.links
+              - word.rechts
+              - word.aus
+              - text.a1-04-das-spielfeld
+              - exercise.a1-04-cloze-1
+              - exercise.a1-04-cloze-2
+              - exercise.a1-04-choice-1
+              - exercise.a1-04-choice-2
+              - exercise.a1-04-choice-3
+
+          - id: a1-04-l2
+            title: {de: Die Mannschaft und die Positionen, en: The team and the positions}
+            items:
+              - noun.mannschaft
+              - noun.spieler
+              - noun.spielerin
+              - noun.trainer
+              - noun.torwart
+              - noun.position
+              - noun.angriff
+              - noun.abwehr
+              - noun.linksaussen
+              - noun.rechtsaussen
+              - noun.rueckraum
+              - noun.kreislaeufer
+              - noun.mitte
+              - noun.nummer
+              - verb.passen
+              - verb.fangen
+              - verb.werfen
+              - verb.laufen
+              - verb.verteidigen
+              - verb.angreifen
+              - word.auf-welcher-position
+              - word.frei
+              - word.hier-frei
+              - word.schnell
+              - word.stark
+              - grammar.imperativ-auf-dem-feld
+              - text.a1-04-die-positionen
+              - exercise.a1-04-cloze-3
+              - exercise.a1-04-cloze-4
+              - exercise.a1-04-cloze-5
+              - exercise.a1-04-cloze-6
+              - exercise.a1-04-choice-4
+              - exercise.a1-04-choice-5
+              - exercise.a1-04-write-1
+
+          - id: a1-04-l3
+            title: {de: Der Schiedsrichter und die Regeln, en: The referee and the rules}
+            items:
+              - noun.schiedsrichter
+              - noun.schiedsrichterin
+              - noun.zeitnehmer
+              - noun.pfeife
+              - noun.pfiff
+              - noun.foul
+              - noun.freiwurf
+              - noun.siebenmeter
+              - noun.zeitstrafe
+              - noun.schritt
+              - noun.fehler
+              - noun.sekunde
+              - verb.pfeifen
+              - verb.duerfen
+              - verb.prellen
+              - word.gelbe-karte
+              - word.rote-karte
+              - word.fair
+              - grammar.duerfen-regeln
+              - text.a1-04-die-regeln
+              - exercise.a1-04-cloze-7
+              - exercise.a1-04-cloze-8
+              - exercise.a1-04-cloze-9
+              - exercise.a1-04-choice-6
+              - exercise.a1-04-choice-7
+              - exercise.a1-04-write-2
+
+          - id: a1-04-l4
+            title: {de: Das Spiel, en: The game}
+            items:
+              - noun.anwurf
+              - noun.auszeit
+              - noun.halbzeit
+              - noun.minute
+              - noun.pass
+              - noun.wurf
+              - noun.sieg
+              - noun.niederlage
+              - noun.punkt
+              - noun.zuschauer
+              - noun.fan
+              - noun.ergebnis
+              - verb.beginnen
+              - verb.dauern
+              - verb.anfeuern
+              - verb.auswechseln
+              - verb.gewinnen
+              - verb.verlieren
+              - word.es-steht
+              - word.wie-steht-es
+              - word.gegen
+              - word.vorbei
+              - word.wie-lange-dauert
+              - word.unentschieden
+              - grammar.zahlen-und-spielstand
+              - text.a1-04-das-spiel
+              - exercise.a1-04-cloze-10
+              - exercise.a1-04-cloze-11
+              - exercise.a1-04-cloze-12
+              - exercise.a1-04-choice-8
+              - exercise.a1-04-choice-9
+              - exercise.a1-04-write-3
+
+          - id: a1-04-l5
+            title: {de: Alles auf einen Blick, en: Everything at a glance}
+            items:
+              - text.a1-04-spickzettel
+
       - id: wf-schreiben
         title: {de: "Wortfamilie: schreiben", en: "Word family: schreiben (to write)"}
         lessons:
@@ -476,3 +613,173 @@ levels:
               - text.wf-schreiben-spickzettel
               - exercise.wf-schreiben-choice-10
               - exercise.wf-schreiben-cloze-18
+
+  - id: A2
+    units:
+      - id: a2-01
+        title: {de: "Elternabend: Fußballturnier in Spanien", en: "Parents' meeting: football tournament in Spain"}
+        lessons:
+          - id: a2-01-l1
+            title: {de: Die Einladung zum Elternabend, en: The invitation to the parents' meeting}
+            items:
+              - noun.elternabend
+              - noun.einladung
+              - noun.reise
+              - noun.turnier
+              - noun.fussball
+              - noun.mannschaft
+              - noun.trainer
+              - noun.fruehling
+              - noun.spanien
+              - verb.teilnehmen
+              - verb.dauern
+              - word.im-fruehling
+              - word.in-den-osterferien
+              - word.vom-bis-zum
+              - word.spaetestens
+              - grammar.datum-und-zeitraum
+              - text.a2-01-einladung
+              - exercise.a2-01-cloze-1
+              - exercise.a2-01-cloze-2
+              - exercise.a2-01-cloze-3
+              - exercise.a2-01-choice-1
+              - exercise.a2-01-write-1
+
+          - id: a2-01-l2
+            title: {de: Reise und Unterkunft, en: Travel and accommodation}
+            items:
+              - noun.flug
+              - noun.flughafen
+              - noun.bus
+              - noun.hotel
+              - noun.zimmer
+              - noun.unterkunft
+              - noun.vollpension
+              - noun.abfahrt
+              - noun.rueckfahrt
+              - noun.koffer
+              - noun.gepaeck
+              - noun.programm
+              - noun.ausflug
+              - noun.strand
+              - noun.training
+              - verb.fliegen
+              - verb.fahren
+              - verb.abfahren
+              - verb.ankommen
+              - verb.uebernachten
+              - verb.packen
+              - verb.mitnehmen
+              - text.a2-01-reiseplan
+              - exercise.a2-01-cloze-4
+              - exercise.a2-01-cloze-5
+              - exercise.a2-01-cloze-6
+              - exercise.a2-01-choice-2
+              - exercise.a2-01-choice-3
+
+          - id: a2-01-l3
+            title: {de: Kosten und Anmeldung, en: Costs and registration}
+            items:
+              - word.die-kosten
+              - noun.preis
+              - noun.anzahlung
+              - noun.ueberweisung
+              - noun.konto
+              - noun.frist
+              - noun.anmeldung
+              - noun.formular
+              - noun.zuschuss
+              - noun.taschengeld
+              - noun.versicherung
+              - verb.kosten
+              - verb.bezahlen
+              - verb.ueberweisen
+              - verb.anmelden
+              - verb.ausfuellen
+              - verb.unterschreiben
+              - word.inklusive
+              - word.pro-person
+              - word.wenn
+              - text.a2-01-kosten
+              - exercise.a2-01-cloze-7
+              - exercise.a2-01-cloze-8
+              - exercise.a2-01-cloze-9
+              - exercise.a2-01-choice-4
+              - exercise.a2-01-write-2
+
+          - id: a2-01-l4
+            title: {de: "Dokumente, Gesundheit und Regeln", en: "Documents, health and rules"}
+            items:
+              - noun.personalausweis
+              - noun.reisepass
+              - noun.krankenversicherungskarte
+              - noun.einverstaendniserklaerung
+              - noun.medikament
+              - noun.allergie
+              - noun.notfall
+              - noun.betreuer
+              - noun.betreuerin
+              - noun.trainerin
+              - noun.handy
+              - noun.regel
+              - noun.nachtruhe
+              - verb.muessen
+              - verb.duerfen
+              - verb.sollen
+              - verb.koennen
+              - verb.begleiten
+              - verb.brauchen
+              - word.erlaubt
+              - word.verboten
+              - word.das-ist-pflicht
+              - word.freiwillig
+              - grammar.modalverben-regeln
+              - text.a2-01-regeln
+              - exercise.a2-01-cloze-10
+              - exercise.a2-01-cloze-11
+              - exercise.a2-01-cloze-12
+              - exercise.a2-01-choice-5
+              - exercise.a2-01-choice-6
+
+          - id: a2-01-l5
+            title: {de: Höflich fragen in der Fragerunde (B1), en: Asking politely at question time (B1)}
+            items:
+              - noun.frage
+              - noun.antwort
+              - verb.erreichen
+              - word.ich-haette-eine-frage
+              - word.darf-ich-etwas-fragen
+              - word.koennten-sie-das-wiederholen
+              - word.ist-das-im-preis-inbegriffen
+              - word.was-passiert-wenn
+              - word.gute-frage
+              - word.das-weiss-ich-noch-nicht
+              - word.ich-melde-mich
+              - word.ob
+              - word.falls
+              - grammar.indirekte-fragen
+              - grammar.hoefliche-bitten
+              - text.a2-01-fragerunde
+              - exercise.a2-01-cloze-13
+              - exercise.a2-01-cloze-14
+              - exercise.a2-01-cloze-15
+              - exercise.a2-01-cloze-16
+              - exercise.a2-01-choice-7
+              - exercise.a2-01-choice-8
+              - exercise.a2-01-write-3
+              - exercise.a2-01-write-4
+
+          - id: a2-01-l6
+            title: {de: Nach dem Elternabend (B1), en: After the parents' meeting (B1)}
+            items:
+              - word.ich-bin-dabei
+              - word.aufgeregt
+              - word.rechtzeitig
+              - text.a2-01-zusammenfassung
+              - exercise.a2-01-choice-9
+              - exercise.a2-01-write-5
+
+          - id: a2-01-l7
+            title: {de: "Spickzettel: Fragen und Antworten", en: "Cheat sheet: questions and answers"}
+            items:
+              - text.a2-01-spickzettel

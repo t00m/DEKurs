@@ -211,25 +211,6 @@
     - de: Beschreiben Sie das Bild.
       en: Describe the picture.
 
-- id: verb.unterschreiben
-  type: verb
-  level: A2
-  infinitive: unterschreiben
-  auxiliary: haben
-  partizip2: unterschrieben
-  praeteritum: unterschrieb
-  irregular: true
-  governs: akk
-  present: {ich: unterschreibe, du: unterschreibst, er: unterschreibt, wir: unterschreiben, ihr: unterschreibt, sie: unterschreiben}
-  translations: {en: to sign}
-  tags: [wortfamilie-schreiben]
-  notes: "Inseparable, stress on *-schrei-*: unter**schrei**ben. Noun: *die Unterschrift*. Figurative: *Das kann ich unterschreiben!* = I fully agree."
-  examples:
-    - de: Unterschreiben Sie bitte hier unten.
-      en: Please sign down here.
-    - de: Ich habe den Vertrag noch nicht unterschrieben.
-      en: I haven't signed the contract yet.
-
 - id: verb.verschreiben
   type: verb
   level: B1

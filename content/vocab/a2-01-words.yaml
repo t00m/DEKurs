@@ -1,0 +1,206 @@
+# Unit a2-01 "Elternabend: Fußballturnier in Spanien" — other words and phrases
+# Reused: word.natuerlich, word.klar, word.leider, word.kein-problem, word.hoffentlich, word.bis-dann
+
+# --- Dates and periods ----------------------------------------------------------
+- id: word.im-fruehling
+  type: word
+  pos: phrase
+  level: A1
+  lemma: im Frühling
+  translations: {en: "in spring"}
+
+- id: word.in-den-osterferien
+  type: word
+  pos: phrase
+  level: A2
+  lemma: in den Osterferien
+  translations: {en: "in the Easter holidays"}
+  notes: "*die Ferien* (school holidays) is plural only: *in den Ferien*, *in den Sommerferien*."
+
+- id: word.vom-bis-zum
+  type: word
+  pos: phrase
+  level: A2
+  lemma: vom … bis zum …
+  translations: {en: "from … to … (dates)"}
+  examples:
+    - de: Das Turnier ist vom 22. bis zum 27. März.
+      en: The tournament is from 22 to 27 March.
+
+- id: word.spaetestens
+  type: word
+  pos: adverb
+  level: A2
+  lemma: spätestens
+  translations: {en: "at the latest"}
+  examples:
+    - de: Bitte melden Sie Ihr Kind spätestens bis Freitag an.
+      en: Please register your child by Friday at the latest.
+
+# --- Money ----------------------------------------------------------------------
+- id: word.die-kosten
+  type: word
+  pos: phrase
+  level: A2
+  lemma: die Kosten (Pl.)
+  translations: {en: "the costs"}
+  notes: "Plural only: *Die Kosten **sind** …* Question: *Wie hoch sind die Kosten?*"
+
+- id: word.inklusive
+  type: word
+  pos: preposition
+  level: A2
+  lemma: inklusive
+  translations: {en: "including, included"}
+  notes: "Common phrases: *Das ist inklusive.* / *Das ist im Preis inbegriffen.* The opposite: *Das kostet extra.*"
+
+- id: word.pro-person
+  type: word
+  pos: phrase
+  level: A2
+  lemma: pro Person
+  translations: {en: "per person"}
+  notes: "Also *pro Kind*, *pro Tag*: *Das kostet 590 Euro pro Kind.*"
+
+# --- Rules ----------------------------------------------------------------------
+- id: word.erlaubt
+  type: word
+  pos: adjective
+  level: A2
+  lemma: erlaubt
+  translations: {en: allowed}
+
+- id: word.verboten
+  type: word
+  pos: adjective
+  level: A2
+  lemma: verboten
+  translations: {en: "forbidden, not allowed"}
+
+- id: word.das-ist-pflicht
+  type: word
+  pos: phrase
+  level: B1
+  lemma: Das ist Pflicht.
+  translations: {en: "That's compulsory."}
+  notes: "The opposite: *Das ist freiwillig.* (That's optional.)"
+
+- id: word.freiwillig
+  type: word
+  pos: adjective
+  level: B1
+  lemma: freiwillig
+  translations: {en: "voluntary, optional"}
+
+# --- Asking questions politely (B1) ---------------------------------------------
+- id: word.ich-haette-eine-frage
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Ich hätte eine Frage.
+  translations: {en: "I have a question."}
+  notes: "*hätte* (Konjunktiv II) sounds more polite than *Ich habe eine Frage.* Follow-up: *Ich hätte noch eine Frage zu den Kosten.*"
+
+- id: word.darf-ich-etwas-fragen
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Darf ich etwas fragen?
+  translations: {en: "May I ask something?"}
+
+- id: word.koennten-sie-das-wiederholen
+  type: word
+  pos: phrase
+  level: B1
+  lemma: Könnten Sie das bitte wiederholen?
+  translations: {en: "Could you repeat that, please?"}
+  notes: "Also: *Könnten Sie bitte etwas langsamer sprechen?*"
+
+- id: word.ist-das-im-preis-inbegriffen
+  type: word
+  pos: phrase
+  level: B1
+  lemma: Ist das im Preis inbegriffen?
+  translations: {en: "Is that included in the price?"}
+  notes: "Simpler (A2): *Ist das inklusive?*"
+
+- id: word.was-passiert-wenn
+  type: word
+  pos: phrase
+  level: B1
+  lemma: Was passiert, wenn …?
+  translations: {en: "What happens if …?"}
+  notes: "The verb goes to the end: *Was passiert, wenn mein Kind krank **wird**?*"
+
+- id: word.gute-frage
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Gute Frage!
+  translations: {en: "Good question!"}
+
+- id: word.das-weiss-ich-noch-nicht
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Das weiß ich noch nicht.
+  translations: {en: "I don't know that yet."}
+  notes: "Typical follow-up: *Ich kläre das und melde mich.* (I'll find out and get back to you.)"
+
+- id: word.ich-melde-mich
+  type: word
+  pos: phrase
+  level: B1
+  lemma: Ich melde mich.
+  translations: {en: "I'll get in touch. / I'll get back to you."}
+
+- id: word.ob
+  type: word
+  pos: conjunction
+  level: B1
+  lemma: ob
+  translations: {en: "whether, if"}
+  notes: "For indirect yes/no questions; the verb goes to the end: *Wissen Sie, **ob** die Eltern mitfahren **dürfen**?*"
+
+- id: word.wenn
+  type: word
+  pos: conjunction
+  level: A2
+  lemma: wenn
+  translations: {en: "if, when"}
+  notes: "The verb goes to the end: *Wenn mein Sohn krank ist, …*"
+
+- id: word.falls
+  type: word
+  pos: conjunction
+  level: B1
+  lemma: falls
+  translations: {en: "in case, if"}
+  examples:
+    - de: Falls es Probleme gibt, rufen wir Sie an.
+      en: If there are any problems, we'll call you.
+
+# --- After the meeting ----------------------------------------------------------
+- id: word.ich-bin-dabei
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Ich bin dabei!
+  translations: {en: "Count me in!"}
+
+- id: word.aufgeregt
+  type: word
+  pos: adjective
+  level: A2
+  lemma: aufgeregt
+  translations: {en: "excited, nervous"}
+  examples:
+    - de: Die Kinder sind schon total aufgeregt.
+      en: The children are already really excited.
+
+- id: word.rechtzeitig
+  type: word
+  pos: adverb
+  level: B1
+  lemma: rechtzeitig
+  translations: {en: "in good time, on time"}

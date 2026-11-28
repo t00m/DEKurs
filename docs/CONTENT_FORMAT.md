@@ -269,3 +269,24 @@ dist/
 `content_version` is a hash of all generated files, so the app can detect
 changes; every unit and media file is listed with its SHA-256 and size.
 The output is deterministic: the same content always gives the same files.
+
+## 7. Publishing new content
+
+Every push to `main` deploys app + content to GitHub Pages (`pages.yml`).
+Content written on a separate `ccr-*` branch (e.g. by a cloud session) is
+merged into `main` automatically by `automerge-content.yml`, and then
+deployed, when:
+
+1. the branch changes **only** files under `content/`,
+2. it merges without conflicts — `content/course.yaml` uses git's *union*
+   merge (`.gitattributes`), so units appended in parallel by different
+   branches are all kept,
+3. the merged course passes `dekurs-compile --check --strict`.
+
+If any of these fails, nothing is pushed and GitHub notifies you
+(Actions → *automerge-content*). Typical cause: two branches defined the same
+item ID (e.g. `verb.duerfen`). Fix: keep one definition — normally the one
+at the lower level — and let the other unit reference it by ID.
+
+Tip for content sessions: before adding a word, check whether its ID already
+exists (`grep -rn "id: verb.duerfen" content/`) and reuse it.
