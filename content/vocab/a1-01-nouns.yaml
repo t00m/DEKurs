@@ -1,0 +1,176 @@
+# Unit a1-01 "Im Café" — nouns
+- id: noun.kaffee
+  type: noun
+  level: A1
+  lemma: Kaffee
+  gender: m
+  plural: Kaffees
+  translations: {en: coffee}
+  examples:
+    - de: Ich trinke gern Kaffee.
+      en: I like drinking coffee.
+
+- id: noun.tee
+  type: noun
+  level: A1
+  lemma: Tee
+  gender: m
+  plural: Tees
+  translations: {en: tea}
+
+- id: noun.wasser
+  type: noun
+  level: A1
+  lemma: Wasser
+  gender: n
+  plural: null
+  translations: {en: water}
+  examples:
+    - de: Ein Glas Wasser, bitte.
+      en: A glass of water, please.
+
+- id: noun.milch
+  type: noun
+  level: A1
+  lemma: Milch
+  gender: f
+  plural: null
+  translations: {en: milk}
+
+- id: noun.zucker
+  type: noun
+  level: A1
+  lemma: Zucker
+  gender: m
+  plural: null
+  translations: {en: sugar}
+
+- id: noun.saft
+  type: noun
+  level: A1
+  lemma: Saft
+  gender: m
+  plural: Säfte
+  translations: {en: juice}
+
+- id: noun.brot
+  type: noun
+  level: A1
+  lemma: Brot
+  gender: n
+  plural: Brote
+  translations: {en: bread}
+
+- id: noun.broetchen
+  type: noun
+  level: A1
+  lemma: Brötchen
+  gender: n
+  plural: Brötchen
+  translations: {en: bread roll}
+
+- id: noun.kuchen
+  type: noun
+  level: A1
+  lemma: Kuchen
+  gender: m
+  plural: Kuchen
+  translations: {en: cake}
+
+- id: noun.stueck
+  type: noun
+  level: A1
+  lemma: Stück
+  gender: n
+  plural: Stücke
+  translations: {en: piece}
+  notes: After a number, used as a unit it stays singular — *zwei Stück Kuchen*.
+  examples:
+    - de: Ein Stück Kuchen, bitte.
+      en: A piece of cake, please.
+
+- id: noun.cafe
+  type: noun
+  level: A1
+  lemma: Café
+  gender: n
+  plural: Cafés
+  translations: {en: café}
+
+- id: noun.tisch
+  type: noun
+  level: A1
+  lemma: Tisch
+  gender: m
+  plural: Tische
+  translations: {en: table}
+
+- id: noun.stuhl
+  type: noun
+  level: A1
+  lemma: Stuhl
+  gender: m
+  plural: Stühle
+  translations: {en: chair}
+
+- id: noun.speisekarte
+  type: noun
+  level: A1
+  lemma: Speisekarte
+  gender: f
+  plural: Speisekarten
+  translations: {en: menu}
+
+- id: noun.tasse
+  type: noun
+  level: A1
+  lemma: Tasse
+  gender: f
+  plural: Tassen
+  translations: {en: cup}
+
+- id: noun.glas
+  type: noun
+  level: A1
+  lemma: Glas
+  gender: n
+  plural: Gläser
+  translations: {en: glass}
+  declension:
+    nom: {sg: das Glas,   pl: die Gläser}
+    akk: {sg: das Glas,   pl: die Gläser}
+    dat: {sg: dem Glas,   pl: den Gläsern}
+    gen: {sg: des Glases, pl: der Gläser}
+
+- id: noun.kellner
+  type: noun
+  level: A1
+  lemma: Kellner
+  gender: m
+  plural: Kellner
+  translations: {en: waiter}
+
+- id: noun.kellnerin
+  type: noun
+  level: A1
+  lemma: Kellnerin
+  gender: f
+  plural: Kellnerinnen
+  translations: {en: waitress}
+
+- id: noun.rechnung
+  type: noun
+  level: A1
+  lemma: Rechnung
+  gender: f
+  plural: Rechnungen
+  translations: {en: "bill, check"}
+
+- id: noun.euro
+  type: noun
+  level: A1
+  lemma: Euro
+  gender: m
+  plural: Euros
+  translations: {en: euro}
+  notes: After a number the singular is used — *drei Euro*.

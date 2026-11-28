@@ -1,0 +1,11 @@
+# External resource: nothing is downloaded, only linked/embedded.
+# To add a YouTube video: provider: youtube, url: https://www.youtube.com/watch?v=<id>
+# and optional segments (start/end timestamps).
+id: media.dw-learn-german
+type: media
+provider: web
+level: A1
+url: https://learngerman.dw.com/
+title:
+  de: Deutsch lernen mit der DW
+  en: Learn German with DW (Deutsche Welle)

@@ -1,0 +1,95 @@
+# Unit a1-01 "Im Café" — verbs
+# present: er = er/sie/es, sie = sie/Sie
+- id: verb.trinken
+  type: verb
+  level: A1
+  infinitive: trinken
+  auxiliary: haben
+  partizip2: getrunken
+  praeteritum: trank
+  irregular: true
+  governs: akk
+  present: {ich: trinke, du: trinkst, er: trinkt, wir: trinken, ihr: trinkt, sie: trinken}
+  translations: {en: to drink}
+  examples:
+    - de: Was trinkst du?
+      en: What are you drinking?
+
+- id: verb.essen
+  type: verb
+  level: A1
+  infinitive: essen
+  auxiliary: haben
+  partizip2: gegessen
+  praeteritum: aß
+  irregular: true
+  governs: akk
+  present: {ich: esse, du: isst, er: isst, wir: essen, ihr: esst, sie: essen}
+  translations: {en: to eat}
+
+- id: verb.nehmen
+  type: verb
+  level: A1
+  infinitive: nehmen
+  auxiliary: haben
+  partizip2: genommen
+  praeteritum: nahm
+  irregular: true
+  governs: akk
+  present: {ich: nehme, du: nimmst, er: nimmt, wir: nehmen, ihr: nehmt, sie: nehmen}
+  translations: {en: "to take; to have (when ordering)"}
+  examples:
+    - de: Ich nehme einen Tee.
+      en: I'll have a tea.
+
+- id: verb.mitnehmen
+  type: verb
+  level: A1
+  infinitive: mitnehmen
+  separable_prefix: mit
+  auxiliary: haben
+  partizip2: mitgenommen
+  praeteritum: nahm mit
+  irregular: true
+  governs: akk
+  present: {ich: nehme mit, du: nimmst mit, er: nimmt mit, wir: nehmen mit, ihr: nehmt mit, sie: nehmen mit}
+  translations: {en: "to take away, to take along"}
+  examples:
+    - de: Zum Mitnehmen, bitte.
+      en: To take away, please.
+
+- id: verb.bestellen
+  type: verb
+  level: A1
+  infinitive: bestellen
+  auxiliary: haben
+  partizip2: bestellt
+  praeteritum: bestellte
+  governs: akk
+  present: {ich: bestelle, du: bestellst, er: bestellt, wir: bestellen, ihr: bestellt, sie: bestellen}
+  translations: {en: to order}
+
+- id: verb.bezahlen
+  type: verb
+  level: A1
+  infinitive: bezahlen
+  auxiliary: haben
+  partizip2: bezahlt
+  praeteritum: bezahlte
+  governs: akk
+  present: {ich: bezahle, du: bezahlst, er: bezahlt, wir: bezahlen, ihr: bezahlt, sie: bezahlen}
+  translations: {en: to pay}
+  notes: In the café you can also simply say *zahlen* — *Zahlen, bitte!*
+
+- id: verb.kosten
+  type: verb
+  level: A1
+  infinitive: kosten
+  auxiliary: haben
+  partizip2: gekostet
+  praeteritum: kostete
+  present: {ich: koste, du: kostest, er: kostet, wir: kosten, ihr: kostet, sie: kosten}
+  translations: {en: to cost}
+  examples:
+    - de: Was kostet der Kaffee?
+      en: How much is the coffee?

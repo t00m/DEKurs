@@ -1,0 +1,72 @@
+# Unit a1-01 "Im Café" — other words and phrases
+- id: word.bitte
+  type: word
+  pos: particle
+  level: A1
+  lemma: bitte
+  translations: {en: please}
+
+- id: word.danke
+  type: word
+  pos: particle
+  level: A1
+  lemma: danke
+  translations: {en: "thank you, thanks"}
+
+- id: word.gern
+  type: word
+  pos: adverb
+  level: A1
+  lemma: gern
+  translations: {en: "gladly; with pleasure"}
+  notes: "*Ich trinke gern Tee* = I like drinking tea. As an answer: *Gern!* = With pleasure!"
+
+- id: word.zusammen
+  type: word
+  pos: adverb
+  level: A1
+  lemma: zusammen
+  translations: {en: together}
+
+- id: word.getrennt
+  type: word
+  pos: adverb
+  level: A1
+  lemma: getrennt
+  translations: {en: separately}
+
+- id: word.was-darf-es-sein
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Was darf es sein?
+  translations: {en: "What can I get you?"}
+
+- id: word.ich-haette-gern
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Ich hätte gern …
+  translations: {en: I would like …}
+  notes: Polite way to order. The thing you order is in the accusative — *Ich hätte gern einen Kaffee.*
+
+- id: word.sonst-noch-etwas
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Sonst noch etwas?
+  translations: {en: "Anything else?"}
+
+- id: word.zahlen-bitte
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Zahlen, bitte!
+  translations: {en: "The bill, please!"}
+
+- id: word.stimmt-so
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Stimmt so.
+  translations: {en: Keep the change.}

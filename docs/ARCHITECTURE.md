@@ -1,6 +1,6 @@
 # DEKurs — Architecture
 
-Status: **draft / planning** (no code yet)
+Status: **phase 0 implemented** (content model + compiler); app not started
 
 ## 1. Goals and constraints
 
@@ -14,7 +14,7 @@ Status: **draft / planning** (no code yet)
 | Helper (translation) language | English by default; independent of the UI language. |
 | Content | New format, stored in `content/` inside this repository (public). |
 | Progress | Stored locally per device; synced through a **private** GitHub repo. |
-| Hosting | **No GitHub Pages for now.** See §7 for consequences. |
+| Hosting | No GitHub Pages. Linux desktop: local PWA on `localhost`. Android: **Tauri 2** app. See §7. |
 
 ## 2. Overview
 
@@ -54,13 +54,14 @@ Markdown/YAML; it downloads validated JSON bundles produced by the compiler.
 content/
 ├── course.yaml                 # levels → units → lessons (order, titles)
 ├── i18n/                       # helper-language translations (optional split)
-├── vocab/
-│   ├── nouns/tisch.md
-│   ├── verbs/anrufen.md
-│   └── other/…
+├── vocab/                      # one file per item (.md) or lists (.yaml)
+│   ├── a1-01-nouns.yaml
+│   ├── a1-01-verbs.yaml
+│   └── a1-01-words.yaml
 ├── grammar/dativ.md
 ├── texts/a1-01-im-cafe.md
-├── exercises/a1-01-drills.yaml
+├── links/dw-learn-german.yaml  # external media (YouTube, web, …)
+├── exercises/a1-01.yaml
 └── media/
     ├── img/…
     ├── audio/…
@@ -93,7 +94,7 @@ content/
 | `media` | external resource (YouTube, social network, web page) + timestamps |
 | `exercise` | type, prompt, answer(s), linked item IDs |
 
-Exact schemas will be defined with **pydantic** in the compiler (phase 0).
+Exact schemas: `compiler/src/dekurs_compiler/models.py` (pydantic); human-readable spec: [CONTENT_FORMAT.md](CONTENT_FORMAT.md).
 
 ### 3.4 Licensing
 
@@ -168,26 +169,37 @@ wrong umlaut silently (mark as "almost correct").
 - Sync works through the GitHub REST API (CORS-enabled) — no server needed.
 - Fallback: manual export/import of the log as a file.
 
-## 7. Hosting (open issue)
+## 7. Distribution
 
-No GitHub Pages for now. Consequences:
+Decision: **no GitHub Pages; Android via Tauri 2.** The same Svelte build is
+used everywhere; only packaging differs.
 
-- **Linux desktop**: serve the built app on `http://localhost` (e.g. a small
-  static server or a systemd user service). Service Workers work on
-  `localhost`, so offline mode and PWA install work.
-- **Phone / tablet**: a PWA needs **HTTPS** (Service Workers are not allowed
-  on plain-HTTP LAN addresses). Options to decide later:
-  1. GitHub Pages (or another static host) after all.
-  2. Self-hosted static server with a TLS certificate (home server / VPS).
-  3. Package the same Svelte app natively with **Tauri 2** (Linux + Android).
+| Target | How | Notes |
+|---|---|---|
+| Linux desktop | Built app served on `http://localhost` (static server or systemd user service), installed as a PWA from the browser. | Service Workers are allowed on `localhost`, so offline mode works. A Tauri Linux build (AppImage/deb/rpm) is possible later with no app changes. |
+| Android | **Tauri 2** APK wrapping the static build. | The app shell is inside the APK, so no HTTPS hosting and no Service Worker are needed. Content and media are still downloaded and kept in IndexedDB / app storage for offline use. |
 
-The app code is identical in all three cases; only deployment differs.
+Consequences for the app code:
+
+- **Platform layer**: a small TypeScript interface (`storage`, `secrets`,
+  `http`, `audio recording`) with a *web* implementation and a *Tauri*
+  implementation. Exercise and course logic never call Tauri or browser APIs
+  directly.
+- **Secrets**: the sync token goes into IndexedDB on the web build and into
+  Tauri's secure storage (e.g. Stronghold plugin) on Android.
+- **Network**: `raw.githubusercontent.com` and the GitHub REST API both allow
+  cross-origin requests, so the same `fetch` code works from `localhost` and
+  from the Tauri WebView. Tauri's HTTP plugin is the fallback if needed.
+- **Microphone**: Android needs the `RECORD_AUDIO` permission declared in the
+  Tauri Android project (phase 6).
+- **Building**: the APK needs Rust, the Android SDK and NDK. It is built on
+  the developer machine first; a CI job can come later.
 
 ## 8. Repository layout (proposal)
 
 ```
 DEKurs/
-├── app/            SvelteKit PWA
+├── app/            SvelteKit PWA (+ src-tauri/ for the Android build)
 ├── compiler/       Python package (pyproject.toml, pydantic)
 ├── content/        course source
 ├── docs/           this documentation

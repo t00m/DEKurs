@@ -1,0 +1,57 @@
+name: content
+
+on:
+  push:
+    paths: ["content/**", "compiler/**", ".github/workflows/content.yml"]
+  pull_request:
+    paths: ["content/**", "compiler/**", ".github/workflows/content.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install compiler
+        run: pip install -e './compiler[test]'
+
+      - name: Test compiler
+        run: pytest compiler
+
+      - name: Validate and build content
+        run: dekurs-compile --content content --out dist --online
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: content-dist
+          path: dist
+
+  publish:
+    # Only content on main is published; feature branches are validated only.
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: content-dist
+          path: dist
+
+      - name: Publish to content-dist branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: content-dist
+          publish_dir: dist
+          force_orphan: true
+          commit_message: "content ${{ github.sha }}"
