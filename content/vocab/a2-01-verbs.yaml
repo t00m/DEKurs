@@ -124,7 +124,13 @@
   governs: akk
   present: {ich: unterschreibe, du: unterschreibst, er: unterschreibt, wir: unterschreiben, ihr: unterschreibt, sie: unterschreiben}
   translations: {en: to sign}
-  notes: "Not separable, no *ge-*: *Haben Sie das Formular schon unterschrieben?*"
+  tags: [wortfamilie-schreiben]
+  notes: "Not separable, no *ge-*: *Haben Sie das Formular schon unterschrieben?* Stress on *-schrei-*: unter**schrei**ben. Noun: *die Unterschrift*. Figurative: *Das kann ich unterschreiben!* = I fully agree."
+  examples:
+    - de: Unterschreiben Sie bitte hier unten.
+      en: Please sign down here.
+    - de: Ich habe den Vertrag noch nicht unterschrieben.
+      en: I haven't signed the contract yet.
 
 - id: verb.ueberweisen
   type: verb

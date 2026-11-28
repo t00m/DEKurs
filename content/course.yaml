@@ -491,6 +491,129 @@ levels:
             items:
               - text.a1-04-spickzettel
 
+      - id: wf-schreiben
+        title: {de: "Wortfamilie: schreiben", en: "Word family: schreiben (to write)"}
+        lessons:
+          - id: wf-schreiben-l1
+            title: {de: "schreiben: das Grundverb (A1–A2)", en: "schreiben: the base verb (A1–A2)"}
+            items:
+              - verb.schreiben
+              - word.wie-schreibt-man-das
+              - word.schreib-mir
+              - noun.kugelschreiber
+              - noun.schreibtisch
+              - noun.schreibfehler
+              - grammar.schreiben-mit-praepositionen
+              - exercise.wf-schreiben-cloze-1
+              - exercise.wf-schreiben-cloze-2
+              - exercise.wf-schreiben-cloze-3
+              - exercise.wf-schreiben-choice-1
+
+          - id: wf-schreiben-l2
+            title: {de: "Trennbare Verben im Alltag (A1–A2)", en: "Everyday separable verbs (A1–A2)"}
+            items:
+              - verb.aufschreiben
+              - verb.hinschreiben
+              - verb.abschreiben
+              - verb.mitschreiben
+              - verb.zurueckschreiben
+              - verb.weiterschreiben
+              - verb.krankschreiben
+              - verb.grossschreiben
+              - noun.krankschreibung
+              - word.mit-freundlichen-gruessen
+              - text.wf-schreiben-nachricht-an-den-trainer
+              - exercise.wf-schreiben-cloze-4
+              - exercise.wf-schreiben-cloze-5
+              - exercise.wf-schreiben-cloze-6
+              - exercise.wf-schreiben-cloze-7
+              - exercise.wf-schreiben-choice-2
+              - exercise.wf-schreiben-write-1
+
+          - id: wf-schreiben-l3
+            title: {de: "Untrennbare Verben (A2–B2)", en: "Inseparable verbs (A2–B2)"}
+            items:
+              - verb.beschreiben
+              - verb.unterschreiben
+              - verb.verschreiben
+              - verb.sich-verschreiben
+              - verb.ueberschreiben
+              - verb.umschreiben-untrennbar
+              - grammar.schreiben-trennbar-untrennbar
+              - exercise.wf-schreiben-cloze-8
+              - exercise.wf-schreiben-cloze-9
+              - exercise.wf-schreiben-cloze-10
+              - exercise.wf-schreiben-choice-3
+              - exercise.wf-schreiben-choice-4
+
+          - id: wf-schreiben-l4
+            title: {de: "Weitere trennbare Verben (B1–B2)", en: "More separable verbs (B1–B2)"}
+            items:
+              - verb.anschreiben
+              - verb.ausschreiben
+              - verb.umschreiben
+              - verb.einschreiben
+              - verb.nachschreiben
+              - verb.vorschreiben
+              - verb.herausschreiben
+              - verb.zuschreiben
+              - verb.zusammenschreiben
+              - verb.gutschreiben
+              - exercise.wf-schreiben-cloze-11
+              - exercise.wf-schreiben-cloze-12
+              - exercise.wf-schreiben-cloze-13
+              - exercise.wf-schreiben-cloze-14
+              - exercise.wf-schreiben-cloze-15
+              - exercise.wf-schreiben-choice-5
+              - exercise.wf-schreiben-choice-6
+              - exercise.wf-schreiben-write-2
+              - exercise.wf-schreiben-write-3
+
+          - id: wf-schreiben-l5
+            title: {de: "Nomen und Adjektive: Schrift, Schreibung, schriftlich (A2–B2)", en: "Nouns and adjectives: Schrift, Schreibung, schriftlich (A2–B2)"}
+            items:
+              - noun.schrift
+              - noun.handschrift
+              - noun.unterschrift
+              - noun.beschreibung
+              - noun.ueberschrift
+              - noun.zeitschrift
+              - noun.schreiben
+              - noun.rechtschreibung
+              - noun.schreibweise
+              - noun.anschrift
+              - noun.vorschrift
+              - noun.mitschrift
+              - noun.abschrift
+              - noun.einschreiben
+              - noun.lastschrift
+              - noun.gutschrift
+              - noun.ausschreibung
+              - noun.schriftsteller
+              - noun.schriftstellerin
+              - word.schriftlich
+              - word.muendlich
+              - word.handschriftlich
+              - word.unbeschreiblich
+              - word.schreibfaul
+              - grammar.woerter-mit-schrift
+              - text.wf-schreiben-anmeldung-im-verein
+              - exercise.wf-schreiben-cloze-16
+              - exercise.wf-schreiben-cloze-17
+              - exercise.wf-schreiben-choice-7
+              - exercise.wf-schreiben-choice-8
+              - exercise.wf-schreiben-choice-9
+
+          - id: wf-schreiben-l6
+            title: {de: "Redewendungen und Spickzettel (B2)", en: "Idioms and cheat sheet (B2)"}
+            items:
+              - word.wird-grossgeschrieben
+              - word.sich-etwas-hinter-die-ohren-schreiben
+              - word.schwarze-zahlen-schreiben
+              - text.wf-schreiben-spickzettel
+              - exercise.wf-schreiben-choice-10
+              - exercise.wf-schreiben-cloze-18
+
   - id: A2
     units:
       - id: a2-01

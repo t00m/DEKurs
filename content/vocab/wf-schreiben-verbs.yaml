@@ -1,0 +1,481 @@
+# Unit wf-schreiben "Wortfamilie: schreiben" — verbs
+# present: er = er/sie/es, sie = sie/Sie
+# All verbs built on schreiben are irregular: schreiben – schrieb – geschrieben.
+
+# --- The base verb -------------------------------------------------------------
+- id: verb.schreiben
+  type: verb
+  level: A1
+  infinitive: schreiben
+  auxiliary: haben
+  partizip2: geschrieben
+  praeteritum: schrieb
+  irregular: true
+  governs: dat + akk
+  present: {ich: schreibe, du: schreibst, er: schreibt, wir: schreiben, ihr: schreibt, sie: schreiben}
+  translations: {en: to write}
+  tags: [wortfamilie-schreiben]
+  notes: |
+    Vowel pattern **ei – ie – ie**: *schreiben – schrieb – geschrieben* (like *bleiben*, *leihen*).
+    - *jemandem* (Dat) *etwas* (Akk) *schreiben*: *Ich schreibe **dir** **eine Nachricht**.*
+    - *an* + Akk: *Ich schreibe **an den** Trainer.*
+    - *über* + Akk: *Sie schreibt **über das** Spiel.*
+    - *mit* + Dat: *mit **dem** Kuli / **der** Hand / **dem** Computer schreiben*
+    - *Wie schreibt man das?* = How do you spell that?
+  examples:
+    - de: Ich schreibe dir heute Abend.
+      en: I'll write to you this evening.
+    - de: Wie schreibt man Ihren Namen?
+      en: How do you spell your name?
+    - de: Hast du die E-Mail schon geschrieben?
+      en: Have you written the email yet?
+    - de: Früher schrieb man viele Briefe.
+      en: People used to write lots of letters.
+
+# --- Separable verbs, everyday (A1–A2) -----------------------------------------
+- id: verb.aufschreiben
+  type: verb
+  level: A1
+  infinitive: aufschreiben
+  separable_prefix: auf
+  auxiliary: haben
+  partizip2: aufgeschrieben
+  praeteritum: schrieb auf
+  irregular: true
+  governs: akk
+  present: {ich: schreibe auf, du: schreibst auf, er: schreibt auf, wir: schreiben auf, ihr: schreibt auf, sie: schreiben auf}
+  translations: {en: "to write down, to note down"}
+  tags: [wortfamilie-schreiben]
+  notes: "Often with a dative of interest: *Ich schreibe **mir** die Adresse auf.* (I'll note the address down for myself.)"
+  examples:
+    - de: Können Sie mir das bitte aufschreiben?
+      en: Could you write that down for me, please?
+    - de: Ich schreibe mir deine Handynummer auf.
+      en: I'll note down your mobile number.
+
+- id: verb.hinschreiben
+  type: verb
+  level: A2
+  infinitive: hinschreiben
+  separable_prefix: hin
+  auxiliary: haben
+  partizip2: hingeschrieben
+  praeteritum: schrieb hin
+  irregular: true
+  governs: akk
+  present: {ich: schreibe hin, du: schreibst hin, er: schreibt hin, wir: schreiben hin, ihr: schreibt hin, sie: schreiben hin}
+  translations: {en: "to write down (there, on something)"}
+  tags: [wortfamilie-schreiben]
+  notes: "Spoken German. *hin* points to the place: *Schreib deinen Namen hier hin.* Close to *aufschreiben*."
+  examples:
+    - de: Schreib deinen Namen bitte hier hin.
+      en: Please write your name here.
+
+- id: verb.abschreiben
+  type: verb
+  level: A2
+  infinitive: abschreiben
+  separable_prefix: ab
+  auxiliary: haben
+  partizip2: abgeschrieben
+  praeteritum: schrieb ab
+  irregular: true
+  governs: akk
+  present: {ich: schreibe ab, du: schreibst ab, er: schreibt ab, wir: schreiben ab, ihr: schreibt ab, sie: schreiben ab}
+  translations: {en: "to copy (a text); to copy, to cheat; to write off"}
+  tags: [wortfamilie-schreiben]
+  notes: |
+    Three meanings:
+    1. **copy a text**: *Schreibt den Text von der Tafel ab.* (A2)
+    2. **cheat** (copy from someone): *Er hat bei seinem Nachbarn abgeschrieben.* (A2)
+    3. **write off** (accounting; also: give up on someone): *Die Maschine wird über fünf Jahre abgeschrieben.* (B2) → *die Abschreibung* = depreciation.
+    Colloquial: *Das kannst du dir abschreiben!* = Forget it, that's not going to happen. (B2)
+  examples:
+    - de: Die Kinder schreiben die Wörter von der Tafel ab.
+      en: The children copy the words from the board.
+    - de: In der Prüfung darf man nicht abschreiben.
+      en: You mustn't cheat in the exam.
+
+- id: verb.mitschreiben
+  type: verb
+  level: A2
+  infinitive: mitschreiben
+  separable_prefix: mit
+  auxiliary: haben
+  partizip2: mitgeschrieben
+  praeteritum: schrieb mit
+  irregular: true
+  governs: akk
+  present: {ich: schreibe mit, du: schreibst mit, er: schreibt mit, wir: schreiben mit, ihr: schreibt mit, sie: schreiben mit}
+  translations: {en: "to take notes; to sit (a test)"}
+  tags: [wortfamilie-schreiben]
+  notes: "1. take notes while someone speaks: *Im Kurs schreibe ich viel mit.* 2. take part in a written test: *Morgen schreiben wir eine Klassenarbeit mit.* → *die Mitschrift* = the notes."
+  examples:
+    - de: Sprechen Sie bitte langsam, ich schreibe mit.
+      en: Please speak slowly, I'm taking notes.
+
+- id: verb.zurueckschreiben
+  type: verb
+  level: A2
+  infinitive: zurückschreiben
+  separable_prefix: zurück
+  auxiliary: haben
+  partizip2: zurückgeschrieben
+  praeteritum: schrieb zurück
+  irregular: true
+  governs: dat
+  present: {ich: schreibe zurück, du: schreibst zurück, er: schreibt zurück, wir: schreiben zurück, ihr: schreibt zurück, sie: schreiben zurück}
+  translations: {en: to write back}
+  tags: [wortfamilie-schreiben]
+  examples:
+    - de: Sabine hat mir noch nicht zurückgeschrieben.
+      en: Sabine hasn't written back to me yet.
+
+- id: verb.weiterschreiben
+  type: verb
+  level: A2
+  infinitive: weiterschreiben
+  separable_prefix: weiter
+  auxiliary: haben
+  partizip2: weitergeschrieben
+  praeteritum: schrieb weiter
+  irregular: true
+  present: {ich: schreibe weiter, du: schreibst weiter, er: schreibt weiter, wir: schreiben weiter, ihr: schreibt weiter, sie: schreiben weiter}
+  translations: {en: "to keep writing, to go on writing"}
+  tags: [wortfamilie-schreiben]
+  examples:
+    - de: Ich schreibe morgen weiter.
+      en: I'll carry on writing tomorrow.
+
+- id: verb.krankschreiben
+  type: verb
+  level: A2
+  infinitive: krankschreiben
+  separable_prefix: krank
+  auxiliary: haben
+  partizip2: krankgeschrieben
+  praeteritum: schrieb krank
+  irregular: true
+  governs: akk
+  present: {ich: schreibe krank, du: schreibst krank, er: schreibt krank, wir: schreiben krank, ihr: schreibt krank, sie: schreiben krank}
+  translations: {en: "to sign off sick, to give a sick note"}
+  tags: [wortfamilie-schreiben]
+  notes: |
+    The doctor *schreibt* you *krank*. Very common as a state: ***Ich bin** bis Freitag **krankgeschrieben**.*
+    The document: *die Krankschreibung* / *die Arbeitsunfähigkeitsbescheinigung* (colloquially *der gelbe Schein*).
+  examples:
+    - de: Die Ärztin hat mich drei Tage krankgeschrieben.
+      en: The doctor signed me off sick for three days.
+    - de: Daniel ist bis Mittwoch krankgeschrieben.
+      en: Daniel has a sick note until Wednesday.
+
+- id: verb.grossschreiben
+  type: verb
+  level: A2
+  infinitive: großschreiben
+  separable_prefix: groß
+  auxiliary: haben
+  partizip2: großgeschrieben
+  praeteritum: schrieb groß
+  irregular: true
+  governs: akk
+  present: {ich: schreibe groß, du: schreibst groß, er: schreibt groß, wir: schreiben groß, ihr: schreibt groß, sie: schreiben groß}
+  translations: {en: "to capitalise, to write with a capital letter"}
+  tags: [wortfamilie-schreiben]
+  notes: |
+    Opposite: *kleinschreiben* (to write in lower case) — same forms.
+    - *Nomen schreibt man im Deutschen groß.*
+    - *Die Anrede **Sie** wird großgeschrieben, **du** meistens klein.*
+    Figurative (B2): *Bei uns wird Teamgeist großgeschrieben.* = Team spirit is very important here.
+  examples:
+    - de: Im Deutschen schreibt man alle Nomen groß.
+      en: In German all nouns are written with a capital letter.
+
+# --- Inseparable verbs (A2–B2) -------------------------------------------------
+- id: verb.beschreiben
+  type: verb
+  level: A2
+  infinitive: beschreiben
+  auxiliary: haben
+  partizip2: beschrieben
+  praeteritum: beschrieb
+  irregular: true
+  governs: akk
+  present: {ich: beschreibe, du: beschreibst, er: beschreibt, wir: beschreiben, ihr: beschreibt, sie: beschreiben}
+  translations: {en: to describe}
+  tags: [wortfamilie-schreiben]
+  notes: "Inseparable: no *ge-* in the Partizip II → *beschrieben*. Noun: *die Beschreibung*. Also: *den Weg beschreiben* (give directions)."
+  examples:
+    - de: Können Sie mir den Weg zur Halle beschreiben?
+      en: Can you tell me the way to the sports hall?
+    - de: Beschreiben Sie das Bild.
+      en: Describe the picture.
+
+- id: verb.verschreiben
+  type: verb
+  level: B1
+  infinitive: verschreiben
+  auxiliary: haben
+  partizip2: verschrieben
+  praeteritum: verschrieb
+  irregular: true
+  governs: dat + akk
+  present: {ich: verschreibe, du: verschreibst, er: verschreibt, wir: verschreiben, ihr: verschreibt, sie: verschreiben}
+  translations: {en: "to prescribe (medicine)"}
+  tags: [wortfamilie-schreiben]
+  notes: "A doctor *verschreibt* you something; you get it with *ein Rezept*. *verschreibungspflichtig* = prescription-only. Do not confuse with *sich verschreiben* (to misspell)."
+  examples:
+    - de: Der Arzt hat mir Tabletten verschrieben.
+      en: The doctor prescribed me tablets.
+
+- id: verb.sich-verschreiben
+  type: verb
+  level: B1
+  infinitive: sich verschreiben
+  auxiliary: haben
+  partizip2: verschrieben
+  praeteritum: verschrieb sich
+  irregular: true
+  reflexive: true
+  present: {ich: verschreibe mich, du: verschreibst dich, er: verschreibt sich, wir: verschreiben uns, ihr: verschreibt euch, sie: verschreiben sich}
+  translations: {en: "to make a slip of the pen, to misspell"}
+  tags: [wortfamilie-schreiben]
+  notes: |
+    The prefix *ver-* often means "do it wrong": *sich verschreiben, sich versprechen, sich verhören, sich verrechnen*.
+    Perfekt: *Ich **habe mich verschrieben**.*
+  examples:
+    - de: Entschuldigung, ich habe mich verschrieben.
+      en: Sorry, I wrote that wrong.
+
+- id: verb.ueberschreiben
+  type: verb
+  level: B2
+  infinitive: überschreiben
+  auxiliary: haben
+  partizip2: überschrieben
+  praeteritum: überschrieb
+  irregular: true
+  governs: dat + akk
+  present: {ich: überschreibe, du: überschreibst, er: überschreibt, wir: überschreiben, ihr: überschreibt, sie: überschreiben}
+  translations: {en: "to overwrite (a file); to transfer (property) to; to give a title"}
+  tags: [wortfamilie-schreiben]
+  notes: |
+    - IT: *Die Datei existiert schon. Wollen Sie sie überschreiben?*
+    - Law: *Die Eltern haben ihrem Sohn das Haus überschrieben.*
+    - Title: *Der Artikel ist mit „Neuer Rekord“ überschrieben.* → *die Überschrift*
+  examples:
+    - de: Achtung, das Skript überschreibt die alte Konfiguration.
+      en: Careful, the script overwrites the old configuration.
+
+- id: verb.umschreiben-untrennbar
+  type: verb
+  level: B2
+  infinitive: umschreiben
+  auxiliary: haben
+  partizip2: umschrieben
+  praeteritum: umschrieb
+  irregular: true
+  governs: akk
+  present: {ich: umschreibe, du: umschreibst, er: umschreibt, wir: umschreiben, ihr: umschreibt, sie: umschreiben}
+  translations: {en: "to paraphrase, to describe in other words"}
+  tags: [wortfamilie-schreiben, trennbar-und-untrennbar]
+  notes: "Inseparable, stress on *-schrei-*: um**schrei**ben. Very useful when you don't know a word: *Ich kenne das Wort nicht, ich umschreibe es.* Compare the separable *umschreiben* (stress on *um*: to rewrite)."
+  examples:
+    - de: Wenn dir ein Wort fehlt, umschreib es einfach.
+      en: If you can't think of a word, just paraphrase it.
+
+# --- Separable verbs, B1–B2 ----------------------------------------------------
+- id: verb.anschreiben
+  type: verb
+  level: B1
+  infinitive: anschreiben
+  separable_prefix: an
+  auxiliary: haben
+  partizip2: angeschrieben
+  praeteritum: schrieb an
+  irregular: true
+  governs: akk
+  present: {ich: schreibe an, du: schreibst an, er: schreibt an, wir: schreiben an, ihr: schreibt an, sie: schreiben an}
+  translations: {en: "to write to (contact); to write on the board; to put on the tab"}
+  tags: [wortfamilie-schreiben]
+  notes: |
+    1. contact someone in writing (often for the first time): *Ich habe die Firma angeschrieben.*
+    2. write on the board: *Die Lehrerin schreibt das neue Wort an.*
+    3. buy on credit: *Kann ich das anschreiben lassen?* (Can I put it on my tab?)
+    → *das Anschreiben* = cover letter (job application).
+  examples:
+    - de: Ich habe drei Firmen angeschrieben, aber noch keine Antwort bekommen.
+      en: I've written to three companies but haven't had an answer yet.
+
+- id: verb.ausschreiben
+  type: verb
+  level: B1
+  infinitive: ausschreiben
+  separable_prefix: aus
+  auxiliary: haben
+  partizip2: ausgeschrieben
+  praeteritum: schrieb aus
+  irregular: true
+  governs: akk
+  present: {ich: schreibe aus, du: schreibst aus, er: schreibt aus, wir: schreiben aus, ihr: schreibt aus, sie: schreiben aus}
+  translations: {en: "to write out in full; to advertise (a job, a tender)"}
+  tags: [wortfamilie-schreiben]
+  notes: |
+    1. write out in full: *Bitte schreiben Sie den Vornamen aus* (no abbreviation).
+    2. advertise officially: *eine Stelle / einen Auftrag ausschreiben* → *die Ausschreibung* (job ad, call for tenders).
+    3. issue a document: *eine Rechnung / ein Rezept ausschreiben*.
+  examples:
+    - de: Die Firma hat eine Stelle als SAP-Basis-Berater ausgeschrieben.
+      en: The company has advertised a position as SAP Basis consultant.
+
+- id: verb.umschreiben
+  type: verb
+  level: B1
+  infinitive: umschreiben
+  separable_prefix: um
+  auxiliary: haben
+  partizip2: umgeschrieben
+  praeteritum: schrieb um
+  irregular: true
+  governs: akk
+  present: {ich: schreibe um, du: schreibst um, er: schreibt um, wir: schreiben um, ihr: schreibt um, sie: schreiben um}
+  translations: {en: "to rewrite; to transfer (into another name)"}
+  tags: [wortfamilie-schreiben, trennbar-und-untrennbar]
+  notes: "Separable, stress on *um*: **um**schreiben. *Ich schreibe den Text um* (I rewrite it). *Das Auto auf meinen Namen umschreiben* (transfer). Compare the inseparable *umschreiben* (stress on *-schrei-*: to paraphrase)."
+  examples:
+    - de: Ich habe das Python-Skript komplett umgeschrieben.
+      en: I've completely rewritten the Python script.
+
+- id: verb.einschreiben
+  type: verb
+  level: B1
+  infinitive: einschreiben
+  separable_prefix: ein
+  auxiliary: haben
+  partizip2: eingeschrieben
+  praeteritum: schrieb sich ein
+  irregular: true
+  reflexive: true
+  present: {ich: schreibe mich ein, du: schreibst dich ein, er: schreibt sich ein, wir: schreiben uns ein, ihr: schreibt euch ein, sie: schreiben sich ein}
+  translations: {en: "to enrol, to register (sich einschreiben)"}
+  tags: [wortfamilie-schreiben]
+  notes: |
+    Reflexive: ***sich** für einen Kurs / an der Universität einschreiben*. Perfekt: *Ich **habe mich** eingeschrieben.*
+    → *die Einschreibung* (enrolment). Different word: *das Einschreiben* = registered letter.
+  examples:
+    - de: Ich habe mich für den B1-Kurs eingeschrieben.
+      en: I've enrolled in the B1 course.
+
+- id: verb.nachschreiben
+  type: verb
+  level: B1
+  infinitive: nachschreiben
+  separable_prefix: nach
+  auxiliary: haben
+  partizip2: nachgeschrieben
+  praeteritum: schrieb nach
+  irregular: true
+  governs: akk
+  present: {ich: schreibe nach, du: schreibst nach, er: schreibt nach, wir: schreiben nach, ihr: schreibt nach, sie: schreiben nach}
+  translations: {en: "to sit a test later (make-up test)"}
+  tags: [wortfamilie-schreiben]
+  notes: "School language: a pupil who was ill on the day of the test *schreibt* it *nach*."
+  examples:
+    - de: Daniel war krank, er muss die Mathearbeit nachschreiben.
+      en: Daniel was ill, he has to sit the maths test later.
+
+- id: verb.vorschreiben
+  type: verb
+  level: B1
+  infinitive: vorschreiben
+  separable_prefix: vor
+  auxiliary: haben
+  partizip2: vorgeschrieben
+  praeteritum: schrieb vor
+  irregular: true
+  governs: dat + akk
+  present: {ich: schreibe vor, du: schreibst vor, er: schreibt vor, wir: schreiben vor, ihr: schreibt vor, sie: schreiben vor}
+  translations: {en: "to prescribe (rules), to dictate, to tell someone what to do"}
+  tags: [wortfamilie-schreiben]
+  notes: |
+    - *Du kannst mir nicht vorschreiben, was ich tun soll!*
+    - As adjective: *Das ist gesetzlich **vorgeschrieben**.* (required by law)
+    → *die Vorschrift* (rule, regulation).
+  examples:
+    - de: Das Gesetz schreibt eine Pause nach sechs Stunden vor.
+      en: The law requires a break after six hours.
+
+- id: verb.herausschreiben
+  type: verb
+  level: B1
+  infinitive: herausschreiben
+  separable_prefix: heraus
+  auxiliary: haben
+  partizip2: herausgeschrieben
+  praeteritum: schrieb heraus
+  irregular: true
+  governs: akk
+  present: {ich: schreibe heraus, du: schreibst heraus, er: schreibt heraus, wir: schreiben heraus, ihr: schreibt heraus, sie: schreiben heraus}
+  translations: {en: "to copy out, to extract (from a text)"}
+  tags: [wortfamilie-schreiben]
+  notes: "Spoken: *rausschreiben*. Typical in class: *Schreibt die neuen Wörter aus dem Text heraus.*"
+  examples:
+    - de: Ich schreibe mir die neuen Verben aus dem Text heraus.
+      en: I copy the new verbs out of the text.
+
+- id: verb.zuschreiben
+  type: verb
+  level: B2
+  infinitive: zuschreiben
+  separable_prefix: zu
+  auxiliary: haben
+  partizip2: zugeschrieben
+  praeteritum: schrieb zu
+  irregular: true
+  governs: dat + akk
+  present: {ich: schreibe zu, du: schreibst zu, er: schreibt zu, wir: schreiben zu, ihr: schreibt zu, sie: schreiben zu}
+  translations: {en: to attribute (to)}
+  tags: [wortfamilie-schreiben]
+  notes: "*jemandem/etwas* (Dat) *etwas* (Akk) *zuschreiben*. Idiom: *Das hast du dir selbst zuzuschreiben.* = You've only got yourself to blame."
+  examples:
+    - de: Das Zitat wird Goethe zugeschrieben.
+      en: The quote is attributed to Goethe.
+
+- id: verb.zusammenschreiben
+  type: verb
+  level: B2
+  infinitive: zusammenschreiben
+  separable_prefix: zusammen
+  auxiliary: haben
+  partizip2: zusammengeschrieben
+  praeteritum: schrieb zusammen
+  irregular: true
+  governs: akk
+  present: {ich: schreibe zusammen, du: schreibst zusammen, er: schreibt zusammen, wir: schreiben zusammen, ihr: schreibt zusammen, sie: schreiben zusammen}
+  translations: {en: "to write as one word; to compile (a text)"}
+  tags: [wortfamilie-schreiben]
+  notes: |
+    Spelling: *zusammenschreiben* (one word) ↔ *getrennt schreiben* (two words).
+    - *„Kennenlernen“ schreibt man zusammen.*
+    - *„Rad fahren“ schreibt man getrennt.*
+  examples:
+    - de: Schreibt man „wiedersehen“ zusammen oder getrennt?
+      en: Is "wiedersehen" written as one word or two?
+
+- id: verb.gutschreiben
+  type: verb
+  level: B2
+  infinitive: gutschreiben
+  separable_prefix: gut
+  auxiliary: haben
+  partizip2: gutgeschrieben
+  praeteritum: schrieb gut
+  irregular: true
+  governs: dat + akk
+  present: {ich: schreibe gut, du: schreibst gut, er: schreibt gut, wir: schreiben gut, ihr: schreibt gut, sie: schreiben gut}
+  translations: {en: "to credit (an account)"}
+  tags: [wortfamilie-schreiben]
+  notes: "Banking and invoicing: *Der Betrag wird Ihrem Konto gutgeschrieben.* → *die Gutschrift* (credit, credit note). Opposite: *belasten* / *die Lastschrift*."
+  examples:
+    - de: Die 50 Euro werden Ihrem Konto in zwei Tagen gutgeschrieben.
+      en: The 50 euros will be credited to your account in two days.
