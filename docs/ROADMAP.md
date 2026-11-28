@@ -24,7 +24,8 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the design.
 - [x] Run locally on Linux (`localhost`), installable as a PWA.
 - [x] Platform layer (web implementation) for storage, secrets and HTTP.
 - [x] GitHub Pages deployment (`pages.yml`): app + content at `https://t00m.github.io/DEKurs/`, SPA deep links, persistent storage.
-- [ ] Enable Pages (Settings → Pages → Source: GitHub Actions), merge to `main`, install on phone and Linux. *(owner action)*
+- [x] Enable Pages (Settings → Pages → Source: GitHub Actions), merge to `main`.
+- [x] Automatic merge + deploy of content-only `ccr-*` branches (`automerge-content.yml`, union merge for `course.yaml`, strict validation).
 - [ ] Optional: Tauri 2 APK (project ready in `app/src-tauri`; needs the Android SDK — see `app/README.md`).
 
 **Done when:** a unit can be studied with the network disconnected.

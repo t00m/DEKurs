@@ -1,0 +1,5 @@
+# The course outline is extended by several content sessions in parallel;
+# a union merge keeps the units each branch appended instead of conflicting.
+# Every automatic merge is validated by the compiler before it is pushed
+# (see .github/workflows/automerge-content.yml).
+content/course.yaml merge=union

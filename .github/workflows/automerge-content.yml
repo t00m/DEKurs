@@ -1,0 +1,91 @@
+name: automerge-content
+
+# Content sessions push new units to their own `ccr-*` branches. This workflow
+# merges such a branch into main automatically and redeploys GitHub Pages,
+# but only when:
+#   1. the branch changes nothing outside content/ (code changes need a human),
+#   2. it merges without conflicts (content/course.yaml uses a union merge,
+#      see .gitattributes, so units appended in parallel are kept),
+#   3. the merged content passes the strict compiler check (valid YAML,
+#      unique IDs, all references resolve, no warnings).
+# Otherwise the run fails, nothing is pushed, and GitHub notifies the owner.
+
+on:
+  push:
+    branches: ["ccr-*"]
+
+permissions:
+  contents: write   # push the merge to main
+  actions: write    # start the pages workflow
+
+# One merge at a time, in push order.
+concurrency:
+  group: automerge-content
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    env:
+      BRANCH: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Check what the branch changes
+        id: scope
+        run: |
+          git fetch origin "$BRANCH"
+          if git merge-base --is-ancestor "origin/$BRANCH" origin/main; then
+            echo "Branch is already part of main; nothing to do."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          base=$(git merge-base origin/main "origin/$BRANCH")
+          echo "Files changed on $BRANCH:"
+          git diff --name-only "$base" "origin/$BRANCH" | tee changed.txt
+          outside=$(grep -v '^content/' changed.txt || true)
+          if [ -n "$outside" ]; then
+            echo "::error::$BRANCH changes files outside content/. Merge it by hand:"
+            echo "$outside"
+            exit 1
+          fi
+          echo "skip=false" >> "$GITHUB_OUTPUT"
+
+      - name: Merge into main
+        if: steps.scope.outputs.skip == 'false'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git merge --no-ff --no-edit -m "Merge content branch $BRANCH" "origin/$BRANCH"; then
+            echo "::error::Merge conflict. Resolve it by hand. Conflicting files:"
+            git diff --name-only --diff-filter=U
+            git merge --abort
+            exit 1
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.scope.outputs.skip == 'false'
+        with:
+          python-version: "3.13"
+
+      - name: Validate merged content
+        if: steps.scope.outputs.skip == 'false'
+        run: |
+          pip install -e './compiler[test]'
+          pytest compiler
+          dekurs-compile --content content --check --strict
+
+      - name: Push to main
+        if: steps.scope.outputs.skip == 'false'
+        run: git push origin HEAD:main
+
+      - name: Deploy GitHub Pages
+        if: steps.scope.outputs.skip == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        # A push made with GITHUB_TOKEN does not start other workflows;
+        # workflow_dispatch is the exception, so start the deployment explicitly.
+        run: gh workflow run pages.yml --ref main
