@@ -1,0 +1,407 @@
+# Unit a2-01 "Elternabend: Fußballturnier in Spanien" — nouns
+# Reused: noun.turnier, noun.mannschaft, noun.trainer, noun.trainerin, noun.spiel,
+# noun.sohn, noun.tochter, noun.kind, noun.allergie, noun.gruppe, noun.trikot
+
+# --- The invitation -------------------------------------------------------------
+- id: noun.elternabend
+  type: noun
+  level: A2
+  lemma: Elternabend
+  gender: m
+  plural: Elternabende
+  translations: {en: "parents' evening, parents' meeting"}
+  notes: "*die Eltern* (parents) + *der Abend* (evening). The last part decides the article: **der** Elternabend."
+  examples:
+    - de: Am Donnerstag ist ein Elternabend im Vereinsheim.
+      en: There is a parents' meeting at the clubhouse on Thursday.
+
+- id: noun.einladung
+  type: noun
+  level: A2
+  lemma: Einladung
+  gender: f
+  plural: Einladungen
+  translations: {en: invitation}
+  examples:
+    - de: Danke für die Einladung!
+      en: Thanks for the invitation!
+
+- id: noun.reise
+  type: noun
+  level: A2
+  lemma: Reise
+  gender: f
+  plural: Reisen
+  translations: {en: "trip, journey"}
+  examples:
+    - de: Die Reise dauert sechs Tage.
+      en: The trip lasts six days.
+
+- id: noun.fussball
+  type: noun
+  level: A1
+  lemma: Fußball
+  gender: m
+  plural: Fußbälle
+  translations: {en: "football, soccer; football (the ball)"}
+  notes: "The sport has no plural: *Mein Sohn spielt Fußball.* The plural *Fußbälle* means the balls."
+  examples:
+    - de: Mein Sohn spielt seit vier Jahren Fußball.
+      en: My son has been playing football for four years.
+
+- id: noun.fruehling
+  type: noun
+  level: A1
+  lemma: Frühling
+  gender: m
+  plural: null
+  translations: {en: spring}
+  notes: "Seasons are masculine and take **im**: *im Frühling, im Sommer, im Herbst, im Winter*."
+
+- id: noun.spanien
+  type: noun
+  level: A1
+  lemma: Spanien
+  gender: n
+  plural: null
+  translations: {en: Spain}
+  notes: "Most countries have no article: *in Spanien*, *nach Spanien*, *aus Spanien*. Exceptions: *die Schweiz*, *die Türkei*, *die USA*."
+
+# --- Travel and accommodation ---------------------------------------------------
+- id: noun.flug
+  type: noun
+  level: A2
+  lemma: Flug
+  gender: m
+  plural: Flüge
+  translations: {en: flight}
+  examples:
+    - de: Der Flug nach Barcelona dauert zwei Stunden.
+      en: The flight to Barcelona takes two hours.
+
+- id: noun.flughafen
+  type: noun
+  level: A2
+  lemma: Flughafen
+  gender: m
+  plural: Flughäfen
+  translations: {en: airport}
+
+- id: noun.bus
+  type: noun
+  level: A1
+  lemma: Bus
+  gender: m
+  plural: Busse
+  translations: {en: "bus, coach"}
+  examples:
+    - de: Wir fahren mit dem Bus zum Flughafen.
+      en: We're taking the bus to the airport.
+
+- id: noun.hotel
+  type: noun
+  level: A1
+  lemma: Hotel
+  gender: n
+  plural: Hotels
+  translations: {en: hotel}
+
+- id: noun.zimmer
+  type: noun
+  level: A1
+  lemma: Zimmer
+  gender: n
+  plural: Zimmer
+  translations: {en: room}
+  notes: "*das Vierbettzimmer* = a room with four beds."
+  examples:
+    - de: Die Kinder schlafen in Vierbettzimmern.
+      en: The children sleep in four-bed rooms.
+
+- id: noun.unterkunft
+  type: noun
+  level: B1
+  lemma: Unterkunft
+  gender: f
+  plural: Unterkünfte
+  translations: {en: accommodation}
+
+- id: noun.vollpension
+  type: noun
+  level: A2
+  lemma: Vollpension
+  gender: f
+  plural: null
+  translations: {en: "full board (breakfast, lunch and dinner)"}
+  notes: "*die Halbpension* = half board (breakfast and dinner)."
+
+- id: noun.abfahrt
+  type: noun
+  level: A2
+  lemma: Abfahrt
+  gender: f
+  plural: Abfahrten
+  translations: {en: departure}
+  examples:
+    - de: Die Abfahrt ist um halb sechs am Vereinsheim.
+      en: Departure is at half past five at the clubhouse.
+
+- id: noun.rueckfahrt
+  type: noun
+  level: A2
+  lemma: Rückfahrt
+  gender: f
+  plural: Rückfahrten
+  translations: {en: "return journey"}
+  notes: "By plane: *der Rückflug*."
+
+- id: noun.koffer
+  type: noun
+  level: A2
+  lemma: Koffer
+  gender: m
+  plural: Koffer
+  translations: {en: suitcase}
+
+- id: noun.gepaeck
+  type: noun
+  level: A2
+  lemma: Gepäck
+  gender: n
+  plural: null
+  translations: {en: luggage}
+  notes: "*das Handgepäck* = hand luggage."
+
+- id: noun.programm
+  type: noun
+  level: A2
+  lemma: Programm
+  gender: n
+  plural: Programme
+  translations: {en: "programme, schedule"}
+
+- id: noun.ausflug
+  type: noun
+  level: A2
+  lemma: Ausflug
+  gender: m
+  plural: Ausflüge
+  translations: {en: "excursion, day trip"}
+  examples:
+    - de: Am Dienstag machen wir einen Ausflug nach Barcelona.
+      en: On Tuesday we're going on a trip to Barcelona.
+
+- id: noun.strand
+  type: noun
+  level: A2
+  lemma: Strand
+  gender: m
+  plural: Strände
+  translations: {en: beach}
+
+# --- Costs and registration -----------------------------------------------------
+- id: noun.preis
+  type: noun
+  level: A1
+  lemma: Preis
+  gender: m
+  plural: Preise
+  translations: {en: price}
+  examples:
+    - de: Im Preis sind Flug, Hotel und Essen inklusive.
+      en: Flight, hotel and food are included in the price.
+
+- id: noun.anzahlung
+  type: noun
+  level: B1
+  lemma: Anzahlung
+  gender: f
+  plural: Anzahlungen
+  translations: {en: "deposit, down payment"}
+  examples:
+    - de: Die Anzahlung beträgt 200 Euro.
+      en: The deposit is 200 euros.
+
+- id: noun.ueberweisung
+  type: noun
+  level: A2
+  lemma: Überweisung
+  gender: f
+  plural: Überweisungen
+  translations: {en: "bank transfer"}
+
+- id: noun.konto
+  type: noun
+  level: A2
+  lemma: Konto
+  gender: n
+  plural: Konten
+  translations: {en: "bank account"}
+
+- id: noun.frist
+  type: noun
+  level: B1
+  lemma: Frist
+  gender: f
+  plural: Fristen
+  translations: {en: deadline}
+  notes: "Also common: *der Anmeldeschluss* (registration deadline)."
+
+- id: noun.anmeldung
+  type: noun
+  level: A2
+  lemma: Anmeldung
+  gender: f
+  plural: Anmeldungen
+  translations: {en: "registration, sign-up"}
+
+- id: noun.formular
+  type: noun
+  level: A2
+  lemma: Formular
+  gender: n
+  plural: Formulare
+  translations: {en: form}
+
+- id: noun.zuschuss
+  type: noun
+  level: B1
+  lemma: Zuschuss
+  gender: m
+  plural: Zuschüsse
+  translations: {en: "subsidy, contribution"}
+  examples:
+    - de: Der Verein gibt einen Zuschuss von 50 Euro pro Kind.
+      en: The club contributes 50 euros per child.
+
+# --- Documents, health and rules ------------------------------------------------
+- id: noun.personalausweis
+  type: noun
+  level: A2
+  lemma: Personalausweis
+  gender: m
+  plural: Personalausweise
+  translations: {en: "identity card"}
+  notes: "Short: *der Ausweis*."
+
+- id: noun.reisepass
+  type: noun
+  level: A2
+  lemma: Reisepass
+  gender: m
+  plural: Reisepässe
+  translations: {en: passport}
+
+- id: noun.krankenversicherungskarte
+  type: noun
+  level: B1
+  lemma: Krankenversicherungskarte
+  gender: f
+  plural: Krankenversicherungskarten
+  translations: {en: "health insurance card"}
+  notes: "The European Health Insurance Card (*die Europäische Krankenversicherungskarte*) is usually on the back of the German card."
+
+- id: noun.einverstaendniserklaerung
+  type: noun
+  level: B1
+  lemma: Einverständniserklärung
+  gender: f
+  plural: Einverständniserklärungen
+  translations: {en: "consent form, letter of consent"}
+
+- id: noun.versicherung
+  type: noun
+  level: A2
+  lemma: Versicherung
+  gender: f
+  plural: Versicherungen
+  translations: {en: insurance}
+  notes: "*die Reiserücktrittsversicherung* = trip cancellation insurance."
+
+- id: noun.medikament
+  type: noun
+  level: A2
+  lemma: Medikament
+  gender: n
+  plural: Medikamente
+  translations: {en: "medicine, medication"}
+
+- id: noun.notfall
+  type: noun
+  level: A2
+  lemma: Notfall
+  gender: m
+  plural: Notfälle
+  translations: {en: emergency}
+  examples:
+    - de: Im Notfall rufen wir Sie sofort an.
+      en: In an emergency we'll call you straight away.
+
+- id: noun.betreuer
+  type: noun
+  level: B1
+  lemma: Betreuer
+  gender: m
+  plural: Betreuer
+  translations: {en: "supervisor, chaperone"}
+
+- id: noun.betreuerin
+  type: noun
+  level: B1
+  lemma: Betreuerin
+  gender: f
+  plural: Betreuerinnen
+  translations: {en: "supervisor, chaperone (female)"}
+
+- id: noun.handy
+  type: noun
+  level: A1
+  lemma: Handy
+  gender: n
+  plural: Handys
+  translations: {en: "mobile phone"}
+
+- id: noun.taschengeld
+  type: noun
+  level: A2
+  lemma: Taschengeld
+  gender: n
+  plural: null
+  translations: {en: "pocket money"}
+
+- id: noun.regel
+  type: noun
+  level: A2
+  lemma: Regel
+  gender: f
+  plural: Regeln
+  translations: {en: rule}
+
+- id: noun.nachtruhe
+  type: noun
+  level: B1
+  lemma: Nachtruhe
+  gender: f
+  plural: null
+  translations: {en: "lights out, quiet time at night"}
+  examples:
+    - de: Um 22 Uhr ist Nachtruhe.
+      en: Lights out is at 10 p.m.
+
+# --- Questions and answers ------------------------------------------------------
+- id: noun.frage
+  type: noun
+  level: A1
+  lemma: Frage
+  gender: f
+  plural: Fragen
+  translations: {en: question}
+  notes: "*eine Frage stellen* = to ask a question."
+
+- id: noun.antwort
+  type: noun
+  level: A1
+  lemma: Antwort
+  gender: f
+  plural: Antworten
+  translations: {en: answer}
