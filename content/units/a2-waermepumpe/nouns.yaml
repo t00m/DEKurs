@@ -1,0 +1,287 @@
+# Unit a2-waermepumpe "Die neue Wärmepumpe" — nouns
+# Reused: noun.rechnung, noun.zuschuss, noun.adresse, noun.frist, noun.konto,
+# noun.lastschrift, noun.anmeldung
+
+# --- Lesson 1: Die neue Heizung ---------------------------------------------------
+- id: noun.waermepumpe
+  type: noun
+  level: A2
+  lemma: Wärmepumpe
+  gender: f
+  plural: Wärmepumpen
+  translations: {en: heat pump}
+  examples:
+    - de: Die neue Wärmepumpe funktioniert sehr gut.
+      en: The new heat pump works very well.
+
+- id: noun.heizung
+  type: noun
+  level: A2
+  lemma: Heizung
+  gender: f
+  plural: Heizungen
+  translations: {en: "heating, heating system; radiator"}
+  examples:
+    - de: Die Heizung läuft ohne Probleme.
+      en: The heating is running without problems.
+
+- id: noun.heizungstausch
+  type: noun
+  level: B1
+  lemma: Heizungstausch
+  gender: m
+  plural: null
+  translations: {en: "replacement of the heating system"}
+  notes: "Compound of *die Heizung* + *der Tausch* (exchange). The last part decides the gender: **der** Heizungstausch. Used almost only in the singular."
+  examples:
+    - de: Der Heizungstausch hat drei Tage gedauert.
+      en: Replacing the heating system took three days.
+
+- id: noun.einbau
+  type: noun
+  level: B1
+  lemma: Einbau
+  gender: m
+  plural: Einbauten
+  translations: {en: "installation, fitting"}
+  notes: "From *einbauen* (to install). Plural *Einbauten* = built-in fittings."
+  examples:
+    - de: Der Einbau dauert ein bis drei Tage.
+      en: The installation takes one to three days.
+
+- id: noun.material
+  type: noun
+  level: A2
+  lemma: Material
+  gender: n
+  plural: Materialien
+  translations: {en: material}
+  examples:
+    - de: Wann wird das Material abgeholt?
+      en: When will the material be collected?
+
+- id: noun.lieferung
+  type: noun
+  level: A2
+  lemma: Lieferung
+  gender: f
+  plural: Lieferungen
+  translations: {en: delivery}
+  examples:
+    - de: Die zweite Lieferung kam am Montag.
+      en: The second delivery came on Monday.
+
+- id: noun.e-mail
+  type: noun
+  level: A1
+  lemma: E-Mail
+  gender: f
+  plural: E-Mails
+  translations: {en: email}
+  notes: "In southern Germany, Austria and Switzerland you also hear *das E-Mail*."
+  examples:
+    - de: Unsere E-Mail kam leider zurück.
+      en: Unfortunately our email bounced.
+
+# --- Lesson 2: Rechnung und Förderung ---------------------------------------------
+- id: noun.schlussrechnung
+  type: noun
+  level: B1
+  lemma: Schlussrechnung
+  gender: f
+  plural: Schlussrechnungen
+  translations: {en: final invoice}
+  examples:
+    - de: Wann bekommen wir die Schlussrechnung?
+      en: When will we get the final invoice?
+
+- id: noun.foerderung
+  type: noun
+  level: B1
+  lemma: Förderung
+  gender: f
+  plural: Förderungen
+  translations: {en: "funding, subsidy, grant"}
+  notes: "*eine Förderung beantragen* = to apply for a subsidy. Related: *der Zuschuss*."
+  examples:
+    - de: Die KfW zahlt eine Förderung für die Wärmepumpe.
+      en: The KfW pays a subsidy for the heat pump.
+
+- id: noun.zusage
+  type: noun
+  level: B1
+  lemma: Zusage
+  gender: f
+  plural: Zusagen
+  translations: {en: "approval, confirmation, acceptance"}
+  notes: "The opposite is *die Absage* (refusal, cancellation)."
+  examples:
+    - de: Die Zusage der KfW ist schon da.
+      en: The approval from the KfW has already arrived.
+
+- id: noun.antrag
+  type: noun
+  level: B1
+  lemma: Antrag
+  gender: m
+  plural: Anträge
+  translations: {en: application}
+  notes: "*einen Antrag stellen* = to submit an application."
+  examples:
+    - de: Meine Frau hat den Antrag gestellt.
+      en: My wife submitted the application.
+
+# --- Lesson 3: Vertrag und Raten --------------------------------------------------
+- id: noun.vertrag
+  type: noun
+  level: A2
+  lemma: Vertrag
+  gender: m
+  plural: Verträge
+  translations: {en: contract}
+  examples:
+    - de: Wir haben den Vertrag im Oktober unterschrieben.
+      en: We signed the contract in October.
+
+- id: noun.wartungsvertrag
+  type: noun
+  level: B1
+  lemma: Wartungsvertrag
+  gender: m
+  plural: Wartungsverträge
+  translations: {en: maintenance contract}
+  notes: "*die Wartung* = maintenance, servicing."
+  examples:
+    - de: Ab wann läuft der Wartungsvertrag?
+      en: From when does the maintenance contract run?
+
+- id: noun.rate
+  type: noun
+  level: B1
+  lemma: Rate
+  gender: f
+  plural: Raten
+  translations: {en: instalment}
+  notes: "*in Raten zahlen* = to pay in instalments. *Wie hoch ist die Rate?* = How much is the instalment?"
+  examples:
+    - de: Die erste Rate wird im Januar abgebucht.
+      en: The first instalment is debited in January.
+
+- id: noun.abnahme
+  type: noun
+  level: B1
+  lemma: Abnahme
+  gender: f
+  plural: Abnahmen
+  translations: {en: "acceptance, handover (of finished work)"}
+  notes: "After building work, the customer checks the work and accepts it: that is the *Abnahme*. Many deadlines start on that day."
+  examples:
+    - de: Nach der Abnahme beginnt die Garantie.
+      en: The warranty starts after the handover.
+
+- id: noun.abnahmeprotokoll
+  type: noun
+  level: B1
+  lemma: Abnahmeprotokoll
+  gender: n
+  plural: Abnahmeprotokolle
+  translations: {en: acceptance report}
+  examples:
+    - de: Gibt es ein Abnahmeprotokoll?
+      en: Is there an acceptance report?
+
+# --- Lesson 4: Strom und Netz -----------------------------------------------------
+- id: noun.strom
+  type: noun
+  level: A2
+  lemma: Strom
+  gender: m
+  plural: null
+  translations: {en: electricity}
+  notes: "In the meaning *electricity* there is no plural. (*die Ströme* = streams, currents.)"
+  examples:
+    - de: Eine Wärmepumpe braucht viel Strom.
+      en: A heat pump needs a lot of electricity.
+
+- id: noun.stromanbieter
+  type: noun
+  level: B1
+  lemma: Stromanbieter
+  gender: m
+  plural: Stromanbieter
+  translations: {en: electricity supplier}
+  examples:
+    - de: Wir informieren unseren Stromanbieter selbst.
+      en: We'll inform our electricity supplier ourselves.
+
+- id: noun.stromtarif
+  type: noun
+  level: B1
+  lemma: Stromtarif
+  gender: m
+  plural: Stromtarife
+  translations: {en: electricity tariff}
+  examples:
+    - de: Wir suchen einen günstigeren Stromtarif.
+      en: We are looking for a cheaper electricity tariff.
+
+- id: noun.waermepumpentarif
+  type: noun
+  level: B1
+  lemma: Wärmepumpentarif
+  gender: m
+  plural: Wärmepumpentarife
+  translations: {en: heat pump tariff}
+  notes: "A special, usually cheaper electricity tariff for the power a heat pump uses."
+  examples:
+    - de: Lohnt sich ein Wärmepumpentarif für uns?
+      en: Is a heat pump tariff worth it for us?
+
+- id: noun.netzbetreiber
+  type: noun
+  level: B1
+  lemma: Netzbetreiber
+  gender: m
+  plural: Netzbetreiber
+  translations: {en: grid operator}
+  notes: "The company that runs the local power grid. It is often not the same company as your electricity supplier (*Stromanbieter*)."
+  examples:
+    - de: Der Netzbetreiber baut den neuen Zähler ein.
+      en: The grid operator installs the new meter.
+
+- id: noun.netzentgelt
+  type: noun
+  level: B2
+  lemma: Netzentgelt
+  gender: n
+  plural: Netzentgelte
+  translations: {en: grid fee}
+  notes: "The part of the electricity price that pays for the power grid. Heat pumps can get a *reduziertes Netzentgelt*."
+  examples:
+    - de: Für die Wärmepumpe zahlen wir ein reduziertes Netzentgelt.
+      en: We pay a reduced grid fee for the heat pump.
+
+- id: noun.stromzaehler
+  type: noun
+  level: A2
+  lemma: Stromzähler
+  gender: m
+  plural: Stromzähler
+  translations: {en: electricity meter}
+  notes: "A digital meter is often called *ein intelligenter Stromzähler* or *Smart Meter*."
+  examples:
+    - de: Wann wird der neue Stromzähler eingebaut?
+      en: When will the new electricity meter be installed?
+
+# --- Lesson 5: Absprachen ---------------------------------------------------------
+- id: noun.absprache
+  type: noun
+  level: B1
+  lemma: Absprache
+  gender: f
+  plural: Absprachen
+  translations: {en: "arrangement, agreement"}
+  notes: "*etwas absprechen* = to agree on something. *Wie abgesprochen, …* = As agreed, …"
+  examples:
+    - de: Bitte schicken Sie uns die Absprachen per E-Mail.
+      en: Please send us what we agreed by email.

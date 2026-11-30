@@ -1,0 +1,103 @@
+# Unit a2-waermepumpe "Die neue Wärmepumpe" — other words and phrases
+# Reused: word.die-kosten, word.spaetestens, word.ich-haette-eine-frage
+
+- id: word.doppelt
+  type: word
+  pos: adjective
+  level: A2
+  lemma: doppelt
+  translations: {en: "double, twice"}
+  examples:
+    - de: Einige Teile kamen doppelt.
+      en: Some parts came twice.
+
+- id: word.per-e-mail
+  type: word
+  pos: phrase
+  level: A2
+  lemma: per E-Mail
+  translations: {en: by email}
+  notes: "Also: *per Post* (by post), *per Lastschrift* (by direct debit)."
+  examples:
+    - de: Bitte schicken Sie uns alles per E-Mail.
+      en: Please send us everything by email.
+
+- id: word.die-unterlagen
+  type: word
+  pos: phrase
+  level: B1
+  lemma: die Unterlagen (Pl.)
+  translations: {en: "documents, paperwork"}
+  notes: "Almost always plural: *Welche Unterlagen brauchen Sie?* (singular *die Unterlage* is rare in this meaning)."
+  examples:
+    - de: Welche Unterlagen brauchen wir für die KfW?
+      en: Which documents do we need for the KfW?
+
+- id: word.beziehungsweise
+  type: word
+  pos: conjunction
+  level: B1
+  lemma: beziehungsweise (bzw.)
+  translations: {en: "or; or rather; respectively"}
+  notes: "Very common in writing as *bzw.*: *aktualisieren bzw. einreichen* = update or (rather) submit."
+  examples:
+    - de: Wir zahlen per Lastschrift bzw. Überweisung.
+      en: We pay by direct debit or rather by bank transfer.
+
+- id: word.wer-kuemmert-sich-darum
+  type: word
+  pos: phrase
+  level: B1
+  lemma: Wer kümmert sich darum?
+  translations: {en: "Who takes care of that?"}
+  notes: "Answer: *Ich kümmere mich darum.* / *Darum kümmern wir uns.*"
+
+- id: word.vollstaendig
+  type: word
+  pos: adjective
+  level: B1
+  lemma: vollständig
+  translations: {en: "complete, full"}
+  notes: "In everyday speech also *komplett*."
+  examples:
+    - de: Wir brauchen den vollständigen Vertrag.
+      en: We need the complete contract.
+
+- id: word.ab-wann
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Ab wann …?
+  translations: {en: "From when …? Starting when …?"}
+  notes: "*Ab wann läuft der Vertrag?* — *Ab dem ersten Dezember.* Compare *seit wann* (since when, for something that has already started)."
+  examples:
+    - de: Ab wann läuft der Wartungsvertrag?
+      en: From when does the maintenance contract run?
+
+- id: word.guenstig
+  type: word
+  pos: adjective
+  level: A2
+  lemma: günstig
+  comparison: {comparative: günstiger, superlative: am günstigsten}
+  translations: {en: "cheap, inexpensive, good value"}
+  notes: "*günstig* sounds more positive than *billig* (which can mean poor quality)."
+  examples:
+    - de: Gibt es einen günstigeren Tarif?
+      en: Is there a cheaper tariff?
+
+- id: word.ist-das-schon-erledigt
+  type: word
+  pos: phrase
+  level: B1
+  lemma: Ist das schon erledigt?
+  translations: {en: "Has that already been done?"}
+  notes: "Answers: *Ja, das ist schon erledigt.* / *Nein, noch nicht.*"
+
+- id: word.lohnt-sich-das
+  type: word
+  pos: phrase
+  level: B1
+  lemma: Lohnt sich das?
+  translations: {en: "Is it worth it?"}
+  notes: "Answers: *Ja, das lohnt sich.* / *Nein, das lohnt sich nicht.*"
