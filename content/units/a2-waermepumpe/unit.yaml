@@ -1,0 +1,121 @@
+id: a2-waermepumpe
+level: A2
+order: 20   # position within the level (10, 20, 30 …)
+title: {de: "Die neue Wärmepumpe: Gespräch mit der Kundenbetreuung", en: "The new heat pump: a call with customer support"}
+lessons:
+  - id: a2-waermepumpe-l1
+    title: {de: Die neue Heizung und das Material, en: The new heating and the materials}
+    items:
+      - noun.waermepumpe
+      - noun.heizung
+      - noun.heizungstausch
+      - noun.einbau
+      - noun.material
+      - noun.lieferung
+      - noun.e-mail
+      - verb.einbauen
+      - verb.liefern
+      - verb.funktionieren
+      - verb.abholen
+      - verb.schicken
+      - verb.zurueckkommen
+      - word.doppelt
+      - word.per-e-mail
+      - grammar.passiv-praesens
+      - text.a2-waermepumpe-material
+      - exercise.a2-waermepumpe-cloze-1
+      - exercise.a2-waermepumpe-cloze-2
+      - exercise.a2-waermepumpe-cloze-3
+      - exercise.a2-waermepumpe-choice-1
+
+  - id: a2-waermepumpe-l2
+    title: {de: Rechnung und Förderung, en: Invoice and subsidy}
+    items:
+      - noun.schlussrechnung
+      - noun.rechnung
+      - noun.foerderung
+      - noun.zuschuss
+      - noun.zusage
+      - noun.antrag
+      - noun.adresse
+      - noun.frist
+      - word.die-unterlagen
+      - word.die-kosten
+      - verb.ausstellen
+      - verb.einreichen
+      - verb.aktualisieren
+      - verb.sich-kuemmern
+      - verb.bekommen
+      - word.beziehungsweise
+      - word.wer-kuemmert-sich-darum
+      - word.spaetestens
+      - word.ich-haette-eine-frage
+      - grammar.da-und-wo-woerter
+      - text.a2-waermepumpe-rechnung-und-foerderung
+      - exercise.a2-waermepumpe-cloze-4
+      - exercise.a2-waermepumpe-cloze-5
+      - exercise.a2-waermepumpe-cloze-6
+      - exercise.a2-waermepumpe-choice-2
+      - exercise.a2-waermepumpe-cloze-7
+      - exercise.a2-waermepumpe-write-1
+
+  - id: a2-waermepumpe-l3
+    title: {de: Vertrag und Raten, en: Contract and instalments}
+    items:
+      - noun.vertrag
+      - noun.wartungsvertrag
+      - noun.rate
+      - noun.abnahme
+      - noun.abnahmeprotokoll
+      - noun.konto
+      - noun.lastschrift
+      - verb.gelten
+      - verb.abbuchen
+      - verb.laufen
+      - verb.unterschreiben
+      - word.vollstaendig
+      - word.ab-wann
+      - grammar.indirekte-fragen
+      - grammar.hoefliche-bitten
+      - text.a2-waermepumpe-vertrag-und-raten
+      - exercise.a2-waermepumpe-cloze-8
+      - exercise.a2-waermepumpe-cloze-9
+      - exercise.a2-waermepumpe-choice-3
+      - exercise.a2-waermepumpe-cloze-10
+      - exercise.a2-waermepumpe-cloze-11
+      - exercise.a2-waermepumpe-write-2
+
+  - id: a2-waermepumpe-l4
+    title: {de: Strom und Netz, en: Electricity and the grid}
+    items:
+      - noun.strom
+      - noun.stromanbieter
+      - noun.stromtarif
+      - noun.waermepumpentarif
+      - noun.netzbetreiber
+      - noun.netzentgelt
+      - noun.stromzaehler
+      - noun.anmeldung
+      - verb.informieren
+      - verb.beantragen
+      - verb.erledigen
+      - verb.sich-lohnen
+      - word.guenstig
+      - word.ist-das-schon-erledigt
+      - word.lohnt-sich-das
+      - text.a2-waermepumpe-strom-und-netz
+      - exercise.a2-waermepumpe-cloze-12
+      - exercise.a2-waermepumpe-cloze-13
+      - exercise.a2-waermepumpe-cloze-14
+      - exercise.a2-waermepumpe-choice-4
+      - exercise.a2-waermepumpe-cloze-15
+      - exercise.a2-waermepumpe-choice-5
+
+  - id: a2-waermepumpe-l5
+    title: {de: Alles auf einen Blick, en: Everything at a glance}
+    items:
+      - noun.absprache
+      - verb.zusammenfassen
+      - text.a2-waermepumpe-spickzettel
+      - exercise.a2-waermepumpe-cloze-16
+      - exercise.a2-waermepumpe-write-3
