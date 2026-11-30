@@ -1,10 +1,10 @@
 id: a1-04
 level: A1
 order: 40   # position within the level (10, 20, 30 …)
-title: {de: Ein Handballspiel, en: A handball match}
+title: {de: Ein Handballspiel, en: A handball match, es: Un partido de balonmano}
 lessons:
   - id: a1-04-l1
-    title: {de: Die Halle und das Spielfeld, en: The hall and the court}
+    title: {de: Die Halle und das Spielfeld, en: The hall and the court, es: El pabellón y la pista}
     items:
       - noun.halle
       - noun.spielfeld
@@ -29,7 +29,7 @@ lessons:
       - exercise.a1-04-choice-3
 
   - id: a1-04-l2
-    title: {de: Die Mannschaft und die Positionen, en: The team and the positions}
+    title: {de: Die Mannschaft und die Positionen, en: The team and the positions, es: El equipo y las posiciones}
     items:
       - noun.mannschaft
       - noun.spieler
@@ -67,7 +67,7 @@ lessons:
       - exercise.a1-04-write-1
 
   - id: a1-04-l3
-    title: {de: Der Schiedsrichter und die Regeln, en: The referee and the rules}
+    title: {de: Der Schiedsrichter und die Regeln, en: The referee and the rules, es: El árbitro y las reglas}
     items:
       - noun.schiedsrichter
       - noun.schiedsrichterin
@@ -97,7 +97,7 @@ lessons:
       - exercise.a1-04-write-2
 
   - id: a1-04-l4
-    title: {de: Das Spiel, en: The game}
+    title: {de: Das Spiel, en: The game, es: El partido}
     items:
       - noun.anwurf
       - noun.auszeit
@@ -133,6 +133,6 @@ lessons:
       - exercise.a1-04-write-3
 
   - id: a1-04-l5
-    title: {de: Alles auf einen Blick, en: Everything at a glance}
+    title: {de: Alles auf einen Blick, en: Everything at a glance, es: Todo de un vistazo}
     items:
       - text.a1-04-spickzettel

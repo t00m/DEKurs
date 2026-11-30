@@ -8,28 +8,28 @@
   pos: phrase
   level: A1
   lemma: Was möchten Sie?
-  translations: {en: "What would you like? (formal)"}
+  translations: {en: "What would you like? (formal)", es: "¿Qué desea? (formal)"}
 
 - id: word.was-moechtest-du
   type: word
   pos: phrase
   level: A1
   lemma: Was möchtest du?
-  translations: {en: "What would you like? (to one child or friend)"}
+  translations: {en: "What would you like? (to one child or friend)", es: "¿Qué quieres? (a un niño o a un amigo)"}
 
 - id: word.was-moechtet-ihr
   type: word
   pos: phrase
   level: A1
   lemma: Was möchtet ihr?
-  translations: {en: "What would you like? (to a group of children or friends)"}
+  translations: {en: "What would you like? (to a group of children or friends)", es: "¿Qué queréis? (a un grupo de niños o de amigos)"}
 
 - id: word.bitte-schoen
   type: word
   pos: phrase
   level: A1
   lemma: Bitte schön!
-  translations: {en: "Here you are! / You're welcome!"}
+  translations: {en: "Here you are! / You're welcome!", es: "¡Aquí tiene! / ¡De nada!"}
   notes: Say it when you hand something over, or as an answer to *Danke!*
 
 - id: word.einen-moment-bitte
@@ -37,83 +37,87 @@
   pos: phrase
   level: A1
   lemma: Einen Moment, bitte.
-  translations: {en: "Just a moment, please."}
+  translations: {en: "Just a moment, please.", es: "Un momento, por favor."}
 
 - id: word.vorsicht-heiss
   type: word
   pos: phrase
   level: A1
   lemma: Vorsicht, heiß!
-  translations: {en: "Careful, it's hot!"}
+  translations: {en: "Careful, it's hot!", es: "¡Cuidado, quema!"}
 
 - id: word.selbst-gebacken
   type: word
   pos: phrase
   level: A2
   lemma: selbst gebacken
-  translations: {en: home-made (baked at home)}
+  translations: {en: home-made (baked at home), es: casero (hecho en casa)}
   examples:
     - de: Alle Kuchen sind selbst gebacken.
       en: All the cakes are home-made.
+      es: Todas las tartas son caseras.
 
 - id: word.leider
   type: word
   pos: adverb
   level: A1
   lemma: leider
-  translations: {en: unfortunately}
+  translations: {en: unfortunately, es: "lamentablemente, por desgracia"}
   examples:
     - de: Leider nicht.
       en: I'm afraid not.
+      es: "Lo siento, no."
 
 - id: word.ausverkauft
   type: word
   pos: adjective
   level: A2
   lemma: ausverkauft
-  translations: {en: sold out}
+  translations: {en: sold out, es: agotado}
   notes: In everyday speech also *Der Kuchen ist aus.* or *Der Kuchen ist alle.*
   examples:
     - de: Der Käsekuchen ist leider ausverkauft.
       en: I'm afraid the cheesecake is sold out.
+      es: "Lo siento, la tarta de queso está agotada."
 
 - id: word.schade
   type: word
   pos: interjection
   level: A1
   lemma: Schade!
-  translations: {en: "What a pity! / Too bad!"}
+  translations: {en: "What a pity! / Too bad!", es: "¡Qué pena! / ¡Lástima!"}
 
 - id: word.kein-problem
   type: word
   pos: phrase
   level: A1
   lemma: Kein Problem.
-  translations: {en: No problem.}
+  translations: {en: No problem., es: No pasa nada.}
 
 - id: word.guten-appetit
   type: word
   pos: phrase
   level: A1
   lemma: Guten Appetit!
-  translations: {en: Enjoy your meal!}
+  translations: {en: Enjoy your meal!, es: "¡Que aproveche!"}
 
 - id: word.viel-spass
   type: word
   pos: phrase
   level: A1
   lemma: Viel Spaß!
-  translations: {en: "Have fun!"}
+  translations: {en: "Have fun!", es: "¡Que lo pases bien!"}
   examples:
     - de: Viel Spaß beim Spiel!
       en: Enjoy the game!
+      es: "¡Que disfrutes del partido!"
 
 - id: word.tschuess
   type: word
   pos: interjection
   level: A1
   lemma: Tschüss!
-  translations: {en: "Bye!"}
+  translations: {en: "Bye!", es: "¡Adiós! / ¡Chao!"}
 
 # --- Describing --------------------------------------------------------------
 - id: word.mit
@@ -122,10 +126,11 @@
   level: A1
   lemma: mit
   governs: dat
-  translations: {en: with}
+  translations: {en: with, es: con}
   examples:
     - de: Einen Kaffee mit Milch, bitte.
       en: A coffee with milk, please.
+      es: "Un café con leche, por favor."
 
 - id: word.ohne
   type: word
@@ -133,10 +138,11 @@
   level: A1
   lemma: ohne
   governs: akk
-  translations: {en: without}
+  translations: {en: without, es: sin}
   examples:
     - de: Der Apfelkuchen ist ohne Nüsse.
       en: The apple cake has no nuts.
+      es: La tarta de manzana no lleva nueces.
 
 - id: word.lecker
   type: word
@@ -144,7 +150,7 @@
   level: A1
   lemma: lecker
   comparison: {comparative: leckerer, superlative: am leckersten}
-  translations: {en: "tasty, delicious"}
+  translations: {en: "tasty, delicious", es: "rico, delicioso"}
 
 - id: word.heiss
   type: word
@@ -152,7 +158,7 @@
   level: A1
   lemma: heiß
   comparison: {comparative: heißer, superlative: am heißesten}
-  translations: {en: hot}
+  translations: {en: hot, es: caliente}
 
 - id: word.gross
   type: word
@@ -160,7 +166,7 @@
   level: A1
   lemma: groß
   comparison: {comparative: größer, superlative: am größten}
-  translations: {en: "big, large"}
+  translations: {en: "big, large", es: grande}
 
 - id: word.klein
   type: word
@@ -168,17 +174,18 @@
   level: A1
   lemma: klein
   comparison: {comparative: kleiner, superlative: am kleinsten}
-  translations: {en: "small, little"}
+  translations: {en: "small, little", es: pequeño}
 
 - id: word.vegan
   type: word
   pos: adjective
   level: A2
   lemma: vegan
-  translations: {en: vegan}
+  translations: {en: vegan, es: vegano}
   examples:
     - de: Ist der Kuchen vegan?
       en: Is the cake vegan?
+      es: "¿La tarta es vegana?"
 
 # --- Paying --------------------------------------------------------------------
 - id: word.das-macht
@@ -186,27 +193,29 @@
   pos: phrase
   level: A1
   lemma: Das macht … Euro.
-  translations: {en: "That's … euros."}
+  translations: {en: "That's … euros.", es: "Son … euros."}
   examples:
     - de: Das macht zusammen drei Euro fünfzig.
       en: That's three euros fifty altogether.
+      es: Son tres euros con cincuenta en total.
 
 - id: word.haben-sie-es-kleiner
   type: word
   pos: phrase
   level: A2
   lemma: Haben Sie es kleiner?
-  translations: {en: "Do you have anything smaller? (a smaller note or coins)"}
+  translations: {en: "Do you have anything smaller? (a smaller note or coins)", es: "¿No tendrá algo más pequeño? (un billete más pequeño o monedas)"}
 
 - id: word.bar
   type: word
   pos: adverb
   level: A1
   lemma: bar
-  translations: {en: in cash}
+  translations: {en: in cash, es: en efectivo}
   examples:
     - de: Sie können leider nur bar bezahlen.
       en: I'm afraid you can only pay in cash.
+      es: "Lo siento, solo se puede pagar en efectivo."
 
 # --- Small talk ----------------------------------------------------------------
 - id: word.wie-steht-es
@@ -214,7 +223,7 @@
   pos: phrase
   level: A2
   lemma: Wie steht's?
-  translations: {en: "What's the score?"}
+  translations: {en: "What's the score?", es: "¿Cómo va el marcador?"}
   notes: |
     Short for *Wie steht es?* Answer with the score — *Vierzehn zu zwölf.* (14:12).
     *Unentschieden* = a draw. The same words also mean "How are things?" between friends.
@@ -224,7 +233,8 @@
   pos: phrase
   level: A1
   lemma: da hinten
-  translations: {en: over there (at the back)}
+  translations: {en: over there (at the back), es: ahí detrás}
   examples:
     - de: Die Toiletten sind da hinten links.
       en: The toilets are over there on the left.
+      es: "Los servicios están ahí detrás, a la izquierda."

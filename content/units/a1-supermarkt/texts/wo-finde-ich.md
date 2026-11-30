@@ -5,6 +5,7 @@ level: A1
 title:
   de: Wo finde ich die Nudeln?
   en: Where can I find the pasta?
+  es: "¿Dónde encuentro la pasta?"
 glossary:
   - word.entschuldigung
   - word.wo-finde-ich
@@ -43,14 +44,27 @@ translations:
     **Employee:** Yes, they're at the back, in the last aisle. They're on special offer this week.
     **Tom:** Thank you very much!
     **Employee:** You're welcome!
+  es: |
+    **Tom:** Perdone, ¿me puede ayudar?
+    **Empleada:** Sí, claro. ¿Qué busca?
+    **Tom:** ¿Dónde encuentro la pasta?
+    **Empleada:** La pasta está en el pasillo tres, al lado del arroz.
+    **Tom:** Gracias. ¿Y los huevos?
+    **Empleada:** Los huevos están allí delante, a la izquierda. La mantequilla está en la nevera de la derecha.
+    **Tom:** Estupendo. ¿Hay también pescado fresco?
+    **Empleada:** No, lo siento, no tenemos pescado fresco. Solo pescado congelado.
+    **Tom:** Qué pena. ¿Tienen tomate en lata?
+    **Empleada:** Sí, está al fondo, en el último pasillo. Esta semana está de oferta.
+    **Tom:** ¡Muchas gracias!
+    **Empleada:** ¡De nada!
 questions:
-  - prompt: {de: "Wo sind die Nudeln?", en: "Where is the pasta?"}
+  - prompt: {de: "Wo sind die Nudeln?", en: "Where is the pasta?", es: "¿Dónde está la pasta?"}
     answer: In Gang drei, neben dem Reis.
-  - prompt: {de: "Wo steht die Butter?", en: "Where is the butter?"}
+  - prompt: {de: "Wo steht die Butter?", en: "Where is the butter?", es: "¿Dónde está la mantequilla?"}
     answer: Im Kühlregal rechts.
-  - prompt: {de: "Gibt es frischen Fisch?", en: "Is there fresh fish?"}
+  - prompt: {de: "Gibt es frischen Fisch?", en: "Is there fresh fish?", es: "¿Hay pescado fresco?"}
     answer: Nein, es gibt keinen frischen Fisch.
-  - prompt: {de: "Was ist im Angebot?", en: "What is on special offer?"}
+  - prompt: {de: "Was ist im Angebot?", en: "What is on special offer?", es: "¿Qué está de oferta?"}
     answer: Die Tomaten in der Dose.
 ---
 **Tom:** Entschuldigung, können Sie mir helfen?

@@ -5,6 +5,7 @@ level: A1
 title:
   de: Wer fährt am Samstag?
   en: Who's driving on Saturday?
+  es: "¿Quién conduce el sábado?"
 glossary:
   - noun.auswaertsspiel
   - noun.heimspiel
@@ -45,16 +46,31 @@ translations:
     **Javier:** I can do that.
     **Sabine:** Great, thanks! And for the home game next week: can you bring a cake?
     **Javier:** Sure. My wife is baking an apple cake.
+  es: |
+    **Sabine:** Javier, ¿tienes un momento?
+    **Javier:** Claro. ¿Qué pasa?
+    **Sabine:** El sábado es el partido fuera, en Neustadt. ¿Vas en coche?
+    **Javier:** Sí. ¿A qué hora es el partido?
+    **Sabine:** A las once. Los niños tienen que estar en el pabellón a las diez y media. ¿Puedes llevar a Leon? El sábado tengo que trabajar.
+    **Javier:** Sí, claro. Recojo a Leon a las diez. ¿Dónde vivís?
+    **Sabine:** En la Bergstraße 12. Te mando la dirección. ¿Ya estás en el grupo de WhatsApp?
+    **Javier:** No, todavía no.
+    **Sabine:** Dame tu número de móvil. Te escribo.
+    **Javier:** Aquí lo tienes.
+    **Sabine:** ¡Gracias! Ah, ¿y quién lava las camisetas esta semana?
+    **Javier:** Lo puedo hacer yo.
+    **Sabine:** ¡Genial, gracias! Y para el partido en casa de la semana que viene: ¿puedes traer una tarta?
+    **Javier:** Claro. Mi mujer hace una tarta de manzana.
 questions:
-  - prompt: {de: "Wo ist das Spiel am Samstag?", en: "Where is the game on Saturday?"}
+  - prompt: {de: "Wo ist das Spiel am Samstag?", en: "Where is the game on Saturday?", es: "¿Dónde es el partido del sábado?"}
     answer: In Neustadt. Es ist ein Auswärtsspiel.
-  - prompt: {de: "Wann müssen die Kinder in der Halle sein?", en: "When do the children have to be at the hall?"}
+  - prompt: {de: "Wann müssen die Kinder in der Halle sein?", en: "When do the children have to be at the hall?", es: "¿Cuándo tienen que estar los niños en el pabellón?"}
     answer: Um halb elf.
-  - prompt: {de: "Warum kann Sabine nicht fahren?", en: "Why can't Sabine drive?"}
+  - prompt: {de: "Warum kann Sabine nicht fahren?", en: "Why can't Sabine drive?", es: "¿Por qué no puede conducir Sabine?"}
     answer: Sie muss am Samstag arbeiten.
-  - prompt: {de: "Wann holt Javier Leon ab?", en: "When does Javier pick Leon up?"}
+  - prompt: {de: "Wann holt Javier Leon ab?", en: "When does Javier pick Leon up?", es: "¿Cuándo recoge Javier a Leon?"}
     answer: Um zehn Uhr.
-  - prompt: {de: "Was macht Javier diese Woche?", en: "What is Javier doing this week?"}
+  - prompt: {de: "Was macht Javier diese Woche?", en: "What is Javier doing this week?", es: "¿Qué hace Javier esta semana?"}
     answer: Er wäscht die Trikots.
 ---
 **Sabine:** Javier, hast du kurz Zeit?

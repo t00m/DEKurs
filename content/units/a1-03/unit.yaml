@@ -1,10 +1,10 @@
 id: a1-03
 level: A1
 order: 30   # position within the level (10, 20, 30 …)
-title: {de: Mit anderen Eltern beim Handball, en: Talking with other parents at handball}
+title: {de: Mit anderen Eltern beim Handball, en: Talking with other parents at handball, es: Hablar con otros padres en el balonmano}
 lessons:
   - id: a1-03-l1
-    title: {de: Kennenlernen, en: Getting to know each other}
+    title: {de: Kennenlernen, en: Getting to know each other, es: Conocerse}
     items:
       - noun.vater
       - noun.mutter
@@ -35,7 +35,7 @@ lessons:
       - exercise.a1-03-write-1
 
   - id: a1-03-l2
-    title: {de: Über die Kinder, en: Talking about the children}
+    title: {de: Über die Kinder, en: Talking about the children, es: Hablar de los hijos}
     items:
       - noun.sohn
       - noun.tochter
@@ -58,7 +58,7 @@ lessons:
       - exercise.a1-03-choice-4
 
   - id: a1-03-l3
-    title: {de: Auf der Tribüne, en: In the stands}
+    title: {de: Auf der Tribüne, en: In the stands, es: En la grada}
     items:
       - noun.tribuene
       - noun.spieler
@@ -86,7 +86,7 @@ lessons:
       - exercise.a1-03-choice-6
 
   - id: a1-03-l4
-    title: {de: Fahrten und Aufgaben organisieren, en: Organising lifts and tasks}
+    title: {de: Fahrten und Aufgaben organisieren, en: Organising lifts and tasks, es: Organizar viajes y tareas}
     items:
       - noun.heimspiel
       - noun.auswaertsspiel
@@ -121,7 +121,7 @@ lessons:
       - exercise.a1-03-write-2
 
   - id: a1-03-l5
-    title: {de: Nach dem Spiel (A2), en: After the game (A2)}
+    title: {de: Nach dem Spiel (A2), en: After the game (A2), es: Después del partido (A2)}
     items:
       - noun.ergebnis
       - noun.hunger
@@ -143,6 +143,6 @@ lessons:
       - exercise.a1-03-write-3
 
   - id: a1-03-l6
-    title: {de: Alles auf einen Blick, en: Everything at a glance}
+    title: {de: Alles auf einen Blick, en: Everything at a glance, es: Todo de un vistazo}
     items:
       - text.a1-03-spickzettel

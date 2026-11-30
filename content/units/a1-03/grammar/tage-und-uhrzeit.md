@@ -5,17 +5,22 @@ level: A1
 title:
   de: Wochentage und Uhrzeit
   en: Days of the week and telling the time
+  es: Los días de la semana y la hora
 examples:
   - de: Am Samstag ist das nächste Spiel.
     en: The next game is on Saturday.
+    es: El próximo partido es el sábado.
   - de: Das Spiel beginnt um elf Uhr.
     en: The game starts at eleven o'clock.
+    es: El partido empieza a las once.
   - de: Die Kinder müssen um halb elf in der Halle sein.
     en: The children have to be at the hall at half past ten.
+    es: Los niños tienen que estar en el pabellón a las diez y media.
   - de: Das Training ist dienstags von fünf bis halb sieben.
     en: Practice is on Tuesdays from five to half past six.
+    es: El entrenamiento es los martes de cinco a seis y media.
 tables:
-  - title: {de: Wochentage, en: Days of the week}
+  - title: {de: Wochentage, en: Days of the week, es: Días de la semana}
     columns: [Tag, "am … (einmal)", "…s (immer)"]
     rows:
       - [Montag, am Montag, montags]
@@ -25,7 +30,7 @@ tables:
       - [Freitag, am Freitag, freitags]
       - [Samstag, am Samstag, samstags]
       - [Sonntag, am Sonntag, sonntags]
-  - title: {de: Uhrzeit, en: Telling the time}
+  - title: {de: Uhrzeit, en: Telling the time, es: Decir la hora}
     columns: [Uhr, offiziell, im Alltag]
     rows:
       - ["10:00", zehn Uhr, zehn]

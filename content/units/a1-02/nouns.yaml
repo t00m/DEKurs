@@ -9,10 +9,11 @@
   lemma: Stand
   gender: m
   plural: Stände
-  translations: {en: "stand, stall"}
+  translations: {en: "stand, stall", es: "puesto, caseta"}
   examples:
     - de: Unser Stand ist neben dem Eingang.
       en: Our stand is next to the entrance.
+      es: Nuestro puesto está al lado de la entrada.
 
 - id: noun.gebaeck
   type: noun
@@ -20,7 +21,7 @@
   lemma: Gebäck
   gender: n
   plural: null
-  translations: {en: "pastries, baked goods"}
+  translations: {en: "pastries, baked goods", es: "bollería, productos de repostería"}
 
 - id: noun.waffel
   type: noun
@@ -28,10 +29,11 @@
   lemma: Waffel
   gender: f
   plural: Waffeln
-  translations: {en: waffle}
+  translations: {en: waffle, es: gofre}
   examples:
     - de: Eine Waffel kostet einen Euro fünfzig.
       en: A waffle costs one euro fifty.
+      es: Un gofre cuesta un euro con cincuenta.
 
 - id: noun.muffin
   type: noun
@@ -39,7 +41,7 @@
   lemma: Muffin
   gender: m
   plural: Muffins
-  translations: {en: muffin}
+  translations: {en: muffin, es: "magdalena, muffin"}
 
 - id: noun.brezel
   type: noun
@@ -47,7 +49,7 @@
   lemma: Brezel
   gender: f
   plural: Brezeln
-  translations: {en: pretzel}
+  translations: {en: pretzel, es: "pretzel, lazo de pan"}
 
 - id: noun.croissant
   type: noun
@@ -55,7 +57,7 @@
   lemma: Croissant
   gender: n
   plural: Croissants
-  translations: {en: croissant}
+  translations: {en: croissant, es: cruasán}
 
 - id: noun.apfelkuchen
   type: noun
@@ -63,7 +65,7 @@
   lemma: Apfelkuchen
   gender: m
   plural: Apfelkuchen
-  translations: {en: apple cake}
+  translations: {en: apple cake, es: tarta de manzana}
   notes: Compound noun — the **last** part decides the article — *der Apfel* + *der Kuchen* → *der Apfelkuchen*.
 
 - id: noun.kaesekuchen
@@ -72,7 +74,7 @@
   lemma: Käsekuchen
   gender: m
   plural: Käsekuchen
-  translations: {en: cheesecake}
+  translations: {en: cheesecake, es: tarta de queso}
 
 - id: noun.schokoladenkuchen
   type: noun
@@ -80,7 +82,7 @@
   lemma: Schokoladenkuchen
   gender: m
   plural: Schokoladenkuchen
-  translations: {en: chocolate cake}
+  translations: {en: chocolate cake, es: tarta de chocolate}
   notes: "*die Schokolade* + *der Kuchen* → *der Schokoladenkuchen* (the last part decides the article)."
 
 - id: noun.puderzucker
@@ -89,10 +91,11 @@
   lemma: Puderzucker
   gender: m
   plural: null
-  translations: {en: "powdered sugar, icing sugar"}
+  translations: {en: "powdered sugar, icing sugar", es: azúcar glas}
   examples:
     - de: Möchtest du die Waffel mit Puderzucker?
       en: Would you like the waffle with powdered sugar?
+      es: "¿Quieres el gofre con azúcar glas?"
 
 - id: noun.sahne
   type: noun
@@ -100,7 +103,7 @@
   lemma: Sahne
   gender: f
   plural: null
-  translations: {en: "cream, whipped cream"}
+  translations: {en: "cream, whipped cream", es: "nata, nata montada"}
 
 - id: noun.kakao
   type: noun
@@ -108,7 +111,7 @@
   lemma: Kakao
   gender: m
   plural: Kakaos
-  translations: {en: "hot chocolate, cocoa"}
+  translations: {en: "hot chocolate, cocoa", es: "cacao, chocolate caliente"}
 
 - id: noun.limonade
   type: noun
@@ -116,7 +119,7 @@
   lemma: Limonade
   gender: f
   plural: Limonaden
-  translations: {en: "lemonade, soft drink"}
+  translations: {en: "lemonade, soft drink", es: "limonada, refresco"}
   notes: Often shortened to *die Limo*.
 
 - id: noun.becher
@@ -125,7 +128,7 @@
   lemma: Becher
   gender: m
   plural: Becher
-  translations: {en: "cup (paper or plastic), mug"}
+  translations: {en: "cup (paper or plastic), mug", es: "vaso (de papel o plástico), taza"}
 
 - id: noun.serviette
   type: noun
@@ -133,7 +136,7 @@
   lemma: Serviette
   gender: f
   plural: Servietten
-  translations: {en: napkin}
+  translations: {en: napkin, es: servilleta}
 
 - id: noun.pfand
   type: noun
@@ -141,11 +144,12 @@
   lemma: Pfand
   gender: n
   plural: null
-  translations: {en: deposit}
+  translations: {en: deposit, es: fianza (por el envase)}
   notes: At German events you often pay a deposit for the cup or bottle and get it back when you return it.
   examples:
     - de: Der Becher kostet einen Euro Pfand.
       en: There is a one-euro deposit on the cup.
+      es: El vaso lleva un euro de fianza.
 
 # --- Money ---------------------------------------------------------------------
 - id: noun.geld
@@ -154,7 +158,7 @@
   lemma: Geld
   gender: n
   plural: null
-  translations: {en: money}
+  translations: {en: money, es: dinero}
 
 - id: noun.kleingeld
   type: noun
@@ -162,10 +166,11 @@
   lemma: Kleingeld
   gender: n
   plural: null
-  translations: {en: "small change, coins"}
+  translations: {en: "small change, coins", es: "suelto, monedas"}
   examples:
     - de: Haben Sie Kleingeld?
       en: Do you have small change?
+      es: "¿Tiene suelto?"
 
 - id: noun.wechselgeld
   type: noun
@@ -173,7 +178,7 @@
   lemma: Wechselgeld
   gender: n
   plural: null
-  translations: {en: "change (money you give back)"}
+  translations: {en: "change (money you give back)", es: cambio (dinero que se devuelve)}
 
 - id: noun.schein
   type: noun
@@ -181,7 +186,7 @@
   lemma: Schein
   gender: m
   plural: Scheine
-  translations: {en: "banknote, note"}
+  translations: {en: "banknote, note", es: billete}
   notes: Also *der Geldschein*. *Ein Zehner* / *ein Zwanziger* = a ten / twenty euro note (colloquial).
 
 - id: noun.muenze
@@ -190,7 +195,7 @@
   lemma: Münze
   gender: f
   plural: Münzen
-  translations: {en: coin}
+  translations: {en: coin, es: moneda}
 
 - id: noun.cent
   type: noun
@@ -198,7 +203,7 @@
   lemma: Cent
   gender: m
   plural: Cents
-  translations: {en: cent}
+  translations: {en: cent, es: céntimo}
   notes: After a number the singular is used — *fünfzig Cent*.
 
 - id: noun.karte
@@ -207,10 +212,11 @@
   lemma: Karte
   gender: f
   plural: Karten
-  translations: {en: "card (bank card); ticket; map"}
+  translations: {en: "card (bank card); ticket; map", es: "tarjeta (bancaria); entrada, billete; mapa"}
   examples:
     - de: Kann ich mit Karte bezahlen?
       en: Can I pay by card?
+      es: "¿Puedo pagar con tarjeta?"
 
 - id: noun.kasse
   type: noun
@@ -218,7 +224,7 @@
   lemma: Kasse
   gender: f
   plural: Kassen
-  translations: {en: "cash box, till"}
+  translations: {en: "cash box, till", es: caja (del dinero)}
   notes: "*Die Mannschaftskasse* = the team's kitty."
 
 # --- The match -----------------------------------------------------------------
@@ -228,7 +234,7 @@
   lemma: Handball
   gender: m
   plural: Handbälle
-  translations: {en: handball}
+  translations: {en: handball, es: balonmano}
   notes: The plural *Handbälle* means the balls; the sport has no plural. *Er spielt Handball* (no article).
 
 - id: noun.spiel
@@ -237,7 +243,7 @@
   lemma: Spiel
   gender: n
   plural: Spiele
-  translations: {en: "game, match"}
+  translations: {en: "game, match", es: "partido, juego"}
 
 - id: noun.mannschaft
   type: noun
@@ -245,7 +251,7 @@
   lemma: Mannschaft
   gender: f
   plural: Mannschaften
-  translations: {en: team}
+  translations: {en: team, es: equipo}
 
 - id: noun.verein
   type: noun
@@ -253,7 +259,7 @@
   lemma: Verein
   gender: m
   plural: Vereine
-  translations: {en: "club, association"}
+  translations: {en: "club, association", es: "club, asociación"}
 
 - id: noun.halbzeit
   type: noun
@@ -261,10 +267,11 @@
   lemma: Halbzeit
   gender: f
   plural: Halbzeiten
-  translations: {en: "half-time; half (of a match)"}
+  translations: {en: "half-time; half (of a match)", es: "descanso; parte (de un partido)"}
   examples:
     - de: In der Halbzeit kommen viele Leute an den Stand.
       en: At half-time a lot of people come to the stand.
+      es: En el descanso viene mucha gente al puesto.
 
 - id: noun.tor
   type: noun
@@ -272,7 +279,7 @@
   lemma: Tor
   gender: n
   plural: Tore
-  translations: {en: goal}
+  translations: {en: goal, es: "gol; portería"}
 
 - id: noun.turnier
   type: noun
@@ -280,7 +287,7 @@
   lemma: Turnier
   gender: n
   plural: Turniere
-  translations: {en: tournament}
+  translations: {en: tournament, es: torneo}
 
 - id: noun.sohn
   type: noun
@@ -288,10 +295,11 @@
   lemma: Sohn
   gender: m
   plural: Söhne
-  translations: {en: son}
+  translations: {en: son, es: hijo}
   examples:
     - de: Mein Sohn spielt Handball.
       en: My son plays handball.
+      es: Mi hijo juega al balonmano.
 
 - id: noun.tochter
   type: noun
@@ -299,7 +307,7 @@
   lemma: Tochter
   gender: f
   plural: Töchter
-  translations: {en: daughter}
+  translations: {en: daughter, es: hija}
 
 - id: noun.spende
   type: noun
@@ -307,7 +315,7 @@
   lemma: Spende
   gender: f
   plural: Spenden
-  translations: {en: donation}
+  translations: {en: donation, es: "donativo, donación"}
 
 - id: noun.allergie
   type: noun
@@ -315,7 +323,7 @@
   lemma: Allergie
   gender: f
   plural: Allergien
-  translations: {en: allergy}
+  translations: {en: allergy, es: alergia}
 
 - id: noun.nuss
   type: noun
@@ -323,7 +331,7 @@
   lemma: Nuss
   gender: f
   plural: Nüsse
-  translations: {en: nut}
+  translations: {en: nut, es: "nuez, fruto seco"}
 
 - id: noun.ei
   type: noun
@@ -331,7 +339,7 @@
   lemma: Ei
   gender: n
   plural: Eier
-  translations: {en: egg}
+  translations: {en: egg, es: huevo}
 
 - id: noun.toilette
   type: noun
@@ -339,7 +347,8 @@
   lemma: Toilette
   gender: f
   plural: Toiletten
-  translations: {en: "toilet, restroom"}
+  translations: {en: "toilet, restroom", es: "servicio, aseo"}
   examples:
     - de: Wo ist die Toilette?
       en: Where is the toilet?
+      es: "¿Dónde está el servicio?"

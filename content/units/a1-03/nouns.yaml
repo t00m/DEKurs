@@ -9,11 +9,12 @@
   lemma: Vater
   gender: m
   plural: Väter
-  translations: {en: father}
+  translations: {en: father, es: padre}
   notes: Father and mother together are *die Eltern* (plural only) — *Die Eltern sitzen auf der Tribüne.*
   examples:
     - de: Ich bin der Vater von Daniel.
       en: I'm Daniel's father.
+      es: Soy el padre de Daniel.
 
 - id: noun.mutter
   type: noun
@@ -21,10 +22,11 @@
   lemma: Mutter
   gender: f
   plural: Mütter
-  translations: {en: mother}
+  translations: {en: mother, es: madre}
   examples:
     - de: Ich bin die Mutter von Leon.
       en: I'm Leon's mother.
+      es: Soy la madre de Leon.
 
 - id: noun.kind
   type: noun
@@ -32,10 +34,11 @@
   lemma: Kind
   gender: n
   plural: Kinder
-  translations: {en: child}
+  translations: {en: child, es: "niño, niña; hijo, hija"}
   examples:
     - de: Wer ist Ihr Kind?
       en: Which one is your child?
+      es: "¿Cuál es su hijo?"
 
 - id: noun.junge
   type: noun
@@ -43,7 +46,7 @@
   lemma: Junge
   gender: m
   plural: Jungen
-  translations: {en: boy}
+  translations: {en: boy, es: "chico, niño"}
   notes: "In everyday speech the plural is often *Jungs* — *Los, Jungs!* (Come on, boys!)"
 
 - id: noun.maedchen
@@ -52,7 +55,7 @@
   lemma: Mädchen
   gender: n
   plural: Mädchen
-  translations: {en: girl}
+  translations: {en: girl, es: "chica, niña"}
   notes: Neuter! All nouns ending in *-chen* are *das*.
 
 - id: noun.trainer
@@ -61,7 +64,7 @@
   lemma: Trainer
   gender: m
   plural: Trainer
-  translations: {en: coach}
+  translations: {en: coach, es: entrenador}
 
 - id: noun.trainerin
   type: noun
@@ -69,7 +72,7 @@
   lemma: Trainerin
   gender: f
   plural: Trainerinnen
-  translations: {en: "coach (female)"}
+  translations: {en: "coach (female)", es: entrenadora}
 
 - id: noun.spieler
   type: noun
@@ -77,7 +80,7 @@
   lemma: Spieler
   gender: m
   plural: Spieler
-  translations: {en: player}
+  translations: {en: player, es: jugador}
 
 - id: noun.spielerin
   type: noun
@@ -85,7 +88,7 @@
   lemma: Spielerin
   gender: f
   plural: Spielerinnen
-  translations: {en: "player (female)"}
+  translations: {en: "player (female)", es: jugadora}
 
 - id: noun.torwart
   type: noun
@@ -93,7 +96,7 @@
   lemma: Torwart
   gender: m
   plural: Torwarte
-  translations: {en: goalkeeper}
+  translations: {en: goalkeeper, es: portero}
   notes: Also *der Torhüter* / *die Torhüterin*.
 
 - id: noun.schiedsrichter
@@ -102,7 +105,7 @@
   lemma: Schiedsrichter
   gender: m
   plural: Schiedsrichter
-  translations: {en: referee}
+  translations: {en: referee, es: árbitro}
 
 # --- Club and match ------------------------------------------------------------
 - id: noun.training
@@ -111,10 +114,11 @@
   lemma: Training
   gender: n
   plural: Trainings
-  translations: {en: "training, practice"}
+  translations: {en: "training, practice", es: entrenamiento}
   examples:
     - de: Das Training ist dienstags und donnerstags.
       en: Practice is on Tuesdays and Thursdays.
+      es: El entrenamiento es los martes y los jueves.
 
 - id: noun.trikot
   type: noun
@@ -122,7 +126,7 @@
   lemma: Trikot
   gender: n
   plural: Trikots
-  translations: {en: "jersey, team shirt"}
+  translations: {en: "jersey, team shirt", es: camiseta (del equipo)}
   notes: In many youth teams the parents take turns washing the team's jerseys.
 
 - id: noun.halle
@@ -131,7 +135,7 @@
   lemma: Halle
   gender: f
   plural: Hallen
-  translations: {en: "sports hall, gym"}
+  translations: {en: "sports hall, gym", es: "pabellón (deportivo), polideportivo"}
   notes: Also *die Sporthalle*.
 
 - id: noun.tribuene
@@ -140,7 +144,7 @@
   lemma: Tribüne
   gender: f
   plural: Tribünen
-  translations: {en: "stand, stands (seats for spectators)"}
+  translations: {en: "stand, stands (seats for spectators)", es: "grada, gradas"}
 
 - id: noun.heimspiel
   type: noun
@@ -148,7 +152,7 @@
   lemma: Heimspiel
   gender: n
   plural: Heimspiele
-  translations: {en: home game}
+  translations: {en: home game, es: partido en casa}
 
 - id: noun.auswaertsspiel
   type: noun
@@ -156,7 +160,7 @@
   lemma: Auswärtsspiel
   gender: n
   plural: Auswärtsspiele
-  translations: {en: away game}
+  translations: {en: away game, es: partido fuera (de casa)}
 
 - id: noun.ergebnis
   type: noun
@@ -164,7 +168,7 @@
   lemma: Ergebnis
   gender: n
   plural: Ergebnisse
-  translations: {en: "result, score"}
+  translations: {en: "result, score", es: resultado}
 
 - id: noun.foul
   type: noun
@@ -172,7 +176,7 @@
   lemma: Foul
   gender: n
   plural: Fouls
-  translations: {en: foul}
+  translations: {en: foul, es: falta}
 
 - id: noun.siebenmeter
   type: noun
@@ -180,7 +184,7 @@
   lemma: Siebenmeter
   gender: m
   plural: Siebenmeter
-  translations: {en: "seven-metre throw (penalty in handball)"}
+  translations: {en: "seven-metre throw (penalty in handball)", es: siete metros (penalti en balonmano)}
 
 - id: noun.zeitstrafe
   type: noun
@@ -188,7 +192,7 @@
   lemma: Zeitstrafe
   gender: f
   plural: Zeitstrafen
-  translations: {en: "time penalty (two minutes off)"}
+  translations: {en: "time penalty (two minutes off)", es: exclusión (dos minutos fuera)}
   notes: People usually just say *zwei Minuten* — *Zwei Minuten für die Nummer fünf!*
 
 - id: noun.fahrgemeinschaft
@@ -197,10 +201,11 @@
   lemma: Fahrgemeinschaft
   gender: f
   plural: Fahrgemeinschaften
-  translations: {en: carpool}
+  translations: {en: carpool, es: coche compartido}
   examples:
     - de: Wir machen eine Fahrgemeinschaft.
       en: We're sharing a car.
+      es: Compartimos coche.
 
 - id: noun.auto
   type: noun
@@ -208,7 +213,7 @@
   lemma: Auto
   gender: n
   plural: Autos
-  translations: {en: car}
+  translations: {en: car, es: coche}
 
 # --- Time ----------------------------------------------------------------------
 - id: noun.dienstag
@@ -217,7 +222,7 @@
   lemma: Dienstag
   gender: m
   plural: Dienstage
-  translations: {en: Tuesday}
+  translations: {en: Tuesday, es: martes}
 
 - id: noun.samstag
   type: noun
@@ -225,10 +230,11 @@
   lemma: Samstag
   gender: m
   plural: Samstage
-  translations: {en: Saturday}
+  translations: {en: Saturday, es: sábado}
   examples:
     - de: Am Samstag ist das nächste Spiel.
       en: The next game is on Saturday.
+      es: El próximo partido es el sábado.
 
 - id: noun.sonntag
   type: noun
@@ -236,7 +242,7 @@
   lemma: Sonntag
   gender: m
   plural: Sonntage
-  translations: {en: Sunday}
+  translations: {en: Sunday, es: domingo}
 
 - id: noun.wochenende
   type: noun
@@ -244,7 +250,7 @@
   lemma: Wochenende
   gender: n
   plural: Wochenenden
-  translations: {en: weekend}
+  translations: {en: weekend, es: fin de semana}
 
 - id: noun.uhr
   type: noun
@@ -252,10 +258,11 @@
   lemma: Uhr
   gender: f
   plural: Uhren
-  translations: {en: "clock, watch; o'clock"}
+  translations: {en: "clock, watch; o'clock", es: "reloj; hora (en punto)"}
   examples:
     - de: Das Spiel beginnt um zehn Uhr.
       en: The game starts at ten o'clock.
+      es: El partido empieza a las diez.
 
 - id: noun.jahr
   type: noun
@@ -263,7 +270,7 @@
   lemma: Jahr
   gender: n
   plural: Jahre
-  translations: {en: year}
+  translations: {en: year, es: año}
 
 # --- Contact and school --------------------------------------------------------
 - id: noun.handynummer
@@ -272,7 +279,7 @@
   lemma: Handynummer
   gender: f
   plural: Handynummern
-  translations: {en: mobile phone number}
+  translations: {en: mobile phone number, es: número de móvil}
 
 - id: noun.adresse
   type: noun
@@ -280,7 +287,7 @@
   lemma: Adresse
   gender: f
   plural: Adressen
-  translations: {en: address}
+  translations: {en: address, es: dirección}
 
 - id: noun.gruppe
   type: noun
@@ -288,10 +295,11 @@
   lemma: Gruppe
   gender: f
   plural: Gruppen
-  translations: {en: group}
+  translations: {en: group, es: grupo}
   examples:
     - de: Bist du in der WhatsApp-Gruppe?
       en: Are you in the WhatsApp group?
+      es: "¿Estás en el grupo de WhatsApp?"
 
 - id: noun.klasse
   type: noun
@@ -299,10 +307,11 @@
   lemma: Klasse
   gender: f
   plural: Klassen
-  translations: {en: "class, school year"}
+  translations: {en: "class, school year", es: "clase, curso"}
   examples:
     - de: Daniel geht in die sechste Klasse.
       en: Daniel is in sixth grade.
+      es: Daniel está en sexto.
 
 - id: noun.hunger
   type: noun
@@ -310,5 +319,5 @@
   lemma: Hunger
   gender: m
   plural: null
-  translations: {en: hunger}
+  translations: {en: hunger, es: hambre}
   notes: "*Ich habe Hunger* = I'm hungry (literally: I have hunger)."

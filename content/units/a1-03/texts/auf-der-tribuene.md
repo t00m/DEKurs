@@ -5,6 +5,7 @@ level: A1
 title:
   de: Auf der Tribüne
   en: In the stands
+  es: En la grada
 glossary:
   - noun.tribuene
   - noun.tor
@@ -36,16 +37,29 @@ translations:
     **Javier:** That was close! How long do they still play?
     **Markus:** Five more minutes. Oh, a goal for the others. Eleven all.
     **Javier:** A draw. Come on, boys!
+  es: |
+    **Markus:** ¡Vamos, chicos! ¡Seguid así!
+    **Javier:** ¿Cómo van? He estado un momento en el puesto de tartas.
+    **Markus:** Once a diez. ¡Vamos ganando! Daniel está jugando genial hoy. Ya lleva tres goles.
+    **Javier:** ¿En serio? ¡Genial!
+    **Markus:** ¡Oh, no, una falta! ¡Eso no era falta!
+    **Javier:** ¿Qué pita el árbitro?
+    **Markus:** Un siete metros para los otros. Y dos minutos para Jonas.
+    **Javier:** Qué pena. ¡Vamos, Leon!
+    **Markus:** ¡Leon la para! ¡Genial, Leon!
+    **Javier:** ¡Ha estado cerca! ¿Cuánto les queda?
+    **Markus:** Cinco minutos más. Vaya, gol de los otros. Once a once.
+    **Javier:** Empate. ¡Vamos, chicos!
 questions:
-  - prompt: {de: "Wo war Javier?", en: "Where was Javier?"}
+  - prompt: {de: "Wo war Javier?", en: "Where was Javier?", es: "¿Dónde estaba Javier?"}
     answer: Am Kuchenstand.
-  - prompt: {de: "Wie viele Tore hat Daniel schon?", en: "How many goals does Daniel already have?"}
+  - prompt: {de: "Wie viele Tore hat Daniel schon?", en: "How many goals does Daniel already have?", es: "¿Cuántos goles lleva ya Daniel?"}
     answer: Drei Tore.
-  - prompt: {de: "Wer bekommt zwei Minuten?", en: "Who gets two minutes?"}
+  - prompt: {de: "Wer bekommt zwei Minuten?", en: "Who gets two minutes?", es: "¿A quién le dan dos minutos?"}
     answer: Jonas.
-  - prompt: {de: "Was macht Leon beim Siebenmeter?", en: "What does Leon do at the seven-metre throw?"}
+  - prompt: {de: "Was macht Leon beim Siebenmeter?", en: "What does Leon do at the seven-metre throw?", es: "¿Qué hace Leon en el siete metros?"}
     answer: Er hält den Ball.
-  - prompt: {de: "Wie steht es am Ende des Dialogs?", en: "What is the score at the end of the dialogue?"}
+  - prompt: {de: "Wie steht es am Ende des Dialogs?", en: "What is the score at the end of the dialogue?", es: "¿Cómo va el marcador al final del diálogo?"}
     answer: Elf zu elf, unentschieden.
 ---
 **Markus:** Los, Jungs! Weiter so!

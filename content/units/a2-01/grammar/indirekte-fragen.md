@@ -5,19 +5,25 @@ level: B1
 title:
   de: "Höflich fragen: indirekte Fragen"
   en: "Asking politely: indirect questions"
+  es: "Preguntar con cortesía: preguntas indirectas"
 examples:
   - de: Können Sie mir sagen, wann der Bus abfährt?
     en: Can you tell me when the bus leaves?
+    es: "¿Me puede decir cuándo sale el autobús?"
   - de: Ich möchte wissen, wie viel die Reise kostet.
     en: I'd like to know how much the trip costs.
+    es: Me gustaría saber cuánto cuesta el viaje.
   - de: Wissen Sie schon, wo die Kinder übernachten?
     en: Do you already know where the children are staying?
+    es: "¿Sabe ya dónde se alojan los niños?"
   - de: Ich wollte fragen, ob die Eltern mitfahren dürfen.
     en: I wanted to ask whether parents are allowed to come along.
+    es: Quería preguntar si los padres pueden ir también.
   - de: Wissen Sie, ob das Essen inklusive ist?
     en: Do you know whether food is included?
+    es: "¿Sabe si la comida está incluida?"
 tables:
-  - title: {de: Direkt und indirekt, en: Direct and indirect}
+  - title: {de: Direkt und indirekt, en: Direct and indirect, es: Directo e indirecto}
     columns: [direkte Frage, indirekte Frage]
     rows:
       - ["Wann fährt der Bus ab?", "Können Sie mir sagen, wann der Bus abfährt?"]
@@ -25,7 +31,7 @@ tables:
       - ["Wie viel kostet die Reise?", "Ich möchte wissen, wie viel die Reise kostet."]
       - ["Dürfen die Eltern mitfahren?", "Ich wollte fragen, ob die Eltern mitfahren dürfen."]
       - ["Ist das Essen inklusive?", "Wissen Sie, ob das Essen inklusive ist?"]
-  - title: {de: Einleitungen, en: Opening phrases}
+  - title: {de: Einleitungen, en: Opening phrases, es: Fórmulas para empezar}
     columns: [Satzanfang, en]
     rows:
       - ["Können Sie mir sagen, …", "Can you tell me …"]

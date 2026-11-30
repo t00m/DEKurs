@@ -7,34 +7,36 @@
   pos: adverb
   level: A1
   lemma: links
-  translations: {en: "left, on the left"}
+  translations: {en: "left, on the left", es: "izquierda, a la izquierda"}
   examples:
     - de: Daniel spielt links.
       en: Daniel plays on the left.
+      es: Daniel juega por la izquierda.
 
 - id: word.rechts
   type: word
   pos: adverb
   level: A1
   lemma: rechts
-  translations: {en: "right, on the right"}
+  translations: {en: "right, on the right", es: "derecha, a la derecha"}
 
 - id: word.aus
   type: word
   pos: adverb
   level: A1
   lemma: aus
-  translations: {en: "out (of play)"}
+  translations: {en: "out (of play)", es: fuera (del campo)}
   examples:
     - de: Der Ball ist aus.
       en: The ball is out.
+      es: El balón está fuera.
 
 - id: word.auf-welcher-position
   type: word
   pos: phrase
   level: A1
   lemma: Auf welcher Position spielst du?
-  translations: {en: "Which position do you play?"}
+  translations: {en: "Which position do you play?", es: "¿En qué posición juegas?"}
   notes: "Answer: *Ich spiele Linksaußen.* / *Ich bin Torwart.* — without an article."
 
 # --- On the court --------------------------------------------------------------
@@ -43,21 +45,21 @@
   pos: adjective
   level: A1
   lemma: frei
-  translations: {en: "free, open (not marked)"}
+  translations: {en: "free, open (not marked)", es: "libre, solo (sin marcar)"}
 
 - id: word.hier-frei
   type: word
   pos: phrase
   level: A1
   lemma: Hier! Ich bin frei!
-  translations: {en: "Here! I'm open!"}
+  translations: {en: "Here! I'm open!", es: "¡Aquí! ¡Estoy solo!"}
 
 - id: word.schnell
   type: word
   pos: adjective
   level: A1
   lemma: schnell
-  translations: {en: "fast, quick"}
+  translations: {en: "fast, quick", es: rápido}
   comparison: {comparative: schneller, superlative: am schnellsten}
 
 - id: word.stark
@@ -65,7 +67,7 @@
   pos: adjective
   level: A1
   lemma: stark
-  translations: {en: strong}
+  translations: {en: strong, es: fuerte}
   comparison: {comparative: stärker, superlative: am stärksten}
   notes: "Also praise — *Stark gespielt!* (Well played!)"
 
@@ -74,7 +76,7 @@
   pos: adjective
   level: A2
   lemma: fair
-  translations: {en: fair}
+  translations: {en: fair, es: "justo, limpio"}
   notes: "Pronounced like English. *Das war nicht fair!*"
 
 - id: word.vorbei
@@ -82,12 +84,14 @@
   pos: adverb
   level: A2
   lemma: vorbei
-  translations: {en: "wide, missed; over (finished)"}
+  translations: {en: "wide, missed; over (finished)", es: "fuera, fallado; terminado"}
   examples:
     - de: Vorbei! Der Ball geht neben das Tor.
       en: Missed! The ball goes wide of the goal.
+      es: "¡Fuera! El balón pasa al lado de la portería."
     - de: Das Spiel ist vorbei.
       en: The game is over.
+      es: Se acabó el partido.
 
 # --- Referee -------------------------------------------------------------------
 - id: word.gelbe-karte
@@ -95,7 +99,7 @@
   pos: phrase
   level: A1
   lemma: die Gelbe Karte
-  translations: {en: the yellow card}
+  translations: {en: the yellow card, es: la tarjeta amarilla}
   notes: "A warning. *Der Schiedsrichter zeigt Gelb.* (The referee shows yellow.)"
 
 - id: word.rote-karte
@@ -103,7 +107,7 @@
   pos: phrase
   level: A1
   lemma: die Rote Karte
-  translations: {en: the red card}
+  translations: {en: the red card, es: la tarjeta roja}
   notes: The player must leave the court and may not play again in this game. After a red card the referee can also show a *Blaue Karte* (blue card) — then there is a report.
 
 # --- The game ------------------------------------------------------------------
@@ -112,10 +116,11 @@
   pos: phrase
   level: A1
   lemma: Es steht … zu …
-  translations: {en: "The score is … to …"}
+  translations: {en: "The score is … to …", es: "Van … a …"}
   examples:
     - de: Es steht fünfzehn zu zwölf.
       en: The score is fifteen–twelve.
+      es: Van quince a doce.
 
 - id: word.gegen
   type: word
@@ -123,17 +128,19 @@
   level: A1
   lemma: gegen
   governs: akk
-  translations: {en: against}
+  translations: {en: against, es: contra}
   examples:
     - de: Am Samstag spielen wir gegen den TV Neustadt.
       en: On Saturday we play against TV Neustadt.
+      es: El sábado jugamos contra el TV Neustadt.
 
 - id: word.wie-lange-dauert
   type: word
   pos: phrase
   level: A1
   lemma: Wie lange dauert …?
-  translations: {en: "How long does … last?"}
+  translations: {en: "How long does … last?", es: "¿Cuánto dura…?"}
   examples:
     - de: Wie lange dauert eine Halbzeit?
       en: How long does one half last?
+      es: "¿Cuánto dura una parte?"

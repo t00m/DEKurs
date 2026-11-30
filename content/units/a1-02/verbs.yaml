@@ -10,10 +10,11 @@
   praeteritum: verkaufte
   governs: akk
   present: {ich: verkaufe, du: verkaufst, er: verkauft, wir: verkaufen, ihr: verkauft, sie: verkaufen}
-  translations: {en: to sell}
+  translations: {en: to sell, es: vender}
   examples:
     - de: Wir verkaufen Kaffee und Kuchen.
       en: We are selling coffee and cake.
+      es: Vendemos café y tarta.
 
 - id: verb.kaufen
   type: verb
@@ -24,7 +25,7 @@
   praeteritum: kaufte
   governs: akk
   present: {ich: kaufe, du: kaufst, er: kauft, wir: kaufen, ihr: kauft, sie: kaufen}
-  translations: {en: to buy}
+  translations: {en: to buy, es: comprar}
 
 - id: verb.backen
   type: verb
@@ -36,11 +37,12 @@
   irregular: true
   governs: akk
   present: {ich: backe, du: backst, er: backt, wir: backen, ihr: backt, sie: backen}
-  translations: {en: to bake}
+  translations: {en: to bake, es: hornear}
   notes: The older forms *du bäckst*, *er bäckt* are also correct.
   examples:
     - de: Meine Frau backt einen Apfelkuchen.
       en: My wife is baking an apple cake.
+      es: Mi mujer está haciendo una tarta de manzana.
 
 - id: verb.moechten
   type: verb
@@ -52,15 +54,17 @@
   irregular: true
   governs: akk
   present: {ich: möchte, du: möchtest, er: möchte, wir: möchten, ihr: möchtet, sie: möchten}
-  translations: {en: would like}
+  translations: {en: would like, es: "querer, desear (forma cortés)"}
   notes: |
     *möchten* is the polite form of *mögen*. It has no past of its own: for the past use *wollte* (from *wollen*).
     Note: *er/sie/es möchte* has no *-t*.
   examples:
     - de: Was möchten Sie?
       en: What would you like?
+      es: "¿Qué desea?"
     - de: Möchtest du einen Kakao?
       en: Would you like a hot chocolate?
+      es: "¿Quieres un cacao?"
 
 - id: verb.geben
   type: verb
@@ -72,10 +76,11 @@
   irregular: true
   governs: dat + akk
   present: {ich: gebe, du: gibst, er: gibt, wir: geben, ihr: gebt, sie: geben}
-  translations: {en: to give}
+  translations: {en: to give, es: dar}
   examples:
     - de: Geben Sie mir bitte zwei Brezeln.
       en: Please give me two pretzels.
+      es: "Deme dos pretzels, por favor."
 
 - id: verb.zurueckgeben
   type: verb
@@ -88,10 +93,11 @@
   irregular: true
   governs: dat + akk
   present: {ich: gebe zurück, du: gibst zurück, er: gibt zurück, wir: geben zurück, ihr: gebt zurück, sie: geben zurück}
-  translations: {en: to give back}
+  translations: {en: to give back, es: devolver}
   examples:
     - de: Ich gebe Ihnen drei Euro zurück.
       en: Here are three euros change.
+      es: Aquí tiene tres euros de cambio.
 
 - id: verb.bekommen
   type: verb
@@ -103,13 +109,15 @@
   irregular: true
   governs: akk
   present: {ich: bekomme, du: bekommst, er: bekommt, wir: bekommen, ihr: bekommt, sie: bekommen}
-  translations: {en: "to get, to receive"}
+  translations: {en: "to get, to receive", es: "recibir, obtener"}
   notes: False friend — *bekommen* does **not** mean "to become" (that is *werden*).
   examples:
     - de: Sie bekommen sechs Euro fünfzig zurück.
       en: You get six euros fifty back.
+      es: Le devuelvo seis euros con cincuenta.
     - de: Was bekommen Sie?
       en: What can I get you?
+      es: "¿Qué le pongo?"
 
 - id: verb.wechseln
   type: verb
@@ -120,10 +128,11 @@
   praeteritum: wechselte
   governs: akk
   present: {ich: wechsle, du: wechselst, er: wechselt, wir: wechseln, ihr: wechselt, sie: wechseln}
-  translations: {en: "to change (money)"}
+  translations: {en: "to change (money)", es: cambiar (dinero)}
   examples:
     - de: Können Sie fünfzig Euro wechseln?
       en: Can you change fifty euros?
+      es: "¿Me puede cambiar cincuenta euros?"
 
 - id: verb.koennen
   type: verb
@@ -134,7 +143,7 @@
   praeteritum: konnte
   irregular: true
   present: {ich: kann, du: kannst, er: kann, wir: können, ihr: könnt, sie: können}
-  translations: {en: "can, to be able to"}
+  translations: {en: "can, to be able to", es: "poder, saber (hacer algo)"}
   notes: Modal verb — the second verb goes to the **end** in the infinitive — *Kann ich mit Karte **bezahlen**?*
 
 - id: verb.spielen
@@ -146,7 +155,7 @@
   praeteritum: spielte
   governs: akk
   present: {ich: spiele, du: spielst, er: spielt, wir: spielen, ihr: spielt, sie: spielen}
-  translations: {en: to play}
+  translations: {en: to play, es: jugar}
 
 - id: verb.brauchen
   type: verb
@@ -157,7 +166,8 @@
   praeteritum: brauchte
   governs: akk
   present: {ich: brauche, du: brauchst, er: braucht, wir: brauchen, ihr: braucht, sie: brauchen}
-  translations: {en: to need}
+  translations: {en: to need, es: necesitar}
   examples:
     - de: Brauchen Sie eine Serviette?
       en: Do you need a napkin?
+      es: "¿Necesitas una servilleta?"

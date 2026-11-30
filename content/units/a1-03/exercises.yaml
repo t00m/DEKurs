@@ -7,7 +7,7 @@
   kind: cloze
   level: A1
   text: "{{Mein}} Sohn heißt Daniel. Er hat die Nummer elf."
-  translations: {en: My son is called Daniel. He's number eleven.}
+  translations: {en: My son is called Daniel. He's number eleven., es: Mi hijo se llama Daniel. Lleva el número once.}
   items: [grammar.possessivartikel, noun.sohn]
 
 - id: exercise.a1-03-cloze-2
@@ -15,7 +15,7 @@
   kind: cloze
   level: A1
   text: Wir wohnen seit {{einem}} Jahr hier.
-  translations: {en: We have been living here for a year.}
+  translations: {en: We have been living here for a year., es: Vivimos aquí desde hace un año.}
   items: [grammar.seit-wann, word.seit, verb.wohnen]
 
 - id: exercise.a1-03-cloze-3
@@ -23,14 +23,14 @@
   kind: cloze
   level: A1
   text: Ich {{spreche}} ein bisschen Deutsch.
-  translations: {en: I speak a little German.}
+  translations: {en: I speak a little German., es: Hablo un poco de alemán.}
   items: [verb.sprechen, word.ein-bisschen]
 
 - id: exercise.a1-03-choice-1
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Eine Mutter sagt: „Ich bin Sabine.“ Was antworten Sie?", en: "A mother says: \"I'm Sabine.\" What do you answer?"}
+  prompt: {de: "Eine Mutter sagt: „Ich bin Sabine.“ Was antworten Sie?", en: "A mother says: \"I'm Sabine.\" What do you answer?", es: "Una madre dice: «Soy Sabine». ¿Qué respondes?"}
   options: ["Freut mich! Ich bin Javier.", "Gut gespielt!", "Bis dann!"]
   answer: 0
   items: [word.freut-mich]
@@ -39,7 +39,7 @@
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Sie verstehen den Satz nicht. Was sagen Sie?", en: "You don't understand the sentence. What do you say?"}
+  prompt: {de: "Sie verstehen den Satz nicht. Was sagen Sie?", en: "You don't understand the sentence. What do you say?", es: "No entiendes la frase. ¿Qué dices?"}
   options: ["Noch einmal, bitte.", "Weiter so!", "Herzlichen Glückwunsch!"]
   answer: 0
   items: [word.noch-einmal-bitte]
@@ -48,7 +48,7 @@
   type: exercise
   kind: free_text
   level: A1
-  prompt: {de: "Stellen Sie sich vor: Name, Kind, woher Sie kommen.", en: "Introduce yourself: your name, your child, where you come from."}
+  prompt: {de: "Stellen Sie sich vor: Name, Kind, woher Sie kommen.", en: "Introduce yourself: your name, your child, where you come from.", es: "Preséntate: tu nombre, tu hijo, de dónde eres."}
   model_answer: Hallo, ich bin Javier. Ich bin der Vater von Daniel. Ich komme aus Spanien.
   items: [verb.heissen, verb.kommen, noun.vater]
 
@@ -58,7 +58,7 @@
   kind: cloze
   level: A1
   text: "Wie alt ist {{deine}} Tochter?"
-  translations: {en: "How old is your daughter?"}
+  translations: {en: "How old is your daughter?", es: "¿Cuántos años tiene tu hija?"}
   items: [grammar.possessivartikel, noun.tochter]
 
 - id: exercise.a1-03-cloze-5
@@ -66,14 +66,14 @@
   kind: cloze
   level: A1
   text: Daniel spielt seit drei {{Jahren}} Handball.
-  translations: {en: Daniel has been playing handball for three years.}
+  translations: {en: Daniel has been playing handball for three years., es: Daniel juega al balonmano desde hace tres años.}
   items: [grammar.seit-wann, noun.jahr]
 
 - id: exercise.a1-03-choice-3
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Das ist Sabine. ___ Sohn heißt Leon.", en: "This is Sabine. ___ son is called Leon."}
+  prompt: {de: "Das ist Sabine. ___ Sohn heißt Leon.", en: "This is Sabine. ___ son is called Leon.", es: Esta es Sabine. ___ hijo se llama Leon.}
   options: [Ihr, Sein, Mein]
   answer: 0
   items: [grammar.possessivartikel]
@@ -82,7 +82,7 @@
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Das Training ist jede Woche am Dienstag. Wie sagt man das?", en: "Practice is on Tuesday every week. How do you say that?"}
+  prompt: {de: "Das Training ist jede Woche am Dienstag. Wie sagt man das?", en: "Practice is on Tuesday every week. How do you say that?", es: "El entrenamiento es todos los martes. ¿Cómo se dice?"}
   options: ["Das Training ist dienstags.", "Das Training ist um Dienstag.", "Das Training ist seit Dienstag."]
   answer: 0
   items: [grammar.tage-und-uhrzeit, noun.training]
@@ -93,7 +93,7 @@
   kind: cloze
   level: A1
   text: "{{Los}}, Jungs! {{Weiter}} so!"
-  translations: {en: "Come on, boys! Keep it up!"}
+  translations: {en: "Come on, boys! Keep it up!", es: "¡Vamos, chicos! ¡Seguid así!"}
   items: [word.los, word.weiter-so]
 
 - id: exercise.a1-03-cloze-7
@@ -101,14 +101,14 @@
   kind: cloze
   level: A2
   text: Leon ist Torwart. Er {{hält}} den Siebenmeter!
-  translations: {en: Leon is the goalkeeper. He saves the penalty!}
+  translations: {en: Leon is the goalkeeper. He saves the penalty!, es: "Leon es el portero. ¡Para el penalti!"}
   items: [verb.halten, noun.siebenmeter, noun.torwart]
 
 - id: exercise.a1-03-choice-5
   type: exercise
   kind: choice
   level: A2
-  prompt: {de: "Es steht 15 zu 15. Was ist das?", en: "The score is 15–15. What is that?"}
+  prompt: {de: "Es steht 15 zu 15. Was ist das?", en: "The score is 15–15. What is that?", es: "El marcador es 15–15. ¿Qué es eso?"}
   options: [unentschieden, knapp, auswärts]
   answer: 0
   items: [word.unentschieden]
@@ -117,7 +117,7 @@
   type: exercise
   kind: choice
   level: A2
-  prompt: {de: "Ihre Mannschaft hat 12 Tore, die anderen haben 9. Was sagen Sie?", en: "Your team has 12 goals, the others have 9. What do you say?"}
+  prompt: {de: "Ihre Mannschaft hat 12 Tore, die anderen haben 9. Was sagen Sie?", en: "Your team has 12 goals, the others have 9. What do you say?", es: "Tu equipo tiene 12 goles y los otros 9. ¿Qué dices?"}
   options: ["Wir liegen vorne.", "Wir liegen hinten.", "Es ist unentschieden."]
   answer: 0
   items: [word.wir-liegen-vorne]
@@ -128,7 +128,7 @@
   kind: cloze
   level: A1
   text: Das Spiel ist {{am}} Samstag {{um}} elf Uhr.
-  translations: {en: The game is on Saturday at eleven o'clock.}
+  translations: {en: The game is on Saturday at eleven o'clock., es: El partido es el sábado a las once.}
   items: [grammar.tage-und-uhrzeit, noun.samstag, noun.uhr]
 
 - id: exercise.a1-03-cloze-9
@@ -136,14 +136,14 @@
   kind: cloze
   level: A1
   text: Ich {{hole}} Leon um zehn Uhr {{ab}}.
-  translations: {en: I'll pick Leon up at ten o'clock.}
+  translations: {en: I'll pick Leon up at ten o'clock., es: Recojo a Leon a las diez.}
   items: [verb.abholen]
 
 - id: exercise.a1-03-choice-7
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Wie spät ist es? „halb elf“", en: "What time is it? \"halb elf\""}
+  prompt: {de: "Wie spät ist es? „halb elf“", en: "What time is it? \"halb elf\"", es: "¿Qué hora es? «halb elf»"}
   options: ["10:30", "11:30", "11:15"]
   answer: 0
   items: [grammar.tage-und-uhrzeit]
@@ -152,7 +152,7 @@
   type: exercise
   kind: free_text
   level: A1
-  prompt: {de: "Fragen Sie eine Mutter: Kann sie Ihren Sohn am Samstag mitnehmen?", en: "Ask a mother whether she can take your son along on Saturday."}
+  prompt: {de: "Fragen Sie eine Mutter: Kann sie Ihren Sohn am Samstag mitnehmen?", en: "Ask a mother whether she can take your son along on Saturday.", es: Pregunta a una madre si puede llevar a tu hijo el sábado.}
   model_answer: Kannst du am Samstag meinen Sohn mitnehmen?
   items: [verb.koennen, verb.mitnehmen, grammar.possessivartikel]
 
@@ -162,7 +162,7 @@
   kind: cloze
   level: A2
   text: Wir {{haben}} gewonnen! Daniel hat fünf Tore {{geworfen}}.
-  translations: {en: We won! Daniel scored five goals.}
+  translations: {en: We won! Daniel scored five goals., es: "¡Hemos ganado! Daniel ha marcado cinco goles."}
   items: [grammar.perfekt-beim-sport, verb.gewinnen, verb.werfen]
 
 - id: exercise.a1-03-cloze-11
@@ -170,14 +170,14 @@
   kind: cloze
   level: A2
   text: Wir {{sind}} mit dem Auto nach Neustadt gefahren.
-  translations: {en: We drove to Neustadt.}
+  translations: {en: We drove to Neustadt., es: Hemos ido a Neustadt (en coche).}
   items: [grammar.perfekt-beim-sport, verb.fahren]
 
 - id: exercise.a1-03-choice-8
   type: exercise
   kind: choice
   level: A2
-  prompt: {de: "Die Mannschaft von einer Mutter hat verloren. Was sagen Sie?", en: "Another mother's team has lost. What do you say?"}
+  prompt: {de: "Die Mannschaft von einer Mutter hat verloren. Was sagen Sie?", en: "Another mother's team has lost. What do you say?", es: "El equipo de otra madre ha perdido. ¿Qué le dices?"}
   options: ["Beim nächsten Mal klappt's!", "Herzlichen Glückwunsch!", "Weiter so!"]
   answer: 0
   items: [word.beim-naechsten-mal]
@@ -186,6 +186,6 @@
   type: exercise
   kind: free_text
   level: A2
-  prompt: {de: "Erzählen Sie im Perfekt: Ihre Mannschaft hat gewonnen, Ihr Sohn hat drei Tore geworfen.", en: "Tell in the perfect tense: your team won, your son scored three goals."}
+  prompt: {de: "Erzählen Sie im Perfekt: Ihre Mannschaft hat gewonnen, Ihr Sohn hat drei Tore geworfen.", en: "Tell in the perfect tense: your team won, your son scored three goals.", es: "Cuéntalo en Perfekt: tu equipo ha ganado y tu hijo ha marcado tres goles."}
   model_answer: Wir haben gewonnen! Mein Sohn hat drei Tore geworfen.
   items: [grammar.perfekt-beim-sport, verb.gewinnen, verb.werfen]

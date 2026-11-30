@@ -10,10 +10,11 @@
   lemma: Supermarkt
   gender: m
   plural: Supermärkte
-  translations: {en: supermarket}
+  translations: {en: supermarket, es: supermercado}
   examples:
     - de: Der Supermarkt ist bis 22 Uhr geöffnet.
       en: The supermarket is open until 10 pm.
+      es: El supermercado abre hasta las diez de la noche.
 
 - id: noun.obst
   type: noun
@@ -21,10 +22,11 @@
   lemma: Obst
   gender: n
   plural: null
-  translations: {en: fruit}
+  translations: {en: fruit, es: fruta}
   examples:
     - de: Wo finde ich Obst und Gemüse?
       en: Where can I find fruit and vegetables?
+      es: "¿Dónde encuentro la fruta y la verdura?"
 
 - id: noun.gemuese
   type: noun
@@ -32,10 +34,11 @@
   lemma: Gemüse
   gender: n
   plural: null
-  translations: {en: vegetables}
+  translations: {en: vegetables, es: verdura}
   examples:
     - de: Das Gemüse ist heute sehr frisch.
       en: The vegetables are very fresh today.
+      es: La verdura está muy fresca hoy.
 
 - id: noun.apfel
   type: noun
@@ -43,10 +46,11 @@
   lemma: Apfel
   gender: m
   plural: Äpfel
-  translations: {en: apple}
+  translations: {en: apple, es: manzana}
   examples:
     - de: Ich brauche ein Kilo Äpfel.
       en: I need a kilo of apples.
+      es: Necesito un kilo de manzanas.
 
 - id: noun.banane
   type: noun
@@ -54,10 +58,11 @@
   lemma: Banane
   gender: f
   plural: Bananen
-  translations: {en: banana}
+  translations: {en: banana, es: plátano}
   examples:
     - de: Die Bananen sind im Angebot.
       en: The bananas are on special offer.
+      es: Los plátanos están de oferta.
 
 - id: noun.tomate
   type: noun
@@ -65,10 +70,11 @@
   lemma: Tomate
   gender: f
   plural: Tomaten
-  translations: {en: tomato}
+  translations: {en: tomato, es: tomate}
   examples:
     - de: Was kosten die Tomaten?
       en: How much are the tomatoes?
+      es: "¿Cuánto cuestan los tomates?"
 
 - id: noun.kartoffel
   type: noun
@@ -76,10 +82,11 @@
   lemma: Kartoffel
   gender: f
   plural: Kartoffeln
-  translations: {en: potato}
+  translations: {en: potato, es: patata}
   examples:
     - de: Wir kaufen zwei Kilo Kartoffeln.
       en: We are buying two kilos of potatoes.
+      es: Compramos dos kilos de patatas.
 
 - id: noun.gurke
   type: noun
@@ -87,10 +94,11 @@
   lemma: Gurke
   gender: f
   plural: Gurken
-  translations: {en: cucumber}
+  translations: {en: cucumber, es: pepino}
   examples:
     - de: Eine Gurke kostet neunundsechzig Cent.
       en: A cucumber costs sixty-nine cents.
+      es: Un pepino cuesta sesenta y nueve céntimos.
 
 - id: noun.zwiebel
   type: noun
@@ -98,10 +106,11 @@
   lemma: Zwiebel
   gender: f
   plural: Zwiebeln
-  translations: {en: onion}
+  translations: {en: onion, es: cebolla}
   examples:
     - de: Haben Sie rote Zwiebeln?
       en: Do you have red onions?
+      es: "¿Tienen cebollas moradas?"
 
 - id: noun.kaese
   type: noun
@@ -109,11 +118,12 @@
   lemma: Käse
   gender: m
   plural: null
-  translations: {en: cheese}
+  translations: {en: cheese, es: queso}
   notes: For several kinds of cheese, German uses *die Käsesorten*.
   examples:
     - de: Der Käse liegt im Kühlregal.
       en: The cheese is in the chiller cabinet.
+      es: El queso está en la nevera (del súper).
 
 - id: noun.wurst
   type: noun
@@ -121,10 +131,11 @@
   lemma: Wurst
   gender: f
   plural: Würste
-  translations: {en: "sausage; cold cuts"}
+  translations: {en: "sausage; cold cuts", es: "salchicha; embutido"}
   examples:
     - de: Mein Sohn isst gern Wurst.
       en: My son likes eating sausage.
+      es: A mi hijo le gusta el embutido.
 
 - id: noun.butter
   type: noun
@@ -132,10 +143,11 @@
   lemma: Butter
   gender: f
   plural: null
-  translations: {en: butter}
+  translations: {en: butter, es: mantequilla}
   examples:
     - de: Wir haben keine Butter mehr.
       en: We have no butter left.
+      es: Ya no tenemos mantequilla.
 
 - id: noun.joghurt
   type: noun
@@ -143,11 +155,12 @@
   lemma: Joghurt
   gender: m
   plural: Joghurts
-  translations: {en: yoghurt}
+  translations: {en: yoghurt, es: yogur}
   notes: "*das Joghurt* is also correct, especially in Austria."
   examples:
     - de: Ein Joghurt kostet fünfzig Cent.
       en: A yoghurt costs fifty cents.
+      es: Un yogur cuesta cincuenta céntimos.
 
 - id: noun.nudel
   type: noun
@@ -155,11 +168,12 @@
   lemma: Nudel
   gender: f
   plural: Nudeln
-  translations: {en: "noodle; (plural) pasta"}
+  translations: {en: "noodle; (plural) pasta", es: "fideo; (en plural) pasta"}
   notes: Usually in the plural, *die Nudeln* (pasta).
   examples:
     - de: Wo finde ich die Nudeln?
       en: Where can I find the pasta?
+      es: "¿Dónde encuentro la pasta?"
 
 - id: noun.reis
   type: noun
@@ -167,10 +181,11 @@
   lemma: Reis
   gender: m
   plural: null
-  translations: {en: rice}
+  translations: {en: rice, es: arroz}
   examples:
     - de: Der Reis steht neben den Nudeln.
       en: The rice is next to the pasta.
+      es: El arroz está al lado de la pasta.
 
 - id: noun.fleisch
   type: noun
@@ -178,10 +193,11 @@
   lemma: Fleisch
   gender: n
   plural: null
-  translations: {en: meat}
+  translations: {en: meat, es: carne}
   examples:
     - de: Ich esse kein Fleisch.
       en: I don't eat meat.
+      es: No como carne.
 
 - id: noun.fisch
   type: noun
@@ -189,10 +205,11 @@
   lemma: Fisch
   gender: m
   plural: Fische
-  translations: {en: fish}
+  translations: {en: fish, es: pescado}
   examples:
     - de: Gibt es hier frischen Fisch?
       en: Is there fresh fish here?
+      es: "¿Hay pescado fresco aquí?"
 
 # --- Quantities and packaging ------------------------------------------------
 - id: noun.kilo
@@ -201,11 +218,12 @@
   lemma: Kilo
   gender: n
   plural: Kilos
-  translations: {en: "kilo, kilogram"}
+  translations: {en: "kilo, kilogram", es: "kilo, kilogramo"}
   notes: After a number the singular is used — *zwei Kilo Äpfel*.
   examples:
     - de: Ein Kilo Tomaten kostet drei Euro.
       en: A kilo of tomatoes costs three euros.
+      es: Un kilo de tomates cuesta tres euros.
 
 - id: noun.gramm
   type: noun
@@ -213,11 +231,12 @@
   lemma: Gramm
   gender: n
   plural: null
-  translations: {en: gram}
+  translations: {en: gram, es: gramo}
   notes: After a number it stays unchanged — *zweihundert Gramm Käse*.
   examples:
     - de: Ich hätte gern zweihundert Gramm Käse.
       en: I'd like two hundred grams of cheese.
+      es: Quería doscientos gramos de queso.
 
 - id: noun.liter
   type: noun
@@ -225,11 +244,12 @@
   lemma: Liter
   gender: m
   plural: Liter
-  translations: {en: litre}
+  translations: {en: litre, es: litro}
   notes: "*das Liter* is also heard in everyday speech."
   examples:
     - de: Ein Liter Milch kostet einen Euro.
       en: A litre of milk costs one euro.
+      es: Un litro de leche cuesta un euro.
 
 - id: noun.packung
   type: noun
@@ -237,10 +257,11 @@
   lemma: Packung
   gender: f
   plural: Packungen
-  translations: {en: "packet, pack"}
+  translations: {en: "packet, pack", es: "paquete, envase"}
   examples:
     - de: Ich nehme eine Packung Reis.
       en: I'll take a packet of rice.
+      es: Me llevo un paquete de arroz.
 
 - id: noun.flasche
   type: noun
@@ -248,10 +269,11 @@
   lemma: Flasche
   gender: f
   plural: Flaschen
-  translations: {en: bottle}
+  translations: {en: bottle, es: botella}
   examples:
     - de: Wir brauchen sechs Flaschen Wasser.
       en: We need six bottles of water.
+      es: Necesitamos seis botellas de agua.
 
 - id: noun.dose
   type: noun
@@ -259,10 +281,11 @@
   lemma: Dose
   gender: f
   plural: Dosen
-  translations: {en: "tin, can"}
+  translations: {en: "tin, can", es: lata}
   examples:
     - de: Eine Dose Tomaten, bitte.
       en: A tin of tomatoes, please.
+      es: "Una lata de tomate, por favor."
 
 - id: noun.tuete
   type: noun
@@ -270,10 +293,11 @@
   lemma: Tüte
   gender: f
   plural: Tüten
-  translations: {en: "bag (plastic or paper)"}
+  translations: {en: "bag (plastic or paper)", es: bolsa (de plástico o de papel)}
   examples:
     - de: Brauchen Sie eine Tüte?
       en: Do you need a bag?
+      es: "¿Necesita una bolsa?"
 
 # --- In the shop -----------------------------------------------------------------
 - id: noun.regal
@@ -282,10 +306,11 @@
   lemma: Regal
   gender: n
   plural: Regale
-  translations: {en: shelf}
+  translations: {en: shelf, es: "estantería, estante"}
   examples:
     - de: Die Eier stehen im Regal links.
       en: The eggs are on the shelf on the left.
+      es: Los huevos están en la estantería de la izquierda.
 
 - id: noun.gang
   type: noun
@@ -293,10 +318,11 @@
   lemma: Gang
   gender: m
   plural: Gänge
-  translations: {en: aisle}
+  translations: {en: aisle, es: pasillo}
   examples:
     - de: Der Kaffee ist im nächsten Gang.
       en: The coffee is in the next aisle.
+      es: El café está en el siguiente pasillo.
 
 - id: noun.kuehlregal
   type: noun
@@ -304,10 +330,11 @@
   lemma: Kühlregal
   gender: n
   plural: Kühlregale
-  translations: {en: "chiller cabinet, refrigerated shelf"}
+  translations: {en: "chiller cabinet, refrigerated shelf", es: "nevera, mueble refrigerado"}
   examples:
     - de: Die Butter ist im Kühlregal.
       en: The butter is in the chiller cabinet.
+      es: La mantequilla está en la nevera (del súper).
 
 - id: noun.einkaufswagen
   type: noun
@@ -315,11 +342,12 @@
   lemma: Einkaufswagen
   gender: m
   plural: Einkaufswagen
-  translations: {en: "shopping trolley, cart"}
+  translations: {en: "shopping trolley, cart", es: carro de la compra}
   notes: Many trolleys need a one-euro coin or a token (*der Chip*).
   examples:
     - de: Hast du einen Euro für den Einkaufswagen?
       en: Do you have a euro for the trolley?
+      es: "¿Tienes un euro para el carro?"
 
 - id: noun.korb
   type: noun
@@ -327,10 +355,11 @@
   lemma: Korb
   gender: m
   plural: Körbe
-  translations: {en: basket}
+  translations: {en: basket, es: cesta}
   examples:
     - de: Ich nehme nur einen Korb.
       en: I'll just take a basket.
+      es: Me llevo solo una cesta.
 
 - id: noun.einkaufszettel
   type: noun
@@ -338,10 +367,11 @@
   lemma: Einkaufszettel
   gender: m
   plural: Einkaufszettel
-  translations: {en: shopping list}
+  translations: {en: shopping list, es: lista de la compra}
   examples:
     - de: Wo ist mein Einkaufszettel?
       en: Where is my shopping list?
+      es: "¿Dónde está mi lista de la compra?"
 
 - id: noun.angebot
   type: noun
@@ -349,10 +379,11 @@
   lemma: Angebot
   gender: n
   plural: Angebote
-  translations: {en: "offer, special offer"}
+  translations: {en: "offer, special offer", es: oferta}
   examples:
     - de: Der Kaffee ist diese Woche im Angebot.
       en: The coffee is on special offer this week.
+      es: Esta semana el café está de oferta.
 
 - id: noun.mitarbeiter
   type: noun
@@ -360,10 +391,11 @@
   lemma: Mitarbeiter
   gender: m
   plural: Mitarbeiter
-  translations: {en: "employee, member of staff"}
+  translations: {en: "employee, member of staff", es: empleado}
   examples:
     - de: Fragen Sie bitte einen Mitarbeiter.
       en: Please ask a member of staff.
+      es: "Pregunte a un empleado, por favor."
 
 - id: noun.mitarbeiterin
   type: noun
@@ -371,10 +403,11 @@
   lemma: Mitarbeiterin
   gender: f
   plural: Mitarbeiterinnen
-  translations: {en: "employee, member of staff (female)"}
+  translations: {en: "employee, member of staff (female)", es: empleada}
   examples:
     - de: Die Mitarbeiterin zeigt mir die Eier.
       en: The employee shows me the eggs.
+      es: La empleada me enseña los huevos.
 
 # --- At the checkout ---------------------------------------------------------------
 - id: noun.kassierer
@@ -383,10 +416,11 @@
   lemma: Kassierer
   gender: m
   plural: Kassierer
-  translations: {en: cashier}
+  translations: {en: cashier, es: cajero}
   examples:
     - de: Der Kassierer ist sehr freundlich.
       en: The cashier is very friendly.
+      es: El cajero es muy amable.
 
 - id: noun.kassiererin
   type: noun
@@ -394,10 +428,11 @@
   lemma: Kassiererin
   gender: f
   plural: Kassiererinnen
-  translations: {en: "cashier (female)"}
+  translations: {en: "cashier (female)", es: cajera}
   examples:
     - de: Die Kassiererin fragt nach der Kundenkarte.
       en: The cashier asks for the loyalty card.
+      es: La cajera pide la tarjeta de cliente.
 
 - id: noun.kassenbon
   type: noun
@@ -405,11 +440,12 @@
   lemma: Kassenbon
   gender: m
   plural: Kassenbons
-  translations: {en: "receipt, till receipt"}
+  translations: {en: "receipt, till receipt", es: tique de compra}
   notes: Often just *der Bon*. *Der Kassenzettel* means the same.
   examples:
     - de: Den Kassenbon brauche ich nicht.
       en: I don't need the receipt.
+      es: No necesito el tique.
 
 - id: noun.kundenkarte
   type: noun
@@ -417,10 +453,11 @@
   lemma: Kundenkarte
   gender: f
   plural: Kundenkarten
-  translations: {en: "loyalty card, customer card"}
+  translations: {en: "loyalty card, customer card", es: tarjeta de cliente}
   examples:
     - de: Haben Sie eine Kundenkarte?
       en: Do you have a loyalty card?
+      es: "¿Tiene tarjeta de cliente?"
 
 - id: noun.pfandbon
   type: noun
@@ -428,8 +465,9 @@
   lemma: Pfandbon
   gender: m
   plural: Pfandbons
-  translations: {en: deposit receipt}
+  translations: {en: deposit receipt, es: vale del envase (tique de la máquina de botellas)}
   notes: You get it from the bottle return machine (*der Pfandautomat*) and hand it in at the checkout.
   examples:
     - de: Ich habe noch einen Pfandbon.
       en: I've also got a deposit receipt.
+      es: También tengo un vale de envases.

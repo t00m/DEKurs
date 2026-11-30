@@ -12,10 +12,11 @@
   praeteritum: kaufte ein
   present: {ich: kaufe ein, du: kaufst ein, er: kauft ein, wir: kaufen ein, ihr: kauft ein, sie: kaufen ein}
   irregular: false
-  translations: {en: "to go shopping, to do the shopping"}
+  translations: {en: "to go shopping, to do the shopping", es: "hacer la compra, ir de compras"}
   examples:
     - de: Wir kaufen am Samstag ein.
       en: We do the shopping on Saturday.
+      es: Hacemos la compra el sábado.
 
 - id: verb.suchen
   type: verb
@@ -27,10 +28,11 @@
   present: {ich: suche, du: suchst, er: sucht, wir: suchen, ihr: sucht, sie: suchen}
   irregular: false
   governs: akk
-  translations: {en: to look for}
+  translations: {en: to look for, es: buscar}
   examples:
     - de: Entschuldigung, ich suche den Reis.
       en: Excuse me, I'm looking for the rice.
+      es: "Perdone, busco el arroz."
 
 - id: verb.stehen
   type: verb
@@ -41,11 +43,12 @@
   praeteritum: stand
   present: {ich: stehe, du: stehst, er: steht, wir: stehen, ihr: steht, sie: stehen}
   irregular: true
-  translations: {en: "to stand; to be (on a shelf)"}
+  translations: {en: "to stand; to be (on a shelf)", es: "estar de pie; estar (en un estante)"}
   notes: In southern Germany, Austria and Switzerland the Perfekt is formed with *sein* — *ich bin gestanden*.
   examples:
     - de: Die Milch steht im Kühlregal.
       en: The milk is in the chiller cabinet.
+      es: La leche está en la nevera.
 
 - id: verb.zahlen
   type: verb
@@ -56,11 +59,12 @@
   praeteritum: zahlte
   present: {ich: zahle, du: zahlst, er: zahlt, wir: zahlen, ihr: zahlt, sie: zahlen}
   irregular: false
-  translations: {en: to pay}
+  translations: {en: to pay, es: pagar}
   notes: Means the same as *bezahlen*. *Ich zahle bar* — I'm paying cash.
   examples:
     - de: Ich zahle mit Karte.
       en: I'm paying by card.
+      es: Pago con tarjeta.
 
 - id: verb.einpacken
   type: verb
@@ -73,7 +77,8 @@
   present: {ich: packe ein, du: packst ein, er: packt ein, wir: packen ein, ihr: packt ein, sie: packen ein}
   irregular: false
   governs: akk
-  translations: {en: "to pack (up), to bag"}
+  translations: {en: "to pack (up), to bag", es: "meter en la bolsa, empaquetar"}
   examples:
     - de: Ich packe die Sachen in die Tasche ein.
       en: I'm packing the things into my bag.
+      es: Meto las cosas en mi bolsa.

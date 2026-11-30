@@ -9,35 +9,38 @@
   pos: adjective
   level: A1
   lemma: frisch
-  translations: {en: fresh}
+  translations: {en: fresh, es: fresco}
   comparison: {comparative: frischer, superlative: am frischesten}
   examples:
     - de: Das Brot ist ganz frisch.
       en: The bread is really fresh.
+      es: El pan está muy fresco.
 
 - id: word.teuer
   type: word
   pos: adjective
   level: A1
   lemma: teuer
-  translations: {en: expensive}
+  translations: {en: expensive, es: caro}
   comparison: {comparative: teurer, superlative: am teuersten}
   notes: Before a noun the *e* drops out — *ein teurer Käse*, *teure Tomaten*.
   examples:
     - de: Der Fisch ist heute sehr teuer.
       en: The fish is very expensive today.
+      es: El pescado está muy caro hoy.
 
 - id: word.billig
   type: word
   pos: adjective
   level: A1
   lemma: billig
-  translations: {en: cheap}
+  translations: {en: cheap, es: barato}
   comparison: {comparative: billiger, superlative: am billigsten}
   notes: "*billig* can sound like \"cheap and bad\". *günstig* is a more positive word for a good price."
   examples:
     - de: Die Bananen sind heute billig.
       en: The bananas are cheap today.
+      es: Hoy los plátanos están baratos.
 
 # --- Finding things ---------------------------------------------------------------
 - id: word.entschuldigung
@@ -45,41 +48,45 @@
   pos: interjection
   level: A1
   lemma: Entschuldigung!
-  translations: {en: "Excuse me! / Sorry!"}
+  translations: {en: "Excuse me! / Sorry!", es: "¡Perdone! / ¡Perdón!"}
   notes: Use it to start a question to a stranger or member of staff.
   examples:
     - de: Entschuldigung, wo ist die Kasse?
       en: Excuse me, where is the checkout?
+      es: "Perdone, ¿dónde está la caja?"
 
 - id: word.wo-finde-ich
   type: word
   pos: phrase
   level: A1
   lemma: Wo finde ich …?
-  translations: {en: "Where can I find …?"}
+  translations: {en: "Where can I find …?", es: "¿Dónde encuentro…?"}
   examples:
     - de: Wo finde ich den Zucker?
       en: Where can I find the sugar?
+      es: "¿Dónde encuentro el azúcar?"
 
 - id: word.da-vorne
   type: word
   pos: phrase
   level: A1
   lemma: da vorne
-  translations: {en: "over there at the front, up there"}
+  translations: {en: "over there at the front, up there", es: allí delante}
   examples:
     - de: Die Kasse ist da vorne.
       en: The checkout is up there at the front.
+      es: La caja está allí delante.
 
 - id: word.im-angebot
   type: word
   pos: phrase
   level: A1
   lemma: im Angebot
-  translations: {en: "on special offer, on sale"}
+  translations: {en: "on special offer, on sale", es: "de oferta, rebajado"}
   examples:
     - de: Ist die Butter im Angebot?
       en: Is the butter on special offer?
+      es: "¿La mantequilla está de oferta?"
 
 # --- At the checkout ------------------------------------------------------------
 - id: word.brauchen-sie-eine-tuete
@@ -87,7 +94,7 @@
   pos: phrase
   level: A1
   lemma: Brauchen Sie eine Tüte?
-  translations: {en: "Do you need a bag?"}
+  translations: {en: "Do you need a bag?", es: "¿Necesita una bolsa?"}
   notes: Bags usually cost money in German supermarkets. Answer *Ja, bitte* or *Nein, danke*.
 
 - id: word.haben-sie-eine-kundenkarte
@@ -95,7 +102,7 @@
   pos: phrase
   level: A1
   lemma: Haben Sie eine Kundenkarte?
-  translations: {en: "Do you have a loyalty card?"}
+  translations: {en: "Do you have a loyalty card?", es: "¿Tiene tarjeta de cliente?"}
   notes: You may also hear *Sammeln Sie Punkte?* (Do you collect points?).
 
 - id: word.mit-karte-oder-bar
@@ -103,21 +110,21 @@
   pos: phrase
   level: A1
   lemma: Mit Karte oder bar?
-  translations: {en: "By card or cash?"}
+  translations: {en: "By card or cash?", es: "¿Con tarjeta o en efectivo?"}
 
 - id: word.brauchen-sie-den-bon
   type: word
   pos: phrase
   level: A1
   lemma: Brauchen Sie den Bon?
-  translations: {en: "Do you need the receipt?"}
+  translations: {en: "Do you need the receipt?", es: "¿Necesita el tique?"}
 
 - id: word.einen-schoenen-tag-noch
   type: word
   pos: phrase
   level: A1
   lemma: Einen schönen Tag noch!
-  translations: {en: "Have a nice day!"}
+  translations: {en: "Have a nice day!", es: "¡Que tenga un buen día!"}
   notes: The usual answer is *Danke, Ihnen auch!* (Thanks, you too!).
 
 - id: word.danke-ihnen-auch
@@ -125,4 +132,4 @@
   pos: phrase
   level: A1
   lemma: Danke, Ihnen auch!
-  translations: {en: "Thanks, you too!"}
+  translations: {en: "Thanks, you too!", es: "¡Gracias, igualmente!"}

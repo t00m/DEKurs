@@ -7,14 +7,14 @@
   pos: phrase
   level: A1
   lemma: im Frühling
-  translations: {en: "in spring"}
+  translations: {en: "in spring", es: en primavera}
 
 - id: word.in-den-osterferien
   type: word
   pos: phrase
   level: A2
   lemma: in den Osterferien
-  translations: {en: "in the Easter holidays"}
+  translations: {en: "in the Easter holidays", es: en las vacaciones de Semana Santa}
   notes: "*die Ferien* (school holidays) is plural only: *in den Ferien*, *in den Sommerferien*."
 
 - id: word.vom-bis-zum
@@ -22,20 +22,22 @@
   pos: phrase
   level: A2
   lemma: vom … bis zum …
-  translations: {en: "from … to … (dates)"}
+  translations: {en: "from … to … (dates)", es: "del … al … (fechas)"}
   examples:
     - de: Das Turnier ist vom 22. bis zum 27. März.
       en: The tournament is from 22 to 27 March.
+      es: El torneo es del 22 al 27 de marzo.
 
 - id: word.spaetestens
   type: word
   pos: adverb
   level: A2
   lemma: spätestens
-  translations: {en: "at the latest"}
+  translations: {en: "at the latest", es: "como muy tarde, a más tardar"}
   examples:
     - de: Bitte melden Sie Ihr Kind spätestens bis Freitag an.
       en: Please register your child by Friday at the latest.
+      es: "Inscriban a su hijo como muy tarde el viernes, por favor."
 
 # --- Money ----------------------------------------------------------------------
 - id: word.die-kosten
@@ -43,7 +45,7 @@
   pos: phrase
   level: A2
   lemma: die Kosten (Pl.)
-  translations: {en: "the costs"}
+  translations: {en: "the costs", es: "los costes, los gastos"}
   notes: "Plural only: *Die Kosten **sind** …* Question: *Wie hoch sind die Kosten?*"
 
 - id: word.inklusive
@@ -51,7 +53,7 @@
   pos: preposition
   level: A2
   lemma: inklusive
-  translations: {en: "including, included"}
+  translations: {en: "including, included", es: incluido}
   notes: "Common phrases: *Das ist inklusive.* / *Das ist im Preis inbegriffen.* The opposite: *Das kostet extra.*"
 
 - id: word.pro-person
@@ -59,7 +61,7 @@
   pos: phrase
   level: A2
   lemma: pro Person
-  translations: {en: "per person"}
+  translations: {en: "per person", es: por persona}
   notes: "Also *pro Kind*, *pro Tag*: *Das kostet 590 Euro pro Kind.*"
 
 # --- Rules ----------------------------------------------------------------------
@@ -68,21 +70,21 @@
   pos: adjective
   level: A2
   lemma: erlaubt
-  translations: {en: allowed}
+  translations: {en: allowed, es: permitido}
 
 - id: word.verboten
   type: word
   pos: adjective
   level: A2
   lemma: verboten
-  translations: {en: "forbidden, not allowed"}
+  translations: {en: "forbidden, not allowed", es: prohibido}
 
 - id: word.das-ist-pflicht
   type: word
   pos: phrase
   level: B1
   lemma: Das ist Pflicht.
-  translations: {en: "That's compulsory."}
+  translations: {en: "That's compulsory.", es: Es obligatorio.}
   notes: "The opposite: *Das ist freiwillig.* (That's optional.)"
 
 - id: word.freiwillig
@@ -90,7 +92,7 @@
   pos: adjective
   level: B1
   lemma: freiwillig
-  translations: {en: "voluntary, optional"}
+  translations: {en: "voluntary, optional", es: "voluntario, opcional"}
 
 # --- Asking questions politely (B1) ---------------------------------------------
 - id: word.ich-haette-eine-frage
@@ -98,7 +100,7 @@
   pos: phrase
   level: A2
   lemma: Ich hätte eine Frage.
-  translations: {en: "I have a question."}
+  translations: {en: "I have a question.", es: Tengo una pregunta.}
   notes: "*hätte* (Konjunktiv II) sounds more polite than *Ich habe eine Frage.* Follow-up: *Ich hätte noch eine Frage zu den Kosten.*"
 
 - id: word.darf-ich-etwas-fragen
@@ -106,14 +108,14 @@
   pos: phrase
   level: A2
   lemma: Darf ich etwas fragen?
-  translations: {en: "May I ask something?"}
+  translations: {en: "May I ask something?", es: "¿Puedo preguntar algo?"}
 
 - id: word.koennten-sie-das-wiederholen
   type: word
   pos: phrase
   level: B1
   lemma: Könnten Sie das bitte wiederholen?
-  translations: {en: "Could you repeat that, please?"}
+  translations: {en: "Could you repeat that, please?", es: "¿Podría repetirlo, por favor?"}
   notes: "Also: *Könnten Sie bitte etwas langsamer sprechen?*"
 
 - id: word.ist-das-im-preis-inbegriffen
@@ -121,7 +123,7 @@
   pos: phrase
   level: B1
   lemma: Ist das im Preis inbegriffen?
-  translations: {en: "Is that included in the price?"}
+  translations: {en: "Is that included in the price?", es: "¿Está incluido en el precio?"}
   notes: "Simpler (A2): *Ist das inklusive?*"
 
 - id: word.was-passiert-wenn
@@ -129,7 +131,7 @@
   pos: phrase
   level: B1
   lemma: Was passiert, wenn …?
-  translations: {en: "What happens if …?"}
+  translations: {en: "What happens if …?", es: "¿Qué pasa si…?"}
   notes: "The verb goes to the end: *Was passiert, wenn mein Kind krank **wird**?*"
 
 - id: word.gute-frage
@@ -137,14 +139,14 @@
   pos: phrase
   level: A2
   lemma: Gute Frage!
-  translations: {en: "Good question!"}
+  translations: {en: "Good question!", es: "¡Buena pregunta!"}
 
 - id: word.das-weiss-ich-noch-nicht
   type: word
   pos: phrase
   level: A2
   lemma: Das weiß ich noch nicht.
-  translations: {en: "I don't know that yet."}
+  translations: {en: "I don't know that yet.", es: Todavía no lo sé.}
   notes: "Typical follow-up: *Ich kläre das und melde mich.* (I'll find out and get back to you.)"
 
 - id: word.ich-melde-mich
@@ -152,14 +154,14 @@
   pos: phrase
   level: B1
   lemma: Ich melde mich.
-  translations: {en: "I'll get in touch. / I'll get back to you."}
+  translations: {en: "I'll get in touch. / I'll get back to you.", es: "Ya le digo algo. / Me pondré en contacto."}
 
 - id: word.ob
   type: word
   pos: conjunction
   level: B1
   lemma: ob
-  translations: {en: "whether, if"}
+  translations: {en: "whether, if", es: si (en preguntas indirectas)}
   notes: "For indirect yes/no questions; the verb goes to the end: *Wissen Sie, **ob** die Eltern mitfahren **dürfen**?*"
 
 - id: word.wenn
@@ -167,7 +169,7 @@
   pos: conjunction
   level: A2
   lemma: wenn
-  translations: {en: "if, when"}
+  translations: {en: "if, when", es: "si, cuando"}
   notes: "The verb goes to the end: *Wenn mein Sohn krank ist, …*"
 
 - id: word.falls
@@ -175,10 +177,11 @@
   pos: conjunction
   level: B1
   lemma: falls
-  translations: {en: "in case, if"}
+  translations: {en: "in case, if", es: "en caso de que, si"}
   examples:
     - de: Falls es Probleme gibt, rufen wir Sie an.
       en: If there are any problems, we'll call you.
+      es: "Si hay algún problema, les llamamos."
 
 # --- After the meeting ----------------------------------------------------------
 - id: word.ich-bin-dabei
@@ -186,21 +189,22 @@
   pos: phrase
   level: A2
   lemma: Ich bin dabei!
-  translations: {en: "Count me in!"}
+  translations: {en: "Count me in!", es: "¡Yo me apunto!"}
 
 - id: word.aufgeregt
   type: word
   pos: adjective
   level: A2
   lemma: aufgeregt
-  translations: {en: "excited, nervous"}
+  translations: {en: "excited, nervous", es: "emocionado, nervioso"}
   examples:
     - de: Die Kinder sind schon total aufgeregt.
       en: The children are already really excited.
+      es: Los niños ya están muy emocionados.
 
 - id: word.rechtzeitig
   type: word
   pos: adverb
   level: B1
   lemma: rechtzeitig
-  translations: {en: "in good time, on time"}
+  translations: {en: "in good time, on time", es: "a tiempo, con tiempo"}

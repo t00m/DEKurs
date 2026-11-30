@@ -13,10 +13,11 @@
   irregular: true
   governs: an + dat
   present: {ich: nehme teil, du: nimmst teil, er: nimmt teil, wir: nehmen teil, ihr: nehmt teil, sie: nehmen teil}
-  translations: {en: "to take part (in)"}
+  translations: {en: "to take part (in)", es: participar (en)}
   examples:
     - de: Unsere Mannschaft nimmt an einem Turnier in Spanien teil.
       en: Our team is taking part in a tournament in Spain.
+      es: Nuestro equipo participa en un torneo en España.
 
 - id: verb.fliegen
   type: verb
@@ -27,10 +28,11 @@
   praeteritum: flog
   irregular: true
   present: {ich: fliege, du: fliegst, er: fliegt, wir: fliegen, ihr: fliegt, sie: fliegen}
-  translations: {en: to fly}
+  translations: {en: to fly, es: volar}
   examples:
     - de: Wir fliegen von Frankfurt nach Barcelona.
       en: We're flying from Frankfurt to Barcelona.
+      es: Volamos de Fráncfort a Barcelona.
 
 - id: verb.abfahren
   type: verb
@@ -42,10 +44,11 @@
   praeteritum: fuhr ab
   irregular: true
   present: {ich: fahre ab, du: fährst ab, er: fährt ab, wir: fahren ab, ihr: fahrt ab, sie: fahren ab}
-  translations: {en: "to depart, to leave"}
+  translations: {en: "to depart, to leave", es: "salir, partir"}
   examples:
     - de: Der Bus fährt um halb sechs ab.
       en: The bus leaves at half past five.
+      es: El autobús sale a las cinco y media.
 
 - id: verb.ankommen
   type: verb
@@ -57,10 +60,11 @@
   praeteritum: kam an
   irregular: true
   present: {ich: komme an, du: kommst an, er: kommt an, wir: kommen an, ihr: kommt an, sie: kommen an}
-  translations: {en: to arrive}
+  translations: {en: to arrive, es: llegar}
   examples:
     - de: Wann kommen die Kinder in Salou an?
       en: When do the children arrive in Salou?
+      es: "¿Cuándo llegan los niños a Salou?"
 
 - id: verb.uebernachten
   type: verb
@@ -70,7 +74,7 @@
   partizip2: übernachtet
   praeteritum: übernachtete
   present: {ich: übernachte, du: übernachtest, er: übernachtet, wir: übernachten, ihr: übernachtet, sie: übernachten}
-  translations: {en: "to stay overnight"}
+  translations: {en: "to stay overnight", es: "pasar la noche, alojarse"}
   notes: "*über-* here is not separable and there is no *ge-*: *Wir haben im Hotel übernachtet.*"
 
 - id: verb.packen
@@ -81,10 +85,11 @@
   partizip2: gepackt
   praeteritum: packte
   present: {ich: packe, du: packst, er: packt, wir: packen, ihr: packt, sie: packen}
-  translations: {en: to pack}
+  translations: {en: to pack, es: "hacer la maleta, empaquetar"}
   examples:
     - de: Bitte packt nicht zu viel in den Koffer!
       en: Please don't pack too much in the suitcase!
+      es: "¡No metáis demasiado en la maleta, por favor!"
 
 - id: verb.anmelden
   type: verb
@@ -96,10 +101,11 @@
   praeteritum: meldete an
   governs: akk
   present: {ich: melde an, du: meldest an, er: meldet an, wir: melden an, ihr: meldet an, sie: melden an}
-  translations: {en: "to register, to sign up (someone)"}
+  translations: {en: "to register, to sign up (someone)", es: "inscribir, apuntar (a alguien)"}
   examples:
     - de: Ich melde meinen Sohn für das Turnier an.
       en: I'm signing my son up for the tournament.
+      es: Inscribo a mi hijo en el torneo.
 
 - id: verb.ausfuellen
   type: verb
@@ -111,7 +117,7 @@
   praeteritum: füllte aus
   governs: akk
   present: {ich: fülle aus, du: füllst aus, er: füllt aus, wir: füllen aus, ihr: füllt aus, sie: füllen aus}
-  translations: {en: "to fill in (a form)"}
+  translations: {en: "to fill in (a form)", es: rellenar (un formulario)}
 
 - id: verb.unterschreiben
   type: verb
@@ -123,14 +129,16 @@
   irregular: true
   governs: akk
   present: {ich: unterschreibe, du: unterschreibst, er: unterschreibt, wir: unterschreiben, ihr: unterschreibt, sie: unterschreiben}
-  translations: {en: to sign}
+  translations: {en: to sign, es: firmar}
   tags: [wortfamilie-schreiben]
   notes: "Not separable, no *ge-*: *Haben Sie das Formular schon unterschrieben?* Stress on *-schrei-*: unter**schrei**ben. Noun: *die Unterschrift*. Figurative: *Das kann ich unterschreiben!* = I fully agree."
   examples:
     - de: Unterschreiben Sie bitte hier unten.
       en: Please sign down here.
+      es: "Firme aquí abajo, por favor."
     - de: Ich habe den Vertrag noch nicht unterschrieben.
       en: I haven't signed the contract yet.
+      es: Todavía no he firmado el contrato.
 
 - id: verb.ueberweisen
   type: verb
@@ -142,10 +150,11 @@
   irregular: true
   governs: akk
   present: {ich: überweise, du: überweist, er: überweist, wir: überweisen, ihr: überweist, sie: überweisen}
-  translations: {en: "to transfer (money)"}
+  translations: {en: "to transfer (money)", es: transferir (dinero)}
   examples:
     - de: Bitte überweisen Sie die Anzahlung bis zum 15. Dezember.
       en: Please transfer the deposit by 15 December.
+      es: "Transfieran el anticipo antes del 15 de diciembre, por favor."
 
 - id: verb.sollen
   type: verb
@@ -156,7 +165,7 @@
   praeteritum: sollte
   irregular: true
   present: {ich: soll, du: sollst, er: soll, wir: sollen, ihr: sollt, sie: sollen}
-  translations: {en: "should, to be supposed to"}
+  translations: {en: "should, to be supposed to", es: "deber, tener que (según otro)"}
   notes: "Modal verb for what *another person* wants: *Der Trainer sagt, wir sollen Sonnencreme mitnehmen.*"
 
 - id: verb.begleiten
@@ -168,10 +177,11 @@
   praeteritum: begleitete
   governs: akk
   present: {ich: begleite, du: begleitest, er: begleitet, wir: begleiten, ihr: begleitet, sie: begleiten}
-  translations: {en: "to accompany"}
+  translations: {en: "to accompany", es: acompañar}
   examples:
     - de: Zwei Eltern begleiten die Mannschaft.
       en: Two parents are accompanying the team.
+      es: Dos padres acompañan al equipo.
 
 - id: verb.erreichen
   type: verb
@@ -182,7 +192,8 @@
   praeteritum: erreichte
   governs: akk
   present: {ich: erreiche, du: erreichst, er: erreicht, wir: erreichen, ihr: erreicht, sie: erreichen}
-  translations: {en: "to reach (someone by phone)"}
+  translations: {en: "to reach (someone by phone)", es: "contactar con, localizar (a alguien por teléfono)"}
   examples:
     - de: Wie können wir die Betreuer in Spanien erreichen?
       en: How can we reach the supervisors in Spain?
+      es: "¿Cómo podemos contactar con los acompañantes en España?"

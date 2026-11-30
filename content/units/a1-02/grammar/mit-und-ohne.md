@@ -5,17 +5,22 @@ level: A1
 title:
   de: mit und ohne
   en: mit and ohne (with and without)
+  es: mit y ohne (con y sin)
 examples:
   - de: Einen Kaffee mit Milch, bitte.
     en: A coffee with milk, please.
+    es: "Un café con leche, por favor."
   - de: Mit Milch, aber ohne Zucker.
     en: With milk, but without sugar.
+    es: "Con leche, pero sin azúcar."
   - de: Eine Waffel mit Puderzucker.
     en: A waffle with powdered sugar.
+    es: Un gofre con azúcar glas.
   - de: Der Apfelkuchen ist ohne Nüsse.
     en: The apple cake has no nuts.
+    es: La tarta de manzana no lleva nueces.
 tables:
-  - title: {de: mit und ohne, en: mit and ohne}
+  - title: {de: mit und ohne, en: mit and ohne, es: mit y ohne}
     columns: [Präposition, Kasus, ohne Artikel, mit Artikel]
     rows:
       - [mit, Dativ, Kaffee mit Milch, Kuchen mit einem Kaffee]

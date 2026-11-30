@@ -10,10 +10,11 @@
   lemma: Ball
   gender: m
   plural: Bälle
-  translations: {en: ball}
+  translations: {en: ball, es: "balón, pelota"}
   examples:
     - de: Der Ball ist klein und rund.
       en: The ball is small and round.
+      es: El balón es pequeño y redondo.
 
 - id: noun.spielfeld
   type: noun
@@ -21,11 +22,12 @@
   lemma: Spielfeld
   gender: n
   plural: Spielfelder
-  translations: {en: "court, pitch, playing field"}
+  translations: {en: "court, pitch, playing field", es: "pista, campo, terreno de juego"}
   notes: A handball court is 40 metres long and 20 metres wide.
   examples:
     - de: Das Spielfeld ist vierzig Meter lang.
       en: The court is forty metres long.
+      es: La pista mide cuarenta metros de largo.
 
 - id: noun.linie
   type: noun
@@ -33,10 +35,11 @@
   lemma: Linie
   gender: f
   plural: Linien
-  translations: {en: line}
+  translations: {en: line, es: línea}
   examples:
     - de: Der Ball ist über der Linie.
       en: The ball is over the line.
+      es: El balón ha pasado la línea.
 
 - id: noun.mittellinie
   type: noun
@@ -44,7 +47,7 @@
   lemma: Mittellinie
   gender: f
   plural: Mittellinien
-  translations: {en: "halfway line, centre line"}
+  translations: {en: "halfway line, centre line", es: "línea central, línea de medio campo"}
   notes: Compound noun — *die Mitte* + *die Linie*. The last part decides the article.
 
 - id: noun.torraum
@@ -53,7 +56,7 @@
   lemma: Torraum
   gender: m
   plural: Torräume
-  translations: {en: "goal area (the 6-metre zone)"}
+  translations: {en: "goal area (the 6-metre zone)", es: área de portería (la zona de 6 metros)}
   notes: "Only the goalkeeper may stand in the *Torraum*. People also say *der Kreis* (the circle) or *der Sechser*."
 
 - id: noun.bank
@@ -62,11 +65,12 @@
   lemma: Bank
   gender: f
   plural: Bänke
-  translations: {en: "bench (substitutes' bench)"}
+  translations: {en: "bench (substitutes' bench)", es: banquillo}
   notes: "Careful: *die Bank* (money) has the plural *Banken*. The bench: *die Bänke*."
   examples:
     - de: Die Trainerin sitzt auf der Bank.
       en: The coach is sitting on the bench.
+      es: El entrenador está sentado en el banquillo.
 
 - id: noun.anzeigetafel
   type: noun
@@ -74,10 +78,11 @@
   lemma: Anzeigetafel
   gender: f
   plural: Anzeigetafeln
-  translations: {en: scoreboard}
+  translations: {en: scoreboard, es: marcador}
   examples:
     - de: Auf der Anzeigetafel steht zwölf zu zehn.
       en: The scoreboard says twelve–ten.
+      es: En el marcador pone doce a diez.
 
 - id: noun.harz
   type: noun
@@ -85,7 +90,7 @@
   lemma: Harz
   gender: n
   plural: null
-  translations: {en: "resin (sticky wax for the ball)"}
+  translations: {en: "resin (sticky wax for the ball)", es: resina (cera pegajosa para el balón)}
   notes: Handball players put *Harz* on their hands, so the ball does not slip. Many halls do not allow it.
 
 - id: noun.schuh
@@ -94,11 +99,12 @@
   lemma: Schuh
   gender: m
   plural: Schuhe
-  translations: {en: shoe}
+  translations: {en: shoe, es: "zapato, zapatilla"}
   notes: For the hall you need *Hallenschuhe* (indoor shoes).
   examples:
     - de: Hast du deine Schuhe?
       en: Have you got your shoes?
+      es: "¿Tienes mis zapatillas?"
 
 # --- Team and positions --------------------------------------------------------
 - id: noun.position
@@ -107,10 +113,11 @@
   lemma: Position
   gender: f
   plural: Positionen
-  translations: {en: position}
+  translations: {en: position, es: posición}
   examples:
     - de: Auf welcher Position spielt Daniel?
       en: Which position does Daniel play?
+      es: "¿En qué posición juega Daniel?"
 
 - id: noun.angriff
   type: noun
@@ -118,10 +125,11 @@
   lemma: Angriff
   gender: m
   plural: Angriffe
-  translations: {en: "attack, offence"}
+  translations: {en: "attack, offence", es: ataque}
   examples:
     - de: Im Angriff spielt Daniel links.
       en: In attack Daniel plays on the left.
+      es: En ataque Daniel juega por la izquierda.
 
 - id: noun.abwehr
   type: noun
@@ -129,10 +137,11 @@
   lemma: Abwehr
   gender: f
   plural: null
-  translations: {en: defence}
+  translations: {en: defence, es: defensa}
   examples:
     - de: Die Abwehr steht gut.
       en: The defence is solid.
+      es: La defensa está firme.
 
 - id: noun.linksaussen
   type: noun
@@ -140,7 +149,7 @@
   lemma: Linksaußen
   gender: m
   plural: Linksaußen
-  translations: {en: left wing (player)}
+  translations: {en: left wing (player), es: extremo izquierdo}
   notes: The wing players stand near the side line, far left or far right.
 
 - id: noun.rechtsaussen
@@ -149,7 +158,7 @@
   lemma: Rechtsaußen
   gender: m
   plural: Rechtsaußen
-  translations: {en: right wing (player)}
+  translations: {en: right wing (player), es: extremo derecho}
 
 - id: noun.rueckraum
   type: noun
@@ -157,7 +166,7 @@
   lemma: Rückraum
   gender: m
   plural: null
-  translations: {en: "back court (the area 9 metres or more from goal)"}
+  translations: {en: "back court (the area 9 metres or more from goal)", es: primera línea (la zona a 9 metros o más de la portería)}
   notes: "Three positions: *Rückraum links*, *Rückraum Mitte* and *Rückraum rechts*. The player in the middle is the *Spielmacher* (playmaker)."
 
 - id: noun.kreislaeufer
@@ -166,7 +175,7 @@
   lemma: Kreisläufer
   gender: m
   plural: Kreisläufer
-  translations: {en: "pivot, line player"}
+  translations: {en: "pivot, line player", es: pivote}
   notes: "The *Kreisläufer* plays at the 6-metre line, between the defenders. Female: *die Kreisläuferin*."
 
 - id: noun.mitte
@@ -175,10 +184,11 @@
   lemma: Mitte
   gender: f
   plural: null
-  translations: {en: "middle, centre"}
+  translations: {en: "middle, centre", es: "medio, centro"}
   examples:
     - de: Jonas spielt in der Mitte.
       en: Jonas plays in the centre.
+      es: Jonas juega de central.
 
 - id: noun.nummer
   type: noun
@@ -186,10 +196,11 @@
   lemma: Nummer
   gender: f
   plural: Nummern
-  translations: {en: number}
+  translations: {en: number, es: número}
   examples:
     - de: Daniel hat die Nummer elf.
       en: Daniel is number eleven.
+      es: Daniel lleva el número once.
 
 # --- Referee and rules ---------------------------------------------------------
 - id: noun.schiedsrichterin
@@ -198,7 +209,7 @@
   lemma: Schiedsrichterin
   gender: f
   plural: Schiedsrichterinnen
-  translations: {en: "referee (female)"}
+  translations: {en: "referee (female)", es: árbitra}
   notes: In handball there are always **two** referees. Together they are *das Schiedsrichtergespann*.
 
 - id: noun.zeitnehmer
@@ -207,7 +218,7 @@
   lemma: Zeitnehmer
   gender: m
   plural: Zeitnehmer
-  translations: {en: timekeeper}
+  translations: {en: timekeeper, es: cronometrador}
   notes: "The timekeeper sits at a table at the halfway line. Female: *die Zeitnehmerin*."
 
 - id: noun.pfeife
@@ -216,7 +227,7 @@
   lemma: Pfeife
   gender: f
   plural: Pfeifen
-  translations: {en: whistle}
+  translations: {en: whistle, es: silbato}
 
 - id: noun.pfiff
   type: noun
@@ -224,7 +235,7 @@
   lemma: Pfiff
   gender: m
   plural: Pfiffe
-  translations: {en: "whistle (the sound)"}
+  translations: {en: "whistle (the sound)", es: pitido}
   notes: "*Der Anpfiff* = the start whistle, *der Abpfiff* = the final whistle."
 
 - id: noun.freiwurf
@@ -233,7 +244,7 @@
   lemma: Freiwurf
   gender: m
   plural: Freiwürfe
-  translations: {en: free throw}
+  translations: {en: free throw, es: golpe franco}
 
 - id: noun.schritt
   type: noun
@@ -241,7 +252,7 @@
   lemma: Schritt
   gender: m
   plural: Schritte
-  translations: {en: step}
+  translations: {en: step, es: paso}
   notes: "With the ball you may take three steps. More is a foul — the referee calls *Schritte!* (travelling)."
 
 - id: noun.fehler
@@ -250,7 +261,7 @@
   lemma: Fehler
   gender: m
   plural: Fehler
-  translations: {en: "mistake, error"}
+  translations: {en: "mistake, error", es: "error, fallo"}
 
 - id: noun.sekunde
   type: noun
@@ -258,10 +269,11 @@
   lemma: Sekunde
   gender: f
   plural: Sekunden
-  translations: {en: second}
+  translations: {en: second, es: segundo}
   examples:
     - de: Man darf den Ball drei Sekunden halten.
       en: You may hold the ball for three seconds.
+      es: Se puede sujetar el balón tres segundos.
 
 # --- The game ------------------------------------------------------------------
 - id: noun.anwurf
@@ -270,7 +282,7 @@
   lemma: Anwurf
   gender: m
   plural: Anwürfe
-  translations: {en: "throw-off (restart from the centre)"}
+  translations: {en: "throw-off (restart from the centre)", es: saque de centro}
   notes: After every goal the other team restarts with the *Anwurf* at the halfway line.
 
 - id: noun.auszeit
@@ -279,7 +291,7 @@
   lemma: Auszeit
   gender: f
   plural: Auszeiten
-  translations: {en: "time-out"}
+  translations: {en: "time-out", es: tiempo muerto}
   notes: "People also say *das Timeout*. A team time-out lasts one minute; the coach shows a green card."
 
 - id: noun.minute
@@ -288,10 +300,11 @@
   lemma: Minute
   gender: f
   plural: Minuten
-  translations: {en: minute}
+  translations: {en: minute, es: minuto}
   examples:
     - de: Noch zehn Minuten!
       en: Ten more minutes!
+      es: "¡Quedan diez minutos!"
 
 - id: noun.pass
   type: noun
@@ -299,11 +312,12 @@
   lemma: Pass
   gender: m
   plural: Pässe
-  translations: {en: pass}
+  translations: {en: pass, es: pase}
   notes: "Same word as *der Pass* (passport)."
   examples:
     - de: Super Pass, Jonas!
       en: Great pass, Jonas!
+      es: "¡Qué buen pase, Jonas!"
 
 - id: noun.wurf
   type: noun
@@ -311,10 +325,11 @@
   lemma: Wurf
   gender: m
   plural: Würfe
-  translations: {en: "throw, shot"}
+  translations: {en: "throw, shot", es: "lanzamiento, tiro"}
   examples:
     - de: Guter Wurf!
       en: Good shot!
+      es: "¡Buen tiro!"
 
 - id: noun.sieg
   type: noun
@@ -322,7 +337,7 @@
   lemma: Sieg
   gender: m
   plural: Siege
-  translations: {en: "win, victory"}
+  translations: {en: "win, victory", es: victoria}
 
 - id: noun.niederlage
   type: noun
@@ -330,7 +345,7 @@
   lemma: Niederlage
   gender: f
   plural: Niederlagen
-  translations: {en: "defeat, loss"}
+  translations: {en: "defeat, loss", es: derrota}
 
 - id: noun.punkt
   type: noun
@@ -338,7 +353,7 @@
   lemma: Punkt
   gender: m
   plural: Punkte
-  translations: {en: point}
+  translations: {en: point, es: punto}
   notes: In the league table a win gives two points, a draw one point.
 
 - id: noun.zuschauer
@@ -347,7 +362,7 @@
   lemma: Zuschauer
   gender: m
   plural: Zuschauer
-  translations: {en: spectator}
+  translations: {en: spectator, es: espectador}
   notes: Female *die Zuschauerin*. All of them together — *die Zuschauer*.
 
 - id: noun.fan
@@ -356,4 +371,4 @@
   lemma: Fan
   gender: m
   plural: Fans
-  translations: {en: fan}
+  translations: {en: fan, es: "aficionado, fan"}

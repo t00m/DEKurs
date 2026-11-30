@@ -5,6 +5,7 @@ level: A1
 title:
   de: "Spickzettel: Gespräche mit anderen Eltern"
   en: "Cheat sheet: talking with other parents"
+  es: "Chuleta: hablar con otros padres"
 glossary:
   - word.freut-mich
   - word.wer-ist-ihr-kind
@@ -94,6 +95,46 @@ translations:
     - We won. / We lost.
     - It'll work out next time!
     - See you on Tuesday! / Have a nice weekend!
+  es: |
+    ### Conocerse
+    - Hola, soy… — ¡Encantado/a!
+    - Soy el padre / la madre de Daniel.
+    - ¿Cuál es su hijo? — Mi hijo lleva el número once.
+    - ¿De dónde es usted? — Soy de…
+    - Vivimos aquí desde hace un año.
+    - ¿Nos tuteamos? / ¡Tutéame sin problema!
+
+    ### Cuando no entiendes
+    - Hablo un poco de alemán. Todavía estoy aprendiendo.
+    - Otra vez, por favor. / Más despacio, por favor.
+    - ¿Qué significa «…»?
+    - Perdón, no entiendo.
+
+    ### Hablar de los hijos
+    - ¿Cuántos años tiene tu hijo / tu hija? — Tiene doce años.
+    - ¿Desde cuándo juega al balonmano? — Desde hace tres años.
+    - ¿En qué curso está? — En sexto.
+    - ¿Quién es el entrenador de tu hija?
+
+    ### Durante el partido
+    - ¡Vamos, chicos! / ¡Vamos, chicas! / ¡Seguid así!
+    - ¿Cómo van? — Catorce a doce. Vamos ganando / perdiendo.
+    - ¡Ha estado cerca! / ¡Eso ha sido falta!
+    - ¡Qué golazo! / ¡Qué paradón!
+
+    ### Organizarse
+    - ¿Cuándo es el próximo partido? — El sábado a las once.
+    - ¿Jugamos en casa o fuera?
+    - ¿Puedes llevar a mi hijo? — Sí, claro.
+    - Te recojo a las diez.
+    - ¿Quién lava las camisetas? — Lo puedo hacer yo.
+    - ¿Estás en el grupo de WhatsApp?
+
+    ### Después del partido
+    - ¡Bien jugado! / ¡Enhorabuena!
+    - Hemos ganado. / Hemos perdido.
+    - ¡La próxima vez saldrá bien!
+    - ¡Hasta el martes! / ¡Buen fin de semana!
 ---
 ### Kennenlernen
 - Hallo, ich bin … — Freut mich!

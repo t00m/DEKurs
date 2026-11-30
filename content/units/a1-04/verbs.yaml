@@ -9,10 +9,11 @@
   partizip2: gepasst
   praeteritum: passte
   present: {ich: passe, du: passt, er: passt, wir: passen, ihr: passt, sie: passen}
-  translations: {en: "to pass (the ball); to fit"}
+  translations: {en: "to pass (the ball); to fit", es: "pasar (el balón); quedar bien, encajar"}
   examples:
     - de: Daniel passt den Ball zu Jonas.
       en: Daniel passes the ball to Jonas.
+      es: Daniel le pasa el balón a Jonas.
 
 - id: verb.fangen
   type: verb
@@ -24,10 +25,11 @@
   irregular: true
   governs: akk
   present: {ich: fange, du: fängst, er: fängt, wir: fangen, ihr: fangt, sie: fangen}
-  translations: {en: to catch}
+  translations: {en: to catch, es: "atrapar, coger"}
   examples:
     - de: Leon fängt den Ball.
       en: Leon catches the ball.
+      es: Leon atrapa el balón.
 
 - id: verb.laufen
   type: verb
@@ -38,10 +40,11 @@
   praeteritum: lief
   irregular: true
   present: {ich: laufe, du: läufst, er: läuft, wir: laufen, ihr: lauft, sie: laufen}
-  translations: {en: "to run; to walk"}
+  translations: {en: "to run; to walk", es: "correr; andar"}
   examples:
     - de: Die Spieler laufen schnell.
       en: The players run fast.
+      es: Los jugadores corren rápido.
 
 - id: verb.prellen
   type: verb
@@ -52,7 +55,7 @@
   praeteritum: prellte
   governs: akk
   present: {ich: prelle, du: prellst, er: prellt, wir: prellen, ihr: prellt, sie: prellen}
-  translations: {en: "to bounce, to dribble (the ball)"}
+  translations: {en: "to bounce, to dribble (the ball)", es: botar (el balón)}
   notes: "Three steps — bounce the ball — three more steps. That is allowed."
 
 - id: verb.pfeifen
@@ -64,10 +67,11 @@
   praeteritum: pfiff
   irregular: true
   present: {ich: pfeife, du: pfeifst, er: pfeift, wir: pfeifen, ihr: pfeift, sie: pfeifen}
-  translations: {en: "to whistle; to referee"}
+  translations: {en: "to whistle; to referee", es: "silbar; pitar"}
   examples:
     - de: Der Schiedsrichter pfeift.
       en: The referee blows the whistle.
+      es: El árbitro pita.
 
 - id: verb.verteidigen
   type: verb
@@ -77,10 +81,11 @@
   partizip2: verteidigt
   praeteritum: verteidigte
   present: {ich: verteidige, du: verteidigst, er: verteidigt, wir: verteidigen, ihr: verteidigt, sie: verteidigen}
-  translations: {en: to defend}
+  translations: {en: to defend, es: defender}
   examples:
     - de: Wir verteidigen gut.
       en: We're defending well.
+      es: Defendemos bien.
 
 - id: verb.angreifen
   type: verb
@@ -92,10 +97,11 @@
   praeteritum: griff an
   irregular: true
   present: {ich: greife an, du: greifst an, er: greift an, wir: greifen an, ihr: greift an, sie: greifen an}
-  translations: {en: to attack}
+  translations: {en: to attack, es: atacar}
   examples:
     - de: Jetzt greift unsere Mannschaft an.
       en: Now our team is attacking.
+      es: Ahora ataca nuestro equipo.
 
 - id: verb.anfeuern
   type: verb
@@ -107,10 +113,11 @@
   praeteritum: feuerte an
   governs: akk
   present: {ich: feuere an, du: feuerst an, er: feuert an, wir: feuern an, ihr: feuert an, sie: feuern an}
-  translations: {en: "to cheer (on)"}
+  translations: {en: "to cheer (on)", es: animar}
   examples:
     - de: Die Eltern feuern die Kinder an.
       en: The parents cheer the children on.
+      es: Los padres animan a los niños.
 
 - id: verb.auswechseln
   type: verb
@@ -122,11 +129,12 @@
   praeteritum: wechselte aus
   governs: akk
   present: {ich: wechsle aus, du: wechselst aus, er: wechselt aus, wir: wechseln aus, ihr: wechselt aus, sie: wechseln aus}
-  translations: {en: "to substitute (a player)"}
+  translations: {en: "to substitute (a player)", es: "cambiar, sustituir (a un jugador)"}
   notes: In handball you can substitute players as often as you like, without stopping the game.
   examples:
     - de: Die Trainerin wechselt Daniel aus.
       en: The coach takes Daniel off.
+      es: El entrenador cambia a Daniel.
 
 - id: verb.duerfen
   type: verb
@@ -137,7 +145,7 @@
   praeteritum: durfte
   irregular: true
   present: {ich: darf, du: darfst, er: darf, wir: dürfen, ihr: dürft, sie: dürfen}
-  translations: {en: "may, to be allowed to"}
+  translations: {en: "may, to be allowed to", es: "poder, tener permiso"}
   notes: "Modal verb — the second verb goes to the end — *Man darf drei Schritte **laufen**.* *nicht dürfen* = must not: *Die Kinder dürfen nicht allein ins Meer.*"
 
 - id: verb.beginnen
@@ -149,10 +157,11 @@
   praeteritum: begann
   irregular: true
   present: {ich: beginne, du: beginnst, er: beginnt, wir: beginnen, ihr: beginnt, sie: beginnen}
-  translations: {en: "to begin, to start"}
+  translations: {en: "to begin, to start", es: "empezar, comenzar"}
   examples:
     - de: Das Spiel beginnt um elf Uhr.
       en: The game starts at eleven o'clock.
+      es: El partido empieza a las once.
 
 - id: verb.dauern
   type: verb
@@ -162,8 +171,9 @@
   partizip2: gedauert
   praeteritum: dauerte
   present: {ich: dauere, du: dauerst, er: dauert, wir: dauern, ihr: dauert, sie: dauern}
-  translations: {en: "to last, to take (time)"}
+  translations: {en: "to last, to take (time)", es: durar}
   notes: Almost always in the 3rd person — *Wie lange dauert das Spiel?*
   examples:
     - de: Eine Halbzeit dauert dreißig Minuten.
       en: One half lasts thirty minutes.
+      es: Una parte dura treinta minutos.

@@ -5,6 +5,7 @@ level: B1
 title:
   de: "Spickzettel: Fragen und Antworten beim Elternabend"
   en: "Cheat sheet: questions and answers at the parents' meeting"
+  es: "Chuleta: preguntas y respuestas en la reunión de padres"
 glossary:
   - word.in-den-osterferien
   - word.ich-haette-eine-frage
@@ -129,6 +130,70 @@ translations:
     - Count me in! I can come along as a chaperone.
     - I speak Spanish. I could translate.
     - I can take children to the bus / bake a cake for the farewell party.
+  es: |
+    ### El torneo
+    - ¿Cuándo es el torneo? — Del 22 al 27 de marzo, en Semana Santa.
+    - ¿Dónde es? — En Salou, en España, cerca de Barcelona.
+    - ¿Quién puede participar? — Todos los jugadores del sub-13.
+    - ¿Cuántos partidos juega el equipo? — De cuatro a seis.
+
+    ### El viaje
+    - ¿Cuándo y dónde es la salida? — El lunes a las 5:30 en la sede del club.
+    - ¿Cuánto dura el vuelo? — Unas dos horas.
+    - ¿Cuándo vuelven los niños? — El sábado hacia las 18:00.
+    - ¿Puedo llevar yo a mi hijo al aeropuerto? — No, todos van juntos en autobús.
+    - ¿Cuánto equipaje se puede llevar? — Una maleta (20 kilos como máximo) y una mochila.
+
+    ### Alojamiento y comida
+    - ¿Dónde duermen los niños? — En un hotel, en habitaciones de cuatro camas.
+    - ¿La comida está incluida? — Sí, pensión completa: desayuno, comida y cena.
+    - Mi hijo es vegetariano / tiene una alergia. — Escríbalo en el formulario, por favor. Informaremos al hotel.
+
+    ### Costes e inscripción
+    - ¿Cuánto cuesta el viaje? — 590 euros por niño.
+    - ¿Qué incluye el precio? — Vuelo, autobús, hotel, torneo y la excursión.
+    - ¿Qué se paga aparte? — El dinero de bolsillo y las bebidas.
+    - ¿Hasta cuándo hay que pagar? — El anticipo antes del 15 de diciembre, el resto antes del 15 de febrero.
+    - ¿Puedo pagar a plazos? — Sí, hable conmigo.
+    - ¿Hay alguna ayuda? — Sí, el club paga 50 euros por niño.
+    - ¿Qué pasa si mi hijo no puede ir? — El dinero del vuelo no se puede devolver. Un seguro de cancelación es buena idea.
+
+    ### Documentos y salud
+    - ¿Qué documentos necesita mi hijo? — DNI o pasaporte, tarjeta sanitaria y la autorización.
+    - ¿La autorización es obligatoria? — Sí, es obligatoria.
+    - ¿Qué pasa si mi hijo se pone enfermo? — Un acompañante va con él al médico y le llama a usted.
+    - Mi hijo toma medicamentos. — Mándelos en una bolsa con su nombre, por favor.
+
+    ### Normas y contacto
+    - ¿Pueden llevarse los niños el móvil? — Sí, pero solo lo pueden usar por la noche.
+    - ¿A qué hora hay que estar en silencio? — A las 22:00.
+    - ¿Cómo puedo contactar con mi hijo? — Por el grupo de WhatsApp o en el móvil de los acompañantes.
+    - ¿Pueden ir también los padres? — Como espectadores, sí, pero a su cargo.
+
+    ### Preguntar con cortesía (B1)
+    - Tengo una pregunta sobre los costes.
+    - ¿Me puede decir cuándo sale el autobús?
+    - Quería preguntar si los padres pueden ir a los partidos.
+    - ¿Sabe ya dónde van a comer los niños?
+    - ¿Sería posible pagar en dos plazos?
+    - ¿Qué pasa si se cancela el vuelo?
+
+    ### Cuando no entiendes
+    - ¿Podría repetirlo, por favor?
+    - ¿Podría hablar un poco más despacio, por favor?
+    - ¿Qué significa «Anzahlung»?
+    - ¿Lo he entendido bien? ¿Tenemos que pagar antes del 15 de diciembre?
+
+    ### Respuestas típicas del entrenador
+    - ¡Buena pregunta!
+    - Todavía no lo sé. Me informo y le digo algo.
+    - Eso está en el formulario.
+    - Es obligatorio. / Es voluntario.
+
+    ### Ofrecer ayuda
+    - ¡Yo me apunto! Puedo ir de acompañante.
+    - Hablo español. Podría traducir.
+    - Puedo llevar niños al autobús / hacer una tarta para la fiesta de despedida.
 ---
 ### Das Turnier
 - Wann ist das Turnier? — Vom 22. bis zum 27. März, in den Osterferien.

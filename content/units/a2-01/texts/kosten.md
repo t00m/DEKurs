@@ -5,6 +5,7 @@ level: A2
 title:
   de: "Elternabend (2): Kosten und Anmeldung"
   en: "Parents' meeting (2): Costs and registration"
+  es: "Reunión de padres (2): costes e inscripción"
 glossary:
   - word.inklusive
   - word.spaetestens
@@ -47,16 +48,30 @@ translations:
     **Mr Becker:** You'll get a form today. Please fill it in, sign it and give it back to me by 15 December. The registration is only confirmed once the deposit has been paid.
     **Ms Klein:** And if a child gets ill and can't come?
     **Mr Becker:** Then unfortunately we don't get the money for the flight back. So we recommend trip cancellation insurance.
+  es: |
+    **Sr. Becker:** Ahora, los costes. El viaje cuesta 590 euros por niño.
+    **Sabine:** ¿Qué incluye el precio?
+    **Sr. Becker:** El vuelo, el autobús, el hotel con pensión completa, la inscripción en el torneo y la excursión a Barcelona.
+    **Sra. Klein:** ¿Y qué se paga aparte?
+    **Sr. Becker:** El dinero de bolsillo y las bebidas fuera de las comidas. Recomendamos 50 euros de dinero de bolsillo.
+    **Javier:** ¿Cómo y cuándo tenemos que pagar?
+    **Sr. Becker:** Por transferencia a la cuenta del club. Primero un anticipo de 200 euros antes del 15 de diciembre. El resto, o sea, 390 euros, como muy tarde el 15 de febrero.
+    **Sabine:** ¿El club pone algo?
+    **Sr. Becker:** Sí. El club paga 50 euros por niño. Eso ya está descontado en los 590 euros. Y la asociación de amigos del club ayuda a las familias con pocos recursos. Hablen conmigo, con total confidencialidad, claro.
+    **Javier:** ¿Cómo inscribimos a nuestros hijos?
+    **Sr. Becker:** Hoy les doy un formulario. Rellénenlo, fírmenlo y devuélvanmelo antes del 15 de diciembre, por favor. La inscripción solo es definitiva cuando se ha pagado el anticipo.
+    **Sra. Klein:** ¿Y si un niño se pone enfermo y no puede ir?
+    **Sr. Becker:** Entonces, por desgracia, no nos devuelven el dinero del vuelo. Por eso recomendamos un seguro de cancelación de viaje.
 questions:
-  - prompt: {de: "Wie viel kostet die Reise?", en: "How much does the trip cost?"}
+  - prompt: {de: "Wie viel kostet die Reise?", en: "How much does the trip cost?", es: "¿Cuánto cuesta el viaje?"}
     answer: 590 Euro pro Kind.
-  - prompt: {de: "Was ist im Preis inklusive?", en: "What's included in the price?"}
+  - prompt: {de: "Was ist im Preis inklusive?", en: "What's included in the price?", es: "¿Qué incluye el precio?"}
     answer: Der Flug, der Bus, das Hotel mit Vollpension, die Startgebühr und der Ausflug nach Barcelona.
-  - prompt: {de: "Was kostet extra?", en: "What costs extra?"}
+  - prompt: {de: "Was kostet extra?", en: "What costs extra?", es: "¿Qué se paga aparte?"}
     answer: Das Taschengeld und Getränke außerhalb der Mahlzeiten.
-  - prompt: {de: "Bis wann muss man die Anzahlung überweisen?", en: "By when do you have to transfer the deposit?"}
+  - prompt: {de: "Bis wann muss man die Anzahlung überweisen?", en: "By when do you have to transfer the deposit?", es: "¿Hasta cuándo hay que transferir el anticipo?"}
     answer: Bis zum 15. Dezember.
-  - prompt: {de: "Was empfiehlt der Trainer, wenn ein Kind krank wird?", en: "What does the coach recommend in case a child gets ill?"}
+  - prompt: {de: "Was empfiehlt der Trainer, wenn ein Kind krank wird?", en: "What does the coach recommend in case a child gets ill?", es: "¿Qué recomienda el entrenador por si un niño se pone enfermo?"}
     answer: Eine Reiserücktrittsversicherung.
 ---
 **Herr Becker:** Jetzt zu den Kosten. Die Reise kostet 590 Euro pro Kind.

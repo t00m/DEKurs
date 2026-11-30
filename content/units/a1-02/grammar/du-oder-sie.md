@@ -5,15 +5,19 @@ level: A1
 title:
   de: Du, ihr oder Sie?
   en: Du, ihr or Sie?
+  es: "¿Du, ihr o Sie?"
 examples:
   - de: Hallo! Was möchtest du?
     en: Hi! What would you like? (to a child)
+    es: "¡Hola! ¿Qué quieres? (a un niño)"
   - de: Was möchtet ihr?
     en: What would you like? (to a group of children)
+    es: "¿Qué queréis? (a un grupo de niños)"
   - de: Guten Tag! Was möchten Sie?
     en: Good afternoon! What would you like? (to an adult)
+    es: "¡Buenas tardes! ¿Qué desea? (a un adulto)"
 tables:
-  - title: {de: "möchten", en: "möchten (would like)"}
+  - title: {de: "möchten", en: "möchten (would like)", es: "möchten (querer, desear)"}
     columns: [Person, Form, Beispiel]
     rows:
       - [ich, möchte, Ich möchte einen Kaffee.]
@@ -22,7 +26,7 @@ tables:
       - [wir, möchten, Wir möchten zwei Brezeln.]
       - [ihr, möchtet, "Möchtet ihr einen Kakao?"]
       - [sie / Sie, möchten, "Möchten Sie Milch?"]
-  - title: {de: "Wer ist am Stand?", en: "Who is at the stand?"}
+  - title: {de: "Wer ist am Stand?", en: "Who is at the stand?", es: "¿Quién está en el puesto?"}
     columns: [Person, Anrede]
     rows:
       - [ein Kind, du]

@@ -5,24 +5,30 @@ level: A1
 title:
   de: "es gibt und kein / keine"
   en: "es gibt (there is) and kein (no, not a)"
+  es: "es gibt (hay) y kein (ningún, no)"
 examples:
   - de: Gibt es hier frischen Fisch?
     en: Is there fresh fish here?
+    es: "¿Hay pescado fresco aquí?"
   - de: Es gibt heute keine Bananen.
     en: There are no bananas today.
+    es: Hoy no hay plátanos.
   - de: Haben Sie einen Korb? – Nein, leider haben wir keinen Korb.
     en: Do you have a basket? – No, I'm afraid we don't have a basket.
+    es: "¿Tienen una cesta? – No, lo siento, no tenemos cesta."
   - de: Wir haben keine Butter mehr.
     en: We have no butter left.
+    es: Ya no tenemos mantequilla.
   - de: Ich esse kein Fleisch.
     en: I don't eat meat.
+    es: No como carne.
 tables:
-  - title: {de: "kein im Nominativ und Akkusativ", en: "kein in the nominative and accusative"}
+  - title: {de: "kein im Nominativ und Akkusativ", en: "kein in the nominative and accusative", es: kein en nominativo y acusativo}
     columns: [Kasus, maskulin, feminin, neutral, Plural]
     rows:
       - [Nominativ, kein Korb, keine Tüte, kein Brot, keine Eier]
       - [Akkusativ, keinen Korb, keine Tüte, kein Brot, keine Eier]
-  - title: {de: "ein → kein", en: "ein → kein"}
+  - title: {de: "ein → kein", en: "ein → kein", es: "ein → kein"}
     columns: [positiv, negativ]
     rows:
       - [Es gibt einen Korb., Es gibt keinen Korb.]

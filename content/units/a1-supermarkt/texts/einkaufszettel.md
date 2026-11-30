@@ -5,6 +5,7 @@ level: A1
 title:
   de: Annas Einkaufszettel
   en: Anna's shopping list
+  es: La lista de la compra de Anna
 glossary:
   - noun.einkaufszettel
   - noun.kilo
@@ -48,14 +49,28 @@ translations:
     - 1 bread
     The coffee is on special offer. Please take two packs!
     Thanks! Anna
+  es: |
+    Tom, ¿puedes hacer tú la compra hoy, por favor? Necesitamos:
+    - 2 kilos de patatas
+    - 1 kilo de manzanas y unos plátanos
+    - 1 lata de tomate y 2 cebollas
+    - 2 litros de leche y 1 paquete de mantequilla
+    - 200 gramos de queso
+    - 4 yogures
+    - 1 paquete de pasta
+    - 10 huevos
+    - 6 botellas de agua
+    - 1 pan
+    El café está de oferta. ¡Coge dos paquetes, por favor!
+    ¡Gracias! Anna
 questions:
-  - prompt: {de: "Wer kauft heute ein?", en: "Who is doing the shopping today?"}
+  - prompt: {de: "Wer kauft heute ein?", en: "Who is doing the shopping today?", es: "¿Quién hace hoy la compra?"}
     answer: Tom.
-  - prompt: {de: "Wie viel Käse braucht Anna?", en: "How much cheese does Anna need?"}
+  - prompt: {de: "Wie viel Käse braucht Anna?", en: "How much cheese does Anna need?", es: "¿Cuánto queso necesita Anna?"}
     answer: Zweihundert Gramm.
-  - prompt: {de: "Wie viele Flaschen Wasser brauchen sie?", en: "How many bottles of water do they need?"}
+  - prompt: {de: "Wie viele Flaschen Wasser brauchen sie?", en: "How many bottles of water do they need?", es: "¿Cuántas botellas de agua necesitan?"}
     answer: Sechs Flaschen.
-  - prompt: {de: "Was ist im Angebot?", en: "What is on special offer?"}
+  - prompt: {de: "Was ist im Angebot?", en: "What is on special offer?", es: "¿Qué está de oferta?"}
     answer: Der Kaffee.
 ---
 Tom, kannst du heute bitte einkaufen? Wir brauchen:

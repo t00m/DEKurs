@@ -5,6 +5,7 @@ level: A1
 title:
   de: "Spickzettel: Ein Handballspiel"
   en: "Cheat sheet: a handball match"
+  es: "Chuleta: un partido de balonmano"
 glossary:
   - noun.spielfeld
   - noun.torraum
@@ -83,6 +84,37 @@ translations:
     - What's the score? — It's twelve–ten.
     - Run! Pass! Shoot! — Here! I'm open!
     - win = 2 points, draw = 1 point
+  es: |
+    ### La pista
+    - la pista: 40 × 20 metros, dos porterías
+    - la línea central: aquí empieza el partido
+    - el área (6 metros): solo para el portero
+    - el banquillo, el marcador, la mesa del cronometrador
+
+    ### El equipo (7 jugadores)
+    - el portero
+    - extremo izquierdo — extremo derecho
+    - lateral izquierdo — central — lateral derecho
+    - el pivote (en el área)
+    - ataque — defensa
+
+    ### Los árbitros
+    - dos árbitros: pitan
+    - golpe franco — siete metros
+    - tarjeta amarilla (aviso) — dos minutos — tarjeta roja
+    - ¡Pasos! — ¡Fuera! — ¡Falta!
+
+    ### Las reglas
+    - Se pueden dar tres pasos.
+    - Se puede sujetar el balón tres segundos.
+    - No se puede entrar en el área.
+    - No se puede jugar el balón con el pie.
+
+    ### El partido
+    - 2 × 30 minutos (categorías inferiores: menos), saque de centro después de cada gol
+    - ¿Cómo van? — Van doce a diez.
+    - ¡Corre! ¡Pasa! ¡Tira! — ¡Aquí! ¡Estoy solo!
+    - victoria = 2 puntos, empate = 1 punto
 ---
 ### Das Spielfeld
 - das Spielfeld: 40 × 20 Meter, zwei Tore

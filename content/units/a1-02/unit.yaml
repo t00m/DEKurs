@@ -1,10 +1,10 @@
 id: a1-02
 level: A1
 order: 20   # position within the level (10, 20, 30 …)
-title: {de: Kaffee und Kuchen beim Handball, en: Coffee and cake at the handball match}
+title: {de: Kaffee und Kuchen beim Handball, en: Coffee and cake at the handball match, es: Café y tarta en el partido de balonmano}
 lessons:
   - id: a1-02-l1
-    title: {de: Am Verkaufsstand, en: At the sales stand}
+    title: {de: Am Verkaufsstand, en: At the sales stand, es: En el puesto de venta}
     items:
       - noun.stand
       - noun.kaffee
@@ -46,7 +46,7 @@ lessons:
       - exercise.a1-02-choice-1
 
   - id: a1-02-l2
-    title: {de: Kunden bedienen, en: Serving customers}
+    title: {de: Kunden bedienen, en: Serving customers, es: Atender a los clientes}
     items:
       - verb.moechten
       - verb.geben
@@ -76,7 +76,7 @@ lessons:
       - exercise.a1-02-write-1
 
   - id: a1-02-l3
-    title: {de: Bezahlen und Wechselgeld, en: Paying and giving change}
+    title: {de: Bezahlen und Wechselgeld, en: Paying and giving change, es: Cobrar y dar el cambio}
     items:
       - noun.geld
       - noun.euro
@@ -109,7 +109,7 @@ lessons:
       - exercise.a1-02-write-2
 
   - id: a1-02-l4
-    title: {de: Smalltalk beim Spiel (A2), en: Small talk during the match (A2)}
+    title: {de: Smalltalk beim Spiel (A2), en: Small talk during the match (A2), es: Charla durante el partido (A2)}
     items:
       - noun.handball
       - noun.spiel
@@ -136,6 +136,6 @@ lessons:
       - exercise.a1-02-write-4
 
   - id: a1-02-l5
-    title: {de: Alles auf einen Blick, en: Everything at a glance}
+    title: {de: Alles auf einen Blick, en: Everything at a glance, es: Todo de un vistazo}
     items:
       - text.a1-02-spickzettel

@@ -5,6 +5,7 @@ level: A1
 title:
   de: Neu im Verein
   en: New at the club
+  es: Nuevo en el club
 glossary:
   - noun.verein
   - noun.sohn
@@ -41,16 +42,29 @@ translations:
     **Javier:** Thank you, a little. I'm still learning. Please speak slowly.
     **Sabine:** No problem. By the way, all the parents here say du. Feel free to say du!
     **Javier:** Sure! Nice to meet you, Sabine.
+  es: |
+    **Sabine:** ¡Hola! ¿Es usted nuevo aquí?
+    **Javier:** ¡Hola! Sí, somos nuevos en el club. Soy Javier.
+    **Sabine:** ¡Encantada! Soy Sabine. ¿Cuál es su hijo?
+    **Javier:** Mi hijo se llama Daniel. Lleva el número once.
+    **Sabine:** ¡Ah, Daniel! Juega con mi hijo. Leon es el portero.
+    **Javier:** ¡Genial! Leon es un buen portero.
+    **Sabine:** ¡Gracias! ¿De dónde es usted?
+    **Javier:** De España. Vivimos aquí desde hace un año.
+    **Sabine:** ¡Ya habla usted bien alemán!
+    **Javier:** Gracias, un poco. Todavía estoy aprendiendo. Hable despacio, por favor.
+    **Sabine:** No pasa nada. Por cierto, aquí todos los padres se tutean. ¡Tutéame sin problema!
+    **Javier:** ¡Claro! Encantado, Sabine.
 questions:
-  - prompt: {de: "Wie heißt der Sohn von Javier?", en: "What is Javier's son called?"}
+  - prompt: {de: "Wie heißt der Sohn von Javier?", en: "What is Javier's son called?", es: "¿Cómo se llama el hijo de Javier?"}
     answer: Er heißt Daniel.
-  - prompt: {de: "Welche Nummer hat Daniel?", en: "Which number does Daniel have?"}
+  - prompt: {de: "Welche Nummer hat Daniel?", en: "Which number does Daniel have?", es: "¿Qué número lleva Daniel?"}
     answer: Die Nummer elf.
-  - prompt: {de: "Was spielt Leon in der Mannschaft?", en: "What position does Leon play?"}
+  - prompt: {de: "Was spielt Leon in der Mannschaft?", en: "What position does Leon play?", es: "¿En qué posición juega Leon?"}
     answer: Er ist der Torwart.
-  - prompt: {de: "Seit wann wohnt Javier hier?", en: "How long has Javier been living here?"}
+  - prompt: {de: "Seit wann wohnt Javier hier?", en: "How long has Javier been living here?", es: "¿Desde cuándo vive Javier aquí?"}
     answer: Seit einem Jahr.
-  - prompt: {de: "Sagen Sabine und Javier am Ende du oder Sie?", en: "Do Sabine and Javier say du or Sie at the end?"}
+  - prompt: {de: "Sagen Sabine und Javier am Ende du oder Sie?", en: "Do Sabine and Javier say du or Sie at the end?", es: "¿Al final Sabine y Javier se dicen du o Sie?"}
     answer: Du.
 ---
 **Sabine:** Hallo! Sind Sie neu hier?

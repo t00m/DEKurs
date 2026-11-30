@@ -5,19 +5,25 @@ level: A2
 title:
   de: "Perfekt: Wir haben gewonnen!"
   en: "Perfect tense: We won!"
+  es: "El Perfekt: ¡Hemos ganado!"
 examples:
   - de: Wir haben gewonnen!
     en: We won!
+    es: "¡Hemos ganado!"
   - de: Daniel hat fünf Tore geworfen.
     en: Daniel scored five goals.
+    es: Daniel ha marcado cinco goles.
   - de: Leon hat toll gehalten.
     en: Leon made some great saves.
+    es: Leon ha hecho grandes paradas.
   - de: Letzte Woche haben wir verloren.
     en: We lost last week.
+    es: La semana pasada perdimos.
   - de: Wir sind mit dem Auto gefahren.
     en: We went by car.
+    es: Fuimos en coche.
 tables:
-  - title: {de: Perfekt, en: Perfect tense}
+  - title: {de: Perfekt, en: Perfect tense, es: Perfekt}
     columns: [Infinitiv, Hilfsverb, Partizip II]
     rows:
       - [spielen, hat, gespielt]

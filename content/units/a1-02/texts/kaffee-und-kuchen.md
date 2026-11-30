@@ -5,6 +5,7 @@ level: A1
 title:
   de: Ein Kaffee und ein Stück Kuchen
   en: A coffee and a piece of cake
+  es: Un café y un trozo de tarta
 glossary:
   - noun.kaffee
   - noun.milch
@@ -51,14 +52,32 @@ translations:
     **Seller:** No problem. You get six euros fifty back.
     **Customer:** Thank you very much!
     **Seller:** You're welcome! Enjoy!
+  es: |
+    **Vendedor:** ¡Buenas tardes! ¿Qué le pongo?
+    **Clienta:** ¡Hola! Quería un café, por favor.
+    **Vendedor:** Claro. ¿Con leche y azúcar?
+    **Clienta:** Con leche, sin azúcar, por favor.
+    **Vendedor:** Aquí tiene. ¡Cuidado, quema! ¿Algo más?
+    **Clienta:** Sí. ¿Qué tartas tienen?
+    **Vendedor:** Tenemos tarta de manzana, tarta de queso y tarta de chocolate. ¡Todas caseras!
+    **Clienta:** Entonces tomo un trozo de tarta de queso.
+    **Vendedor:** Lo siento, la tarta de queso ya está agotada.
+    **Clienta:** Qué pena. Entonces un trozo de tarta de manzana, por favor.
+    **Vendedor:** Claro. Son tres euros con cincuenta en total.
+    **Clienta:** Aquí tiene diez euros.
+    **Vendedor:** ¿No tendrá algo más pequeño?
+    **Clienta:** Un momento… no, lo siento.
+    **Vendedor:** No pasa nada. Le devuelvo seis euros con cincuenta.
+    **Clienta:** ¡Muchas gracias!
+    **Vendedor:** ¡De nada! ¡Que aproveche!
 questions:
-  - prompt: {de: "Wie trinkt die Kundin den Kaffee?", en: "How does the customer take her coffee?"}
+  - prompt: {de: "Wie trinkt die Kundin den Kaffee?", en: "How does the customer take her coffee?", es: "¿Cómo toma la clienta el café?"}
     answer: Mit Milch, ohne Zucker.
-  - prompt: {de: "Warum bekommt sie keinen Käsekuchen?", en: "Why doesn't she get cheesecake?"}
+  - prompt: {de: "Warum bekommt sie keinen Käsekuchen?", en: "Why doesn't she get cheesecake?", es: "¿Por qué no le dan tarta de queso?"}
     answer: Der Käsekuchen ist ausverkauft.
-  - prompt: {de: "Was kostet alles zusammen?", en: "How much is everything together?"}
+  - prompt: {de: "Was kostet alles zusammen?", en: "How much is everything together?", es: "¿Cuánto cuesta todo junto?"}
     answer: Drei Euro fünfzig.
-  - prompt: {de: "Wie viel Geld bekommt die Kundin zurück?", en: "How much money does the customer get back?"}
+  - prompt: {de: "Wie viel Geld bekommt die Kundin zurück?", en: "How much money does the customer get back?", es: "¿Cuánto dinero le devuelven a la clienta?"}
     answer: Sechs Euro fünfzig.
 ---
 **Verkäufer:** Guten Tag! Was darf es sein?

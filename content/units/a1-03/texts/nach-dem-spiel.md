@@ -5,6 +5,7 @@ level: A2
 title:
   de: Nach dem Spiel
   en: After the game
+  es: Después del partido
 glossary:
   - noun.tor
   - noun.wochenende
@@ -40,14 +41,25 @@ translations:
     **Javier:** We're going home. Daniel is tired and hungry.
     **Markus:** Us too. Well then, see you on Tuesday at practice!
     **Javier:** See you on Tuesday! Have a nice weekend!
+  es: |
+    **Markus:** ¡Bien jugado! ¡Hemos ganado!
+    **Javier:** ¡Sí, genial! Veintidós a diecinueve.
+    **Markus:** Daniel ha marcado cinco goles. ¡Enhorabuena!
+    **Javier:** ¡Gracias! Y Leon ha hecho grandes paradas.
+    **Markus:** Sí. La semana pasada perdimos contra Neustadt. Y el sábado volvemos a jugar allí, fuera.
+    **Javier:** ¡La próxima vez saldrá bien!
+    **Markus:** ¡Ojalá! ¿Qué hacéis ahora?
+    **Javier:** Nos vamos a casa. Daniel está cansado y tiene hambre.
+    **Markus:** Nosotros también. Bueno, ¡hasta el martes en el entrenamiento!
+    **Javier:** ¡Hasta el martes! ¡Buen fin de semana!
 questions:
-  - prompt: {de: "Wie ist das Ergebnis?", en: "What is the result?"}
+  - prompt: {de: "Wie ist das Ergebnis?", en: "What is the result?", es: "¿Cuál es el resultado?"}
     answer: Zweiundzwanzig zu neunzehn. Die Mannschaft hat gewonnen.
-  - prompt: {de: "Wie viele Tore hat Daniel geworfen?", en: "How many goals did Daniel score?"}
+  - prompt: {de: "Wie viele Tore hat Daniel geworfen?", en: "How many goals did Daniel score?", es: "¿Cuántos goles ha marcado Daniel?"}
     answer: Fünf Tore.
-  - prompt: {de: "Gegen wen hat die Mannschaft letzte Woche verloren?", en: "Who did the team lose against last week?"}
+  - prompt: {de: "Gegen wen hat die Mannschaft letzte Woche verloren?", en: "Who did the team lose against last week?", es: "¿Contra quién perdió el equipo la semana pasada?"}
     answer: Gegen Neustadt.
-  - prompt: {de: "Warum fahren Javier und Daniel nach Hause?", en: "Why are Javier and Daniel going home?"}
+  - prompt: {de: "Warum fahren Javier und Daniel nach Hause?", en: "Why are Javier and Daniel going home?", es: "¿Por qué se van a casa Javier y Daniel?"}
     answer: Daniel ist müde und hat Hunger.
 ---
 **Markus:** Gut gespielt! Wir haben gewonnen!

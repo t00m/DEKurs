@@ -7,7 +7,7 @@
   kind: cloze
   level: A1
   text: "{{Das}} Spielfeld ist vierzig Meter lang."
-  translations: {en: The court is forty metres long.}
+  translations: {en: The court is forty metres long., es: La pista mide cuarenta metros de largo.}
   items: [noun.spielfeld]
 
 - id: exercise.a1-04-cloze-2
@@ -15,14 +15,14 @@
   kind: cloze
   level: A1
   text: Die Trainerin sitzt auf der {{Bank}}.
-  translations: {en: The coach is sitting on the bench.}
+  translations: {en: The coach is sitting on the bench., es: El entrenador está sentado en el banquillo.}
   items: [noun.bank]
 
 - id: exercise.a1-04-choice-1
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Wo beginnt das Spiel?", en: "Where does the game start?"}
+  prompt: {de: "Wo beginnt das Spiel?", en: "Where does the game start?", es: "¿Dónde empieza el partido?"}
   options: ["An der Mittellinie.", "Im Torraum.", "Auf der Bank."]
   answer: 0
   items: [noun.mittellinie]
@@ -31,7 +31,7 @@
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Wie heißt „scoreboard“ auf Deutsch?", en: "How do you say \"scoreboard\" in German?"}
+  prompt: {de: "Wie heißt „scoreboard“ auf Deutsch?", en: "How do you say \"scoreboard\" in German?", es: "¿Cómo se dice «marcador» en alemán?"}
   options: [die Anzeigetafel, die Mittellinie, die Pfeife]
   answer: 0
   items: [noun.anzeigetafel]
@@ -40,7 +40,7 @@
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Welcher Artikel? ___ Ball", en: "Which article? ___ Ball"}
+  prompt: {de: "Welcher Artikel? ___ Ball", en: "Which article? ___ Ball", es: "¿Qué artículo? ___ Ball"}
   options: [der, die, das]
   answer: 0
   items: [noun.ball]
@@ -51,7 +51,7 @@
   kind: cloze
   level: A1
   text: "{{Lauf}}, Daniel! (laufen)"
-  translations: {en: "Run, Daniel!"}
+  translations: {en: "Run, Daniel!", es: "¡Corre, Daniel!"}
   items: [grammar.imperativ-auf-dem-feld, verb.laufen]
 
 - id: exercise.a1-04-cloze-4
@@ -59,7 +59,7 @@
   kind: cloze
   level: A1
   text: "Jonas, {{wirf}}! (werfen)"
-  translations: {en: "Jonas, shoot!"}
+  translations: {en: "Jonas, shoot!", es: "¡Jonas, tira!"}
   items: [grammar.imperativ-auf-dem-feld, verb.werfen]
 
 - id: exercise.a1-04-cloze-5
@@ -67,7 +67,7 @@
   kind: cloze
   level: A1
   text: "Jungs, {{passt}} den Ball! (passen)"
-  translations: {en: "Boys, pass the ball!"}
+  translations: {en: "Boys, pass the ball!", es: "¡Chicos, pasad el balón!"}
   items: [grammar.imperativ-auf-dem-feld, verb.passen]
 
 - id: exercise.a1-04-cloze-6
@@ -75,14 +75,14 @@
   kind: cloze
   level: A1
   text: Leon {{fängt}} den Ball.
-  translations: {en: Leon catches the ball.}
+  translations: {en: Leon catches the ball., es: Leon atrapa el balón.}
   items: [verb.fangen]
 
 - id: exercise.a1-04-choice-4
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Wer darf im Torraum stehen?", en: "Who may stand in the goal area?"}
+  prompt: {de: "Wer darf im Torraum stehen?", en: "Who may stand in the goal area?", es: "¿Quién puede estar en el área?"}
   options: [der Torwart, der Kreisläufer, der Linksaußen]
   answer: 0
   items: [noun.torwart, noun.torraum]
@@ -91,7 +91,7 @@
   type: exercise
   kind: choice
   level: A2
-  prompt: {de: "Wer spielt am Torraum, zwischen den Abwehrspielern?", en: "Who plays at the goal area, between the defenders?"}
+  prompt: {de: "Wer spielt am Torraum, zwischen den Abwehrspielern?", en: "Who plays at the goal area, between the defenders?", es: "¿Quién juega en el área, entre los defensores?"}
   options: [der Kreisläufer, der Rechtsaußen, der Zeitnehmer]
   answer: 0
   items: [noun.kreislaeufer]
@@ -100,7 +100,7 @@
   type: exercise
   kind: free_text
   level: A1
-  prompt: {de: "Auf welcher Position spielt Ihr Kind? Schreiben Sie zwei Sätze.", en: "Which position does your child play? Write two sentences."}
+  prompt: {de: "Auf welcher Position spielt Ihr Kind? Schreiben Sie zwei Sätze.", en: "Which position does your child play? Write two sentences.", es: "¿En qué posición juega tu hijo o tu hija? Escribe dos frases."}
   model_answer: Mein Sohn spielt Linksaußen. Er ist schnell und wirft viele Tore.
   items: [word.auf-welcher-position, noun.position]
 
@@ -110,7 +110,7 @@
   kind: cloze
   level: A1
   text: Man {{darf}} drei Schritte laufen.
-  translations: {en: You may take three steps.}
+  translations: {en: You may take three steps., es: Se pueden dar tres pasos.}
   items: [grammar.duerfen-regeln, verb.duerfen]
 
 - id: exercise.a1-04-cloze-8
@@ -118,7 +118,7 @@
   kind: cloze
   level: A1
   text: Man darf nicht in den Torraum {{laufen}}.
-  translations: {en: You may not run into the goal area.}
+  translations: {en: You may not run into the goal area., es: No se puede entrar en el área.}
   items: [grammar.duerfen-regeln, noun.torraum]
 
 - id: exercise.a1-04-cloze-9
@@ -126,14 +126,14 @@
   kind: cloze
   level: A1
   text: Der Schiedsrichter {{pfeift}}.
-  translations: {en: The referee blows the whistle.}
+  translations: {en: The referee blows the whistle., es: El árbitro pita.}
   items: [verb.pfeifen, noun.schiedsrichter]
 
 - id: exercise.a1-04-choice-6
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Ein Spieler läuft fünf Schritte mit dem Ball. Was ruft der Schiedsrichter?", en: "A player takes five steps with the ball. What does the referee call?"}
+  prompt: {de: "Ein Spieler läuft fünf Schritte mit dem Ball. Was ruft der Schiedsrichter?", en: "A player takes five steps with the ball. What does the referee call?", es: "Un jugador da cinco pasos con el balón. ¿Qué pita el árbitro?"}
   options: ["Schritte!", "Tor!", "Halbzeit!"]
   answer: 0
   items: [noun.schritt]
@@ -142,7 +142,7 @@
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Nach welcher Karte muss der Spieler das Spielfeld verlassen?", en: "After which card does the player have to leave the court?"}
+  prompt: {de: "Nach welcher Karte muss der Spieler das Spielfeld verlassen?", en: "After which card does the player have to leave the court?", es: "¿Después de qué tarjeta tiene que abandonar la pista el jugador?"}
   options: [die Rote Karte, die Gelbe Karte, die grüne Karte]
   answer: 0
   items: [word.rote-karte, word.gelbe-karte]
@@ -151,7 +151,7 @@
   type: exercise
   kind: free_text
   level: A1
-  prompt: {de: "Erklären Sie zwei Regeln im Handball. Benutzen Sie „man darf“.", en: "Explain two handball rules. Use \"man darf\"."}
+  prompt: {de: "Erklären Sie zwei Regeln im Handball. Benutzen Sie „man darf“.", en: "Explain two handball rules. Use \"man darf\".", es: "Explica dos reglas del balonmano. Usa «man darf»."}
   model_answer: Man darf den Ball drei Sekunden halten. Man darf nicht in den Torraum laufen.
   items: [grammar.duerfen-regeln]
 
@@ -161,7 +161,7 @@
   kind: cloze
   level: A1
   text: "Es steht {{einundzwanzig}} zu zwanzig. (21:20)"
-  translations: {en: "The score is twenty-one–twenty."}
+  translations: {en: "The score is twenty-one–twenty.", es: Van veintiuno a veinte.}
   items: [grammar.zahlen-und-spielstand, word.es-steht]
 
 - id: exercise.a1-04-cloze-11
@@ -169,7 +169,7 @@
   kind: cloze
   level: A1
   text: Eine Halbzeit {{dauert}} dreißig Minuten.
-  translations: {en: One half lasts thirty minutes.}
+  translations: {en: One half lasts thirty minutes., es: Una parte dura treinta minutos.}
   items: [verb.dauern, noun.halbzeit]
 
 - id: exercise.a1-04-cloze-12
@@ -177,14 +177,14 @@
   kind: cloze
   level: A1
   text: Heute spielen wir gegen {{den}} TV Neustadt.
-  translations: {en: Today we're playing against TV Neustadt.}
+  translations: {en: Today we're playing against TV Neustadt., es: Hoy jugamos contra el TV Neustadt.}
   items: [word.gegen]
 
 - id: exercise.a1-04-choice-8
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Wie sagt man 34?", en: "How do you say 34?"}
+  prompt: {de: "Wie sagt man 34?", en: "How do you say 34?", es: "¿Cómo se dice 34?"}
   options: [vierunddreißig, dreiundvierzig, dreißigvier]
   answer: 0
   items: [grammar.zahlen-und-spielstand]
@@ -193,7 +193,7 @@
   type: exercise
   kind: choice
   level: A2
-  prompt: {de: "Was passiert nach jedem Tor?", en: "What happens after every goal?"}
+  prompt: {de: "Was passiert nach jedem Tor?", en: "What happens after every goal?", es: "¿Qué pasa después de cada gol?"}
   options: ["Anwurf an der Mittellinie.", "Eine Auszeit.", "Siebenmeter."]
   answer: 0
   items: [noun.anwurf]
@@ -202,6 +202,6 @@
   type: exercise
   kind: free_text
   level: A1
-  prompt: {de: "Ein Freund fragt: „Wie steht's?“ Antworten Sie (16:14 für uns, noch fünf Minuten).", en: "A friend asks: \"What's the score?\" Answer (16:14 for us, five minutes to go)."}
+  prompt: {de: "Ein Freund fragt: „Wie steht's?“ Antworten Sie (16:14 für uns, noch fünf Minuten).", en: "A friend asks: \"What's the score?\" Answer (16:14 for us, five minutes to go).", es: "Un amigo pregunta: «¿Cómo van?». Responde (16:14 para nosotros, quedan cinco minutos)."}
   model_answer: Es steht sechzehn zu vierzehn für uns. Noch fünf Minuten!
   items: [word.wie-steht-es, word.es-steht, noun.minute]

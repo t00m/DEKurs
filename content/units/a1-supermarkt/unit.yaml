@@ -1,10 +1,10 @@
 id: a1-supermarkt
 level: A1
 order: 60   # position within the level (10, 20, 30 …)
-title: {de: Im Supermarkt, en: At the supermarket}
+title: {de: Im Supermarkt, en: At the supermarket, es: En el supermercado}
 lessons:
   - id: a1-supermarkt-l1
-    title: {de: "Obst, Gemüse und mehr", en: "Fruit, vegetables and more"}
+    title: {de: "Obst, Gemüse und mehr", en: "Fruit, vegetables and more", es: "Fruta, verdura y más"}
     items:
       - noun.supermarkt
       - noun.obst
@@ -41,7 +41,7 @@ lessons:
       - exercise.a1-supermarkt-cloze-2
 
   - id: a1-supermarkt-l2
-    title: {de: Mengen und Verpackungen, en: Quantities and packaging}
+    title: {de: Mengen und Verpackungen, en: Quantities and packaging, es: Cantidades y envases}
     items:
       - noun.einkaufszettel
       - noun.kilo
@@ -65,7 +65,7 @@ lessons:
       - exercise.a1-supermarkt-write-3
 
   - id: a1-supermarkt-l3
-    title: {de: "Wo finde ich …?", en: "Where can I find …?"}
+    title: {de: "Wo finde ich …?", en: "Where can I find …?", es: "¿Dónde encuentro…?"}
     items:
       - noun.mitarbeiter
       - noun.mitarbeiterin
@@ -97,7 +97,7 @@ lessons:
       - exercise.a1-supermarkt-write-1
 
   - id: a1-supermarkt-l4
-    title: {de: An der Kasse, en: At the checkout}
+    title: {de: An der Kasse, en: At the checkout, es: En la caja}
     items:
       - noun.kasse
       - noun.kassierer
@@ -131,6 +131,6 @@ lessons:
       - exercise.a1-supermarkt-write-2
 
   - id: a1-supermarkt-l5
-    title: {de: Alles auf einen Blick, en: Everything at a glance}
+    title: {de: Alles auf einen Blick, en: Everything at a glance, es: Todo de un vistazo}
     items:
       - text.a1-supermarkt-spickzettel

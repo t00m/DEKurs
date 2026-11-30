@@ -5,6 +5,7 @@ level: A1
 title:
   de: Unsere Kinder
   en: Our children
+  es: Nuestros hijos
 glossary:
   - noun.handball
   - noun.training
@@ -34,16 +35,29 @@ translations:
     **Javier:** And what do you think of the coach?
     **Sabine:** Very nice. But he's quite strict!
     **Javier:** That's good. Daniel needs that.
+  es: |
+    **Sabine:** ¿Cuántos años tiene Daniel?
+    **Javier:** Tiene doce. ¿Y Leon?
+    **Sabine:** Leon también tiene doce. ¿En qué curso está Daniel?
+    **Javier:** En sexto.
+    **Sabine:** ¡Leon también! ¿Desde cuándo juega Daniel al balonmano?
+    **Javier:** Desde hace tres años. En España también estaba en un club.
+    **Sabine:** ¡Por eso juega tan bien! Leon solo juega desde hace un año.
+    **Javier:** Por cierto, ¿cuándo es el entrenamiento?
+    **Sabine:** Los martes y los jueves, de cinco a seis y media.
+    **Javier:** ¿Y qué te parece el entrenador?
+    **Sabine:** Muy majo. ¡Pero es bastante estricto!
+    **Javier:** Eso está bien. Daniel lo necesita.
 questions:
-  - prompt: {de: "Wie alt sind Daniel und Leon?", en: "How old are Daniel and Leon?"}
+  - prompt: {de: "Wie alt sind Daniel und Leon?", en: "How old are Daniel and Leon?", es: "¿Cuántos años tienen Daniel y Leon?"}
     answer: Sie sind beide zwölf.
-  - prompt: {de: "In welche Klasse geht Daniel?", en: "Which grade is Daniel in?"}
+  - prompt: {de: "In welche Klasse geht Daniel?", en: "Which grade is Daniel in?", es: "¿En qué curso está Daniel?"}
     answer: In die sechste Klasse.
-  - prompt: {de: "Seit wann spielt Leon Handball?", en: "How long has Leon been playing handball?"}
+  - prompt: {de: "Seit wann spielt Leon Handball?", en: "How long has Leon been playing handball?", es: "¿Desde cuándo juega Leon al balonmano?"}
     answer: Seit einem Jahr.
-  - prompt: {de: "Wann ist das Training?", en: "When is practice?"}
+  - prompt: {de: "Wann ist das Training?", en: "When is practice?", es: "¿Cuándo es el entrenamiento?"}
     answer: Dienstags und donnerstags von fünf bis halb sieben.
-  - prompt: {de: "Wie ist der Trainer?", en: "What is the coach like?"}
+  - prompt: {de: "Wie ist der Trainer?", en: "What is the coach like?", es: "¿Cómo es el entrenador?"}
     answer: Sehr nett, aber streng.
 ---
 **Sabine:** Wie alt ist Daniel?

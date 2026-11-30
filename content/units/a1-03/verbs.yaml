@@ -10,10 +10,11 @@
   praeteritum: hieß
   irregular: true
   present: {ich: heiße, du: heißt, er: heißt, wir: heißen, ihr: heißt, sie: heißen}
-  translations: {en: to be called}
+  translations: {en: to be called, es: llamarse}
   examples:
     - de: Mein Sohn heißt Daniel.
       en: My son is called Daniel.
+      es: Mi hijo se llama Daniel.
 
 - id: verb.kommen
   type: verb
@@ -24,10 +25,11 @@
   praeteritum: kam
   irregular: true
   present: {ich: komme, du: kommst, er: kommt, wir: kommen, ihr: kommt, sie: kommen}
-  translations: {en: to come}
+  translations: {en: to come, es: venir}
   examples:
     - de: Woher kommen Sie?
       en: Where are you from?
+      es: "¿De dónde es usted?"
 
 - id: verb.wohnen
   type: verb
@@ -37,10 +39,11 @@
   partizip2: gewohnt
   praeteritum: wohnte
   present: {ich: wohne, du: wohnst, er: wohnt, wir: wohnen, ihr: wohnt, sie: wohnen}
-  translations: {en: to live (somewhere)}
+  translations: {en: to live (somewhere), es: vivir (en un sitio)}
   examples:
     - de: Wir wohnen seit einem Jahr hier.
       en: We have been living here for a year.
+      es: Vivimos aquí desde hace un año.
 
 - id: verb.lernen
   type: verb
@@ -51,10 +54,11 @@
   praeteritum: lernte
   governs: akk
   present: {ich: lerne, du: lernst, er: lernt, wir: lernen, ihr: lernt, sie: lernen}
-  translations: {en: "to learn, to study"}
+  translations: {en: "to learn, to study", es: "aprender, estudiar"}
   examples:
     - de: Ich lerne Deutsch.
       en: I'm learning German.
+      es: Estoy aprendiendo alemán.
 
 - id: verb.sprechen
   type: verb
@@ -65,10 +69,11 @@
   praeteritum: sprach
   irregular: true
   present: {ich: spreche, du: sprichst, er: spricht, wir: sprechen, ihr: sprecht, sie: sprechen}
-  translations: {en: "to speak, to talk"}
+  translations: {en: "to speak, to talk", es: hablar}
   examples:
     - de: Können Sie bitte langsam sprechen?
       en: Could you speak slowly, please?
+      es: "¿Puede hablar despacio, por favor?"
 
 - id: verb.finden
   type: verb
@@ -80,10 +85,11 @@
   irregular: true
   governs: akk
   present: {ich: finde, du: findest, er: findet, wir: finden, ihr: findet, sie: finden}
-  translations: {en: "to find; to think of"}
+  translations: {en: "to find; to think of", es: "encontrar; parecer (opinar)"}
   examples:
     - de: Wie findest du den Trainer?
       en: What do you think of the coach?
+      es: "¿Qué te parece el entrenador?"
 
 - id: verb.trainieren
   type: verb
@@ -93,7 +99,7 @@
   partizip2: trainiert
   praeteritum: trainierte
   present: {ich: trainiere, du: trainierst, er: trainiert, wir: trainieren, ihr: trainiert, sie: trainieren}
-  translations: {en: "to train, to practise"}
+  translations: {en: "to train, to practise", es: entrenar}
   notes: Verbs ending in *-ieren* have no *ge-* in the Partizip II — *trainiert*.
 
 - id: verb.gewinnen
@@ -106,10 +112,11 @@
   irregular: true
   governs: akk
   present: {ich: gewinne, du: gewinnst, er: gewinnt, wir: gewinnen, ihr: gewinnt, sie: gewinnen}
-  translations: {en: to win}
+  translations: {en: to win, es: ganar}
   examples:
     - de: Wir haben gewonnen!
       en: We won!
+      es: "¡Hemos ganado!"
 
 - id: verb.verlieren
   type: verb
@@ -121,10 +128,11 @@
   irregular: true
   governs: akk
   present: {ich: verliere, du: verlierst, er: verliert, wir: verlieren, ihr: verliert, sie: verlieren}
-  translations: {en: to lose}
+  translations: {en: to lose, es: perder}
   examples:
     - de: Letzte Woche haben wir verloren.
       en: We lost last week.
+      es: La semana pasada perdimos.
 
 - id: verb.werfen
   type: verb
@@ -136,11 +144,12 @@
   irregular: true
   governs: akk
   present: {ich: werfe, du: wirfst, er: wirft, wir: werfen, ihr: werft, sie: werfen}
-  translations: {en: to throw}
+  translations: {en: to throw, es: "lanzar, tirar"}
   notes: "In handball you *throw* a goal — *ein Tor werfen* (in football: *ein Tor schießen*)."
   examples:
     - de: Daniel hat fünf Tore geworfen.
       en: Daniel scored five goals.
+      es: Daniel ha marcado cinco goles.
 
 - id: verb.halten
   type: verb
@@ -152,10 +161,11 @@
   irregular: true
   governs: akk
   present: {ich: halte, du: hältst, er: hält, wir: halten, ihr: haltet, sie: halten}
-  translations: {en: "to hold; to save (a shot)"}
+  translations: {en: "to hold; to save (a shot)", es: "sostener; parar (un lanzamiento)"}
   examples:
     - de: Der Torwart hält den Siebenmeter!
       en: The goalkeeper saves the penalty!
+      es: "¡El portero para el penalti!"
 
 - id: verb.fahren
   type: verb
@@ -166,10 +176,11 @@
   praeteritum: fuhr
   irregular: true
   present: {ich: fahre, du: fährst, er: fährt, wir: fahren, ihr: fahrt, sie: fahren}
-  translations: {en: "to drive, to go (by vehicle)"}
+  translations: {en: "to drive, to go (by vehicle)", es: "ir (en un vehículo), conducir"}
   examples:
     - de: Fährst du mit dem Auto?
       en: Are you going by car?
+      es: "¿Vas en coche?"
 
 - id: verb.abholen
   type: verb
@@ -181,10 +192,11 @@
   praeteritum: holte ab
   governs: akk
   present: {ich: hole ab, du: holst ab, er: holt ab, wir: holen ab, ihr: holt ab, sie: holen ab}
-  translations: {en: to pick up (someone)}
+  translations: {en: to pick up (someone), es: recoger (a alguien)}
   examples:
     - de: Ich hole Leon um zehn Uhr ab.
       en: I'll pick Leon up at ten o'clock.
+      es: Recojo a Leon a las diez.
 
 - id: verb.mitbringen
   type: verb
@@ -197,10 +209,11 @@
   irregular: true
   governs: akk
   present: {ich: bringe mit, du: bringst mit, er: bringt mit, wir: bringen mit, ihr: bringt mit, sie: bringen mit}
-  translations: {en: to bring (along)}
+  translations: {en: to bring (along), es: traer}
   examples:
     - de: Kannst du einen Kuchen mitbringen?
       en: Can you bring a cake?
+      es: "¿Puedes traer una tarta?"
 
 - id: verb.waschen
   type: verb
@@ -212,10 +225,11 @@
   irregular: true
   governs: akk
   present: {ich: wasche, du: wäschst, er: wäscht, wir: waschen, ihr: wascht, sie: waschen}
-  translations: {en: to wash}
+  translations: {en: to wash, es: lavar}
   examples:
     - de: Wer wäscht diese Woche die Trikots?
       en: Who is washing the jerseys this week?
+      es: "¿Quién lava las camisetas esta semana?"
 
 - id: verb.muessen
   type: verb
@@ -226,7 +240,7 @@
   praeteritum: musste
   irregular: true
   present: {ich: muss, du: musst, er: muss, wir: müssen, ihr: müsst, sie: müssen}
-  translations: {en: "must, to have to"}
+  translations: {en: "must, to have to", es: "tener que, deber"}
   notes: Modal verb — the second verb goes to the end — *Ich muss am Samstag **arbeiten**.*
 
 - id: verb.duzen
@@ -238,5 +252,5 @@
   praeteritum: duzte
   governs: akk
   present: {ich: duze, du: duzt, er: duzt, wir: duzen, ihr: duzt, sie: duzen}
-  translations: {en: to say "du" to someone}
+  translations: {en: to say "du" to someone, es: "tutear (decir «du» a alguien)"}
   notes: The opposite is *siezen* (to say *Sie*). *Wollen wir uns duzen?* = Shall we use *du*?

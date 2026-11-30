@@ -5,19 +5,25 @@ level: A1
 title:
   de: Zahlen, Spielstand und Spielzeit
   en: Numbers, the score and the playing time
+  es: "Números, el marcador y el tiempo de juego"
 examples:
   - de: Es steht dreiundzwanzig zu einundzwanzig.
     en: The score is twenty-three–twenty-one.
+    es: Van veintitrés a veintiuno.
   - de: Daniel hat die Nummer elf.
     en: Daniel is number eleven.
+    es: Daniel lleva el número once.
   - de: Noch fünf Minuten!
     en: Five more minutes!
+    es: "¡Quedan cinco minutos!"
   - de: Eine Halbzeit dauert dreißig Minuten.
     en: One half lasts thirty minutes.
+    es: Una parte dura treinta minutos.
   - de: Wir haben fünfundzwanzig zu zweiundzwanzig gewonnen.
     en: We won twenty-five–twenty-two.
+    es: Hemos ganado veinticinco a veintidós.
 tables:
-  - title: {de: Zahlen 0–20, en: Numbers 0–20}
+  - title: {de: Zahlen 0–20, en: Numbers 0–20, es: "Números 0–20"}
     columns: [Zahl, Wort, Zahl, Wort]
     rows:
       - ["0", "null", "11", elf]
@@ -31,7 +37,7 @@ tables:
       - ["8", acht, "19", neunzehn]
       - ["9", neun, "20", zwanzig]
       - ["10", zehn, "", ""]
-  - title: {de: Zehner, en: Tens}
+  - title: {de: Zehner, en: Tens, es: Decenas}
     columns: [Zahl, Wort]
     rows:
       - ["21", einundzwanzig]
@@ -41,7 +47,7 @@ tables:
       - ["50", fünfzig]
       - ["60", sechzig]
       - ["100", hundert]
-  - title: {de: Spielstand sagen, en: Saying the score}
+  - title: {de: Spielstand sagen, en: Saying the score, es: Decir el marcador}
     columns: [Anzeigetafel, gesprochen]
     rows:
       - ["12:10", "zwölf zu zehn"]

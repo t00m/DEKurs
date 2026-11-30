@@ -5,6 +5,7 @@ level: B1
 title:
   de: "Elternabend (4): Die Fragerunde"
   en: "Parents' meeting (4): Question time"
+  es: "Reunión de padres (4): turno de preguntas"
 glossary:
   - word.ich-haette-eine-frage
   - word.gute-frage
@@ -51,16 +52,33 @@ translations:
     **Mr Becker:** Unfortunately I don't know that yet. The match schedule only comes out in February. I'll get in touch straight away.
     **Ms Klein:** What happens if a child is homesick?
     **Mr Becker:** That happens, especially on the first evening. We'll take care of it. Usually playing football helps! And of course the child can phone you briefly.
+  es: |
+    **Sr. Becker:** Bueno, eso es todo por mi parte. Ahora les toca a ustedes. ¿Tienen alguna pregunta?
+    **Sabine:** Sí, tengo una pregunta. ¿Me puede decir si los padres pueden ir a los partidos?
+    **Sr. Becker:** ¡Buena pregunta! Sí, claro. Los padres son muy bienvenidos como espectadores. Pero el viaje y el hotel los tienen que organizar y pagar ustedes. Y, por favor, no se alojen en el hotel del equipo: los niños deben estar juntos como equipo.
+    **Sra. Klein:** Me gustaría saber cómo vamos a estar en contacto. Mi hijo nunca ha estado fuera tanto tiempo.
+    **Sr. Becker:** Lo entiendo. Crearemos un grupo de WhatsApp para el viaje. Cada noche mandaré un mensaje corto y algunas fotos. En caso de emergencia pueden llamarnos siempre a Lena o a mí al móvil.
+    **Sr. Özdemir:** Hablando de fotos: quería preguntar si van a colgar fotos de los niños en internet.
+    **Sr. Becker:** Solo en el grupo de WhatsApp. Para la web del club necesitamos su autorización. La pueden marcar en el formulario. Es voluntario.
+    **Javier:** ¿Podría repetir hasta cuándo tenemos que transferir el anticipo, por favor?
+    **Sr. Becker:** Hasta el 15 de diciembre. También está en el formulario.
+    **Javier:** Gracias. Y otra cosa: hablo español. Me gustaría ir de acompañante. Podría traducir en el hotel o en el médico.
+    **Sr. Becker:** ¡Eso sería genial, Javier! Muchas gracias. ¿Quién más puede venir?
+    **Sabine:** ¡Yo me apunto! En Semana Santa estoy de vacaciones.
+    **Sr. Özdemir:** ¿Sabe ya exactamente cuándo son los partidos?
+    **Sr. Becker:** Por desgracia todavía no lo sé. El calendario de partidos sale en febrero. Les avisaré enseguida.
+    **Sra. Klein:** ¿Qué pasa si un niño echa de menos su casa?
+    **Sr. Becker:** Pasa, sobre todo la primera noche. Nos ocupamos nosotros. ¡Normalmente jugar al fútbol ayuda! Y, claro, el niño puede llamarles un momento.
 questions:
-  - prompt: {de: "Dürfen die Eltern zu den Spielen kommen? Was müssen sie beachten?", en: "Can parents come to the games? What do they have to keep in mind?"}
+  - prompt: {de: "Dürfen die Eltern zu den Spielen kommen? Was müssen sie beachten?", en: "Can parents come to the games? What do they have to keep in mind?", es: "¿Pueden ir los padres a los partidos? ¿Qué tienen que tener en cuenta?"}
     answer: Ja. Sie müssen Reise und Hotel selbst organisieren und bezahlen und sollen nicht im Hotel der Mannschaft wohnen.
-  - prompt: {de: "Wie bleiben die Eltern mit den Kindern in Kontakt?", en: "How do parents stay in touch with the children?"}
+  - prompt: {de: "Wie bleiben die Eltern mit den Kindern in Kontakt?", en: "How do parents stay in touch with the children?", es: "¿Cómo están los padres en contacto con los niños?"}
     answer: Über eine WhatsApp-Gruppe. Herr Becker schickt jeden Abend eine Nachricht und Fotos.
-  - prompt: {de: "Was muss man machen, wenn Fotos auf die Webseite dürfen?", en: "What do you have to do if photos may go on the website?"}
+  - prompt: {de: "Was muss man machen, wenn Fotos auf die Webseite dürfen?", en: "What do you have to do if photos may go on the website?", es: "¿Qué hay que hacer si se pueden publicar fotos en la web?"}
     answer: Man kreuzt das auf dem Formular an. Das ist freiwillig.
-  - prompt: {de: "Warum möchte Javier als Betreuer mitfahren?", en: "Why does Javier want to come along as a chaperone?"}
+  - prompt: {de: "Warum möchte Javier als Betreuer mitfahren?", en: "Why does Javier want to come along as a chaperone?", es: "¿Por qué quiere Javier ir de acompañante?"}
     answer: Er spricht Spanisch und könnte im Hotel oder beim Arzt übersetzen.
-  - prompt: {de: "Warum weiß Herr Becker noch nicht, wann die Spiele sind?", en: "Why doesn't Mr Becker know yet when the games are?"}
+  - prompt: {de: "Warum weiß Herr Becker noch nicht, wann die Spiele sind?", en: "Why doesn't Mr Becker know yet when the games are?", es: "¿Por qué el Sr. Becker todavía no sabe cuándo son los partidos?"}
     answer: Der Spielplan kommt erst im Februar.
 ---
 **Herr Becker:** So, das war's von mir. Jetzt sind Sie dran. Haben Sie noch Fragen?

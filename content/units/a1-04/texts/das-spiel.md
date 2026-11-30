@@ -5,6 +5,7 @@ level: A1
 title:
   de: "Das Spiel: Live aus der Halle"
   en: "The game: live from the hall"
+  es: "El partido: en directo desde el pabellón"
 glossary:
   - noun.anwurf
   - noun.auszeit
@@ -52,16 +53,34 @@ translations:
     Forty-eighth minute: the score is twenty–twenty. The fans cheer the team on: "Come on, Lindenau!"
 
     Fiftieth minute, last throw: Daniel shoots ... wide! No, goal! Twenty-one–twenty! The game is over. Lindenau wins! A strong game! Two points for Lindenau.
+  es: |
+    El locutor del pabellón narra el partido. Javier escucha.
+
+    ¡Buenos días, queridos espectadores! Hoy el SV Lindenau juega contra el TV Neustadt. Cada parte dura veinticinco minutos. ¡Empezamos: el árbitro pita!
+
+    Primer minuto: saque de centro para Lindenau. Jonas pasa a Daniel. Daniel corre, Daniel tira… ¡gol! ¡Uno a cero!
+
+    Minuto diez: van cinco a cuatro. ¡Gran parada de Leon! Atrapa el balón.
+
+    Minuto quince: Neustadt pide tiempo muerto. La entrenadora habla con su equipo.
+
+    Minuto veinticinco: descanso. Doce a once para Lindenau.
+
+    Segunda parte. Minuto cuarenta: cambio en Lindenau. Mehmet entra por Jonas. Buen pase de Daniel a Mehmet… ¡gol!
+
+    Minuto cuarenta y ocho: van veinte a veinte. Los aficionados animan al equipo: «¡Vamos, Lindenau!»
+
+    Minuto cincuenta, último lanzamiento: Daniel tira… ¡fuera! ¡No, gol! ¡Veintiuno a veinte! Se acabó el partido. ¡Gana Lindenau! ¡Un gran partido! Dos puntos para Lindenau.
 questions:
-  - prompt: {de: "Wer spielt gegen wen?", en: "Who is playing against whom?"}
+  - prompt: {de: "Wer spielt gegen wen?", en: "Who is playing against whom?", es: "¿Quién juega contra quién?"}
     answer: Der SV Lindenau spielt gegen den TV Neustadt.
-  - prompt: {de: "Wie lange dauert eine Halbzeit?", en: "How long does a half last?"}
+  - prompt: {de: "Wie lange dauert eine Halbzeit?", en: "How long does a half last?", es: "¿Cuánto dura una parte?"}
     answer: Fünfundzwanzig Minuten.
-  - prompt: {de: "Wie steht es in der Halbzeit?", en: "What is the score at half-time?"}
+  - prompt: {de: "Wie steht es in der Halbzeit?", en: "What is the score at half-time?", es: "¿Cómo van en el descanso?"}
     answer: Zwölf zu elf für Lindenau.
-  - prompt: {de: "Wer kommt für Jonas?", en: "Who comes on for Jonas?"}
+  - prompt: {de: "Wer kommt für Jonas?", en: "Who comes on for Jonas?", es: "¿Quién entra por Jonas?"}
     answer: Mehmet.
-  - prompt: {de: "Wie ist das Ergebnis?", en: "What is the final result?"}
+  - prompt: {de: "Wie ist das Ergebnis?", en: "What is the final result?", es: "¿Cuál es el resultado final?"}
     answer: Einundzwanzig zu zwanzig. Lindenau gewinnt.
 ---
 Der Hallensprecher spricht über das Spiel. Javier hört zu.

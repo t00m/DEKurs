@@ -5,6 +5,7 @@ level: A2
 title:
   de: "Die Einladung zum Elternabend"
   en: "The invitation to the parents' meeting"
+  es: La invitación a la reunión de padres
 glossary:
   - noun.einladung
   - noun.elternabend
@@ -56,16 +57,45 @@ translations:
     Sporting regards
     Markus Becker
     Coach, under-13s, SV Blau-Weiß
+  es: |
+    **Asunto:** Invitación a la reunión de padres – torneo de primavera en España
+
+    Queridos padres del equipo sub-13:
+
+    ¡tenemos una gran noticia! En las vacaciones de Semana Santa nuestro equipo participa en la «Primavera Cup» en Salou (España). El torneo es para niños de 10 a 13 años. Participan equipos de toda Europa.
+
+    El viaje es del 22 al 27 de marzo de 2027. Volamos de Fráncfort a Barcelona y después vamos en autobús a Salou.
+
+    Nos gustaría darles toda la información en persona. Por eso les invitamos cordialmente a una reunión de padres:
+
+    - **Cuándo:** el jueves 3 de diciembre a las 19:00
+    - **Dónde:** sede del club, Sportplatzweg 4
+    - **Duración:** aproximadamente hora y media
+
+    **Temas:**
+    1. Viaje y programa
+    2. Alojamiento y comida
+    3. Costes e inscripción
+    4. Documentos, salud y normas
+    5. Sus preguntas
+
+    Si es posible, vengan con su hijo o hija. Si no tienen tiempo, mándenme un correo breve antes del martes, por favor.
+
+    ¡Les esperamos!
+
+    Un saludo deportivo
+    Markus Becker
+    Entrenador del sub-13, SV Blau-Weiß
 questions:
-  - prompt: {de: "Wo ist das Turnier?", en: "Where is the tournament?"}
+  - prompt: {de: "Wo ist das Turnier?", en: "Where is the tournament?", es: "¿Dónde es el torneo?"}
     answer: In Salou, in Spanien.
-  - prompt: {de: "Wann ist die Reise?", en: "When is the trip?"}
+  - prompt: {de: "Wann ist die Reise?", en: "When is the trip?", es: "¿Cuándo es el viaje?"}
     answer: Vom 22. bis zum 27. März, in den Osterferien.
-  - prompt: {de: "Wie reist die Mannschaft nach Salou?", en: "How does the team travel to Salou?"}
+  - prompt: {de: "Wie reist die Mannschaft nach Salou?", en: "How does the team travel to Salou?", es: "¿Cómo viaja el equipo a Salou?"}
     answer: Mit dem Flugzeug nach Barcelona und dann mit dem Bus.
-  - prompt: {de: "Wann und wo ist der Elternabend?", en: "When and where is the parents' meeting?"}
+  - prompt: {de: "Wann und wo ist der Elternabend?", en: "When and where is the parents' meeting?", es: "¿Cuándo y dónde es la reunión de padres?"}
     answer: Am Donnerstag, dem 3. Dezember, um 19 Uhr im Vereinsheim.
-  - prompt: {de: "Was sollen die Eltern machen, wenn sie keine Zeit haben?", en: "What should parents do if they don't have time?"}
+  - prompt: {de: "Was sollen die Eltern machen, wenn sie keine Zeit haben?", en: "What should parents do if they don't have time?", es: "¿Qué deben hacer los padres si no tienen tiempo?"}
     answer: Sie sollen bis Dienstag eine E-Mail schreiben.
 ---
 **Betreff:** Einladung zum Elternabend – Frühlingsturnier in Spanien

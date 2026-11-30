@@ -5,7 +5,7 @@
   kind: cloze
   level: A1
   text: Ich nehme {{einen}} Kaffee.
-  translations: {en: I'll have a coffee.}
+  translations: {en: I'll have a coffee., es: Tomo un café.}
   items: [noun.kaffee, verb.nehmen, grammar.akkusativ-unbestimmter-artikel]
 
 - id: exercise.a1-01-cloze-2
@@ -13,7 +13,7 @@
   kind: cloze
   level: A1
   text: Ich hätte gern {{ein}} Glas Wasser.
-  translations: {en: I would like a glass of water.}
+  translations: {en: I would like a glass of water., es: Quería un vaso de agua.}
   items: [noun.glas, noun.wasser, word.ich-haette-gern]
 
 - id: exercise.a1-01-cloze-3
@@ -21,14 +21,14 @@
   kind: cloze
   level: A1
   text: Wir {{bestellen}} eine Tasse Tee.
-  translations: {en: We order a cup of tea.}
+  translations: {en: We order a cup of tea., es: Pedimos una taza de té.}
   items: [verb.bestellen, noun.tasse]
 
 - id: exercise.a1-01-choice-1
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Wie sagt man „the bill“?", en: "How do you say \"the bill\"?"}
+  prompt: {de: "Wie sagt man „the bill“?", en: "How do you say \"the bill\"?", es: "¿Cómo se dice «la cuenta»?"}
   options: [die Rechnung, die Speisekarte, die Tasse]
   answer: 0
   items: [noun.rechnung]
@@ -37,7 +37,7 @@
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Die Kellnerin fragt: „Zusammen oder getrennt?“ Sie möchten allein bezahlen.", en: "The waitress asks: \"Together or separately?\" You want to pay on your own."}
+  prompt: {de: "Die Kellnerin fragt: „Zusammen oder getrennt?“ Sie möchten allein bezahlen.", en: "The waitress asks: \"Together or separately?\" You want to pay on your own.", es: "La camarera pregunta: «¿Junto o por separado?». Usted quiere pagar lo suyo."}
   options: ["Getrennt, bitte.", "Zusammen, bitte.", "Stimmt so."]
   answer: 0
   items: [word.getrennt, word.zusammen]
@@ -46,6 +46,6 @@
   type: exercise
   kind: free_text
   level: A1
-  prompt: {de: Bestellen Sie ein Getränk und ein Stück Kuchen., en: Order a drink and a piece of cake.}
+  prompt: {de: Bestellen Sie ein Getränk und ein Stück Kuchen., en: Order a drink and a piece of cake., es: Pida una bebida y un trozo de tarta.}
   model_answer: Ich hätte gern einen Tee und ein Stück Kuchen, bitte.
   items: [word.ich-haette-gern, noun.stueck, noun.kuchen]

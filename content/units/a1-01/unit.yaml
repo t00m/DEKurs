@@ -1,10 +1,10 @@
 id: a1-01
 level: A1
 order: 10   # position within the level (10, 20, 30 …)
-title: {de: Im Café, en: At the café}
+title: {de: Im Café, en: At the café, es: En la cafetería}
 lessons:
   - id: a1-01-l1
-    title: {de: Getränke und Essen, en: Drinks and food}
+    title: {de: Getränke und Essen, en: Drinks and food, es: Bebidas y comida}
     items:
       - noun.kaffee
       - noun.tee
@@ -20,7 +20,7 @@ lessons:
       - verb.essen
 
   - id: a1-01-l2
-    title: {de: Im Café bestellen, en: Ordering in the café}
+    title: {de: Im Café bestellen, en: Ordering in the café, es: Pedir en la cafetería}
     items:
       - noun.cafe
       - noun.tisch
@@ -45,7 +45,7 @@ lessons:
       - exercise.a1-01-cloze-3
 
   - id: a1-01-l3
-    title: {de: Bezahlen, en: Paying}
+    title: {de: Bezahlen, en: Paying, es: Pagar}
     items:
       - noun.rechnung
       - noun.euro

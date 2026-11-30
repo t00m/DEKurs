@@ -5,6 +5,7 @@ level: A1
 title:
   de: Die Halle und das Spielfeld
   en: The hall and the court
+  es: El pabellón y la pista
 glossary:
   - noun.halle
   - noun.spielfeld
@@ -41,16 +42,31 @@ translations:
     **Javier:** What's the score on the scoreboard?
     **Daniel:** Zero to zero. The game hasn't started yet. Have you got my shoes?
     **Javier:** Yes, here. And your shirt too. Number eleven!
+  es: |
+    Hoy Javier está por primera vez en el pabellón con su hijo Daniel. Daniel se lo enseña todo.
+
+    **Daniel:** Mira, papá, esta es la pista. Mide cuarenta metros de largo y veinte de ancho.
+    **Javier:** Y hay dos porterías, una a la izquierda y otra a la derecha.
+    **Daniel:** Exacto. En el medio está la línea central. Ahí empieza el partido.
+    **Javier:** ¿Y qué es esta línea de aquí, delante de la portería?
+    **Daniel:** Es el área. Ahí solo puede estar el portero.
+    **Javier:** ¿Y el banquillo?
+    **Daniel:** En el banquillo se sientan el entrenador y los suplentes. Allí, al lado de la mesa.
+    **Javier:** ¿El balón es grande?
+    **Daniel:** No, el balón es pequeño. Lo puedo coger con una mano.
+    **Javier:** ¿Qué pone en el marcador?
+    **Daniel:** Cero a cero. El partido todavía no ha empezado. ¿Tienes mis zapatillas?
+    **Javier:** Sí, aquí. Y tu camiseta también. ¡El número once!
 questions:
-  - prompt: {de: "Wie lang ist das Spielfeld?", en: "How long is the court?"}
+  - prompt: {de: "Wie lang ist das Spielfeld?", en: "How long is the court?", es: "¿Cuánto mide de largo la pista?"}
     answer: Vierzig Meter.
-  - prompt: {de: "Wie viele Tore gibt es?", en: "How many goals are there?"}
+  - prompt: {de: "Wie viele Tore gibt es?", en: "How many goals are there?", es: "¿Cuántas porterías hay?"}
     answer: Zwei Tore.
-  - prompt: {de: "Wer darf im Torraum stehen?", en: "Who may stand in the goal area?"}
+  - prompt: {de: "Wer darf im Torraum stehen?", en: "Who may stand in the goal area?", es: "¿Quién puede estar en el área?"}
     answer: Nur der Torwart.
-  - prompt: {de: "Wer sitzt auf der Bank?", en: "Who sits on the bench?"}
+  - prompt: {de: "Wer sitzt auf der Bank?", en: "Who sits on the bench?", es: "¿Quién se sienta en el banquillo?"}
     answer: Der Trainer und die Auswechselspieler.
-  - prompt: {de: "Welche Nummer hat Daniel?", en: "What number is Daniel?"}
+  - prompt: {de: "Welche Nummer hat Daniel?", en: "What number is Daniel?", es: "¿Qué número lleva Daniel?"}
     answer: Die Nummer elf.
 ---
 Heute ist Javier zum ersten Mal mit seinem Sohn Daniel in der Sporthalle. Daniel zeigt ihm alles.

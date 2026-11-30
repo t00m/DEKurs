@@ -4,21 +4,21 @@
   pos: particle
   level: A1
   lemma: bitte
-  translations: {en: please}
+  translations: {en: please, es: por favor}
 
 - id: word.danke
   type: word
   pos: particle
   level: A1
   lemma: danke
-  translations: {en: "thank you, thanks"}
+  translations: {en: "thank you, thanks", es: gracias}
 
 - id: word.gern
   type: word
   pos: adverb
   level: A1
   lemma: gern
-  translations: {en: "gladly; with pleasure"}
+  translations: {en: "gladly; with pleasure", es: "con gusto; de buena gana"}
   notes: "*Ich trinke gern Tee* = I like drinking tea. As an answer: *Gern!* = With pleasure!"
 
 - id: word.zusammen
@@ -26,28 +26,28 @@
   pos: adverb
   level: A1
   lemma: zusammen
-  translations: {en: together}
+  translations: {en: together, es: juntos}
 
 - id: word.getrennt
   type: word
   pos: adverb
   level: A1
   lemma: getrennt
-  translations: {en: separately}
+  translations: {en: separately, es: por separado}
 
 - id: word.was-darf-es-sein
   type: word
   pos: phrase
   level: A1
   lemma: Was darf es sein?
-  translations: {en: "What can I get you?"}
+  translations: {en: "What can I get you?", es: "¿Qué le pongo?"}
 
 - id: word.ich-haette-gern
   type: word
   pos: phrase
   level: A1
   lemma: Ich hätte gern …
-  translations: {en: I would like …}
+  translations: {en: I would like …, es: "Quería …"}
   notes: Polite way to order. The thing you order is in the accusative — *Ich hätte gern einen Kaffee.*
 
 - id: word.sonst-noch-etwas
@@ -55,18 +55,18 @@
   pos: phrase
   level: A1
   lemma: Sonst noch etwas?
-  translations: {en: "Anything else?"}
+  translations: {en: "Anything else?", es: "¿Algo más?"}
 
 - id: word.zahlen-bitte
   type: word
   pos: phrase
   level: A1
   lemma: Zahlen, bitte!
-  translations: {en: "The bill, please!"}
+  translations: {en: "The bill, please!", es: "¡La cuenta, por favor!"}
 
 - id: word.stimmt-so
   type: word
   pos: phrase
   level: A1
   lemma: Stimmt so.
-  translations: {en: Keep the change.}
+  translations: {en: Keep the change., es: Quédese con el cambio.}

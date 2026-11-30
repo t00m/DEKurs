@@ -5,15 +5,19 @@ level: A1
 title:
   de: "Seit wann? — seit + Dativ"
   en: "Since when? — seit + dative"
+  es: "¿Desde cuándo? — seit + dativo"
 examples:
   - de: Wir wohnen seit einem Jahr hier.
     en: We have been living here for a year.
+    es: Vivimos aquí desde hace un año.
   - de: Daniel spielt seit drei Jahren Handball.
     en: Daniel has been playing handball for three years.
+    es: Daniel juega al balonmano desde hace tres años.
   - de: Ich lerne seit September Deutsch.
     en: I have been learning German since September.
+    es: Estudio alemán desde septiembre.
 tables:
-  - title: {de: seit + Dativ, en: seit + dative}
+  - title: {de: seit + Dativ, en: seit + dative, es: "seit + dativo"}
     columns: [Zeit, mit seit]
     rows:
       - [ein Jahr, seit einem Jahr]

@@ -5,15 +5,19 @@ level: A1
 title:
   de: Akkusativ mit unbestimmtem Artikel
   en: Accusative with the indefinite article
+  es: Acusativo con el artículo indeterminado
 examples:
   - de: Ich nehme einen Kaffee.
     en: I'll have a coffee.
+    es: Tomo un café.
   - de: Ich hätte gern eine Tasse Tee.
     en: I would like a cup of tea.
+    es: Quería una taza de té.
   - de: Wir bestellen ein Wasser.
     en: We order a water.
+    es: Pedimos un agua.
 tables:
-  - title: {de: Unbestimmter Artikel, en: Indefinite article}
+  - title: {de: Unbestimmter Artikel, en: Indefinite article, es: Artículo indeterminado}
     columns: [Kasus, maskulin, feminin, neutral]
     rows:
       - [Nominativ, ein, eine, ein]

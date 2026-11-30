@@ -7,14 +7,14 @@
   pos: phrase
   level: A1
   lemma: Freut mich!
-  translations: {en: "Nice to meet you!"}
+  translations: {en: "Nice to meet you!", es: "¡Encantado/a!"}
 
 - id: word.wer-ist-ihr-kind
   type: word
   pos: phrase
   level: A1
   lemma: Wer ist Ihr Kind?
-  translations: {en: "Which one is your child?"}
+  translations: {en: "Which one is your child?", es: "¿Cuál es su hijo?"}
   notes: "With *du*: *Wer ist dein Kind?* Answer: *Mein Sohn hat die Nummer elf.*"
 
 - id: word.woher-kommen-sie
@@ -22,7 +22,7 @@
   pos: phrase
   level: A1
   lemma: Woher kommen Sie?
-  translations: {en: "Where are you from?"}
+  translations: {en: "Where are you from?", es: "¿De dónde es usted?"}
   notes: "With *du*: *Woher kommst du?* Answer: *Ich komme aus …*"
 
 - id: word.ein-bisschen
@@ -30,17 +30,18 @@
   pos: phrase
   level: A1
   lemma: ein bisschen
-  translations: {en: "a little, a bit"}
+  translations: {en: "a little, a bit", es: un poco}
   examples:
     - de: Ich spreche ein bisschen Deutsch.
       en: I speak a little German.
+      es: Hablo un poco de alemán.
 
 - id: word.noch-einmal-bitte
   type: word
   pos: phrase
   level: A1
   lemma: Noch einmal, bitte.
-  translations: {en: "Once more, please."}
+  translations: {en: "Once more, please.", es: "Otra vez, por favor."}
   notes: "Also useful: *Langsamer, bitte.* (Slower, please.) — *Was bedeutet …?* (What does … mean?)"
 
 - id: word.sag-ruhig-du
@@ -48,7 +49,7 @@
   pos: phrase
   level: A2
   lemma: Sag ruhig du!
-  translations: {en: "Feel free to say du!"}
+  translations: {en: "Feel free to say du!", es: "¡Tutéame sin problema!"}
   notes: The usual way to offer *du*. Answer — *Gern! Ich bin …*
 
 - id: word.wie-alt
@@ -56,7 +57,7 @@
   pos: phrase
   level: A1
   lemma: Wie alt ist er?
-  translations: {en: "How old is he?"}
+  translations: {en: "How old is he?", es: "¿Cuántos años tiene?"}
   notes: "Answer: *Er ist zwölf (Jahre alt).* For a girl: *Wie alt ist sie?*"
 
 - id: word.seit
@@ -65,31 +66,32 @@
   level: A1
   lemma: seit
   governs: dat
-  translations: {en: "since; for (a period of time)"}
+  translations: {en: "since; for (a period of time)", es: "desde; desde hace (un tiempo)"}
   examples:
     - de: Er spielt seit drei Jahren Handball.
       en: He has been playing handball for three years.
+      es: Juega al balonmano desde hace tres años.
 
 - id: word.hast-du-kurz-zeit
   type: word
   pos: phrase
   level: A1
   lemma: Hast du kurz Zeit?
-  translations: {en: "Have you got a minute?"}
+  translations: {en: "Have you got a minute?", es: "¿Tienes un momento?"}
 
 - id: word.klar
   type: word
   pos: interjection
   level: A1
   lemma: Klar!
-  translations: {en: "Sure! / Of course!"}
+  translations: {en: "Sure! / Of course!", es: "¡Claro! / ¡Por supuesto!"}
 
 - id: word.natuerlich
   type: word
   pos: adverb
   level: A1
   lemma: natürlich
-  translations: {en: of course}
+  translations: {en: of course, es: "por supuesto, naturalmente"}
 
 - id: word.nett
   type: word
@@ -97,7 +99,7 @@
   level: A1
   lemma: nett
   comparison: {comparative: netter, superlative: am nettesten}
-  translations: {en: "nice, kind"}
+  translations: {en: "nice, kind", es: "majo, simpático, amable"}
 
 - id: word.streng
   type: word
@@ -105,7 +107,7 @@
   level: A2
   lemma: streng
   comparison: {comparative: strenger, superlative: am strengsten}
-  translations: {en: strict}
+  translations: {en: strict, es: "estricto, severo"}
 
 - id: word.muede
   type: word
@@ -113,7 +115,7 @@
   level: A1
   lemma: müde
   comparison: {comparative: müder, superlative: am müdesten}
-  translations: {en: tired}
+  translations: {en: tired, es: cansado}
 
 # --- During the match ----------------------------------------------------------
 - id: word.los
@@ -121,27 +123,29 @@
   pos: interjection
   level: A1
   lemma: Los!
-  translations: {en: "Come on! / Go!"}
+  translations: {en: "Come on! / Go!", es: "¡Vamos! / ¡Venga!"}
   examples:
     - de: Los, Jungs!
       en: Come on, boys!
+      es: "¡Vamos, chicos!"
 
 - id: word.weiter-so
   type: word
   pos: phrase
   level: A1
   lemma: Weiter so!
-  translations: {en: "Keep it up!"}
+  translations: {en: "Keep it up!", es: "¡Seguid así!"}
 
 - id: word.super
   type: word
   pos: adjective
   level: A1
   lemma: super
-  translations: {en: "great, super"}
+  translations: {en: "great, super", es: "genial, estupendo"}
   examples:
     - de: Super, Leon!
       en: Great, Leon!
+      es: "¡Genial, Leon!"
 
 - id: word.toll
   type: word
@@ -149,7 +153,7 @@
   level: A1
   lemma: toll
   comparison: {comparative: toller, superlative: am tollsten}
-  translations: {en: "great, fantastic"}
+  translations: {en: "great, fantastic", es: "estupendo, fantástico"}
 
 - id: word.knapp
   type: word
@@ -157,27 +161,29 @@
   level: A2
   lemma: knapp
   comparison: {comparative: knapper, superlative: am knappsten}
-  translations: {en: "close, narrow"}
+  translations: {en: "close, narrow", es: "ajustado, por poco"}
   examples:
     - de: Das war knapp!
       en: That was close!
+      es: "¡Ha estado cerca!"
 
 - id: word.unentschieden
   type: word
   pos: adjective
   level: A2
   lemma: unentschieden
-  translations: {en: "drawn, a draw"}
+  translations: {en: "drawn, a draw", es: "empatado, empate"}
   examples:
     - de: Es steht elf zu elf — unentschieden.
       en: It's eleven all — a draw.
+      es: "Once a once: empate."
 
 - id: word.wir-liegen-vorne
   type: word
   pos: phrase
   level: A2
   lemma: Wir liegen vorne.
-  translations: {en: "We're ahead."}
+  translations: {en: "We're ahead.", es: Vamos ganando.}
   notes: "The opposite: *Wir liegen hinten.* (We're behind.) Also: *Wir führen.* (We're leading.)"
 
 # --- After the match -----------------------------------------------------------
@@ -186,21 +192,21 @@
   pos: phrase
   level: A1
   lemma: Gut gespielt!
-  translations: {en: "Well played!"}
+  translations: {en: "Well played!", es: "¡Bien jugado!"}
 
 - id: word.herzlichen-glueckwunsch
   type: word
   pos: phrase
   level: A1
   lemma: Herzlichen Glückwunsch!
-  translations: {en: "Congratulations!"}
+  translations: {en: "Congratulations!", es: "¡Enhorabuena!"}
 
 - id: word.beim-naechsten-mal
   type: word
   pos: phrase
   level: A2
   lemma: Beim nächsten Mal klappt's!
-  translations: {en: "It'll work out next time!"}
+  translations: {en: "It'll work out next time!", es: "¡La próxima vez saldrá bien!"}
   notes: What you say to comfort someone after a lost game.
 
 - id: word.hoffentlich
@@ -208,14 +214,14 @@
   pos: adverb
   level: A2
   lemma: hoffentlich
-  translations: {en: hopefully}
+  translations: {en: hopefully, es: "ojalá, con suerte"}
 
 - id: word.bis-dann
   type: word
   pos: phrase
   level: A1
   lemma: Bis dann!
-  translations: {en: "See you!"}
+  translations: {en: "See you!", es: "¡Hasta luego!"}
   notes: "With a day: *Bis Dienstag!* *Bis Samstag!* (See you on Tuesday / Saturday!)"
 
 - id: word.schoenes-wochenende
@@ -223,22 +229,23 @@
   pos: phrase
   level: A1
   lemma: Schönes Wochenende!
-  translations: {en: "Have a nice weekend!"}
+  translations: {en: "Have a nice weekend!", es: "¡Buen fin de semana!"}
 
 - id: word.auswaerts
   type: word
   pos: adverb
   level: A2
   lemma: auswärts
-  translations: {en: "away (not at home)"}
+  translations: {en: "away (not at home)", es: fuera (de casa)}
   examples:
     - de: Am Samstag spielen wir auswärts.
       en: On Saturday we're playing away.
+      es: El sábado jugamos fuera.
 
 - id: word.zu-hause
   type: word
   pos: phrase
   level: A1
   lemma: zu Hause
-  translations: {en: at home}
+  translations: {en: at home, es: en casa}
   notes: "*zu Hause* = at home; *nach Hause* = (going) home — *Wir fahren nach Hause.*"

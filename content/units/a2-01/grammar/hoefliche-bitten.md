@@ -5,19 +5,25 @@ level: B1
 title:
   de: "Konjunktiv II: hätte, könnte, wäre, würde"
   en: "Subjunctive II for polite requests: hätte, könnte, wäre, würde"
+  es: "Konjunktiv II para pedir con cortesía: hätte, könnte, wäre, würde"
 examples:
   - de: Ich hätte eine Frage zu den Kosten.
     en: I have a question about the costs.
+    es: Tengo una pregunta sobre los costes.
   - de: Könnten Sie das bitte noch einmal erklären?
     en: Could you explain that again, please?
+    es: "¿Podría explicarlo otra vez, por favor?"
   - de: Wäre es möglich, in Raten zu zahlen?
     en: Would it be possible to pay in instalments?
+    es: "¿Sería posible pagar a plazos?"
   - de: Ich würde gern als Betreuer mitfahren.
     en: I'd like to come along as a chaperone.
+    es: Me gustaría ir de acompañante.
   - de: Es wäre schön, wenn die Kinder jeden Abend kurz anrufen.
     en: It would be nice if the children called briefly every evening.
+    es: Estaría bien que los niños llamaran un momento cada noche.
 tables:
-  - title: {de: Die wichtigsten Formen, en: The most important forms}
+  - title: {de: Die wichtigsten Formen, en: The most important forms, es: Las formas más importantes}
     columns: [Person, haben, sein, können, werden]
     rows:
       - [ich, hätte, wäre, könnte, würde]
@@ -26,7 +32,7 @@ tables:
       - [wir, hätten, wären, könnten, würden]
       - [ihr, hättet, wärt, könntet, würdet]
       - [sie/Sie, hätten, wären, könnten, würden]
-  - title: {de: Direkt und höflich, en: Direct and polite}
+  - title: {de: Direkt und höflich, en: Direct and polite, es: Directo y cortés}
     columns: [direkt, höflich]
     rows:
       - [Ich habe eine Frage., Ich hätte eine Frage.]

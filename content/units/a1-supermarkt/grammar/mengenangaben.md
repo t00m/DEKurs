@@ -5,19 +5,25 @@ level: A1
 title:
   de: Mengenangaben
   en: Quantities and packaging
+  es: Cantidades y envases
 examples:
   - de: Ich brauche ein Kilo Äpfel.
     en: I need a kilo of apples.
+    es: Necesito un kilo de manzanas.
   - de: Ich hätte gern zweihundert Gramm Käse.
     en: I'd like two hundred grams of cheese.
+    es: Quería doscientos gramos de queso.
   - de: Wir brauchen zwei Flaschen Wasser.
     en: We need two bottles of water.
+    es: Necesitamos dos botellas de agua.
   - de: Eine Packung Nudeln und eine Dose Tomaten, bitte.
     en: A packet of pasta and a tin of tomatoes, please.
+    es: "Un paquete de pasta y una lata de tomate, por favor."
   - de: Ein Liter Milch kostet einen Euro.
     en: A litre of milk costs one euro.
+    es: Un litro de leche cuesta un euro.
 tables:
-  - title: {de: Menge + Produkt, en: Quantity + product}
+  - title: {de: Menge + Produkt, en: Quantity + product, es: "Cantidad + producto"}
     columns: [Menge, Produkt, Beispiel]
     rows:
       - [ein Kilo, Kartoffeln, ein Kilo Kartoffeln]
@@ -29,7 +35,7 @@ tables:
       - [drei Dosen, Tomaten, drei Dosen Tomaten]
       - [ein Becher, Joghurt, ein Becher Joghurt]
       - [ein Stück, Butter, ein Stück Butter]
-  - title: {de: "Was bleibt gleich? Was bekommt Plural?", en: "Which words take a plural?"}
+  - title: {de: "Was bleibt gleich? Was bekommt Plural?", en: "Which words take a plural?", es: "¿Qué palabras van en plural?"}
     columns: [Singular, nach Zahl, Regel]
     rows:
       - [ein Kilo, zwei Kilo, "Kilo, Gramm, Liter, Stück: no plural"]

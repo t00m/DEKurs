@@ -5,6 +5,7 @@ level: A1
 title:
   de: Im Café
   en: At the café
+  es: En la cafetería
 glossary:
   - noun.kaffee
   - noun.milch
@@ -46,14 +47,33 @@ translations:
     **Waitress:** Thank you very much! And the tea and the cake are seven euros fifty.
     **Tom:** Make it eight euros, please.
     **Waitress:** Thank you. Have a nice day!
+  es: |
+    **Camarera:** ¡Hola! ¿Qué le pongo?
+    **Anna:** Quería un café, por favor.
+    **Camarera:** ¿Con leche y azúcar?
+    **Anna:** Solo con leche, por favor.
+    **Tom:** Yo tomo un té y un trozo de tarta.
+    **Camarera:** Muy bien. ¿Algo más?
+    **Tom:** No, gracias.
+
+    (Más tarde)
+
+    **Anna:** ¡La cuenta, por favor!
+    **Camarera:** ¿Junto o por separado?
+    **Anna:** Por separado, por favor.
+    **Camarera:** El café son tres euros con veinte.
+    **Anna:** Aquí tiene cuatro euros. Quédese con el cambio.
+    **Camarera:** ¡Muchas gracias! Y el té y la tarta son siete euros con cincuenta.
+    **Tom:** Cobre ocho euros, por favor.
+    **Camarera:** Gracias. ¡Que tenga un buen día!
 questions:
-  - prompt: {de: "Was trinkt Anna?", en: "What does Anna drink?"}
+  - prompt: {de: "Was trinkt Anna?", en: "What does Anna drink?", es: "¿Qué bebe Anna?"}
     answer: Einen Kaffee mit Milch.
-  - prompt: {de: "Was bestellt Tom?", en: "What does Tom order?"}
+  - prompt: {de: "Was bestellt Tom?", en: "What does Tom order?", es: "¿Qué pide Tom?"}
     answer: Einen Tee und ein Stück Kuchen.
-  - prompt: {de: "Zahlen Anna und Tom zusammen?", en: "Do Anna and Tom pay together?"}
+  - prompt: {de: "Zahlen Anna und Tom zusammen?", en: "Do Anna and Tom pay together?", es: "¿Pagan Anna y Tom juntos?"}
     answer: Nein, sie zahlen getrennt.
-  - prompt: {de: "Was kostet der Kaffee?", en: "How much is the coffee?"}
+  - prompt: {de: "Was kostet der Kaffee?", en: "How much is the coffee?", es: "¿Cuánto cuesta el café?"}
     answer: Drei Euro zwanzig.
 ---
 **Kellnerin:** Guten Tag! Was darf es sein?

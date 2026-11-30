@@ -5,6 +5,7 @@ level: A1
 title:
   de: Die Mannschaft und die Positionen
   en: The team and the positions
+  es: El equipo y las posiciones
 glossary:
   - noun.mannschaft
   - noun.spieler
@@ -45,16 +46,29 @@ translations:
     **Daniel:** No, everybody plays in attack and in defence. In defence we stand at the goal area and defend.
     **Javier:** And what does the coach shout?
     **Daniel:** "Run! Pass! Shoot!" — And I shout: "Here! I'm open!"
+  es: |
+    **Javier:** ¿Cuántos jugadores hay en la pista?
+    **Daniel:** Siete por equipo: seis jugadores y un portero.
+    **Javier:** ¿Y en qué posición juegas tú?
+    **Daniel:** Soy extremo izquierdo. Estoy a la izquierda, cerca de la línea. Soy rápido.
+    **Javier:** Y Leon está en la portería.
+    **Daniel:** Sí, Leon es nuestro portero. Jonas juega en la primera línea, en el centro. Pasa el balón y tira mucho.
+    **Javier:** ¿Y quién es el chico grande de allí?
+    **Daniel:** Es Mehmet. Es nuestro pivote. Juega en el área, entre los defensores.
+    **Javier:** ¿Solo jugáis en ataque?
+    **Daniel:** No, todos juegan en ataque y en defensa. En defensa estamos en el área y defendemos.
+    **Javier:** ¿Y qué grita el entrenador?
+    **Daniel:** «¡Corre! ¡Pasa! ¡Tira!». Y yo grito: «¡Aquí! ¡Estoy solo!»
 questions:
-  - prompt: {de: "Wie viele Spieler sind auf dem Spielfeld?", en: "How many players are on the court?"}
+  - prompt: {de: "Wie viele Spieler sind auf dem Spielfeld?", en: "How many players are on the court?", es: "¿Cuántos jugadores hay en la pista?"}
     answer: Sieben pro Mannschaft, sechs Spieler und ein Torwart.
-  - prompt: {de: "Auf welcher Position spielt Daniel?", en: "Which position does Daniel play?"}
+  - prompt: {de: "Auf welcher Position spielt Daniel?", en: "Which position does Daniel play?", es: "¿En qué posición juega Daniel?"}
     answer: Er spielt Linksaußen.
-  - prompt: {de: "Wer ist der Torwart?", en: "Who is the goalkeeper?"}
+  - prompt: {de: "Wer ist der Torwart?", en: "Who is the goalkeeper?", es: "¿Quién es el portero?"}
     answer: Leon.
-  - prompt: {de: "Wo spielt Jonas?", en: "Where does Jonas play?"}
+  - prompt: {de: "Wo spielt Jonas?", en: "Where does Jonas play?", es: "¿Dónde juega Jonas?"}
     answer: Im Rückraum, in der Mitte.
-  - prompt: {de: "Was ruft der Trainer?", en: "What does the coach shout?"}
+  - prompt: {de: "Was ruft der Trainer?", en: "What does the coach shout?", es: "¿Qué grita el entrenador?"}
     answer: "Lauf! Pass! Wirf!"
 ---
 **Javier:** Wie viele Spieler sind auf dem Spielfeld?

@@ -6,7 +6,7 @@
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Welcher Artikel passt? ___ Käse", en: "Which article fits? ___ Käse"}
+  prompt: {de: "Welcher Artikel passt? ___ Käse", en: "Which article fits? ___ Käse", es: "¿Qué artículo corresponde? ___ Käse"}
   options: [der, die, das]
   answer: 0
   items: [noun.kaese]
@@ -15,7 +15,7 @@
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Was ist kein Obst?", en: "Which one is not fruit?"}
+  prompt: {de: "Was ist kein Obst?", en: "Which one is not fruit?", es: "¿Cuál no es fruta?"}
   options: [die Zwiebel, der Apfel, die Banane]
   answer: 0
   items: [noun.obst, noun.gemuese, noun.zwiebel]
@@ -25,7 +25,7 @@
   kind: cloze
   level: A1
   text: Die Tomaten sind heute sehr {{frisch}}.
-  translations: {en: The tomatoes are very fresh today.}
+  translations: {en: The tomatoes are very fresh today., es: Los tomates están muy frescos hoy.}
   items: [word.frisch, noun.tomate]
 
 - id: exercise.a1-supermarkt-cloze-2
@@ -33,7 +33,7 @@
   kind: cloze
   level: A1
   text: Der Fisch ist teuer, aber die Bananen sind {{billig|günstig}}.
-  translations: {en: "The fish is expensive, but the bananas are cheap."}
+  translations: {en: "The fish is expensive, but the bananas are cheap.", es: "El pescado es caro, pero los plátanos son baratos."}
   items: [word.billig, word.teuer]
 
 # --- Lesson 2: Mengen und Verpackungen ------------------------------------------------
@@ -42,7 +42,7 @@
   kind: cloze
   level: A1
   text: Ich brauche zwei {{Kilo}} Kartoffeln.
-  translations: {en: I need two kilos of potatoes.}
+  translations: {en: I need two kilos of potatoes., es: Necesito dos kilos de patatas.}
   items: [noun.kilo, grammar.mengenangaben]
 
 - id: exercise.a1-supermarkt-cloze-4
@@ -50,7 +50,7 @@
   kind: cloze
   level: A1
   text: Wir kaufen sechs {{Flaschen}} Wasser.
-  translations: {en: We are buying six bottles of water.}
+  translations: {en: We are buying six bottles of water., es: Compramos seis botellas de agua.}
   items: [noun.flasche, grammar.mengenangaben]
 
 - id: exercise.a1-supermarkt-cloze-5
@@ -58,14 +58,14 @@
   kind: cloze
   level: A1
   text: Ich nehme {{eine}} Packung Reis und {{einen}} Liter Milch.
-  translations: {en: I'll take a packet of rice and a litre of milk.}
+  translations: {en: I'll take a packet of rice and a litre of milk., es: Me llevo un paquete de arroz y un litro de leche.}
   items: [noun.packung, noun.liter, grammar.akkusativ-unbestimmter-artikel]
 
 - id: exercise.a1-supermarkt-choice-3
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Was ist richtig?", en: "Which one is correct?"}
+  prompt: {de: "Was ist richtig?", en: "Which one is correct?", es: "¿Cuál es correcta?"}
   options: [ein Kilo Äpfel, ein Kilo von Äpfeln, ein Kilo Apfel]
   answer: 0
   items: [noun.apfel, noun.kilo, grammar.mengenangaben]
@@ -74,7 +74,7 @@
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Was passt? Eine ___ Tomaten", en: "What fits? A ___ of tomatoes"}
+  prompt: {de: "Was passt? Eine ___ Tomaten", en: "What fits? A ___ of tomatoes", es: "¿Qué encaja? Una ___ de tomate"}
   options: [Dose, Liter, Flasche]
   answer: 0
   items: [noun.dose, noun.tomate]
@@ -85,7 +85,7 @@
   kind: cloze
   level: A1
   text: Entschuldigung, wo {{finde}} ich die Nudeln?
-  translations: {en: "Excuse me, where can I find the pasta?"}
+  translations: {en: "Excuse me, where can I find the pasta?", es: "Perdone, ¿dónde encuentro la pasta?"}
   items: [word.wo-finde-ich, verb.finden]
 
 - id: exercise.a1-supermarkt-cloze-7
@@ -93,7 +93,7 @@
   kind: cloze
   level: A1
   text: Die Butter steht im {{Kühlregal}}.
-  translations: {en: The butter is in the chiller cabinet.}
+  translations: {en: The butter is in the chiller cabinet., es: La mantequilla está en la nevera (del súper).}
   items: [noun.kuehlregal, verb.stehen]
 
 - id: exercise.a1-supermarkt-cloze-8
@@ -101,7 +101,7 @@
   kind: cloze
   level: A1
   text: Haben Sie einen Korb? – Nein, wir haben {{keinen}} Korb.
-  translations: {en: "Do you have a basket? – No, we don't have a basket."}
+  translations: {en: "Do you have a basket? – No, we don't have a basket.", es: "¿Tienen una cesta? – No, no tenemos cesta."}
   items: [noun.korb, grammar.es-gibt-und-kein]
 
 - id: exercise.a1-supermarkt-cloze-9
@@ -109,14 +109,14 @@
   kind: cloze
   level: A1
   text: Es {{gibt}} heute {{keine}} Bananen.
-  translations: {en: There are no bananas today.}
+  translations: {en: There are no bananas today., es: Hoy no hay plátanos.}
   items: [verb.geben, grammar.es-gibt-und-kein]
 
 - id: exercise.a1-supermarkt-choice-5
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Ich esse ___ Fleisch.", en: "I don't eat meat."}
+  prompt: {de: "Ich esse ___ Fleisch.", en: "I don't eat meat.", es: No como carne.}
   options: [kein, nicht, keinen]
   answer: 0
   items: [noun.fleisch, grammar.es-gibt-und-kein]
@@ -125,7 +125,7 @@
   type: exercise
   kind: free_text
   level: A1
-  prompt: {de: "Sie suchen den Reis. Fragen Sie einen Mitarbeiter.", en: "You are looking for the rice. Ask a member of staff."}
+  prompt: {de: "Sie suchen den Reis. Fragen Sie einen Mitarbeiter.", en: "You are looking for the rice. Ask a member of staff.", es: Buscas el arroz. Pregunta a un empleado.}
   model_answer: Entschuldigung, wo finde ich den Reis?
   items: [word.entschuldigung, word.wo-finde-ich, noun.reis]
 
@@ -135,7 +135,7 @@
   kind: cloze
   level: A1
   text: Mit Karte oder {{bar}}?
-  translations: {en: "By card or cash?"}
+  translations: {en: "By card or cash?", es: "¿Con tarjeta o en efectivo?"}
   items: [word.mit-karte-oder-bar, word.bar]
 
 - id: exercise.a1-supermarkt-cloze-11
@@ -143,7 +143,7 @@
   kind: cloze
   level: A1
   text: Brauchen Sie eine {{Tüte}}? – Nein, danke.
-  translations: {en: "Do you need a bag? – No, thanks."}
+  translations: {en: "Do you need a bag? – No, thanks.", es: "¿Necesita una bolsa? – No, gracias."}
   items: [noun.tuete, word.brauchen-sie-eine-tuete]
 
 - id: exercise.a1-supermarkt-cloze-12
@@ -151,14 +151,14 @@
   kind: cloze
   level: A1
   text: Ich packe die Sachen in die Tasche {{ein}}.
-  translations: {en: I'm packing the things into my bag.}
+  translations: {en: I'm packing the things into my bag., es: Meto las cosas en mi bolsa.}
   items: [verb.einpacken]
 
 - id: exercise.a1-supermarkt-choice-6
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Die Kassiererin sagt: „Einen schönen Tag noch!“ Was antworten Sie?", en: "The cashier says: \"Have a nice day!\" What do you answer?"}
+  prompt: {de: "Die Kassiererin sagt: „Einen schönen Tag noch!“ Was antworten Sie?", en: "The cashier says: \"Have a nice day!\" What do you answer?", es: "La cajera dice: «¡Que tenga un buen día!». ¿Qué respondes?"}
   options: ["Danke, Ihnen auch!", "Bitte schön!", "Nein, danke."]
   answer: 0
   items: [word.einen-schoenen-tag-noch, word.danke-ihnen-auch]
@@ -167,7 +167,7 @@
   type: exercise
   kind: choice
   level: A1
-  prompt: {de: "Was gibt man an der Kasse ab, wenn man Flaschen zurückgebracht hat?", en: "What do you hand in at the checkout after returning bottles?"}
+  prompt: {de: "Was gibt man an der Kasse ab, wenn man Flaschen zurückgebracht hat?", en: "What do you hand in at the checkout after returning bottles?", es: "¿Qué entregas en la caja después de devolver las botellas?"}
   options: [den Pfandbon, die Kundenkarte, den Einkaufszettel]
   answer: 0
   items: [noun.pfandbon, noun.pfand]
@@ -176,7 +176,7 @@
   type: exercise
   kind: free_text
   level: A1
-  prompt: {de: "Die Kassiererin fragt: „Mit Karte oder bar?“ Sie möchten mit Karte zahlen.", en: "The cashier asks: \"By card or cash?\" You want to pay by card."}
+  prompt: {de: "Die Kassiererin fragt: „Mit Karte oder bar?“ Sie möchten mit Karte zahlen.", en: "The cashier asks: \"By card or cash?\" You want to pay by card.", es: "La cajera pregunta: «¿Con tarjeta o en efectivo?». Quieres pagar con tarjeta."}
   model_answer: Mit Karte, bitte.
   items: [word.mit-karte-oder-bar, verb.zahlen]
 
@@ -184,6 +184,6 @@
   type: exercise
   kind: free_text
   level: A1
-  prompt: {de: "Schreiben Sie einen Einkaufszettel mit vier Sachen und Mengen.", en: "Write a shopping list with four items and quantities."}
+  prompt: {de: "Schreiben Sie einen Einkaufszettel mit vier Sachen und Mengen.", en: "Write a shopping list with four items and quantities.", es: Escribe una lista de la compra con cuatro productos y sus cantidades.}
   model_answer: Ein Kilo Äpfel, zwei Liter Milch, eine Packung Nudeln, zweihundert Gramm Käse.
   items: [noun.einkaufszettel, grammar.mengenangaben]

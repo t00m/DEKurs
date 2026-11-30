@@ -5,21 +5,28 @@ level: A2
 title:
   de: "Regeln: müssen, dürfen, sollen, können"
   en: "Rules: müssen, dürfen, sollen, können"
+  es: "Reglas: müssen, dürfen, sollen, können"
 examples:
   - de: Die Kinder müssen einen Ausweis mitnehmen.
     en: The children have to take an ID card.
+    es: Los niños tienen que llevar el DNI.
   - de: Die Kinder dürfen das Handy nach dem Abendessen benutzen.
     en: The children may use their phones after dinner.
+    es: Los niños pueden usar el móvil después de cenar.
   - de: Die Kinder dürfen nicht allein ins Meer gehen.
     en: The children must not go into the sea alone.
+    es: Los niños no pueden meterse solos en el mar.
   - de: Sie müssen das Formular nicht ausdrucken. Eine E-Mail reicht.
     en: You don't have to print the form. An email is enough.
+    es: No hace falta que impriman el formulario. Basta con un correo.
   - de: Der Trainer sagt, wir sollen Sonnencreme einpacken.
     en: The coach says we should pack sun cream.
+    es: El entrenador dice que llevemos crema solar.
   - de: Dürfen die Eltern mitfahren?
     en: Are parents allowed to come along?
+    es: "¿Pueden ir también los padres?"
 tables:
-  - title: {de: Präsens, en: Present tense}
+  - title: {de: Präsens, en: Present tense, es: Presente}
     columns: [Person, müssen, dürfen, sollen, können]
     rows:
       - [ich, muss, darf, soll, kann]
@@ -28,7 +35,7 @@ tables:
       - [wir, müssen, dürfen, sollen, können]
       - [ihr, müsst, dürft, sollt, könnt]
       - [sie/Sie, müssen, dürfen, sollen, können]
-  - title: {de: Bedeutung, en: Meaning}
+  - title: {de: Bedeutung, en: Meaning, es: Significado}
     columns: [Modalverb, Bedeutung, Beispiel]
     rows:
       - [müssen, "it is necessary / a rule", Die Kinder müssen um 22 Uhr im Zimmer sein.]

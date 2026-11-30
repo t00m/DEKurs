@@ -9,11 +9,12 @@
   lemma: Elternabend
   gender: m
   plural: Elternabende
-  translations: {en: "parents' evening, parents' meeting"}
+  translations: {en: "parents' evening, parents' meeting", es: reunión de padres}
   notes: "*die Eltern* (parents) + *der Abend* (evening). The last part decides the article: **der** Elternabend."
   examples:
     - de: Am Donnerstag ist ein Elternabend im Vereinsheim.
       en: There is a parents' meeting at the clubhouse on Thursday.
+      es: El jueves hay reunión de padres en la sede del club.
 
 - id: noun.einladung
   type: noun
@@ -21,10 +22,11 @@
   lemma: Einladung
   gender: f
   plural: Einladungen
-  translations: {en: invitation}
+  translations: {en: invitation, es: invitación}
   examples:
     - de: Danke für die Einladung!
       en: Thanks for the invitation!
+      es: "¡Gracias por la invitación!"
 
 - id: noun.reise
   type: noun
@@ -32,10 +34,11 @@
   lemma: Reise
   gender: f
   plural: Reisen
-  translations: {en: "trip, journey"}
+  translations: {en: "trip, journey", es: viaje}
   examples:
     - de: Die Reise dauert sechs Tage.
       en: The trip lasts six days.
+      es: El viaje dura seis días.
 
 - id: noun.fussball
   type: noun
@@ -43,11 +46,12 @@
   lemma: Fußball
   gender: m
   plural: Fußbälle
-  translations: {en: "football, soccer; football (the ball)"}
+  translations: {en: "football, soccer; football (the ball)", es: "fútbol; balón de fútbol"}
   notes: "The sport has no plural: *Mein Sohn spielt Fußball.* The plural *Fußbälle* means the balls."
   examples:
     - de: Mein Sohn spielt seit vier Jahren Fußball.
       en: My son has been playing football for four years.
+      es: Mi hijo juega al fútbol desde hace cuatro años.
 
 - id: noun.fruehling
   type: noun
@@ -55,7 +59,7 @@
   lemma: Frühling
   gender: m
   plural: null
-  translations: {en: spring}
+  translations: {en: spring, es: primavera}
   notes: "Seasons are masculine and take **im**: *im Frühling, im Sommer, im Herbst, im Winter*."
 
 - id: noun.spanien
@@ -64,7 +68,7 @@
   lemma: Spanien
   gender: n
   plural: null
-  translations: {en: Spain}
+  translations: {en: Spain, es: España}
   notes: "Most countries have no article: *in Spanien*, *nach Spanien*, *aus Spanien*. Exceptions: *die Schweiz*, *die Türkei*, *die USA*."
 
 # --- Travel and accommodation ---------------------------------------------------
@@ -74,10 +78,11 @@
   lemma: Flug
   gender: m
   plural: Flüge
-  translations: {en: flight}
+  translations: {en: flight, es: vuelo}
   examples:
     - de: Der Flug nach Barcelona dauert zwei Stunden.
       en: The flight to Barcelona takes two hours.
+      es: El vuelo a Barcelona dura dos horas.
 
 - id: noun.flughafen
   type: noun
@@ -85,7 +90,7 @@
   lemma: Flughafen
   gender: m
   plural: Flughäfen
-  translations: {en: airport}
+  translations: {en: airport, es: aeropuerto}
 
 - id: noun.bus
   type: noun
@@ -93,10 +98,11 @@
   lemma: Bus
   gender: m
   plural: Busse
-  translations: {en: "bus, coach"}
+  translations: {en: "bus, coach", es: autobús}
   examples:
     - de: Wir fahren mit dem Bus zum Flughafen.
       en: We're taking the bus to the airport.
+      es: Vamos en autobús al aeropuerto.
 
 - id: noun.hotel
   type: noun
@@ -104,7 +110,7 @@
   lemma: Hotel
   gender: n
   plural: Hotels
-  translations: {en: hotel}
+  translations: {en: hotel, es: hotel}
 
 - id: noun.zimmer
   type: noun
@@ -112,11 +118,12 @@
   lemma: Zimmer
   gender: n
   plural: Zimmer
-  translations: {en: room}
+  translations: {en: room, es: habitación}
   notes: "*das Vierbettzimmer* = a room with four beds."
   examples:
     - de: Die Kinder schlafen in Vierbettzimmern.
       en: The children sleep in four-bed rooms.
+      es: Los niños duermen en habitaciones de cuatro camas.
 
 - id: noun.unterkunft
   type: noun
@@ -124,7 +131,7 @@
   lemma: Unterkunft
   gender: f
   plural: Unterkünfte
-  translations: {en: accommodation}
+  translations: {en: accommodation, es: alojamiento}
 
 - id: noun.vollpension
   type: noun
@@ -132,7 +139,7 @@
   lemma: Vollpension
   gender: f
   plural: null
-  translations: {en: "full board (breakfast, lunch and dinner)"}
+  translations: {en: "full board (breakfast, lunch and dinner)", es: "pensión completa (desayuno, comida y cena)"}
   notes: "*die Halbpension* = half board (breakfast and dinner)."
 
 - id: noun.abfahrt
@@ -141,10 +148,11 @@
   lemma: Abfahrt
   gender: f
   plural: Abfahrten
-  translations: {en: departure}
+  translations: {en: departure, es: salida}
   examples:
     - de: Die Abfahrt ist um halb sechs am Vereinsheim.
       en: Departure is at half past five at the clubhouse.
+      es: La salida es a las cinco y media en la sede del club.
 
 - id: noun.rueckfahrt
   type: noun
@@ -152,7 +160,7 @@
   lemma: Rückfahrt
   gender: f
   plural: Rückfahrten
-  translations: {en: "return journey"}
+  translations: {en: "return journey", es: viaje de vuelta}
   notes: "By plane: *der Rückflug*."
 
 - id: noun.koffer
@@ -161,7 +169,7 @@
   lemma: Koffer
   gender: m
   plural: Koffer
-  translations: {en: suitcase}
+  translations: {en: suitcase, es: maleta}
 
 - id: noun.gepaeck
   type: noun
@@ -169,7 +177,7 @@
   lemma: Gepäck
   gender: n
   plural: null
-  translations: {en: luggage}
+  translations: {en: luggage, es: equipaje}
   notes: "*das Handgepäck* = hand luggage."
 
 - id: noun.programm
@@ -178,7 +186,7 @@
   lemma: Programm
   gender: n
   plural: Programme
-  translations: {en: "programme, schedule"}
+  translations: {en: "programme, schedule", es: programa}
 
 - id: noun.ausflug
   type: noun
@@ -186,10 +194,11 @@
   lemma: Ausflug
   gender: m
   plural: Ausflüge
-  translations: {en: "excursion, day trip"}
+  translations: {en: "excursion, day trip", es: excursión}
   examples:
     - de: Am Dienstag machen wir einen Ausflug nach Barcelona.
       en: On Tuesday we're going on a trip to Barcelona.
+      es: El martes hacemos una excursión a Barcelona.
 
 - id: noun.strand
   type: noun
@@ -197,7 +206,7 @@
   lemma: Strand
   gender: m
   plural: Strände
-  translations: {en: beach}
+  translations: {en: beach, es: playa}
 
 # --- Costs and registration -----------------------------------------------------
 - id: noun.preis
@@ -206,10 +215,11 @@
   lemma: Preis
   gender: m
   plural: Preise
-  translations: {en: price}
+  translations: {en: price, es: precio}
   examples:
     - de: Im Preis sind Flug, Hotel und Essen inklusive.
       en: Flight, hotel and food are included in the price.
+      es: "El vuelo, el hotel y la comida están incluidos en el precio."
 
 - id: noun.anzahlung
   type: noun
@@ -217,10 +227,11 @@
   lemma: Anzahlung
   gender: f
   plural: Anzahlungen
-  translations: {en: "deposit, down payment"}
+  translations: {en: "deposit, down payment", es: "anticipo, paga y señal"}
   examples:
     - de: Die Anzahlung beträgt 200 Euro.
       en: The deposit is 200 euros.
+      es: El anticipo es de 200 euros.
 
 - id: noun.ueberweisung
   type: noun
@@ -228,7 +239,7 @@
   lemma: Überweisung
   gender: f
   plural: Überweisungen
-  translations: {en: "bank transfer"}
+  translations: {en: "bank transfer", es: transferencia bancaria}
 
 - id: noun.konto
   type: noun
@@ -236,7 +247,7 @@
   lemma: Konto
   gender: n
   plural: Konten
-  translations: {en: "bank account"}
+  translations: {en: "bank account", es: cuenta (bancaria)}
 
 - id: noun.frist
   type: noun
@@ -244,7 +255,7 @@
   lemma: Frist
   gender: f
   plural: Fristen
-  translations: {en: deadline}
+  translations: {en: deadline, es: plazo}
   notes: "Also common: *der Anmeldeschluss* (registration deadline)."
 
 - id: noun.anmeldung
@@ -253,7 +264,7 @@
   lemma: Anmeldung
   gender: f
   plural: Anmeldungen
-  translations: {en: "registration, sign-up"}
+  translations: {en: "registration, sign-up", es: inscripción}
 
 - id: noun.formular
   type: noun
@@ -261,7 +272,7 @@
   lemma: Formular
   gender: n
   plural: Formulare
-  translations: {en: form}
+  translations: {en: form, es: formulario}
 
 - id: noun.zuschuss
   type: noun
@@ -269,10 +280,11 @@
   lemma: Zuschuss
   gender: m
   plural: Zuschüsse
-  translations: {en: "subsidy, contribution"}
+  translations: {en: "subsidy, contribution", es: "subvención, ayuda"}
   examples:
     - de: Der Verein gibt einen Zuschuss von 50 Euro pro Kind.
       en: The club contributes 50 euros per child.
+      es: El club pone 50 euros por niño.
 
 # --- Documents, health and rules ------------------------------------------------
 - id: noun.personalausweis
@@ -281,7 +293,7 @@
   lemma: Personalausweis
   gender: m
   plural: Personalausweise
-  translations: {en: "identity card"}
+  translations: {en: "identity card", es: "DNI, documento de identidad"}
   notes: "Short: *der Ausweis*."
 
 - id: noun.reisepass
@@ -290,7 +302,7 @@
   lemma: Reisepass
   gender: m
   plural: Reisepässe
-  translations: {en: passport}
+  translations: {en: passport, es: pasaporte}
 
 - id: noun.krankenversicherungskarte
   type: noun
@@ -298,7 +310,7 @@
   lemma: Krankenversicherungskarte
   gender: f
   plural: Krankenversicherungskarten
-  translations: {en: "health insurance card"}
+  translations: {en: "health insurance card", es: tarjeta sanitaria}
   notes: "The European Health Insurance Card (*die Europäische Krankenversicherungskarte*) is usually on the back of the German card."
 
 - id: noun.einverstaendniserklaerung
@@ -307,7 +319,7 @@
   lemma: Einverständniserklärung
   gender: f
   plural: Einverständniserklärungen
-  translations: {en: "consent form, letter of consent"}
+  translations: {en: "consent form, letter of consent", es: autorización (de los padres)}
 
 - id: noun.versicherung
   type: noun
@@ -315,7 +327,7 @@
   lemma: Versicherung
   gender: f
   plural: Versicherungen
-  translations: {en: insurance}
+  translations: {en: insurance, es: seguro}
   notes: "*die Reiserücktrittsversicherung* = trip cancellation insurance."
 
 - id: noun.medikament
@@ -324,7 +336,7 @@
   lemma: Medikament
   gender: n
   plural: Medikamente
-  translations: {en: "medicine, medication"}
+  translations: {en: "medicine, medication", es: medicamento}
 
 - id: noun.notfall
   type: noun
@@ -332,10 +344,11 @@
   lemma: Notfall
   gender: m
   plural: Notfälle
-  translations: {en: emergency}
+  translations: {en: emergency, es: emergencia}
   examples:
     - de: Im Notfall rufen wir Sie sofort an.
       en: In an emergency we'll call you straight away.
+      es: En caso de emergencia les llamamos enseguida.
 
 - id: noun.betreuer
   type: noun
@@ -343,7 +356,7 @@
   lemma: Betreuer
   gender: m
   plural: Betreuer
-  translations: {en: "supervisor, chaperone"}
+  translations: {en: "supervisor, chaperone", es: "monitor, acompañante"}
 
 - id: noun.betreuerin
   type: noun
@@ -351,7 +364,7 @@
   lemma: Betreuerin
   gender: f
   plural: Betreuerinnen
-  translations: {en: "supervisor, chaperone (female)"}
+  translations: {en: "supervisor, chaperone (female)", es: "monitora, acompañante"}
 
 - id: noun.handy
   type: noun
@@ -359,7 +372,7 @@
   lemma: Handy
   gender: n
   plural: Handys
-  translations: {en: "mobile phone"}
+  translations: {en: "mobile phone", es: móvil}
 
 - id: noun.taschengeld
   type: noun
@@ -367,7 +380,7 @@
   lemma: Taschengeld
   gender: n
   plural: null
-  translations: {en: "pocket money"}
+  translations: {en: "pocket money", es: "dinero de bolsillo, paga"}
 
 - id: noun.regel
   type: noun
@@ -375,7 +388,7 @@
   lemma: Regel
   gender: f
   plural: Regeln
-  translations: {en: rule}
+  translations: {en: rule, es: "regla, norma"}
 
 - id: noun.nachtruhe
   type: noun
@@ -383,10 +396,11 @@
   lemma: Nachtruhe
   gender: f
   plural: null
-  translations: {en: "lights out, quiet time at night"}
+  translations: {en: "lights out, quiet time at night", es: "hora de silencio, hora de dormir"}
   examples:
     - de: Um 22 Uhr ist Nachtruhe.
       en: Lights out is at 10 p.m.
+      es: "A las 22:00 hay que estar en silencio."
 
 # --- Questions and answers ------------------------------------------------------
 - id: noun.frage
@@ -395,7 +409,7 @@
   lemma: Frage
   gender: f
   plural: Fragen
-  translations: {en: question}
+  translations: {en: question, es: pregunta}
   notes: "*eine Frage stellen* = to ask a question."
 
 - id: noun.antwort
@@ -404,4 +418,4 @@
   lemma: Antwort
   gender: f
   plural: Antworten
-  translations: {en: answer}
+  translations: {en: answer, es: respuesta}

@@ -5,19 +5,25 @@ level: A1
 title:
   de: "Imperativ: Lauf! Pass! Wirf!"
   en: "The imperative: Run! Pass! Shoot!"
+  es: "El imperativo: ¡Corre! ¡Pasa! ¡Tira!"
 examples:
   - de: Lauf, Daniel!
     en: Run, Daniel!
+    es: "¡Corre, Daniel!"
   - de: Pass den Ball!
     en: Pass the ball!
+    es: "¡Pasa el balón!"
   - de: Wirf!
     en: Shoot!
+    es: "¡Tira!"
   - de: Jungs, lauft zurück!
     en: Boys, run back!
+    es: "¡Chicos, volved atrás!"
   - de: Bitte setzen Sie sich.
     en: Please sit down.
+    es: "Siéntese, por favor."
 tables:
-  - title: {de: Imperativ, en: Imperative}
+  - title: {de: Imperativ, en: Imperative, es: Imperativo}
     columns: [Infinitiv, "du", "ihr", "Sie"]
     rows:
       - [laufen, "Lauf!", "Lauft!", "Laufen Sie!"]

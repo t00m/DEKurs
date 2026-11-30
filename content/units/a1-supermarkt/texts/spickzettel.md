@@ -5,6 +5,7 @@ level: A1
 title:
   de: "Spickzettel: Sätze für den Supermarkt"
   en: "Cheat sheet: sentences for the supermarket"
+  es: "Chuleta: frases para el supermercado"
 glossary:
   - word.entschuldigung
   - word.wo-finde-ich
@@ -73,6 +74,30 @@ translations:
     - By card or cash? — By card, please. / Cash.
     - Do you need the receipt? — No, thanks.
     - Have a nice day! — Thanks, you too!
+  es: |
+    ### Encontrar cosas
+    - Perdone, ¿dónde encuentro el arroz?
+    - Busco los huevos.
+    - ¿Hay pescado fresco aquí?
+    - En el pasillo tres. — Allí delante. — Al fondo a la izquierda.
+    - En la nevera.
+    - Lo siento, ya no tenemos plátanos.
+
+    ### Pedir cantidades
+    - Un kilo de manzanas, por favor.
+    - Doscientos gramos de queso.
+    - Un litro de leche, una botella de zumo, una lata de tomate.
+    - Un paquete de pasta.
+    - ¿El café está de oferta?
+
+    ### En la caja
+    - ¿Tiene tarjeta de cliente? — No, no tengo.
+    - ¿Necesita una bolsa? — Sí, por favor. / No, gracias.
+    - Tengo un vale de envases.
+    - Son doce euros con cincuenta en total.
+    - ¿Con tarjeta o en efectivo? — Con tarjeta, por favor. / En efectivo.
+    - ¿Necesita el tique? — No, gracias.
+    - ¡Que tenga un buen día! — ¡Gracias, igualmente!
 ---
 ### Sachen finden
 - Entschuldigung, wo finde ich den Reis?

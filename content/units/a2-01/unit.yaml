@@ -1,10 +1,10 @@
 id: a2-01
 level: A2
 order: 10   # position within the level (10, 20, 30 …)
-title: {de: "Elternabend: Fußballturnier in Spanien", en: "Parents' meeting: football tournament in Spain"}
+title: {de: "Elternabend: Fußballturnier in Spanien", en: "Parents' meeting: football tournament in Spain", es: "Reunión de padres: torneo de fútbol en España"}
 lessons:
   - id: a2-01-l1
-    title: {de: Die Einladung zum Elternabend, en: The invitation to the parents' meeting}
+    title: {de: Die Einladung zum Elternabend, en: The invitation to the parents' meeting, es: La invitación a la reunión de padres}
     items:
       - noun.elternabend
       - noun.einladung
@@ -30,7 +30,7 @@ lessons:
       - exercise.a2-01-write-1
 
   - id: a2-01-l2
-    title: {de: Reise und Unterkunft, en: Travel and accommodation}
+    title: {de: Reise und Unterkunft, en: Travel and accommodation, es: Viaje y alojamiento}
     items:
       - noun.flug
       - noun.flughafen
@@ -62,7 +62,7 @@ lessons:
       - exercise.a2-01-choice-3
 
   - id: a2-01-l3
-    title: {de: Kosten und Anmeldung, en: Costs and registration}
+    title: {de: Kosten und Anmeldung, en: Costs and registration, es: Costes e inscripción}
     items:
       - word.die-kosten
       - noun.preis
@@ -92,7 +92,7 @@ lessons:
       - exercise.a2-01-write-2
 
   - id: a2-01-l4
-    title: {de: "Dokumente, Gesundheit und Regeln", en: "Documents, health and rules"}
+    title: {de: "Dokumente, Gesundheit und Regeln", en: "Documents, health and rules", es: "Documentos, salud y normas"}
     items:
       - noun.personalausweis
       - noun.reisepass
@@ -126,7 +126,7 @@ lessons:
       - exercise.a2-01-choice-6
 
   - id: a2-01-l5
-    title: {de: Höflich fragen in der Fragerunde (B1), en: Asking politely at question time (B1)}
+    title: {de: Höflich fragen in der Fragerunde (B1), en: Asking politely at question time (B1), es: Preguntar con cortesía en el turno de preguntas (B1)}
     items:
       - noun.frage
       - noun.antwort
@@ -154,7 +154,7 @@ lessons:
       - exercise.a2-01-write-4
 
   - id: a2-01-l6
-    title: {de: Nach dem Elternabend (B1), en: After the parents' meeting (B1)}
+    title: {de: Nach dem Elternabend (B1), en: After the parents' meeting (B1), es: Después de la reunión de padres (B1)}
     items:
       - word.ich-bin-dabei
       - word.aufgeregt
@@ -164,6 +164,6 @@ lessons:
       - exercise.a2-01-write-5
 
   - id: a2-01-l7
-    title: {de: "Spickzettel: Fragen und Antworten", en: "Cheat sheet: questions and answers"}
+    title: {de: "Spickzettel: Fragen und Antworten", en: "Cheat sheet: questions and answers", es: "Chuleta: preguntas y respuestas"}
     items:
       - text.a2-01-spickzettel

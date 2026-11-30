@@ -5,17 +5,22 @@ level: A1
 title:
   de: Preise sagen
   en: Saying prices
+  es: Decir precios
 examples:
   - de: Das macht drei Euro fünfzig.
     en: That's three euros fifty.
+    es: Son tres euros con cincuenta.
   - de: Ein Stück Kuchen kostet zwei Euro.
     en: A piece of cake costs two euros.
+    es: Un trozo de tarta cuesta dos euros.
   - de: Das Wasser kostet achtzig Cent.
     en: The water costs eighty cents.
+    es: El agua cuesta ochenta céntimos.
   - de: Sie bekommen einen Euro fünfzig zurück.
     en: You get one euro fifty back.
+    es: Le devuelvo un euro con cincuenta.
 tables:
-  - title: {de: Preise, en: Prices}
+  - title: {de: Preise, en: Prices, es: Precios}
     columns: [geschrieben, gesprochen]
     rows:
       - ["0,50 €", fünfzig Cent]
@@ -26,7 +31,7 @@ tables:
       - ["3,20 €", drei Euro zwanzig]
       - ["6,50 €", sechs Euro fünfzig]
       - ["16,50 €", sechzehn Euro fünfzig]
-  - title: {de: Zahlen, en: Numbers}
+  - title: {de: Zahlen, en: Numbers, es: Números}
     columns: [Zahl, Wort, Zahl, Wort]
     rows:
       - ["1", eins, "11", elf]

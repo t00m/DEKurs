@@ -5,21 +5,28 @@ level: A2
 title:
   de: "Wann? Datum und Zeitraum"
   en: "When? Dates and periods of time"
+  es: "¿Cuándo? Fechas y periodos de tiempo"
 examples:
   - de: Das Turnier ist im Frühling.
     en: The tournament is in spring.
+    es: El torneo es en primavera.
   - de: Wir fahren in den Osterferien nach Spanien.
     en: We're going to Spain in the Easter holidays.
+    es: En Semana Santa vamos a España.
   - de: Die Reise ist vom 22. bis zum 27. März.
     en: The trip is from 22 to 27 March.
+    es: El viaje es del 22 al 27 de marzo.
   - de: Der Elternabend ist am Donnerstag, dem 3. Dezember, um 19 Uhr.
     en: The parents' meeting is on Thursday, 3 December, at 7 p.m.
+    es: "La reunión de padres es el jueves 3 de diciembre a las 19:00."
   - de: Bitte zahlen Sie bis zum 15. Dezember.
     en: Please pay by 15 December.
+    es: "Paguen antes del 15 de diciembre, por favor."
   - de: Die Reise dauert sechs Tage.
     en: The trip lasts six days.
+    es: El viaje dura seis días.
 tables:
-  - title: {de: "Wann?", en: "When?"}
+  - title: {de: "Wann?", en: "When?", es: "¿Cuándo?"}
     columns: [Präposition, wofür, Beispiel]
     rows:
       - [um, Uhrzeit, um 19 Uhr]
@@ -28,7 +35,7 @@ tables:
       - [in den, Ferien (Pl.), in den Osterferien]
       - ["vom … bis zum …", Zeitraum, vom 22. bis zum 27. März]
       - [bis zum, Frist, bis zum 15. Dezember]
-  - title: {de: Ordinalzahlen im Datum, en: Ordinal numbers in dates}
+  - title: {de: Ordinalzahlen im Datum, en: Ordinal numbers in dates, es: Números ordinales en las fechas}
     columns: [geschrieben, gesprochen]
     rows:
       - [am 1. März, am ersten März]

@@ -5,6 +5,7 @@ level: A1
 title:
   de: "Spickzettel: Sätze für den Verkaufsstand"
   en: "Cheat sheet: sentences for the sales stand"
+  es: "Chuleta: frases para el puesto de venta"
 glossary:
   - word.was-darf-es-sein
   - word.was-moechten-sie
@@ -100,6 +101,49 @@ translations:
     ### Saying goodbye
     - Thank you! — You're welcome!
     - Enjoy! / Enjoy the game! / Bye!
+  es: |
+    ### Saludar y preguntar
+    - ¡Buenas tardes! / ¡Hola!
+    - ¿Qué le pongo? / ¿Qué desea? (adulto)
+    - ¿Qué quieres? (niño) — ¿Qué queréis? (grupo de niños)
+
+    ### Preguntar por el pedido
+    - ¿Con leche y azúcar?
+    - ¿Grande o pequeño?
+    - ¿Con o sin azúcar glas?
+    - ¿Para tomar aquí o para llevar?
+
+    ### Entregar
+    - ¡Aquí tiene!
+    - ¡Cuidado, quema!
+    - ¿Necesita una servilleta?
+    - ¿Algo más?
+
+    ### Problemas
+    - Un momento, por favor.
+    - Lo siento, la tarta de queso está agotada.
+    - Solo nos queda tarta de manzana.
+    - Perdone, no le entiendo. ¿Puede repetirlo más despacio, por favor?
+
+    ### Pagar
+    - Son tres euros con cincuenta (en total).
+    - ¿No tendrá algo más pequeño?
+    - Le devuelvo un euro con cincuenta.
+    - Lo siento, solo aceptamos efectivo.
+    - El vaso lleva un euro de fianza.
+
+    ### Lo que pueden preguntar los clientes
+    - ¿Cuánto cuesta un trozo de tarta? — Dos euros.
+    - ¿La tarta es casera? — Sí, todas las tartas son caseras.
+    - ¿Lleva nueces / huevo? — Sí. / No, no lleva nueces.
+    - ¿Es vegano? — No, lo siento. / Sí, las magdalenas son veganas.
+    - ¿Me puede cambiar veinte euros? — Sí, claro.
+    - ¿Dónde están los servicios? — Ahí detrás, a la izquierda.
+    - Dos cafés, por favor. (En alemán se suele decir *zwei Kaffee*, sin plural.)
+
+    ### Despedirse
+    - ¡Gracias! — ¡De nada!
+    - ¡Que aproveche! / ¡Que disfrute del partido! / ¡Adiós!
 ---
 ### Begrüßen und fragen
 - Guten Tag! / Hallo!

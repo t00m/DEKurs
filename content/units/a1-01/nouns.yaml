@@ -5,10 +5,11 @@
   lemma: Kaffee
   gender: m
   plural: Kaffees
-  translations: {en: coffee}
+  translations: {en: coffee, es: café}
   examples:
     - de: Ich trinke gern Kaffee.
       en: I like drinking coffee.
+      es: Me gusta tomar café.
 
 - id: noun.tee
   type: noun
@@ -16,7 +17,7 @@
   lemma: Tee
   gender: m
   plural: Tees
-  translations: {en: tea}
+  translations: {en: tea, es: té}
 
 - id: noun.wasser
   type: noun
@@ -24,10 +25,11 @@
   lemma: Wasser
   gender: n
   plural: null
-  translations: {en: water}
+  translations: {en: water, es: agua}
   examples:
     - de: Ein Glas Wasser, bitte.
       en: A glass of water, please.
+      es: "Un vaso de agua, por favor."
 
 - id: noun.milch
   type: noun
@@ -35,7 +37,7 @@
   lemma: Milch
   gender: f
   plural: null
-  translations: {en: milk}
+  translations: {en: milk, es: leche}
 
 - id: noun.zucker
   type: noun
@@ -43,7 +45,7 @@
   lemma: Zucker
   gender: m
   plural: null
-  translations: {en: sugar}
+  translations: {en: sugar, es: azúcar}
 
 - id: noun.saft
   type: noun
@@ -51,7 +53,7 @@
   lemma: Saft
   gender: m
   plural: Säfte
-  translations: {en: juice}
+  translations: {en: juice, es: zumo}
 
 - id: noun.brot
   type: noun
@@ -59,7 +61,7 @@
   lemma: Brot
   gender: n
   plural: Brote
-  translations: {en: bread}
+  translations: {en: bread, es: pan}
 
 - id: noun.broetchen
   type: noun
@@ -67,7 +69,7 @@
   lemma: Brötchen
   gender: n
   plural: Brötchen
-  translations: {en: bread roll}
+  translations: {en: bread roll, es: panecillo}
 
 - id: noun.kuchen
   type: noun
@@ -75,7 +77,7 @@
   lemma: Kuchen
   gender: m
   plural: Kuchen
-  translations: {en: cake}
+  translations: {en: cake, es: "tarta, pastel"}
 
 - id: noun.stueck
   type: noun
@@ -83,11 +85,12 @@
   lemma: Stück
   gender: n
   plural: Stücke
-  translations: {en: piece}
+  translations: {en: piece, es: "trozo, pedazo"}
   notes: After a number, used as a unit it stays singular — *zwei Stück Kuchen*.
   examples:
     - de: Ein Stück Kuchen, bitte.
       en: A piece of cake, please.
+      es: "Un trozo de tarta, por favor."
 
 - id: noun.cafe
   type: noun
@@ -95,7 +98,7 @@
   lemma: Café
   gender: n
   plural: Cafés
-  translations: {en: café}
+  translations: {en: café, es: cafetería}
 
 - id: noun.tisch
   type: noun
@@ -103,7 +106,7 @@
   lemma: Tisch
   gender: m
   plural: Tische
-  translations: {en: table}
+  translations: {en: table, es: mesa}
 
 - id: noun.stuhl
   type: noun
@@ -111,7 +114,7 @@
   lemma: Stuhl
   gender: m
   plural: Stühle
-  translations: {en: chair}
+  translations: {en: chair, es: silla}
 
 - id: noun.speisekarte
   type: noun
@@ -119,7 +122,7 @@
   lemma: Speisekarte
   gender: f
   plural: Speisekarten
-  translations: {en: menu}
+  translations: {en: menu, es: carta (del restaurante)}
 
 - id: noun.tasse
   type: noun
@@ -127,7 +130,7 @@
   lemma: Tasse
   gender: f
   plural: Tassen
-  translations: {en: cup}
+  translations: {en: cup, es: taza}
 
 - id: noun.glas
   type: noun
@@ -135,7 +138,7 @@
   lemma: Glas
   gender: n
   plural: Gläser
-  translations: {en: glass}
+  translations: {en: glass, es: vaso}
   declension:
     nom: {sg: das Glas,   pl: die Gläser}
     akk: {sg: das Glas,   pl: die Gläser}
@@ -148,7 +151,7 @@
   lemma: Kellner
   gender: m
   plural: Kellner
-  translations: {en: waiter}
+  translations: {en: waiter, es: camarero}
 
 - id: noun.kellnerin
   type: noun
@@ -156,7 +159,7 @@
   lemma: Kellnerin
   gender: f
   plural: Kellnerinnen
-  translations: {en: waitress}
+  translations: {en: waitress, es: camarera}
 
 - id: noun.rechnung
   type: noun
@@ -164,7 +167,7 @@
   lemma: Rechnung
   gender: f
   plural: Rechnungen
-  translations: {en: "bill, check"}
+  translations: {en: "bill, check", es: cuenta}
 
 - id: noun.euro
   type: noun
@@ -172,5 +175,5 @@
   lemma: Euro
   gender: m
   plural: Euros
-  translations: {en: euro}
+  translations: {en: euro, es: euro}
   notes: After a number the singular is used — *drei Euro*.
