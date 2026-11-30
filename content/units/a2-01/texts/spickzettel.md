@@ -7,34 +7,63 @@ title:
   en: "Cheat sheet: questions and answers at the parents' meeting"
 glossary:
   - word.in-den-osterferien
-  - word.vom-bis-zum
-  - word.die-kosten
-  - word.pro-person
-  - word.ist-das-im-preis-inbegriffen
-  - word.spaetestens
   - word.ich-haette-eine-frage
-  - word.darf-ich-etwas-fragen
   - word.koennten-sie-das-wiederholen
   - word.was-passiert-wenn
   - word.das-weiss-ich-noch-nicht
-  - word.ich-melde-mich
   - word.ich-bin-dabei
   - word.das-ist-pflicht
   - word.ob
   - noun.abfahrt
-  - noun.rueckfahrt
   - noun.unterkunft
   - noun.anzahlung
-  - noun.frist
   - noun.zuschuss
   - noun.krankenversicherungskarte
   - noun.einverstaendniserklaerung
-  - noun.notfall
   - noun.nachtruhe
-  - noun.betreuerin
   - grammar.indirekte-fragen
   - grammar.hoefliche-bitten
   - grammar.modalverben-regeln
+  - noun.turnier
+  - noun.spanien
+  - verb.duerfen
+  - noun.mannschaft
+  - noun.reise
+  - verb.dauern
+  - noun.flug
+  - verb.koennen
+  - noun.flughafen
+  - verb.fahren
+  - noun.bus
+  - noun.gepaeck
+  - word.erlaubt
+  - noun.koffer
+  - noun.hotel
+  - word.inklusive
+  - noun.vollpension
+  - noun.allergie
+  - noun.formular
+  - verb.kosten
+  - noun.anmeldung
+  - noun.preis
+  - noun.ausflug
+  - noun.taschengeld
+  - verb.muessen
+  - verb.bezahlen
+  - verb.brauchen
+  - noun.personalausweis
+  - noun.reisepass
+  - noun.betreuer
+  - noun.medikament
+  - noun.regel
+  - noun.handy
+  - verb.mitnehmen
+  - verb.erreichen
+  - word.wenn
+  - noun.antwort
+  - noun.trainer
+  - word.gute-frage
+  - word.freiwillig
 translations:
   en: |
     ### The tournament

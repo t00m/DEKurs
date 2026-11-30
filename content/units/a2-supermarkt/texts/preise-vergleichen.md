@@ -13,7 +13,6 @@ glossary:
   - noun.lieferung
   - noun.kundenkarte
   - noun.mitarbeiterin
-  - noun.packung
   - noun.butter
   - noun.ei
   - verb.vergleichen
@@ -23,11 +22,7 @@ glossary:
   - word.so-wie
   - word.billig
   - word.teuer
-  - word.guenstig
-  - word.bio
-  - word.reduziert
   - word.ausverkauft
-  - word.einen-moment-bitte
   - grammar.komparativ
 translations:
   en: |

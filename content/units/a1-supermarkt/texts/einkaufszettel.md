@@ -7,7 +7,6 @@ title:
   en: Anna's shopping list
 glossary:
   - noun.einkaufszettel
-  - noun.supermarkt
   - noun.kilo
   - noun.gramm
   - noun.liter
@@ -33,6 +32,7 @@ glossary:
   - verb.einkaufen
   - verb.brauchen
   - word.im-angebot
+  - noun.stueck
 translations:
   en: |
     Tom, can you do the shopping today, please? We need:

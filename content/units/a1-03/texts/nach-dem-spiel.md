@@ -19,13 +19,15 @@ glossary:
   - word.gut-gespielt
   - word.herzlichen-glueckwunsch
   - word.auswaerts
-  - word.zu-hause
   - word.hoffentlich
   - word.muede
-  - word.bis-dann
   - word.schoenes-wochenende
   - word.beim-naechsten-mal
   - grammar.perfekt-beim-sport
+  - word.super
+  - word.toll
+  - noun.samstag
+  - verb.spielen
 translations:
   en: |
     **Markus:** Well played! We won!

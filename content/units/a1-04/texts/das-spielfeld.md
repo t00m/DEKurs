@@ -15,13 +15,16 @@ glossary:
   - noun.bank
   - noun.anzeigetafel
   - noun.ball
-  - noun.harz
   - noun.schuh
   - noun.trikot
   - noun.mitte
   - word.links
   - word.rechts
-  - word.aus
+  - verb.beginnen
+  - verb.duerfen
+  - noun.torwart
+  - noun.trainer
+  - noun.nummer
 translations:
   en: |
     Today Javier is in the sports hall with his son Daniel for the first time. Daniel shows him everything.

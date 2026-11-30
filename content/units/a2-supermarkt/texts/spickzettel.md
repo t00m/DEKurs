@@ -16,24 +16,28 @@ glossary:
   - word.sauer
   - word.schimmelig
   - word.kaputt
-  - word.das-tut-mir-leid
   - word.haben-sie-den-kassenbon-noch
   - word.gehen-sie-ruhig-vor
   - noun.scheibe
-  - noun.sorte
   - noun.automat
   - noun.leergut
-  - noun.kasten
   - noun.pfandbon
   - noun.lieferung
   - noun.lager
-  - verb.zurueckbringen
   - verb.einloesen
   - verb.nachsehen
   - verb.umtauschen
   - verb.ablaufen
   - grammar.komparativ
   - grammar.trennbare-verben
+  - noun.theke
+  - word.ich-haette-gern
+  - noun.gramm
+  - noun.schinken
+  - verb.schneiden
+  - noun.pfand
+  - noun.preis
+  - word.billig
 translations:
   en: |
     ### At the counter

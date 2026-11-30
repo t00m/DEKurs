@@ -6,7 +6,6 @@ title:
   de: "Das Spiel: Live aus der Halle"
   en: "The game: live from the hall"
 glossary:
-  - noun.pfiff
   - noun.anwurf
   - noun.auszeit
   - noun.halbzeit
@@ -15,9 +14,7 @@ glossary:
   - noun.wurf
   - noun.zuschauer
   - noun.fan
-  - noun.sieg
   - noun.punkt
-  - verb.beginnen
   - verb.dauern
   - verb.anfeuern
   - verb.auswechseln
@@ -26,8 +23,16 @@ glossary:
   - word.gegen
   - word.es-steht
   - word.vorbei
-  - word.stark
   - grammar.zahlen-und-spielstand
+  - noun.schiedsrichter
+  - verb.pfeifen
+  - verb.passen
+  - verb.laufen
+  - verb.werfen
+  - noun.tor
+  - noun.ball
+  - noun.mannschaft
+  - word.aus
 translations:
   en: |
     The hall speaker talks about the game. Javier listens.

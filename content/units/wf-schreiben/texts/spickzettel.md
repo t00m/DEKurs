@@ -26,9 +26,26 @@ glossary:
   - noun.unterschrift
   - noun.vorschrift
   - noun.lastschrift
-  - word.schriftlich
   - grammar.schreiben-trennbar-untrennbar
   - grammar.woerter-mit-schrift
+  - word.wie-schreibt-man-das
+  - word.schreib-mir
+  - verb.zurueckschreiben
+  - verb.ueberschreiben
+  - noun.handschrift
+  - noun.ueberschrift
+  - noun.zeitschrift
+  - noun.anschrift
+  - noun.abschrift
+  - noun.mitschrift
+  - noun.gutschrift
+  - noun.beschreibung
+  - noun.rechtschreibung
+  - noun.ausschreibung
+  - noun.krankschreibung
+  - noun.schreiben
+  - noun.einschreiben
+  - verb.grossschreiben
 translations:
   en: |
     ### Basic forms

@@ -7,6 +7,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from .diagnostics import Diagnostics
+from .glossary import check_glossaries
 from .loader import LoadedItem, LoadedUnit
 from .merge import MergeConflict, merge_items
 from .models import Course, Exercise, Grammar, Text, UnitFile
@@ -35,6 +36,7 @@ def check(
     by_id, merged = _index_items(loaded, diag)
     levels = _order_units(course, units, diag)
     _check_lessons(units, by_id, diag)
+    check_glossaries(units, by_id, diag)
 
     helper = course.helper_locales[0] if course.helper_locales else "en"
     for entry in by_id.values():

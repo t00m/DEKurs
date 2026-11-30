@@ -11,9 +11,6 @@ glossary:
   - noun.foul
   - noun.schiedsrichter
   - noun.siebenmeter
-  - noun.zeitstrafe
-  - noun.torwart
-  - noun.junge
   - verb.halten
   - word.los
   - word.weiter-so
@@ -24,6 +21,7 @@ glossary:
   - word.schade
   - word.knapp
   - word.unentschieden
+  - verb.spielen
 translations:
   en: |
     **Markus:** Come on, boys! Keep it up!

@@ -12,15 +12,14 @@ glossary:
   - noun.klasse
   - noun.jahr
   - verb.spielen
-  - verb.trainieren
   - verb.finden
-  - word.wie-alt
   - word.seit
   - word.nett
   - word.streng
   - grammar.possessivartikel
   - grammar.seit-wann
   - grammar.tage-und-uhrzeit
+  - noun.verein
 translations:
   en: |
     **Sabine:** How old is Daniel?

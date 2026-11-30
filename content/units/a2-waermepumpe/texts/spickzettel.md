@@ -8,7 +8,6 @@ title:
 glossary:
   - noun.schlussrechnung
   - noun.zusage
-  - noun.abnahme
   - noun.abnahmeprotokoll
   - noun.rate
   - noun.vertrag
@@ -21,18 +20,35 @@ glossary:
   - noun.stromzaehler
   - noun.material
   - noun.absprache
-  - word.die-unterlagen
   - word.wer-kuemmert-sich-darum
   - word.ist-das-schon-erledigt
-  - word.lohnt-sich-das
   - word.ab-wann
   - word.per-e-mail
-  - word.vollstaendig
   - word.doppelt
   - verb.ausstellen
   - verb.einreichen
   - verb.abbuchen
   - verb.zusammenfassen
+  - noun.rechnung
+  - noun.foerderung
+  - verb.bekommen
+  - noun.adresse
+  - verb.aktualisieren
+  - verb.schicken
+  - verb.gelten
+  - verb.laufen
+  - noun.strom
+  - verb.informieren
+  - noun.heizungstausch
+  - noun.anmeldung
+  - verb.erledigen
+  - verb.einbauen
+  - verb.beantragen
+  - verb.sich-lohnen
+  - noun.e-mail
+  - verb.abholen
+  - verb.zurueckkommen
+  - verb.funktionieren
 translations:
   en: |
     ### Invoice and subsidy

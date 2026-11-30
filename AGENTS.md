@@ -127,7 +127,9 @@ Read [`docs/CONTENT_FORMAT.md`](docs/CONTENT_FORMAT.md) first. In short:
    accepted. Write natural, unambiguous sentences.
 9. **Texts**: give the translation the **same number of lines** as the German
    text (one translated line per line, same speaker labels) — the app then
-   offers a line-by-line view. List the text's words in `glossary`; every
+   offers a line-by-line view. List the text's words in `glossary` — exactly
+   the unit's words that appear in the text (the compiler warns about glossary
+   words missing from the text and unit words missing from the glossary); every
    word of the unit is tappable in the text, also in inflected forms that
    the data declares (plural, declension, conjugation).
 10. **YAML**: quote values containing `,` `?` `:` or quotes inside `{ … }`

@@ -17,12 +17,24 @@ glossary:
   - noun.betreuer
   - word.rechtzeitig
   - word.aufgeregt
-  - word.spaetestens
   - word.falls
   - verb.ausfuellen
   - verb.unterschreiben
   - verb.ueberweisen
-  - verb.begleiten
+  - noun.reise
+  - noun.abfahrt
+  - verb.kosten
+  - noun.flug
+  - noun.bus
+  - noun.hotel
+  - noun.vollpension
+  - noun.turnier
+  - noun.ausflug
+  - noun.krankenversicherungskarte
+  - verb.fahren
+  - noun.frage
+  - word.wenn
+  - verb.brauchen
 translations:
   en: |
     Hi everyone! Here's a short summary of yesterday's parents' meeting for everyone who couldn't be there:

@@ -12,15 +12,20 @@ glossary:
   - noun.turnier
   - noun.reise
   - noun.spanien
-  - noun.flug
   - noun.bus
   - noun.trainer
   - verb.teilnehmen
   - verb.fliegen
-  - verb.dauern
   - word.in-den-osterferien
-  - word.vom-bis-zum
   - grammar.datum-und-zeitraum
+  - verb.fahren
+  - noun.programm
+  - noun.unterkunft
+  - verb.kosten
+  - noun.anmeldung
+  - noun.regel
+  - noun.frage
+  - word.wenn
 translations:
   en: |
     **Subject:** Invitation to the parents' meeting – spring tournament in Spain

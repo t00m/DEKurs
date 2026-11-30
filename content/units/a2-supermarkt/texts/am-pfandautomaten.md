@@ -7,8 +7,6 @@ title:
   en: At the bottle return machine
 glossary:
   - noun.automat
-  - noun.leergut
-  - noun.pfandflasche
   - noun.kasten
   - noun.pfand
   - noun.pfandbon

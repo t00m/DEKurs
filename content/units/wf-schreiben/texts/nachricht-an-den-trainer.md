@@ -14,10 +14,9 @@ glossary:
   - verb.mitschreiben
   - verb.unterschreiben
   - noun.krankschreibung
-  - noun.unterschrift
   - noun.trainer
-  - word.schreib-mir
   - grammar.schreiben-mit-praepositionen
+  - word.mit-freundlichen-gruessen
 translations:
   en: |
     **WhatsApp from Javier to the coach, Monday 7:40**

@@ -15,15 +15,20 @@ glossary:
   - noun.foul
   - noun.freiwurf
   - noun.siebenmeter
-  - noun.zeitstrafe
   - noun.torraum
   - verb.pfeifen
   - verb.duerfen
   - verb.prellen
-  - word.gelbe-karte
-  - word.rote-karte
   - word.fair
   - grammar.duerfen-regeln
+  - noun.ball
+  - verb.laufen
+  - verb.passen
+  - verb.werfen
+  - noun.torwart
+  - noun.spieler
+  - noun.minute
+  - noun.spielfeld
 translations:
   en: |
     **Javier:** Markus, why are there two referees?

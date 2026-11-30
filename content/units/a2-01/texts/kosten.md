@@ -6,8 +6,6 @@ title:
   de: "Elternabend (2): Kosten und Anmeldung"
   en: "Parents' meeting (2): Costs and registration"
 glossary:
-  - word.die-kosten
-  - word.pro-person
   - word.inklusive
   - word.spaetestens
   - noun.preis
@@ -18,7 +16,6 @@ glossary:
   - noun.zuschuss
   - noun.formular
   - noun.anmeldung
-  - noun.versicherung
   - verb.kosten
   - verb.bezahlen
   - verb.ueberweisen
@@ -26,6 +23,15 @@ glossary:
   - verb.ausfuellen
   - verb.unterschreiben
   - word.wenn
+  - noun.reise
+  - noun.flug
+  - noun.bus
+  - noun.hotel
+  - noun.vollpension
+  - noun.turnier
+  - noun.ausflug
+  - verb.muessen
+  - verb.koennen
 translations:
   en: |
     **Mr Becker:** Now to the costs. The trip costs 590 euros per child.

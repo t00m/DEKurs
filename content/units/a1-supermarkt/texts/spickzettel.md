@@ -11,7 +11,6 @@ glossary:
   - word.da-vorne
   - word.da-hinten
   - word.im-angebot
-  - word.ich-haette-gern
   - word.haben-sie-eine-kundenkarte
   - word.brauchen-sie-eine-tuete
   - word.das-macht
@@ -30,9 +29,25 @@ glossary:
   - noun.kuehlregal
   - noun.pfandbon
   - verb.suchen
-  - verb.zahlen
   - grammar.mengenangaben
   - grammar.es-gibt-und-kein
+  - verb.finden
+  - noun.reis
+  - noun.ei
+  - verb.geben
+  - noun.fisch
+  - word.links
+  - noun.banane
+  - word.leider
+  - noun.apfel
+  - noun.kaese
+  - noun.milch
+  - noun.saft
+  - noun.tomate
+  - noun.nudel
+  - noun.kasse
+  - word.zusammen
+  - noun.karte
 translations:
   en: |
     ### Finding things

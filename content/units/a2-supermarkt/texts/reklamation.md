@@ -7,10 +7,7 @@ title:
   en: The milk has gone off
 glossary:
   - noun.schlange
-  - noun.kasse
   - noun.kassierer
-  - noun.kunde
-  - noun.kundin
   - noun.milch
   - noun.joghurt
   - noun.mindesthaltbarkeitsdatum
@@ -19,11 +16,9 @@ glossary:
   - noun.ware
   - verb.umtauschen
   - verb.ablaufen
-  - verb.zurueckgeben
   - verb.bekommen
   - word.gehen-sie-ruhig-vor
   - word.sauer
-  - word.schimmelig
   - word.das-tut-mir-leid
   - word.haben-sie-den-kassenbon-noch
   - word.entschuldigung

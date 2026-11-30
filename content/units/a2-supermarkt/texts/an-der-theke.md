@@ -6,20 +6,15 @@ title:
   de: An der Käse- und Wursttheke
   en: At the cheese and meat counter
 glossary:
-  - noun.theke
-  - noun.kunde
   - noun.kundin
   - noun.kaese
   - noun.schinken
-  - noun.salami
-  - noun.aufschnitt
   - noun.scheibe
   - noun.sorte
   - noun.gramm
   - noun.hackfleisch
   - noun.angebot
   - verb.schneiden
-  - verb.wiegen
   - word.wer-ist-dran
   - word.ich-haette-gern
   - word.darf-es-ein-bisschen-mehr-sein

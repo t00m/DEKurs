@@ -23,9 +23,11 @@ glossary:
   - verb.sich-lohnen
   - verb.sich-kuemmern
   - verb.zusammenfassen
-  - word.guenstig
-  - word.ist-das-schon-erledigt
   - word.lohnt-sich-das
+  - noun.waermepumpe
+  - verb.bekommen
+  - word.per-e-mail
+  - noun.e-mail
 translations:
   en: |
     **Mr Becker:** Who informs our electricity supplier about the new heating system — you or us?

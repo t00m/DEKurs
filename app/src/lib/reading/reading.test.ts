@@ -49,6 +49,16 @@ describe('gloss: forms and matching', () => {
     expect(segs.map((s) => s.text)).toEqual(['Was darf es sein', 'Ich hätte gern']);
   });
 
+  it('finds phrases with a gap by their start, and article phrases without the article', () => {
+    const dasMacht: Word = { ...phrase, id: 'word.das-macht', lemma: 'Das macht … Euro.', headword: 'Das macht … Euro.' };
+    const kosten: Word = { ...phrase, id: 'word.die-kosten', lemma: 'die Kosten', headword: 'die Kosten' };
+    const idx = buildFormIndex([dasMacht, kosten]);
+    const segs = segment('Das macht zusammen zehn Euro. Die Kosten sind hoch. Kosten: zehn Euro.', idx).filter((s) => s.itemId);
+    expect(segs.map((s) => `${s.text}=${s.itemId}`)).toEqual([
+      'Das macht=word.das-macht', 'Die Kosten=word.die-kosten', 'Kosten=word.die-kosten'
+    ]);
+  });
+
   it('uses capitalisation to tell das Essen from essen, falls back to lower case', () => {
     const idx = buildFormIndex([essenVerb, essenNoun]);
     expect(findMatches(['Essen'], idx)[0].itemId).toBe('noun.essen');

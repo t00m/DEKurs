@@ -10,16 +10,12 @@ glossary:
   - noun.kassiererin
   - noun.kundenkarte
   - noun.tuete
-  - noun.kassenbon
   - noun.karte
   - noun.euro
   - noun.cent
-  - noun.flasche
-  - noun.pfand
   - noun.pfandbon
   - verb.brauchen
   - verb.zahlen
-  - verb.einpacken
   - word.haben-sie-eine-kundenkarte
   - word.brauchen-sie-eine-tuete
   - word.das-macht
@@ -28,7 +24,8 @@ glossary:
   - word.brauchen-sie-den-bon
   - word.einen-schoenen-tag-noch
   - word.danke-ihnen-auch
-  - word.einen-moment-bitte
+  - verb.kosten
+  - word.zusammen
 translations:
   en: |
     **Cashier:** Hello!

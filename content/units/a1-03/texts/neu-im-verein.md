@@ -26,6 +26,7 @@ glossary:
   - word.sag-ruhig-du
   - grammar.possessivartikel
   - grammar.seit-wann
+  - word.toll
 translations:
   en: |
     **Sabine:** Hello! Are you new here?

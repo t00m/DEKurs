@@ -9,8 +9,6 @@ glossary:
   - word.ich-haette-eine-frage
   - word.gute-frage
   - word.ob
-  - word.koennten-sie-das-wiederholen
-  - word.das-weiss-ich-noch-nicht
   - word.ich-melde-mich
   - word.was-passiert-wenn
   - word.ich-bin-dabei
@@ -26,6 +24,15 @@ glossary:
   - verb.ueberweisen
   - grammar.indirekte-fragen
   - grammar.hoefliche-bitten
+  - noun.frage
+  - verb.koennen
+  - verb.muessen
+  - noun.reise
+  - noun.hotel
+  - verb.bezahlen
+  - noun.mannschaft
+  - verb.brauchen
+  - word.in-den-osterferien
 translations:
   en: |
     **Mr Becker:** Right, that's all from me. Now it's your turn. Do you have any questions?

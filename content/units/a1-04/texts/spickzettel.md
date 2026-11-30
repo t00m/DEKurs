@@ -10,7 +10,6 @@ glossary:
   - noun.torraum
   - noun.mittellinie
   - noun.anzeigetafel
-  - noun.position
   - noun.linksaussen
   - noun.rechtsaussen
   - noun.rueckraum
@@ -19,17 +18,39 @@ glossary:
   - noun.schiedsrichter
   - noun.freiwurf
   - noun.siebenmeter
-  - noun.zeitstrafe
-  - noun.auszeit
   - noun.anwurf
   - verb.duerfen
   - word.gelbe-karte
   - word.rote-karte
   - word.es-steht
-  - word.hier-frei
   - grammar.imperativ-auf-dem-feld
   - grammar.duerfen-regeln
   - grammar.zahlen-und-spielstand
+  - noun.tor
+  - verb.beginnen
+  - noun.bank
+  - noun.zeitnehmer
+  - noun.mannschaft
+  - noun.spieler
+  - word.links
+  - noun.mitte
+  - word.rechts
+  - noun.angriff
+  - noun.abwehr
+  - verb.pfeifen
+  - noun.minute
+  - noun.schritt
+  - word.aus
+  - noun.foul
+  - verb.laufen
+  - noun.ball
+  - noun.sekunde
+  - word.wie-steht-es
+  - noun.pass
+  - word.frei
+  - noun.sieg
+  - noun.punkt
+  - word.unentschieden
 translations:
   en: |
     ### The court

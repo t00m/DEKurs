@@ -13,19 +13,24 @@ glossary:
   - noun.angriff
   - noun.abwehr
   - noun.linksaussen
-  - noun.rechtsaussen
   - noun.rueckraum
   - noun.kreislaeufer
   - noun.mitte
   - verb.passen
   - verb.werfen
-  - verb.laufen
   - verb.verteidigen
   - word.auf-welcher-position
   - word.links
   - word.schnell
-  - word.hier-frei
   - grammar.imperativ-auf-dem-feld
+  - noun.spielfeld
+  - noun.linie
+  - noun.tor
+  - noun.ball
+  - noun.torraum
+  - noun.trainer
+  - noun.pass
+  - word.frei
 translations:
   en: |
     **Javier:** How many players are on the court?

@@ -26,10 +26,12 @@ glossary:
   - word.ausverkauft
   - word.schade
   - word.das-macht
-  - word.haben-sie-es-kleiner
   - word.kein-problem
   - word.bitte-schoen
   - word.guten-appetit
+  - noun.kuchen
+  - word.leider
+  - word.zusammen
 translations:
   en: |
     **Seller:** Hello! What can I get you?

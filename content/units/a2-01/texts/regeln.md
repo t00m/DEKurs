@@ -10,23 +10,26 @@ glossary:
   - noun.reisepass
   - noun.krankenversicherungskarte
   - noun.einverstaendniserklaerung
-  - noun.notfall
   - noun.allergie
   - noun.nuss
   - noun.medikament
   - noun.betreuer
-  - noun.trainerin
   - noun.handy
   - noun.regel
   - noun.nachtruhe
-  - noun.strand
   - verb.brauchen
   - verb.begleiten
   - verb.duerfen
   - verb.muessen
   - word.erlaubt
-  - word.freiwillig
   - grammar.modalverben-regeln
+  - verb.unterschreiben
+  - noun.formular
+  - noun.anmeldung
+  - noun.hotel
+  - word.wenn
+  - noun.spanien
+  - verb.mitnehmen
 translations:
   en: |
     **Mr Becker:** Now to the documents. Every child needs a valid identity card or passport. Please check the date! The children also need their health insurance card. The European Health Insurance Card is on the back.

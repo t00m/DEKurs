@@ -232,6 +232,24 @@ questions:
     answer: Einen Kaffee mit Milch.
 ```
 
+**The glossary must match the text** (checked by the compiler, warnings):
+
+- every noun, verb or word in `glossary` must appear in the German text
+  (title, body, questions or answers) in one of its declared forms — a word
+  that only appears inside a compound (*Vierbettzimmer* for *Zimmer*) does not
+  count;
+- every noun, verb or word **of the same unit** that appears in the body must
+  be listed in `glossary`.
+
+Forms are the ones tap-to-gloss uses: noun lemma, plural and declension;
+verb infinitive, present, Präteritum and Partizip II (a separable verb only
+when its prefix follows in the same sentence: *kommt … an*); word lemma —
+phrases with a gap (`Das macht … Euro.`) also by their start (*Das macht*),
+article phrases (`die Kosten`) also without the article. A lower-case form
+matches a capitalised word only at the start of a sentence or after a
+speaker label, so *reisen* is not *die Reise*. Grammar topics in the glossary
+are not checked.
+
 ### 5.6 `media`
 
 External resource (video, social network post, web page). Nothing is

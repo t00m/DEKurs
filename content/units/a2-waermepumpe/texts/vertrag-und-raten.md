@@ -17,7 +17,6 @@ glossary:
   - verb.laufen
   - verb.unterschreiben
   - verb.schicken
-  - word.vollstaendig
   - word.ab-wann
 translations:
   en: |

@@ -9,13 +9,11 @@ glossary:
   - noun.brezel
   - noun.karte
   - noun.kleingeld
-  - noun.kasse
   - noun.mannschaft
   - noun.turnier
   - noun.sohn
   - noun.tochter
   - noun.halbzeit
-  - noun.allergie
   - noun.nuss
   - noun.spiel
   - verb.koennen
@@ -28,6 +26,17 @@ glossary:
   - word.wie-steht-es
   - word.ohne
   - word.viel-spass
+  - noun.kaffee
+  - word.das-macht
+  - noun.euro
+  - word.mit
+  - word.kein-problem
+  - noun.geld
+  - noun.schokoladenkuchen
+  - noun.apfelkuchen
+  - verb.nehmen
+  - noun.stueck
+  - word.bitte-schoen
 translations:
   en: |
     **Customer:** Hello! A coffee and a pretzel, please.

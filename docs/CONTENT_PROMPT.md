@@ -56,7 +56,7 @@ In your report, say only WHAT KIND of data you replaced and how often (e.g. "4 p
   Separable verbs: every present form and the präteritum END with " <prefix>" ("nimmt mit"), the infinitive and partizip2 START with it.
 - words.yaml (list): id, type: word, pos (adjective|adverb|preposition|conjunction|pronoun|particle|numeral|interjection|phrase), lemma, translations {en}, examples.
 - grammar/<name>.md: front matter (id, type: grammar, level, title {de, en}, examples, tables [{title {de, en}, columns, rows}], related [IDs]); body = explanation in English.
-- texts/<name>.md: front matter (id, type: text, level, title {de, en}, glossary [IDs], translations {en: full translation with the SAME number of lines as the German text, line by line, same speaker labels}, questions [{prompt {de, en}, answer}]); body = German text; dialogue lines as **Name:** …
+- texts/<name>.md: front matter (id, type: text, level, title {de, en}, glossary [IDs of exactly the unit's nouns/verbs/words that appear in the text — no more, no less], translations {en: full translation with the SAME number of lines as the German text, line by line, same speaker labels}, questions [{prompt {de, en}, answer}]); body = German text; dialogue lines as **Name:** …
 - links/<name>.yaml (optional): external media: id, type: media, provider (youtube | audio | web), url (https), title {de, en}, segments [{start: "m:ss", note {de, en}}]. Only public, legal sources (e.g. Deutsche Welle).
 - exercises.yaml (list): id, type: exercise, level, kind: cloze | choice | free_text, items [related IDs];
   cloze: text with {{answer}} or {{answer|alternative}} gaps + translations {en};

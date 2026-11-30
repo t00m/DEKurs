@@ -6,7 +6,9 @@
  *   noun  lemma, plural, declension forms (without article)
  *   verb  infinitive, present forms, Präteritum, Partizip II
  *         (separable verbs: the conjugated part, e.g. "nimmt" of "nimmt mit")
- *   word  lemma; multi-word phrases match as a whole ("Was darf es sein?")
+ *   word  lemma; multi-word phrases match as a whole ("Was darf es sein?");
+ *         article + noun phrases also without the article ("die Kosten"),
+ *         phrases with a gap also by their start ("Das macht … Euro." → "Das macht")
  * Matching prefers the longest phrase, then an exact-case match (das Essen /
  * essen), then items from the text's glossary.
  */
@@ -60,7 +62,13 @@ export function formsOf(item: Item): string[] {
     out.push(item.infinitive, item.partizip2, first(item.praeteritum));
     for (const f of Object.values(item.present)) out.push(first(f));
   } else if (item.type === 'word') {
-    out.push(item.lemma.replace(/…|\.\.\./g, ' '));
+    const parts = item.lemma.split(/…|\.\.\./).filter((p) => words(p).length);
+    out.push(parts.join(' '));
+    const toks = words(parts[0] ?? '');
+    // "Das macht … Euro." is also found as "Das macht"
+    if (parts.length > 1 && toks.length >= 2) out.push(parts[0]);
+    // "die Kosten" is also found as "Kosten"
+    if (parts.length === 1 && toks.length === 2 && ARTICLES.has(toks[0].toLowerCase())) out.push(toks[1]);
   }
   return out;
 }

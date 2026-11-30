@@ -13,17 +13,17 @@ glossary:
   - noun.antrag
   - noun.adresse
   - noun.frist
-  - word.die-unterlagen
   - verb.ausstellen
   - verb.einreichen
   - verb.aktualisieren
   - verb.sich-kuemmern
   - verb.bekommen
-  - word.beziehungsweise
   - word.wer-kuemmert-sich-darum
   - word.ich-haette-eine-frage
   - word.per-e-mail
-  - word.spaetestens
+  - verb.schicken
+  - noun.waermepumpe
+  - noun.vertrag
 translations:
   en: |
     **Mr Becker:** I have a question about the subsidy. When will we get the BnD-ID and the final invoice?

@@ -23,6 +23,9 @@ glossary:
   - word.zusammen
   - word.getrennt
   - word.stimmt-so
+  - word.bitte
+  - word.gern
+  - word.danke
 translations:
   en: |
     **Waitress:** Hello! What can I get you?

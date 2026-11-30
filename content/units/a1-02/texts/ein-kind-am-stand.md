@@ -14,15 +14,15 @@ glossary:
   - noun.cent
   - verb.moechten
   - verb.kosten
-  - word.was-moechtest-du
   - word.mit
   - word.das-macht
   - word.kein-problem
   - word.bitte-schoen
-  - word.vorsicht-heiss
   - word.tschuess
   - word.viel-spass
   - grammar.du-oder-sie
+  - word.heiss
+  - noun.spiel
 translations:
   en: |
     **Child:** Hello! A waffle, please.

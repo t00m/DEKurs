@@ -477,3 +477,58 @@ def test_audio_media_provider():
          "title": {"de": "Folge 1"}, "segments": [{"start": "0:30", "note": {"de": "Begrüßung"}}]}
     )
     assert item.provider == "audio" and item.segments[0].start == "0:30"
+
+
+# --------------------------------------------------------------------------- glossary check
+
+GLOSS_VOCAB = TISCH + """\
+- id: verb.ankommen
+  type: verb
+  infinitive: ankommen
+  separable_prefix: an
+  auxiliary: sein
+  partizip2: angekommen
+  praeteritum: kam an
+  present: {ich: komme an, du: kommst an, er: kommt an, wir: kommen an, ihr: kommt an, sie: kommen an}
+  translations: {en: to arrive}
+- id: word.das-macht
+  type: word
+  pos: phrase
+  lemma: Das macht … Euro.
+  translations: {en: "That's … euros."}
+- id: word.die-kosten
+  type: word
+  pos: phrase
+  lemma: die Kosten
+  translations: {en: costs}
+"""
+GLOSS_COURSE = COURSE.replace("[noun.tisch]", "[noun.tisch, verb.ankommen, word.das-macht, word.die-kosten, text.t1]")
+
+
+def gloss_run(tmp_path, glossary: list[str], body: str):
+    text = ("---\nid: text.t1\ntype: text\ntitle: {de: Titel}\ntranslations: {en: Title}\n"
+            f"glossary: [{', '.join(glossary)}]\n---\n{body}\n")
+    content = make_content(tmp_path, {"units/u1/v.yaml": GLOSS_VOCAB, "units/u1/texts/t1.md": text}, GLOSS_COURSE)
+    diag, _, _ = run(content)
+    return [d.message for d in diag.warnings if "glossary" in d.message]
+
+
+def test_glossary_matches_text(tmp_path):
+    body = "Der Zug kommt um acht an. Das macht zusammen zehn Euro. Kosten: zwei Tische."
+    assert gloss_run(tmp_path, ["noun.tisch", "verb.ankommen", "word.das-macht", "word.die-kosten"], body) == []
+
+
+def test_glossary_word_not_in_text(tmp_path):
+    msgs = gloss_run(tmp_path, ["noun.tisch", "verb.ankommen"], "Der Tisch ist neu.")
+    assert msgs == ["text.t1: glossary words not found in the text: verb.ankommen"]
+
+
+def test_unit_word_missing_from_glossary(tmp_path):
+    msgs = gloss_run(tmp_path, [], "Wir kommen morgen an. Die Tische sind neu.")
+    assert len(msgs) == 1
+    assert "not in its glossary" in msgs[0] and "verb.ankommen ('kommen')" in msgs[0] and "noun.tisch ('Tische')" in msgs[0]
+
+
+def test_glossary_check_avoids_false_matches(tmp_path):
+    # "kommen" without "an" is not ankommen; lower-case "tische" mid-sentence is not the noun
+    assert gloss_run(tmp_path, [], "Wir kommen morgen. Sie tische auf.") == []

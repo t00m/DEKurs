@@ -12,22 +12,47 @@ glossary:
   - word.ein-bisschen
   - word.noch-einmal-bitte
   - word.sag-ruhig-du
-  - word.wie-alt
   - word.los
   - word.weiter-so
   - word.wie-steht-es
   - word.wir-liegen-vorne
   - word.gut-gespielt
   - word.beim-naechsten-mal
-  - word.bis-dann
   - verb.duzen
-  - noun.maedchen
   - noun.trainerin
-  - noun.spieler
-  - noun.spielerin
-  - noun.ergebnis
-  - noun.sonntag
   - grammar.possessivartikel
+  - noun.vater
+  - noun.mutter
+  - noun.sohn
+  - verb.kommen
+  - verb.wohnen
+  - word.seit
+  - noun.jahr
+  - verb.sprechen
+  - verb.lernen
+  - noun.kind
+  - noun.tochter
+  - verb.spielen
+  - noun.klasse
+  - word.knapp
+  - noun.foul
+  - word.super
+  - noun.tor
+  - word.toll
+  - verb.halten
+  - noun.samstag
+  - word.zu-hause
+  - word.auswaerts
+  - verb.mitnehmen
+  - word.natuerlich
+  - verb.abholen
+  - verb.waschen
+  - noun.trikot
+  - word.herzlichen-glueckwunsch
+  - verb.gewinnen
+  - verb.verlieren
+  - noun.dienstag
+  - word.schoenes-wochenende
 translations:
   en: |
     ### Getting to know each other

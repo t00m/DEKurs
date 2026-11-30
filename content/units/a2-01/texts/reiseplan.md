@@ -11,7 +11,6 @@ glossary:
   - noun.flug
   - noun.bus
   - noun.hotel
-  - noun.zimmer
   - noun.strand
   - noun.vollpension
   - noun.programm
@@ -27,6 +26,11 @@ glossary:
   - verb.mitnehmen
   - word.leider
   - grammar.datum-und-zeitraum
+  - verb.koennen
+  - noun.frage
+  - verb.fahren
+  - noun.mannschaft
+  - verb.duerfen
 translations:
   en: |
     **Mr Becker:** Good evening and a warm welcome! It's nice that so many parents are here. First I'll explain the travel plan. Afterwards you can ask questions.

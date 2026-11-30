@@ -31,6 +31,31 @@ glossary:
   - noun.ei
   - verb.wechseln
   - verb.zurueckgeben
+  - noun.milch
+  - noun.zucker
+  - noun.puderzucker
+  - verb.geben
+  - verb.brauchen
+  - noun.kaesekuchen
+  - word.leider
+  - noun.apfelkuchen
+  - verb.bezahlen
+  - word.zusammen
+  - noun.euro
+  - verb.bekommen
+  - verb.nehmen
+  - verb.kosten
+  - noun.stueck
+  - noun.kuchen
+  - word.selbst-gebacken
+  - noun.nuss
+  - noun.muffin
+  - verb.koennen
+  - noun.kaffee
+  - word.guten-appetit
+  - word.viel-spass
+  - noun.spiel
+  - word.tschuess
 translations:
   en: |
     ### Greeting and asking

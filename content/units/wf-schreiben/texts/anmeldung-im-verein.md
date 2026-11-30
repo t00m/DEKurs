@@ -9,7 +9,6 @@ glossary:
   - noun.anschrift
   - noun.unterschrift
   - noun.lastschrift
-  - noun.vorschrift
   - noun.einschreiben
   - noun.schreibweise
   - noun.verein
@@ -20,10 +19,11 @@ glossary:
   - verb.beschreiben
   - verb.hinschreiben
   - verb.herausschreiben
-  - word.wird-grossgeschrieben
   - word.schriftlich
   - word.wie-schreibt-man-das
   - grammar.schreiben-trennbar-untrennbar
+  - verb.schreiben
+  - verb.grossschreiben
 translations:
   en: |
     **Ms Berger (club office):** Good evening, Mr Ruiz. Here is the membership form for Daniel. Please fill it in in block capitals.

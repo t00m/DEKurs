@@ -13,10 +13,8 @@ glossary:
   - noun.halle
   - noun.auto
   - noun.adresse
-  - noun.gruppe
   - noun.handynummer
   - noun.trikot
-  - noun.fahrgemeinschaft
   - verb.fahren
   - verb.muessen
   - verb.mitnehmen
@@ -28,6 +26,9 @@ glossary:
   - word.klar
   - word.natuerlich
   - grammar.tage-und-uhrzeit
+  - noun.kind
+  - verb.wohnen
+  - word.super
 translations:
   en: |
     **Sabine:** Javier, have you got a minute?
