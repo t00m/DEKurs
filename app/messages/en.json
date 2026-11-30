@@ -158,5 +158,100 @@
   "about_platform": "Platform: {platform}",
   "about_none": "none",
   "storage_persistent": "Protected: the browser will not delete it automatically.",
-  "storage_not_persistent": "The browser may delete downloaded content when the device runs low on space. Installing the app usually prevents this."
+  "storage_not_persistent": "The browser may delete downloaded content when the device runs low on space. Installing the app usually prevents this.",
+  "nav_review": "Review",
+  "review_title": "Review",
+  "review_scope_all": "All downloaded units",
+  "review_scope_unit": "Only “{unit}”",
+  "review_show_all": "Show all units",
+  "review_due": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} card due",
+        "countPlural=other": "{count} cards due"
+      }
+    }
+  ],
+  "review_new": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} new card",
+        "countPlural=other": "{count} new cards"
+      }
+    }
+  ],
+  "review_start": "Start",
+  "review_continue": "Continue",
+  "review_nothing": "Nothing to review right now.",
+  "review_new_limit": "You have seen today's new cards. More tomorrow, or raise the limit in Settings.",
+  "review_next_due": "Next card {when}.",
+  "review_no_units": "Download a unit first: its words become flashcards.",
+  "review_done_title": "Well done!",
+  "review_done": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "You answered {count} card.",
+        "countPlural=other": "You answered {count} cards."
+      }
+    }
+  ],
+  "review_today": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} answer today",
+        "countPlural=other": "{count} answers today"
+      }
+    }
+  ],
+  "review_learned": "{learned} of {total} words learned · {started} started",
+  "review_forecast": "Cards due in the coming days",
+  "review_today_label": "Today",
+  "review_remaining": "Due {due} · New {fresh}",
+  "review_end": "End",
+  "card_recognize_hint": "What does it mean?",
+  "card_produce_hint": "How do you say it in German?",
+  "card_produce_hint_noun": "How do you say it in German? Include the article.",
+  "card_show": "Show answer",
+  "card_new": "new",
+  "grade_again": "Again",
+  "grade_hard": "Hard",
+  "grade_good": "Good",
+  "grade_easy": "Easy",
+  "grade_question": "How well did you know it?",
+  "review_keys": "Keyboard: Space shows the answer, 1–4 rate it.",
+  "unit_practise": "Practise vocabulary",
+  "unit_progress": "{started} of {total} words started",
+  "settings_review": "Flashcards",
+  "settings_new_per_day": "New cards per day",
+  "settings_new_per_day_hint": "Each word has two cards: German → meaning first, later meaning → German.",
+  "settings_retention": "Target retention",
+  "settings_retention_hint": "How sure you want to be to remember a card when it comes back. Higher means more reviews. 90 % is a good default."
 }

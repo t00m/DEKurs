@@ -20,7 +20,7 @@
     }
   });
 
-  const isSettings = $derived(page.route.id === '/settings');
+  const section = $derived(page.route.id === '/settings' ? 'settings' : page.route.id === '/review' ? 'review' : 'course');
 </script>
 
 <a class="visually-hidden skip" href="#main">{m.skip_to_content()}</a>
@@ -29,8 +29,20 @@
   <div class="bar">
     <a class="brand" href={resolve('/')}><span class="flag" aria-hidden="true"></span>DEKurs</a>
     <nav>
-      <a href={resolve('/')} aria-current={!isSettings ? 'page' : undefined}>{m.nav_course()}</a>
-      <a href={resolve('/settings')} aria-current={isSettings ? 'page' : undefined}>{m.nav_settings()}</a>
+      <a href={resolve('/')} aria-current={section === 'course' ? 'page' : undefined}>{m.nav_course()}</a>
+      <a href={resolve('/review')} aria-current={section === 'review' ? 'page' : undefined}>{m.nav_review()}</a>
+      <a
+        class="icon"
+        href={resolve('/settings')}
+        aria-current={section === 'settings' ? 'page' : undefined}
+        aria-label={m.nav_settings()}
+        title={m.nav_settings()}
+      >
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="3" />
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+        </svg>
+      </a>
     </nav>
   </div>
   {#if !app.online}
@@ -58,7 +70,20 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: var(--space-4);
+    gap: var(--space-3);
+  }
+  /* narrow phones: three menu entries must fit next to the logo */
+  @media (max-width: 440px) {
+    .bar {
+      padding-inline: var(--space-3);
+    }
+    nav a {
+      font-size: 0.9rem;
+      padding-inline: 0.4rem;
+    }
+    .brand {
+      font-size: 1rem;
+    }
   }
   .brand {
     font-weight: 700;
@@ -76,13 +101,19 @@
   }
   nav {
     display: flex;
-    gap: var(--space-1);
+    gap: 2px;
+    min-width: 0;
   }
   nav a {
+    white-space: nowrap;
     text-decoration: none;
-    padding: var(--space-2) var(--space-3);
+    padding: var(--space-2) var(--space-2);
     border-radius: var(--radius);
     color: var(--text-muted);
+  }
+  nav a.icon {
+    display: inline-grid;
+    place-items: center;
   }
   nav a[aria-current='page'] {
     color: var(--text);

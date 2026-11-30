@@ -1,4 +1,5 @@
 import Dexie, { type EntityTable } from 'dexie';
+import type { ReviewEvent, StoredCard } from '$lib/review/scheduler';
 import type { Manifest, UnitBundle } from './types';
 
 /** A downloaded unit. `sha256` is the hash listed in the manifest it came from. */
@@ -21,14 +22,18 @@ export interface KeyValue {
 }
 
 /**
- * Local storage of DEKurs. Content (units, media, last manifest) is kept apart
- * from settings; learning progress (phase 2) will get its own tables, so
- * deleting downloaded content never touches progress.
+ * Local storage of DEKurs. Content (units, media, last manifest), settings and
+ * learning progress (cards, reviews) are separate tables, so deleting
+ * downloaded content never touches progress.
  */
 export class DekursDB extends Dexie {
   units!: EntityTable<StoredUnit, 'id'>;
   media!: EntityTable<StoredMedia, 'path'>;
   kv!: EntityTable<KeyValue, 'key'>;
+  /** learning progress: cached FSRS schedule per card */
+  cards!: EntityTable<StoredCard, 'id'>;
+  /** learning progress: every answer (source of truth, synced in phase 5) */
+  reviews!: EntityTable<ReviewEvent, 'id'>;
 
   constructor(name = 'dekurs') {
     super(name);
@@ -36,6 +41,11 @@ export class DekursDB extends Dexie {
       units: 'id',
       media: 'path',
       kv: 'key'
+    });
+    // v2 (phase 2): learning progress
+    this.version(2).stores({
+      cards: 'id, due',
+      reviews: '++id, cardId, ts'
     });
   }
 

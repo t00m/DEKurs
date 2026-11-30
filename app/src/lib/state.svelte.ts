@@ -16,6 +16,8 @@ import {
 import type { Manifest } from '$lib/content/types';
 import { base } from '$app/paths';
 import { platform } from '$lib/platform';
+import { DEFAULT_NEW_PER_DAY } from '$lib/review/queue';
+import { DEFAULT_RETENTION } from '$lib/review/scheduler';
 
 /**
  * Content is published next to the app (<base>/content/), on GitHub Pages and
@@ -29,9 +31,18 @@ export interface Settings {
   contentUrl: string;
   /** Language shown next to German (content translations). */
   helperLocale: string;
+  /** Flashcards: new cards introduced per learning day. */
+  newPerDay: number;
+  /** Flashcards: FSRS target retention (0.8–0.95). */
+  retention: number;
 }
 
-const DEFAULT_SETTINGS: Settings = { contentUrl: '', helperLocale: DEFAULT_HELPER };
+const DEFAULT_SETTINGS: Settings = {
+  contentUrl: '',
+  helperLocale: DEFAULT_HELPER,
+  newPerDay: DEFAULT_NEW_PER_DAY,
+  retention: DEFAULT_RETENTION
+};
 
 class AppState {
   online = $state(typeof navigator === 'undefined' ? true : navigator.onLine);

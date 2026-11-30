@@ -6,11 +6,19 @@
   import ItemRow from '$lib/components/ItemRow.svelte';
   import Tr from '$lib/components/Tr.svelte';
   import UnitActions from '$lib/components/UnitActions.svelte';
+  import { resolve } from '$app/paths';
+  import { review } from '$lib/review/review.svelte';
 
   const unitId = $derived(page.params.unit ?? '');
   const unit = useUnit(() => unitId);
   const ref = $derived(app.manifest?.units.find((u) => u.id === unitId));
   const title = $derived(unit.bundle?.unit.title ?? ref?.title);
+
+  // reload progress when this unit is downloaded/updated
+  $effect(() => {
+    if (unit.bundle) void review.load();
+  });
+  const progress = $derived(review.loaded && unit.bundle ? review.progress(unitId) : null);
 
   const sectionLabel: Record<Section, () => string> = {
     vocabulary: m.section_vocabulary,
@@ -30,6 +38,13 @@
 
 {#if ref}
   <div class="card actions"><UnitActions {unitId} /></div>
+{/if}
+
+{#if unit.bundle && progress && progress.total > 0}
+  <div class="practise">
+    <a class="button primary" href={`${resolve('/review')}?unit=${encodeURIComponent(unitId)}`}>{m.unit_practise()}</a>
+    <span class="muted small">{m.unit_progress({ started: progress.started, total: progress.total })}</span>
+  </div>
 {/if}
 
 {#if unit.bundle}
@@ -67,6 +82,15 @@
   }
   .actions {
     margin: var(--space-4) 0;
+  }
+  .practise {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2) var(--space-3);
+  }
+  .small {
+    font-size: 0.9rem;
   }
   h2 {
     display: flex;

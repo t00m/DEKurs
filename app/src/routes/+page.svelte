@@ -4,9 +4,18 @@
   import { app } from '$lib/state.svelte';
   import Tr from '$lib/components/Tr.svelte';
   import UnitActions from '$lib/components/UnitActions.svelte';
+  import { review } from '$lib/review/review.svelte';
+  import { nextCard } from '$lib/review/queue';
 
   const manifest = $derived(app.manifest);
   const units = $derived(new Map(manifest?.units.map((u) => [u.id, u]) ?? []));
+
+  // reload when units are downloaded or removed
+  $effect(() => {
+    void app.statuses;
+    void review.load();
+  });
+  const queue = $derived(review.loaded ? review.queue(Date.now()) : null);
 </script>
 
 <svelte:head><title>DEKurs</title></svelte:head>
@@ -25,6 +34,15 @@
     <div class="notice error" role="alert">{m.error_details({ message: app.error })}</div>
   {/if}
 
+  {#if queue && nextCard(queue)}
+    <a class="card review-cta" href={resolve('/review')}>
+      <span>
+        <strong>{m.review_due({ count: queue.due.length })}</strong> · {m.review_new({ count: queue.fresh.length })}
+      </span>
+      <span class="button primary">{m.review_start()}</span>
+    </a>
+  {/if}
+
   <p class="muted">{m.course_intro()}</p>
 
   {#each manifest.course.levels as level (level.id)}
@@ -38,7 +56,13 @@
               <span lang="de">{unit.title.de}</span>
             </a>
             <Tr texts={unit.title} block />
-            <p class="muted small">{m.unit_items({ count: unit.items })}</p>
+            <p class="muted small">
+              {m.unit_items({ count: unit.items })}
+              {#if review.loaded && app.statuses[unit.id] && app.statuses[unit.id] !== 'missing'}
+                {@const p = review.progress(unit.id)}
+                {#if p.total}· {m.unit_progress({ started: p.started, total: p.total })}{/if}
+              {/if}
+            </p>
             <UnitActions unitId={unit.id} showOpen />
           </li>
         {/if}
@@ -61,6 +85,16 @@
 <style>
   h1 {
     margin-bottom: 0;
+  }
+  .review-cta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-3);
+    text-decoration: none;
+    margin: var(--space-4) 0;
+    border-color: var(--accent);
   }
   .units {
     list-style: none;

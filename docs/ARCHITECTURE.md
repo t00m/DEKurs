@@ -156,7 +156,7 @@ Runs locally (`dekurs-compile`) and in GitHub Actions on every push.
 
 | Type | Approach |
 |---|---|
-| Vocabulary flashcards | **FSRS** scheduling (`ts-fsrs`); cards show article, plural, audio; both directions (de→helper, helper→de). |
+| Vocabulary flashcards | **FSRS** scheduling (`ts-fsrs` 5). Two cards per noun/verb/word: *recognize* (German → meaning) and, once that has graduated, *produce* (meaning → German, with article). Due cards first, then new cards in course order (daily limit, default 10; the learning day starts at 04:00). Self-graded Again/Hard/Good/Easy with the next interval shown on each button. Code: `app/src/lib/review/`. |
 | Grammar drills | Generated from structured data: choose the article, conjugate, decline by case, fill the gap (cloze), word order. |
 | Reading / listening | Tap a word to see its glossary entry; translation on demand; video/audio timestamps; comprehension questions. |
 | Writing / speaking | Free text or microphone recording (MediaRecorder); compare with a model answer; **self-assessment** first. Automatic speech recognition / AI feedback is a later, online-only option. |
@@ -167,8 +167,11 @@ wrong umlaut silently (mark as "almost correct").
 
 ## 6. Progress and sync
 
-- Every review/answer is an **event** appended to a local log:
-  `{item_id, exercise_type, timestamp, rating, device_id}`.
+- Every review/answer is an **event** appended to a local log
+  (IndexedDB table `reviews`): `{cardId, ts, rating, deviceId}`, where
+  `cardId` is `<item id>::recognize|produce`. Table `cards` caches the
+  resulting FSRS state; it can always be rebuilt from the log (also done
+  when the target retention changes).
 - FSRS state is **recomputed from the event log**, so merging devices is
   deterministic.
 - Sync target: private repo `dekurs-progress`, file layout

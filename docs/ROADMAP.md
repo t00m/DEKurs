@@ -32,10 +32,11 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the design.
 
 ## Phase 2 — Vocabulary flashcards
 
-- [ ] Card model from vocab items (both directions, article + plural).
-- [ ] FSRS scheduling with `ts-fsrs`; daily review queue.
-- [ ] Local event log in IndexedDB; progress screen.
-- [ ] Audio playback (recorded or Piper-generated).
+- [x] Card model from vocab items (both directions, article + plural).
+- [x] FSRS scheduling with `ts-fsrs`; daily review queue.
+- [x] Local event log in IndexedDB; progress screen.
+- [x] Audio playback of recorded files on the card (Piper-generated audio: open decision #3).
+- [x] Daily new-card limit and target retention in Settings; per-unit practice and progress; 7-day forecast.
 
 ## Phase 3 — Grammar drills
 

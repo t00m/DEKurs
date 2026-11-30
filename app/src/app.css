@@ -73,8 +73,8 @@ body {
   line-height: var(--line);
 }
 
-/* German text gets proper hyphenation */
-[lang='de'] {
+/* German course text gets proper hyphenation (not the whole page when the UI is German) */
+[lang='de']:not(html) {
   hyphens: auto;
 }
 

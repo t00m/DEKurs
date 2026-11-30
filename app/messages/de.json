@@ -158,5 +158,100 @@
   "about_platform": "Plattform: {platform}",
   "about_none": "keine",
   "storage_persistent": "Geschützt: Der Browser löscht die Inhalte nicht automatisch.",
-  "storage_not_persistent": "Der Browser kann heruntergeladene Inhalte löschen, wenn der Speicher knapp wird. Die App zu installieren verhindert das meist."
+  "storage_not_persistent": "Der Browser kann heruntergeladene Inhalte löschen, wenn der Speicher knapp wird. Die App zu installieren verhindert das meist.",
+  "nav_review": "Wiederholen",
+  "review_title": "Wiederholen",
+  "review_scope_all": "Alle heruntergeladenen Einheiten",
+  "review_scope_unit": "Nur „{unit}“",
+  "review_show_all": "Alle Einheiten zeigen",
+  "review_due": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} Karte fällig",
+        "countPlural=other": "{count} Karten fällig"
+      }
+    }
+  ],
+  "review_new": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} neue Karte",
+        "countPlural=other": "{count} neue Karten"
+      }
+    }
+  ],
+  "review_start": "Starten",
+  "review_continue": "Weiter",
+  "review_nothing": "Gerade gibt es nichts zu wiederholen.",
+  "review_new_limit": "Die neuen Karten für heute sind geschafft. Morgen gibt es mehr – oder erhöhe das Limit in den Einstellungen.",
+  "review_next_due": "Nächste Karte {when}.",
+  "review_no_units": "Lade zuerst eine Einheit herunter: Ihre Wörter werden zu Karteikarten.",
+  "review_done_title": "Gut gemacht!",
+  "review_done": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "Du hast {count} Karte beantwortet.",
+        "countPlural=other": "Du hast {count} Karten beantwortet."
+      }
+    }
+  ],
+  "review_today": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} Antwort heute",
+        "countPlural=other": "{count} Antworten heute"
+      }
+    }
+  ],
+  "review_learned": "{learned} von {total} Wörtern gelernt · {started} begonnen",
+  "review_forecast": "Fällige Karten in den nächsten Tagen",
+  "review_today_label": "Heute",
+  "review_remaining": "Fällig {due} · Neu {fresh}",
+  "review_end": "Beenden",
+  "card_recognize_hint": "Was bedeutet das?",
+  "card_produce_hint": "Wie heißt das auf Deutsch?",
+  "card_produce_hint_noun": "Wie heißt das auf Deutsch? Mit Artikel.",
+  "card_show": "Antwort zeigen",
+  "card_new": "neu",
+  "grade_again": "Nochmal",
+  "grade_hard": "Schwer",
+  "grade_good": "Gut",
+  "grade_easy": "Leicht",
+  "grade_question": "Wie gut wusstest du es?",
+  "review_keys": "Tastatur: Leertaste zeigt die Antwort, 1–4 bewertet sie.",
+  "unit_practise": "Wortschatz üben",
+  "unit_progress": "{started} von {total} Wörtern begonnen",
+  "settings_review": "Karteikarten",
+  "settings_new_per_day": "Neue Karten pro Tag",
+  "settings_new_per_day_hint": "Jedes Wort hat zwei Karten: zuerst Deutsch → Bedeutung, später Bedeutung → Deutsch.",
+  "settings_retention": "Ziel-Erinnerungsrate",
+  "settings_retention_hint": "Wie sicher du dich an eine Karte erinnern willst, wenn sie wiederkommt. Höher bedeutet mehr Wiederholungen. 90 % ist ein guter Standardwert."
 }

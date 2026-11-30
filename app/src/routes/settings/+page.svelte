@@ -7,6 +7,7 @@
   import { clearContent, storageInfo, type StorageInfo } from '$lib/content/sync';
   import { platform } from '$lib/platform';
   import { app, DEFAULT_CONTENT_URL } from '$lib/state.svelte';
+  import { review } from '$lib/review/review.svelte';
 
   // Language names are written in their own language and not translated.
   const UI_NAMES: Record<string, string> = { en: 'English', de: 'Deutsch' };
@@ -82,6 +83,38 @@
 </section>
 
 <section class="card">
+  <h2>{m.settings_review()}</h2>
+  <label for="new-per-day">{m.settings_new_per_day()}</label>
+  <p class="hint muted">{m.settings_new_per_day_hint()}</p>
+  <input
+    id="new-per-day"
+    type="number"
+    min="0"
+    max="100"
+    inputmode="numeric"
+    value={app.settings.newPerDay}
+    onchange={(e) => {
+      const n = Math.max(0, Math.min(100, Math.round(Number(e.currentTarget.value) || 0)));
+      void app.saveSettings({ newPerDay: n });
+    }}
+  />
+  <label for="retention" class="spaced">{m.settings_retention()}</label>
+  <p class="hint muted">{m.settings_retention_hint()}</p>
+  <select
+    id="retention"
+    value={String(app.settings.retention)}
+    onchange={async (e) => {
+      await app.saveSettings({ retention: Number(e.currentTarget.value) });
+      await review.rebuild(); // reschedule every card from the review log
+    }}
+  >
+    {#each [0.8, 0.85, 0.9, 0.95] as r (r)}
+      <option value={String(r)}>{Math.round(r * 100)} %</option>
+    {/each}
+  </select>
+</section>
+
+<section class="card">
   <form onsubmit={saveSource}>
     <label for="source">{m.settings_content_url()}</label>
     <p class="hint muted">{m.settings_content_url_hint({ url: DEFAULT_CONTENT_URL })}</p>
@@ -126,6 +159,10 @@
   }
   label {
     font-weight: 600;
+  }
+  label.spaced {
+    display: block;
+    margin-top: var(--space-4);
   }
   .hint {
     margin: var(--space-1) 0 var(--space-2);
