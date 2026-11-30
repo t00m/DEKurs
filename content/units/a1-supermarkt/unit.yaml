@@ -1,0 +1,136 @@
+id: a1-supermarkt
+level: A1
+order: 60   # position within the level (10, 20, 30 …)
+title: {de: Im Supermarkt, en: At the supermarket}
+lessons:
+  - id: a1-supermarkt-l1
+    title: {de: "Obst, Gemüse und mehr", en: "Fruit, vegetables and more"}
+    items:
+      - noun.supermarkt
+      - noun.obst
+      - noun.gemuese
+      - noun.apfel
+      - noun.banane
+      - noun.tomate
+      - noun.kartoffel
+      - noun.gurke
+      - noun.zwiebel
+      - noun.kaese
+      - noun.wurst
+      - noun.butter
+      - noun.joghurt
+      - noun.nudel
+      - noun.reis
+      - noun.fleisch
+      - noun.fisch
+      - noun.milch
+      - noun.ei
+      - noun.brot
+      - noun.broetchen
+      - noun.saft
+      - word.frisch
+      - word.teuer
+      - word.billig
+      - word.guenstig
+      - verb.einkaufen
+      - verb.kaufen
+      - verb.essen
+      - exercise.a1-supermarkt-choice-1
+      - exercise.a1-supermarkt-choice-2
+      - exercise.a1-supermarkt-cloze-1
+      - exercise.a1-supermarkt-cloze-2
+
+  - id: a1-supermarkt-l2
+    title: {de: Mengen und Verpackungen, en: Quantities and packaging}
+    items:
+      - noun.einkaufszettel
+      - noun.kilo
+      - noun.gramm
+      - noun.liter
+      - noun.packung
+      - noun.flasche
+      - noun.dose
+      - noun.becher
+      - noun.stueck
+      - verb.brauchen
+      - word.ich-haette-gern
+      - grammar.mengenangaben
+      - grammar.akkusativ-unbestimmter-artikel
+      - text.a1-supermarkt-einkaufszettel
+      - exercise.a1-supermarkt-cloze-3
+      - exercise.a1-supermarkt-cloze-4
+      - exercise.a1-supermarkt-cloze-5
+      - exercise.a1-supermarkt-choice-3
+      - exercise.a1-supermarkt-choice-4
+      - exercise.a1-supermarkt-write-3
+
+  - id: a1-supermarkt-l3
+    title: {de: "Wo finde ich …?", en: "Where can I find …?"}
+    items:
+      - noun.mitarbeiter
+      - noun.mitarbeiterin
+      - noun.regal
+      - noun.gang
+      - noun.kuehlregal
+      - noun.einkaufswagen
+      - noun.korb
+      - noun.angebot
+      - verb.suchen
+      - verb.finden
+      - verb.stehen
+      - verb.geben
+      - word.entschuldigung
+      - word.wo-finde-ich
+      - word.da-vorne
+      - word.da-hinten
+      - word.links
+      - word.rechts
+      - word.im-angebot
+      - word.leider
+      - grammar.es-gibt-und-kein
+      - text.a1-supermarkt-wo-finde-ich
+      - exercise.a1-supermarkt-cloze-6
+      - exercise.a1-supermarkt-cloze-7
+      - exercise.a1-supermarkt-cloze-8
+      - exercise.a1-supermarkt-cloze-9
+      - exercise.a1-supermarkt-choice-5
+      - exercise.a1-supermarkt-write-1
+
+  - id: a1-supermarkt-l4
+    title: {de: An der Kasse, en: At the checkout}
+    items:
+      - noun.kasse
+      - noun.kassierer
+      - noun.kassiererin
+      - noun.kundenkarte
+      - noun.tuete
+      - noun.kassenbon
+      - noun.pfand
+      - noun.pfandbon
+      - noun.karte
+      - verb.zahlen
+      - verb.bezahlen
+      - verb.kosten
+      - verb.einpacken
+      - word.haben-sie-eine-kundenkarte
+      - word.brauchen-sie-eine-tuete
+      - word.das-macht
+      - word.zusammen
+      - word.mit-karte-oder-bar
+      - word.bar
+      - word.brauchen-sie-den-bon
+      - word.einen-schoenen-tag-noch
+      - word.danke-ihnen-auch
+      - grammar.preise-sagen
+      - text.a1-supermarkt-an-der-kasse
+      - exercise.a1-supermarkt-cloze-10
+      - exercise.a1-supermarkt-cloze-11
+      - exercise.a1-supermarkt-cloze-12
+      - exercise.a1-supermarkt-choice-6
+      - exercise.a1-supermarkt-choice-7
+      - exercise.a1-supermarkt-write-2
+
+  - id: a1-supermarkt-l5
+    title: {de: Alles auf einen Blick, en: Everything at a glance}
+    items:
+      - text.a1-supermarkt-spickzettel

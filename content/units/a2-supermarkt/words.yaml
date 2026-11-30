@@ -1,0 +1,146 @@
+# Unit a2-supermarkt "Einkaufen: Theke, Pfand und Reklamation" — other words and phrases
+# Reused: word.ich-haette-gern, word.sonst-noch-etwas, word.ein-bisschen, word.leider,
+# word.kein-problem, word.einen-moment-bitte, word.ausverkauft, word.guenstig,
+# word.billig, word.teuer, word.frisch, word.im-angebot, word.entschuldigung
+
+# --- At the counter ------------------------------------------------------------------
+- id: word.wer-ist-dran
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Wer ist dran?
+  translations: {en: "Who's next?"}
+  notes: Answer *Ich bin dran.* (It's my turn.) or *Ich glaube, ich.* (I think it's me.)
+
+- id: word.darf-es-ein-bisschen-mehr-sein
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Darf es ein bisschen mehr sein?
+  translations: {en: "Is a little more all right?"}
+  notes: The classic question at the counter when the piece weighs a bit more than you asked for.
+
+- id: word.geschnitten-oder-am-stueck
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Geschnitten oder am Stück?
+  translations: {en: "Sliced or in one piece?"}
+
+- id: word.duenn
+  type: word
+  pos: adjective
+  level: A2
+  lemma: dünn
+  translations: {en: thin}
+  comparison: {comparative: dünner, superlative: am dünnsten}
+  examples:
+    - de: Den Schinken bitte ganz dünn schneiden.
+      en: Please slice the ham very thin.
+
+- id: word.dick
+  type: word
+  pos: adjective
+  level: A2
+  lemma: dick
+  translations: {en: thick}
+  comparison: {comparative: dicker, superlative: am dicksten}
+  examples:
+    - de: Die Scheiben sind zu dick.
+      en: The slices are too thick.
+
+# --- Comparing prices ------------------------------------------------------------------
+- id: word.als
+  type: word
+  pos: conjunction
+  level: A2
+  lemma: als
+  translations: {en: "than (in comparisons)"}
+  examples:
+    - de: Die Butter ist hier billiger als im Bioladen.
+      en: The butter is cheaper here than in the organic shop.
+
+- id: word.so-wie
+  type: word
+  pos: phrase
+  level: A2
+  lemma: so … wie
+  translations: {en: "as … as"}
+  examples:
+    - de: Der Käse ist so teuer wie der Schinken.
+      en: The cheese is as expensive as the ham.
+
+- id: word.reduziert
+  type: word
+  pos: adjective
+  level: A2
+  lemma: reduziert
+  translations: {en: "reduced (in price)"}
+  examples:
+    - de: Das Brot von gestern ist reduziert.
+      en: Yesterday's bread is reduced.
+
+- id: word.bio
+  type: word
+  pos: adjective
+  level: A2
+  lemma: bio
+  translations: {en: organic}
+  notes: "Mostly used as a prefix — *Bio-Eier, Bioladen, Biomilch* — or after *sein*, as in *Ist das bio?*"
+  examples:
+    - de: Sind die Eier bio?
+      en: Are the eggs organic?
+
+# --- Problems and complaints -----------------------------------------------------------
+- id: word.sauer
+  type: word
+  pos: adjective
+  level: A2
+  lemma: sauer
+  translations: {en: "sour; (milk) gone off; (person) annoyed"}
+  comparison: {comparative: saurer, superlative: am sauersten}
+  examples:
+    - de: Die Milch ist sauer.
+      en: The milk has gone off.
+
+- id: word.schimmelig
+  type: word
+  pos: adjective
+  level: A2
+  lemma: schimmelig
+  translations: {en: mouldy}
+  examples:
+    - de: Das Brot ist schon schimmelig.
+      en: The bread is already mouldy.
+
+- id: word.kaputt
+  type: word
+  pos: adjective
+  level: A2
+  lemma: kaputt
+  translations: {en: "broken, damaged"}
+  examples:
+    - de: Zwei Eier sind kaputt.
+      en: Two eggs are broken.
+
+- id: word.das-tut-mir-leid
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Das tut mir leid.
+  translations: {en: "I'm sorry."}
+
+- id: word.haben-sie-den-kassenbon-noch
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Haben Sie den Kassenbon noch?
+  translations: {en: "Do you still have the receipt?"}
+
+- id: word.gehen-sie-ruhig-vor
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Gehen Sie ruhig vor.
+  translations: {en: "Go ahead (of me)."}
+  notes: A friendly offer at the checkout to someone with only a few items. To a friend — *Geh ruhig vor.*

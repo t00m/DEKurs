@@ -1,0 +1,128 @@
+# Unit a1-supermarkt "Im Supermarkt" — other words and phrases
+# Reused: word.bitte, word.danke, word.ich-haette-gern, word.sonst-noch-etwas,
+# word.das-macht, word.bar, word.zusammen, word.leider, word.links, word.rechts,
+# word.da-hinten, word.kein-problem, word.tschuess, word.einen-moment-bitte
+
+# --- Adjectives --------------------------------------------------------------------
+- id: word.frisch
+  type: word
+  pos: adjective
+  level: A1
+  lemma: frisch
+  translations: {en: fresh}
+  comparison: {comparative: frischer, superlative: am frischesten}
+  examples:
+    - de: Das Brot ist ganz frisch.
+      en: The bread is really fresh.
+
+- id: word.teuer
+  type: word
+  pos: adjective
+  level: A1
+  lemma: teuer
+  translations: {en: expensive}
+  comparison: {comparative: teurer, superlative: am teuersten}
+  notes: Before a noun the *e* drops out — *ein teurer Käse*, *teure Tomaten*.
+  examples:
+    - de: Der Fisch ist heute sehr teuer.
+      en: The fish is very expensive today.
+
+- id: word.billig
+  type: word
+  pos: adjective
+  level: A1
+  lemma: billig
+  translations: {en: cheap}
+  comparison: {comparative: billiger, superlative: am billigsten}
+  notes: "*billig* can sound like \"cheap and bad\". *günstig* is a more positive word for a good price."
+  examples:
+    - de: Die Bananen sind heute billig.
+      en: The bananas are cheap today.
+
+# --- Finding things ---------------------------------------------------------------
+- id: word.entschuldigung
+  type: word
+  pos: interjection
+  level: A1
+  lemma: Entschuldigung!
+  translations: {en: "Excuse me! / Sorry!"}
+  notes: Use it to start a question to a stranger or member of staff.
+  examples:
+    - de: Entschuldigung, wo ist die Kasse?
+      en: Excuse me, where is the checkout?
+
+- id: word.wo-finde-ich
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Wo finde ich …?
+  translations: {en: "Where can I find …?"}
+  examples:
+    - de: Wo finde ich den Zucker?
+      en: Where can I find the sugar?
+
+- id: word.da-vorne
+  type: word
+  pos: phrase
+  level: A1
+  lemma: da vorne
+  translations: {en: "over there at the front, up there"}
+  examples:
+    - de: Die Kasse ist da vorne.
+      en: The checkout is up there at the front.
+
+- id: word.im-angebot
+  type: word
+  pos: phrase
+  level: A1
+  lemma: im Angebot
+  translations: {en: "on special offer, on sale"}
+  examples:
+    - de: Ist die Butter im Angebot?
+      en: Is the butter on special offer?
+
+# --- At the checkout ------------------------------------------------------------
+- id: word.brauchen-sie-eine-tuete
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Brauchen Sie eine Tüte?
+  translations: {en: "Do you need a bag?"}
+  notes: Bags usually cost money in German supermarkets. Answer *Ja, bitte* or *Nein, danke*.
+
+- id: word.haben-sie-eine-kundenkarte
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Haben Sie eine Kundenkarte?
+  translations: {en: "Do you have a loyalty card?"}
+  notes: You may also hear *Sammeln Sie Punkte?* (Do you collect points?).
+
+- id: word.mit-karte-oder-bar
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Mit Karte oder bar?
+  translations: {en: "By card or cash?"}
+
+- id: word.brauchen-sie-den-bon
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Brauchen Sie den Bon?
+  translations: {en: "Do you need the receipt?"}
+
+- id: word.einen-schoenen-tag-noch
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Einen schönen Tag noch!
+  translations: {en: "Have a nice day!"}
+  notes: The usual answer is *Danke, Ihnen auch!* (Thanks, you too!).
+
+- id: word.danke-ihnen-auch
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Danke, Ihnen auch!
+  translations: {en: "Thanks, you too!"}

@@ -1,0 +1,435 @@
+# Unit a1-supermarkt "Im Supermarkt" — nouns
+# Reused: noun.milch, noun.brot, noun.broetchen, noun.ei, noun.wasser, noun.saft,
+# noun.kaffee, noun.zucker, noun.stueck, noun.becher, noun.kasse, noun.karte,
+# noun.pfand, noun.euro, noun.cent, noun.preis, noun.kleingeld
+
+# --- Food ----------------------------------------------------------------------
+- id: noun.supermarkt
+  type: noun
+  level: A1
+  lemma: Supermarkt
+  gender: m
+  plural: Supermärkte
+  translations: {en: supermarket}
+  examples:
+    - de: Der Supermarkt ist bis 22 Uhr geöffnet.
+      en: The supermarket is open until 10 pm.
+
+- id: noun.obst
+  type: noun
+  level: A1
+  lemma: Obst
+  gender: n
+  plural: null
+  translations: {en: fruit}
+  examples:
+    - de: Wo finde ich Obst und Gemüse?
+      en: Where can I find fruit and vegetables?
+
+- id: noun.gemuese
+  type: noun
+  level: A1
+  lemma: Gemüse
+  gender: n
+  plural: null
+  translations: {en: vegetables}
+  examples:
+    - de: Das Gemüse ist heute sehr frisch.
+      en: The vegetables are very fresh today.
+
+- id: noun.apfel
+  type: noun
+  level: A1
+  lemma: Apfel
+  gender: m
+  plural: Äpfel
+  translations: {en: apple}
+  examples:
+    - de: Ich brauche ein Kilo Äpfel.
+      en: I need a kilo of apples.
+
+- id: noun.banane
+  type: noun
+  level: A1
+  lemma: Banane
+  gender: f
+  plural: Bananen
+  translations: {en: banana}
+  examples:
+    - de: Die Bananen sind im Angebot.
+      en: The bananas are on special offer.
+
+- id: noun.tomate
+  type: noun
+  level: A1
+  lemma: Tomate
+  gender: f
+  plural: Tomaten
+  translations: {en: tomato}
+  examples:
+    - de: Was kosten die Tomaten?
+      en: How much are the tomatoes?
+
+- id: noun.kartoffel
+  type: noun
+  level: A1
+  lemma: Kartoffel
+  gender: f
+  plural: Kartoffeln
+  translations: {en: potato}
+  examples:
+    - de: Wir kaufen zwei Kilo Kartoffeln.
+      en: We are buying two kilos of potatoes.
+
+- id: noun.gurke
+  type: noun
+  level: A1
+  lemma: Gurke
+  gender: f
+  plural: Gurken
+  translations: {en: cucumber}
+  examples:
+    - de: Eine Gurke kostet neunundsechzig Cent.
+      en: A cucumber costs sixty-nine cents.
+
+- id: noun.zwiebel
+  type: noun
+  level: A1
+  lemma: Zwiebel
+  gender: f
+  plural: Zwiebeln
+  translations: {en: onion}
+  examples:
+    - de: Haben Sie rote Zwiebeln?
+      en: Do you have red onions?
+
+- id: noun.kaese
+  type: noun
+  level: A1
+  lemma: Käse
+  gender: m
+  plural: null
+  translations: {en: cheese}
+  notes: For several kinds of cheese, German uses *die Käsesorten*.
+  examples:
+    - de: Der Käse liegt im Kühlregal.
+      en: The cheese is in the chiller cabinet.
+
+- id: noun.wurst
+  type: noun
+  level: A1
+  lemma: Wurst
+  gender: f
+  plural: Würste
+  translations: {en: "sausage; cold cuts"}
+  examples:
+    - de: Mein Sohn isst gern Wurst.
+      en: My son likes eating sausage.
+
+- id: noun.butter
+  type: noun
+  level: A1
+  lemma: Butter
+  gender: f
+  plural: null
+  translations: {en: butter}
+  examples:
+    - de: Wir haben keine Butter mehr.
+      en: We have no butter left.
+
+- id: noun.joghurt
+  type: noun
+  level: A1
+  lemma: Joghurt
+  gender: m
+  plural: Joghurts
+  translations: {en: yoghurt}
+  notes: "*das Joghurt* is also correct, especially in Austria."
+  examples:
+    - de: Ein Joghurt kostet fünfzig Cent.
+      en: A yoghurt costs fifty cents.
+
+- id: noun.nudel
+  type: noun
+  level: A1
+  lemma: Nudel
+  gender: f
+  plural: Nudeln
+  translations: {en: "noodle; (plural) pasta"}
+  notes: Usually in the plural, *die Nudeln* (pasta).
+  examples:
+    - de: Wo finde ich die Nudeln?
+      en: Where can I find the pasta?
+
+- id: noun.reis
+  type: noun
+  level: A1
+  lemma: Reis
+  gender: m
+  plural: null
+  translations: {en: rice}
+  examples:
+    - de: Der Reis steht neben den Nudeln.
+      en: The rice is next to the pasta.
+
+- id: noun.fleisch
+  type: noun
+  level: A1
+  lemma: Fleisch
+  gender: n
+  plural: null
+  translations: {en: meat}
+  examples:
+    - de: Ich esse kein Fleisch.
+      en: I don't eat meat.
+
+- id: noun.fisch
+  type: noun
+  level: A1
+  lemma: Fisch
+  gender: m
+  plural: Fische
+  translations: {en: fish}
+  examples:
+    - de: Gibt es hier frischen Fisch?
+      en: Is there fresh fish here?
+
+# --- Quantities and packaging ------------------------------------------------
+- id: noun.kilo
+  type: noun
+  level: A1
+  lemma: Kilo
+  gender: n
+  plural: Kilos
+  translations: {en: "kilo, kilogram"}
+  notes: After a number the singular is used — *zwei Kilo Äpfel*.
+  examples:
+    - de: Ein Kilo Tomaten kostet drei Euro.
+      en: A kilo of tomatoes costs three euros.
+
+- id: noun.gramm
+  type: noun
+  level: A1
+  lemma: Gramm
+  gender: n
+  plural: null
+  translations: {en: gram}
+  notes: After a number it stays unchanged — *zweihundert Gramm Käse*.
+  examples:
+    - de: Ich hätte gern zweihundert Gramm Käse.
+      en: I'd like two hundred grams of cheese.
+
+- id: noun.liter
+  type: noun
+  level: A1
+  lemma: Liter
+  gender: m
+  plural: Liter
+  translations: {en: litre}
+  notes: "*das Liter* is also heard in everyday speech."
+  examples:
+    - de: Ein Liter Milch kostet einen Euro.
+      en: A litre of milk costs one euro.
+
+- id: noun.packung
+  type: noun
+  level: A1
+  lemma: Packung
+  gender: f
+  plural: Packungen
+  translations: {en: "packet, pack"}
+  examples:
+    - de: Ich nehme eine Packung Reis.
+      en: I'll take a packet of rice.
+
+- id: noun.flasche
+  type: noun
+  level: A1
+  lemma: Flasche
+  gender: f
+  plural: Flaschen
+  translations: {en: bottle}
+  examples:
+    - de: Wir brauchen sechs Flaschen Wasser.
+      en: We need six bottles of water.
+
+- id: noun.dose
+  type: noun
+  level: A1
+  lemma: Dose
+  gender: f
+  plural: Dosen
+  translations: {en: "tin, can"}
+  examples:
+    - de: Eine Dose Tomaten, bitte.
+      en: A tin of tomatoes, please.
+
+- id: noun.tuete
+  type: noun
+  level: A1
+  lemma: Tüte
+  gender: f
+  plural: Tüten
+  translations: {en: "bag (plastic or paper)"}
+  examples:
+    - de: Brauchen Sie eine Tüte?
+      en: Do you need a bag?
+
+# --- In the shop -----------------------------------------------------------------
+- id: noun.regal
+  type: noun
+  level: A1
+  lemma: Regal
+  gender: n
+  plural: Regale
+  translations: {en: shelf}
+  examples:
+    - de: Die Eier stehen im Regal links.
+      en: The eggs are on the shelf on the left.
+
+- id: noun.gang
+  type: noun
+  level: A1
+  lemma: Gang
+  gender: m
+  plural: Gänge
+  translations: {en: aisle}
+  examples:
+    - de: Der Kaffee ist im nächsten Gang.
+      en: The coffee is in the next aisle.
+
+- id: noun.kuehlregal
+  type: noun
+  level: A1
+  lemma: Kühlregal
+  gender: n
+  plural: Kühlregale
+  translations: {en: "chiller cabinet, refrigerated shelf"}
+  examples:
+    - de: Die Butter ist im Kühlregal.
+      en: The butter is in the chiller cabinet.
+
+- id: noun.einkaufswagen
+  type: noun
+  level: A1
+  lemma: Einkaufswagen
+  gender: m
+  plural: Einkaufswagen
+  translations: {en: "shopping trolley, cart"}
+  notes: Many trolleys need a one-euro coin or a token (*der Chip*).
+  examples:
+    - de: Hast du einen Euro für den Einkaufswagen?
+      en: Do you have a euro for the trolley?
+
+- id: noun.korb
+  type: noun
+  level: A1
+  lemma: Korb
+  gender: m
+  plural: Körbe
+  translations: {en: basket}
+  examples:
+    - de: Ich nehme nur einen Korb.
+      en: I'll just take a basket.
+
+- id: noun.einkaufszettel
+  type: noun
+  level: A1
+  lemma: Einkaufszettel
+  gender: m
+  plural: Einkaufszettel
+  translations: {en: shopping list}
+  examples:
+    - de: Wo ist mein Einkaufszettel?
+      en: Where is my shopping list?
+
+- id: noun.angebot
+  type: noun
+  level: A1
+  lemma: Angebot
+  gender: n
+  plural: Angebote
+  translations: {en: "offer, special offer"}
+  examples:
+    - de: Der Kaffee ist diese Woche im Angebot.
+      en: The coffee is on special offer this week.
+
+- id: noun.mitarbeiter
+  type: noun
+  level: A1
+  lemma: Mitarbeiter
+  gender: m
+  plural: Mitarbeiter
+  translations: {en: "employee, member of staff"}
+  examples:
+    - de: Fragen Sie bitte einen Mitarbeiter.
+      en: Please ask a member of staff.
+
+- id: noun.mitarbeiterin
+  type: noun
+  level: A1
+  lemma: Mitarbeiterin
+  gender: f
+  plural: Mitarbeiterinnen
+  translations: {en: "employee, member of staff (female)"}
+  examples:
+    - de: Die Mitarbeiterin zeigt mir die Eier.
+      en: The employee shows me the eggs.
+
+# --- At the checkout ---------------------------------------------------------------
+- id: noun.kassierer
+  type: noun
+  level: A1
+  lemma: Kassierer
+  gender: m
+  plural: Kassierer
+  translations: {en: cashier}
+  examples:
+    - de: Der Kassierer ist sehr freundlich.
+      en: The cashier is very friendly.
+
+- id: noun.kassiererin
+  type: noun
+  level: A1
+  lemma: Kassiererin
+  gender: f
+  plural: Kassiererinnen
+  translations: {en: "cashier (female)"}
+  examples:
+    - de: Die Kassiererin fragt nach der Kundenkarte.
+      en: The cashier asks for the loyalty card.
+
+- id: noun.kassenbon
+  type: noun
+  level: A1
+  lemma: Kassenbon
+  gender: m
+  plural: Kassenbons
+  translations: {en: "receipt, till receipt"}
+  notes: Often just *der Bon*. *Der Kassenzettel* means the same.
+  examples:
+    - de: Den Kassenbon brauche ich nicht.
+      en: I don't need the receipt.
+
+- id: noun.kundenkarte
+  type: noun
+  level: A1
+  lemma: Kundenkarte
+  gender: f
+  plural: Kundenkarten
+  translations: {en: "loyalty card, customer card"}
+  examples:
+    - de: Haben Sie eine Kundenkarte?
+      en: Do you have a loyalty card?
+
+- id: noun.pfandbon
+  type: noun
+  level: A1
+  lemma: Pfandbon
+  gender: m
+  plural: Pfandbons
+  translations: {en: deposit receipt}
+  notes: You get it from the bottle return machine (*der Pfandautomat*) and hand it in at the checkout.
+  examples:
+    - de: Ich habe noch einen Pfandbon.
+      en: I've also got a deposit receipt.

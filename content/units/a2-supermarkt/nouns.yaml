@@ -1,0 +1,290 @@
+# Unit a2-supermarkt "Einkaufen: Theke, Pfand und Reklamation" — nouns
+# Reused: noun.kaese, noun.wurst, noun.gramm, noun.kilo, noun.flasche, noun.pfand,
+# noun.pfandbon, noun.kassenbon, noun.angebot, noun.mitarbeiterin, noun.mitarbeiter,
+# noun.lieferung, noun.preis, noun.milch, noun.joghurt, noun.packung, noun.supermarkt
+
+# --- At the counter ------------------------------------------------------------------
+- id: noun.theke
+  type: noun
+  level: A2
+  lemma: Theke
+  gender: f
+  plural: Theken
+  translations: {en: "counter (cheese, meat, fish)"}
+  examples:
+    - de: Den Käse kaufe ich immer an der Theke.
+      en: I always buy cheese at the counter.
+
+- id: noun.kunde
+  type: noun
+  level: A2
+  lemma: Kunde
+  gender: m
+  plural: Kunden
+  translations: {en: customer}
+  notes: Weak noun (n-declension) — *den Kunden, dem Kunden, des Kunden*.
+  declension:
+    nom: {sg: der Kunde, pl: die Kunden}
+    akk: {sg: den Kunden, pl: die Kunden}
+    dat: {sg: dem Kunden, pl: den Kunden}
+    gen: {sg: des Kunden, pl: der Kunden}
+  examples:
+    - de: Der nächste Kunde, bitte!
+      en: Next customer, please!
+
+- id: noun.kundin
+  type: noun
+  level: A2
+  lemma: Kundin
+  gender: f
+  plural: Kundinnen
+  translations: {en: "customer (female)"}
+  examples:
+    - de: Die Kundin möchte etwas umtauschen.
+      en: The customer wants to exchange something.
+
+- id: noun.aufschnitt
+  type: noun
+  level: A2
+  lemma: Aufschnitt
+  gender: m
+  plural: null
+  translations: {en: "sliced cold meats or cheese"}
+  examples:
+    - de: Zum Abendbrot essen wir Brot mit Aufschnitt.
+      en: For supper we eat bread with cold cuts.
+
+- id: noun.scheibe
+  type: noun
+  level: A2
+  lemma: Scheibe
+  gender: f
+  plural: Scheiben
+  translations: {en: slice}
+  examples:
+    - de: Ich hätte gern sechs Scheiben Schinken.
+      en: I'd like six slices of ham.
+
+- id: noun.schinken
+  type: noun
+  level: A2
+  lemma: Schinken
+  gender: m
+  plural: Schinken
+  translations: {en: ham}
+  examples:
+    - de: Der Schinken ist heute im Angebot.
+      en: The ham is on special offer today.
+
+- id: noun.salami
+  type: noun
+  level: A2
+  lemma: Salami
+  gender: f
+  plural: Salamis
+  translations: {en: salami}
+  examples:
+    - de: Hundert Gramm Salami, bitte.
+      en: A hundred grams of salami, please.
+
+- id: noun.hackfleisch
+  type: noun
+  level: A2
+  lemma: Hackfleisch
+  gender: n
+  plural: null
+  translations: {en: "minced meat, ground meat"}
+  notes: Also *das Gehackte* or *das Hack*. *gemischtes Hackfleisch* is half beef, half pork.
+  examples:
+    - de: Ein Pfund Hackfleisch, bitte.
+      en: A pound of minced meat, please.
+
+- id: noun.sorte
+  type: noun
+  level: A2
+  lemma: Sorte
+  gender: f
+  plural: Sorten
+  translations: {en: "kind, type, variety"}
+  examples:
+    - de: Welche Sorte möchten Sie?
+      en: Which kind would you like?
+
+- id: noun.waage
+  type: noun
+  level: A2
+  lemma: Waage
+  gender: f
+  plural: Waagen
+  translations: {en: scales}
+  examples:
+    - de: Die Waage steht neben dem Obst.
+      en: The scales are next to the fruit.
+
+# --- Bottles and deposit ----------------------------------------------------------------
+- id: noun.leergut
+  type: noun
+  level: A2
+  lemma: Leergut
+  gender: n
+  plural: null
+  translations: {en: "empties (bottles and crates with a deposit)"}
+  examples:
+    - de: Wo kann ich das Leergut abgeben?
+      en: Where can I return the empties?
+
+- id: noun.pfandflasche
+  type: noun
+  level: A2
+  lemma: Pfandflasche
+  gender: f
+  plural: Pfandflaschen
+  translations: {en: "deposit bottle, returnable bottle"}
+  examples:
+    - de: Wir bringen die Pfandflaschen zurück.
+      en: We are taking the deposit bottles back.
+
+- id: noun.kasten
+  type: noun
+  level: A2
+  lemma: Kasten
+  gender: m
+  plural: Kästen
+  translations: {en: "crate (of drinks)"}
+  notes: Also *die Kiste*. *Ein Kasten Wasser* usually has twelve bottles.
+  examples:
+    - de: Ein Kasten Wasser ist ziemlich schwer.
+      en: A crate of water is quite heavy.
+
+- id: noun.automat
+  type: noun
+  level: A2
+  lemma: Automat
+  gender: m
+  plural: Automaten
+  translations: {en: "machine (vending or return machine)"}
+  notes: Weak noun (n-declension). *Der Pfandautomat* takes back deposit bottles.
+  declension:
+    nom: {sg: der Automat, pl: die Automaten}
+    akk: {sg: den Automaten, pl: die Automaten}
+    dat: {sg: dem Automaten, pl: den Automaten}
+    gen: {sg: des Automaten, pl: der Automaten}
+  examples:
+    - de: Der Automat nimmt die Flasche nicht.
+      en: The machine won't take the bottle.
+
+# --- Prices and offers ----------------------------------------------------------------
+- id: noun.sonderangebot
+  type: noun
+  level: A2
+  lemma: Sonderangebot
+  gender: n
+  plural: Sonderangebote
+  translations: {en: special offer}
+  examples:
+    - de: Die Butter ist ein Sonderangebot.
+      en: The butter is a special offer.
+
+- id: noun.rabatt
+  type: noun
+  level: A2
+  lemma: Rabatt
+  gender: m
+  plural: Rabatte
+  translations: {en: discount}
+  examples:
+    - de: Mit der Kundenkarte bekommen Sie zehn Prozent Rabatt.
+      en: With the loyalty card you get a ten percent discount.
+
+- id: noun.filiale
+  type: noun
+  level: A2
+  lemma: Filiale
+  gender: f
+  plural: Filialen
+  translations: {en: "branch (of a shop chain)"}
+  examples:
+    - de: Die andere Filiale hat sonntags zu.
+      en: The other branch is closed on Sundays.
+
+- id: noun.lager
+  type: noun
+  level: A2
+  lemma: Lager
+  gender: n
+  plural: Lager
+  translations: {en: "stockroom, warehouse"}
+  examples:
+    - de: Ich sehe mal im Lager nach.
+      en: I'll have a look in the stockroom.
+
+# --- Problems and complaints -------------------------------------------------------------
+- id: noun.ware
+  type: noun
+  level: A2
+  lemma: Ware
+  gender: f
+  plural: Waren
+  translations: {en: "goods, product"}
+  examples:
+    - de: Die Ware ist leider beschädigt.
+      en: I'm afraid the product is damaged.
+
+- id: noun.mindesthaltbarkeitsdatum
+  type: noun
+  level: A2
+  lemma: Mindesthaltbarkeitsdatum
+  gender: n
+  plural: Mindesthaltbarkeitsdaten
+  translations: {en: best-before date}
+  notes: Usually shortened to *das MHD*. On the pack it says *mindestens haltbar bis …*
+  examples:
+    - de: Das Mindesthaltbarkeitsdatum steht auf dem Deckel.
+      en: The best-before date is on the lid.
+
+- id: noun.quittung
+  type: noun
+  level: A2
+  lemma: Quittung
+  gender: f
+  plural: Quittungen
+  translations: {en: receipt}
+  notes: In a supermarket people usually say *der Kassenbon* or *der Bon*.
+  examples:
+    - de: Ohne Quittung geht das leider nicht.
+      en: I'm afraid that's not possible without a receipt.
+
+- id: noun.umtausch
+  type: noun
+  level: A2
+  lemma: Umtausch
+  gender: m
+  plural: null
+  translations: {en: exchange}
+  examples:
+    - de: Für den Umtausch brauchen Sie den Kassenbon.
+      en: For an exchange you need the receipt.
+
+- id: noun.schlange
+  type: noun
+  level: A2
+  lemma: Schlange
+  gender: f
+  plural: Schlangen
+  translations: {en: "queue, line; snake"}
+  notes: "*Schlange stehen* — to queue."
+  examples:
+    - de: An der Kasse ist eine lange Schlange.
+      en: There's a long queue at the checkout.
+
+- id: noun.selbstbedienungskasse
+  type: noun
+  level: A2
+  lemma: Selbstbedienungskasse
+  gender: f
+  plural: Selbstbedienungskassen
+  translations: {en: self-checkout}
+  notes: Also *die SB-Kasse*.
+  examples:
+    - de: Die Selbstbedienungskasse funktioniert nicht.
+      en: The self-checkout isn't working.

@@ -1,0 +1,79 @@
+# Unit a1-supermarkt "Im Supermarkt" — verbs
+# Reused: verb.kaufen, verb.brauchen, verb.finden, verb.geben, verb.kosten,
+# verb.bezahlen, verb.nehmen, verb.moechten, verb.essen
+# present: er = er/sie/es, sie = sie/Sie
+- id: verb.einkaufen
+  type: verb
+  level: A1
+  infinitive: einkaufen
+  separable_prefix: ein
+  auxiliary: haben
+  partizip2: eingekauft
+  praeteritum: kaufte ein
+  present: {ich: kaufe ein, du: kaufst ein, er: kauft ein, wir: kaufen ein, ihr: kauft ein, sie: kaufen ein}
+  irregular: false
+  translations: {en: "to go shopping, to do the shopping"}
+  examples:
+    - de: Wir kaufen am Samstag ein.
+      en: We do the shopping on Saturday.
+
+- id: verb.suchen
+  type: verb
+  level: A1
+  infinitive: suchen
+  auxiliary: haben
+  partizip2: gesucht
+  praeteritum: suchte
+  present: {ich: suche, du: suchst, er: sucht, wir: suchen, ihr: sucht, sie: suchen}
+  irregular: false
+  governs: akk
+  translations: {en: to look for}
+  examples:
+    - de: Entschuldigung, ich suche den Reis.
+      en: Excuse me, I'm looking for the rice.
+
+- id: verb.stehen
+  type: verb
+  level: A1
+  infinitive: stehen
+  auxiliary: haben
+  partizip2: gestanden
+  praeteritum: stand
+  present: {ich: stehe, du: stehst, er: steht, wir: stehen, ihr: steht, sie: stehen}
+  irregular: true
+  translations: {en: "to stand; to be (on a shelf)"}
+  notes: In southern Germany, Austria and Switzerland the Perfekt is formed with *sein* — *ich bin gestanden*.
+  examples:
+    - de: Die Milch steht im Kühlregal.
+      en: The milk is in the chiller cabinet.
+
+- id: verb.zahlen
+  type: verb
+  level: A1
+  infinitive: zahlen
+  auxiliary: haben
+  partizip2: gezahlt
+  praeteritum: zahlte
+  present: {ich: zahle, du: zahlst, er: zahlt, wir: zahlen, ihr: zahlt, sie: zahlen}
+  irregular: false
+  translations: {en: to pay}
+  notes: Means the same as *bezahlen*. *Ich zahle bar* — I'm paying cash.
+  examples:
+    - de: Ich zahle mit Karte.
+      en: I'm paying by card.
+
+- id: verb.einpacken
+  type: verb
+  level: A1
+  infinitive: einpacken
+  separable_prefix: ein
+  auxiliary: haben
+  partizip2: eingepackt
+  praeteritum: packte ein
+  present: {ich: packe ein, du: packst ein, er: packt ein, wir: packen ein, ihr: packt ein, sie: packen ein}
+  irregular: false
+  governs: akk
+  translations: {en: "to pack (up), to bag"}
+  examples:
+    - de: Ich packe die Sachen in die Tasche ein.
+      en: I'm packing the things into my bag.
