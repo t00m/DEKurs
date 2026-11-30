@@ -1,0 +1,156 @@
+# Unit a2-supermarkt "Einkaufen: Theke, Pfand und Reklamation" — verbs
+# Reused: verb.zurueckgeben, verb.funktionieren, verb.bekommen, verb.kosten,
+# verb.einpacken, verb.zahlen, verb.suchen, verb.brauchen
+# present: er = er/sie/es, sie = sie/Sie
+- id: verb.schneiden
+  type: verb
+  level: A2
+  infinitive: schneiden
+  auxiliary: haben
+  partizip2: geschnitten
+  praeteritum: schnitt
+  present: {ich: schneide, du: schneidest, er: schneidet, wir: schneiden, ihr: schneidet, sie: schneiden}
+  irregular: true
+  governs: akk
+  translations: {en: "to cut, to slice"}
+  examples:
+    - de: Können Sie den Käse bitte schneiden?
+      en: Could you slice the cheese, please?
+
+- id: verb.wiegen
+  type: verb
+  level: A2
+  infinitive: wiegen
+  auxiliary: haben
+  partizip2: gewogen
+  praeteritum: wog
+  present: {ich: wiege, du: wiegst, er: wiegt, wir: wiegen, ihr: wiegt, sie: wiegen}
+  irregular: true
+  translations: {en: to weigh}
+  examples:
+    - de: Das Obst müssen Sie selbst wiegen.
+      en: You have to weigh the fruit yourself.
+
+- id: verb.zurueckbringen
+  type: verb
+  level: A2
+  infinitive: zurückbringen
+  separable_prefix: zurück
+  auxiliary: haben
+  partizip2: zurückgebracht
+  praeteritum: brachte zurück
+  present: {ich: bringe zurück, du: bringst zurück, er: bringt zurück, wir: bringen zurück, ihr: bringt zurück, sie: bringen zurück}
+  irregular: true
+  governs: akk
+  translations: {en: "to bring back, to take back"}
+  examples:
+    - de: Ich bringe die leeren Flaschen zurück.
+      en: I'm taking the empty bottles back.
+
+- id: verb.einloesen
+  type: verb
+  level: A2
+  infinitive: einlösen
+  separable_prefix: ein
+  auxiliary: haben
+  partizip2: eingelöst
+  praeteritum: löste ein
+  present: {ich: löse ein, du: löst ein, er: löst ein, wir: lösen ein, ihr: löst ein, sie: lösen ein}
+  irregular: false
+  governs: akk
+  translations: {en: "to redeem, to cash in (a voucher or receipt)"}
+  examples:
+    - de: Den Pfandbon lösen Sie an der Kasse ein.
+      en: You redeem the deposit receipt at the checkout.
+
+- id: verb.vergleichen
+  type: verb
+  level: A2
+  infinitive: vergleichen
+  auxiliary: haben
+  partizip2: verglichen
+  praeteritum: verglich
+  present: {ich: vergleiche, du: vergleichst, er: vergleicht, wir: vergleichen, ihr: vergleicht, sie: vergleichen}
+  irregular: true
+  governs: akk
+  translations: {en: to compare}
+  examples:
+    - de: Ich vergleiche immer die Preise.
+      en: I always compare the prices.
+
+- id: verb.sparen
+  type: verb
+  level: A2
+  infinitive: sparen
+  auxiliary: haben
+  partizip2: gespart
+  praeteritum: sparte
+  present: {ich: spare, du: sparst, er: spart, wir: sparen, ihr: spart, sie: sparen}
+  irregular: false
+  translations: {en: to save (money)}
+  examples:
+    - de: Mit der Kundenkarte sparen wir Geld.
+      en: We save money with the loyalty card.
+
+- id: verb.nachsehen
+  type: verb
+  level: A2
+  infinitive: nachsehen
+  separable_prefix: nach
+  auxiliary: haben
+  partizip2: nachgesehen
+  praeteritum: sah nach
+  present: {ich: sehe nach, du: siehst nach, er: sieht nach, wir: sehen nach, ihr: seht nach, sie: sehen nach}
+  irregular: true
+  translations: {en: "to have a look, to check"}
+  notes: "*nachschauen* means the same and is common in southern Germany."
+  examples:
+    - de: Einen Moment, ich sehe im Lager nach.
+      en: Just a moment, I'll check in the stockroom.
+
+- id: verb.umtauschen
+  type: verb
+  level: A2
+  infinitive: umtauschen
+  separable_prefix: um
+  auxiliary: haben
+  partizip2: umgetauscht
+  praeteritum: tauschte um
+  present: {ich: tausche um, du: tauschst um, er: tauscht um, wir: tauschen um, ihr: tauscht um, sie: tauschen um}
+  irregular: false
+  governs: akk
+  translations: {en: "to exchange (a product)"}
+  examples:
+    - de: Kann ich die Milch umtauschen?
+      en: Can I exchange the milk?
+
+- id: verb.ablaufen
+  type: verb
+  level: A2
+  infinitive: ablaufen
+  separable_prefix: ab
+  auxiliary: sein
+  partizip2: abgelaufen
+  praeteritum: lief ab
+  present: {ich: laufe ab, du: läufst ab, er: läuft ab, wir: laufen ab, ihr: lauft ab, sie: laufen ab}
+  irregular: true
+  translations: {en: "to expire, to run out"}
+  notes: "*Der Joghurt ist abgelaufen* — the yoghurt is past its best-before date."
+  examples:
+    - de: Der Joghurt ist schon abgelaufen.
+      en: The yoghurt is already past its date.
+
+- id: verb.scannen
+  type: verb
+  level: A2
+  infinitive: scannen
+  auxiliary: haben
+  partizip2: gescannt
+  praeteritum: scannte
+  present: {ich: scanne, du: scannst, er: scannt, wir: scannen, ihr: scannt, sie: scannen}
+  irregular: false
+  governs: akk
+  translations: {en: to scan}
+  examples:
+    - de: Der Automat scannt die Flasche nicht.
+      en: The machine doesn't scan the bottle.

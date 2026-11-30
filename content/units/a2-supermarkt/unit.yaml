@@ -1,0 +1,117 @@
+id: a2-supermarkt
+level: A2
+order: 30   # position within the level (10, 20, 30 …)
+title: {de: "Einkaufen: Theke, Pfand und Reklamation", en: "Shopping: counter, deposit and complaints"}
+lessons:
+  - id: a2-supermarkt-l1
+    title: {de: An der Käse- und Wursttheke, en: At the cheese and meat counter}
+    items:
+      - noun.theke
+      - noun.kunde
+      - noun.kundin
+      - noun.aufschnitt
+      - noun.scheibe
+      - noun.schinken
+      - noun.salami
+      - noun.hackfleisch
+      - noun.sorte
+      - noun.waage
+      - noun.kaese
+      - noun.wurst
+      - noun.gramm
+      - verb.schneiden
+      - verb.wiegen
+      - word.wer-ist-dran
+      - word.darf-es-ein-bisschen-mehr-sein
+      - word.geschnitten-oder-am-stueck
+      - word.duenn
+      - word.dick
+      - word.ich-haette-gern
+      - word.sonst-noch-etwas
+      - text.a2-supermarkt-an-der-theke
+      - exercise.a2-supermarkt-cloze-1
+      - exercise.a2-supermarkt-cloze-2
+      - exercise.a2-supermarkt-cloze-3
+      - exercise.a2-supermarkt-choice-1
+      - exercise.a2-supermarkt-write-1
+
+  - id: a2-supermarkt-l2
+    title: {de: Pfand und Leergut, en: Deposit and empties}
+    items:
+      - noun.leergut
+      - noun.pfandflasche
+      - noun.kasten
+      - noun.automat
+      - noun.pfand
+      - noun.pfandbon
+      - verb.zurueckbringen
+      - verb.einloesen
+      - verb.scannen
+      - verb.funktionieren
+      - word.kaputt
+      - grammar.trennbare-verben
+      - text.a2-supermarkt-am-pfandautomaten
+      - exercise.a2-supermarkt-cloze-4
+      - exercise.a2-supermarkt-cloze-5
+      - exercise.a2-supermarkt-cloze-6
+      - exercise.a2-supermarkt-choice-2
+
+  - id: a2-supermarkt-l3
+    title: {de: Preise vergleichen, en: Comparing prices}
+    items:
+      - noun.sonderangebot
+      - noun.rabatt
+      - noun.filiale
+      - noun.lager
+      - noun.lieferung
+      - noun.preis
+      - verb.vergleichen
+      - verb.sparen
+      - verb.nachsehen
+      - word.als
+      - word.so-wie
+      - word.reduziert
+      - word.bio
+      - word.billig
+      - word.teuer
+      - word.guenstig
+      - word.ausverkauft
+      - grammar.komparativ
+      - text.a2-supermarkt-preise-vergleichen
+      - exercise.a2-supermarkt-cloze-7
+      - exercise.a2-supermarkt-cloze-8
+      - exercise.a2-supermarkt-cloze-9
+      - exercise.a2-supermarkt-choice-3
+      - exercise.a2-supermarkt-choice-4
+      - exercise.a2-supermarkt-write-2
+
+  - id: a2-supermarkt-l4
+    title: {de: Probleme und Umtausch, en: Problems and exchanges}
+    items:
+      - noun.schlange
+      - noun.selbstbedienungskasse
+      - noun.ware
+      - noun.mindesthaltbarkeitsdatum
+      - noun.quittung
+      - noun.kassenbon
+      - noun.umtausch
+      - verb.umtauschen
+      - verb.ablaufen
+      - verb.zurueckgeben
+      - word.sauer
+      - word.schimmelig
+      - word.das-tut-mir-leid
+      - word.haben-sie-den-kassenbon-noch
+      - word.gehen-sie-ruhig-vor
+      - text.a2-supermarkt-reklamation
+      - exercise.a2-supermarkt-cloze-10
+      - exercise.a2-supermarkt-cloze-11
+      - exercise.a2-supermarkt-cloze-12
+      - exercise.a2-supermarkt-choice-5
+      - exercise.a2-supermarkt-choice-6
+      - exercise.a2-supermarkt-write-3
+
+  - id: a2-supermarkt-l5
+    title: {de: Alles auf einen Blick, en: Everything at a glance}
+    items:
+      - text.a2-supermarkt-spickzettel
