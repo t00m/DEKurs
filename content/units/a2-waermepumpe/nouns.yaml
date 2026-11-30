@@ -9,10 +9,11 @@
   lemma: Wärmepumpe
   gender: f
   plural: Wärmepumpen
-  translations: {en: heat pump}
+  translations: {en: heat pump, es: bomba de calor}
   examples:
     - de: Die neue Wärmepumpe funktioniert sehr gut.
       en: The new heat pump works very well.
+      es: La nueva bomba de calor funciona muy bien.
 
 - id: noun.heizung
   type: noun
@@ -20,10 +21,11 @@
   lemma: Heizung
   gender: f
   plural: Heizungen
-  translations: {en: "heating, heating system; radiator"}
+  translations: {en: "heating, heating system; radiator", es: "calefacción; radiador"}
   examples:
     - de: Die Heizung läuft ohne Probleme.
       en: The heating is running without problems.
+      es: La calefacción funciona sin problemas.
 
 - id: noun.heizungstausch
   type: noun
@@ -31,11 +33,12 @@
   lemma: Heizungstausch
   gender: m
   plural: null
-  translations: {en: "replacement of the heating system"}
+  translations: {en: "replacement of the heating system", es: cambio de la calefacción}
   notes: "Compound of *die Heizung* + *der Tausch* (exchange). The last part decides the gender: **der** Heizungstausch. Used almost only in the singular."
   examples:
     - de: Der Heizungstausch hat drei Tage gedauert.
       en: Replacing the heating system took three days.
+      es: El cambio de la calefacción duró tres días.
 
 - id: noun.einbau
   type: noun
@@ -43,11 +46,12 @@
   lemma: Einbau
   gender: m
   plural: Einbauten
-  translations: {en: "installation, fitting"}
+  translations: {en: "installation, fitting", es: "instalación, montaje"}
   notes: "From *einbauen* (to install). Plural *Einbauten* = built-in fittings."
   examples:
     - de: Der Einbau dauert ein bis drei Tage.
       en: The installation takes one to three days.
+      es: La instalación dura de uno a tres días.
 
 - id: noun.material
   type: noun
@@ -55,10 +59,11 @@
   lemma: Material
   gender: n
   plural: Materialien
-  translations: {en: material}
+  translations: {en: material, es: material}
   examples:
     - de: Wann wird das Material abgeholt?
       en: When will the material be collected?
+      es: "¿Cuándo se recoge el material?"
 
 - id: noun.lieferung
   type: noun
@@ -66,10 +71,11 @@
   lemma: Lieferung
   gender: f
   plural: Lieferungen
-  translations: {en: delivery}
+  translations: {en: delivery, es: "entrega, envío"}
   examples:
     - de: Die zweite Lieferung kam am Montag.
       en: The second delivery came on Monday.
+      es: La segunda entrega llegó el lunes.
 
 - id: noun.e-mail
   type: noun
@@ -77,11 +83,12 @@
   lemma: E-Mail
   gender: f
   plural: E-Mails
-  translations: {en: email}
+  translations: {en: email, es: "correo electrónico, e-mail"}
   notes: "In southern Germany, Austria and Switzerland you also hear *das E-Mail*."
   examples:
     - de: Unsere E-Mail kam leider zurück.
       en: Unfortunately our email bounced.
+      es: "Por desgracia, nuestro correo ha rebotado."
 
 # --- Lesson 2: Rechnung und Förderung ---------------------------------------------
 - id: noun.schlussrechnung
@@ -90,10 +97,11 @@
   lemma: Schlussrechnung
   gender: f
   plural: Schlussrechnungen
-  translations: {en: final invoice}
+  translations: {en: final invoice, es: factura final}
   examples:
     - de: Wann bekommen wir die Schlussrechnung?
       en: When will we get the final invoice?
+      es: "¿Cuándo recibimos la factura final?"
 
 - id: noun.foerderung
   type: noun
@@ -101,11 +109,12 @@
   lemma: Förderung
   gender: f
   plural: Förderungen
-  translations: {en: "funding, subsidy, grant"}
+  translations: {en: "funding, subsidy, grant", es: "subvención, ayuda"}
   notes: "*eine Förderung beantragen* = to apply for a subsidy. Related: *der Zuschuss*."
   examples:
     - de: Die KfW zahlt eine Förderung für die Wärmepumpe.
       en: The KfW pays a subsidy for the heat pump.
+      es: La KfW da una subvención para la bomba de calor.
 
 - id: noun.zusage
   type: noun
@@ -113,11 +122,12 @@
   lemma: Zusage
   gender: f
   plural: Zusagen
-  translations: {en: "approval, confirmation, acceptance"}
+  translations: {en: "approval, confirmation, acceptance", es: "concesión, confirmación"}
   notes: "The opposite is *die Absage* (refusal, cancellation)."
   examples:
     - de: Die Zusage der KfW ist schon da.
       en: The approval from the KfW has already arrived.
+      es: La concesión de la KfW ya ha llegado.
 
 - id: noun.antrag
   type: noun
@@ -125,11 +135,12 @@
   lemma: Antrag
   gender: m
   plural: Anträge
-  translations: {en: application}
+  translations: {en: application, es: solicitud}
   notes: "*einen Antrag stellen* = to submit an application."
   examples:
     - de: Meine Frau hat den Antrag gestellt.
       en: My wife submitted the application.
+      es: Mi mujer presentó la solicitud.
 
 # --- Lesson 3: Vertrag und Raten --------------------------------------------------
 - id: noun.vertrag
@@ -138,10 +149,11 @@
   lemma: Vertrag
   gender: m
   plural: Verträge
-  translations: {en: contract}
+  translations: {en: contract, es: contrato}
   examples:
     - de: Wir haben den Vertrag im Oktober unterschrieben.
       en: We signed the contract in October.
+      es: Firmamos el contrato en octubre.
 
 - id: noun.wartungsvertrag
   type: noun
@@ -149,11 +161,12 @@
   lemma: Wartungsvertrag
   gender: m
   plural: Wartungsverträge
-  translations: {en: maintenance contract}
+  translations: {en: maintenance contract, es: contrato de mantenimiento}
   notes: "*die Wartung* = maintenance, servicing."
   examples:
     - de: Ab wann läuft der Wartungsvertrag?
       en: From when does the maintenance contract run?
+      es: "¿Desde cuándo está vigente el contrato de mantenimiento?"
 
 - id: noun.rate
   type: noun
@@ -161,11 +174,12 @@
   lemma: Rate
   gender: f
   plural: Raten
-  translations: {en: instalment}
+  translations: {en: instalment, es: "cuota, plazo"}
   notes: "*in Raten zahlen* = to pay in instalments. *Wie hoch ist die Rate?* = How much is the instalment?"
   examples:
     - de: Die erste Rate wird im Januar abgebucht.
       en: The first instalment is debited in January.
+      es: La primera cuota se cobra en enero.
 
 - id: noun.abnahme
   type: noun
@@ -173,11 +187,12 @@
   lemma: Abnahme
   gender: f
   plural: Abnahmen
-  translations: {en: "acceptance, handover (of finished work)"}
+  translations: {en: "acceptance, handover (of finished work)", es: recepción (de una obra terminada)}
   notes: "After building work, the customer checks the work and accepts it: that is the *Abnahme*. Many deadlines start on that day."
   examples:
     - de: Nach der Abnahme beginnt die Garantie.
       en: The warranty starts after the handover.
+      es: La garantía empieza después de la recepción.
 
 - id: noun.abnahmeprotokoll
   type: noun
@@ -185,10 +200,11 @@
   lemma: Abnahmeprotokoll
   gender: n
   plural: Abnahmeprotokolle
-  translations: {en: acceptance report}
+  translations: {en: acceptance report, es: acta de recepción}
   examples:
     - de: Gibt es ein Abnahmeprotokoll?
       en: Is there an acceptance report?
+      es: "¿Hay un acta de recepción?"
 
 # --- Lesson 4: Strom und Netz -----------------------------------------------------
 - id: noun.strom
@@ -197,11 +213,12 @@
   lemma: Strom
   gender: m
   plural: null
-  translations: {en: electricity}
+  translations: {en: electricity, es: "electricidad, luz"}
   notes: "In the meaning *electricity* there is no plural. (*die Ströme* = streams, currents.)"
   examples:
     - de: Eine Wärmepumpe braucht viel Strom.
       en: A heat pump needs a lot of electricity.
+      es: Una bomba de calor necesita mucha electricidad.
 
 - id: noun.stromanbieter
   type: noun
@@ -209,10 +226,11 @@
   lemma: Stromanbieter
   gender: m
   plural: Stromanbieter
-  translations: {en: electricity supplier}
+  translations: {en: electricity supplier, es: compañía eléctrica}
   examples:
     - de: Wir informieren unseren Stromanbieter selbst.
       en: We'll inform our electricity supplier ourselves.
+      es: Nosotros mismos informamos a nuestra compañía eléctrica.
 
 - id: noun.stromtarif
   type: noun
@@ -220,10 +238,11 @@
   lemma: Stromtarif
   gender: m
   plural: Stromtarife
-  translations: {en: electricity tariff}
+  translations: {en: electricity tariff, es: tarifa de luz}
   examples:
     - de: Wir suchen einen günstigeren Stromtarif.
       en: We are looking for a cheaper electricity tariff.
+      es: Buscamos una tarifa de luz más barata.
 
 - id: noun.waermepumpentarif
   type: noun
@@ -231,11 +250,12 @@
   lemma: Wärmepumpentarif
   gender: m
   plural: Wärmepumpentarife
-  translations: {en: heat pump tariff}
+  translations: {en: heat pump tariff, es: tarifa para bomba de calor}
   notes: "A special, usually cheaper electricity tariff for the power a heat pump uses."
   examples:
     - de: Lohnt sich ein Wärmepumpentarif für uns?
       en: Is a heat pump tariff worth it for us?
+      es: "¿Nos sale a cuenta una tarifa para bomba de calor?"
 
 - id: noun.netzbetreiber
   type: noun
@@ -243,11 +263,12 @@
   lemma: Netzbetreiber
   gender: m
   plural: Netzbetreiber
-  translations: {en: grid operator}
+  translations: {en: grid operator, es: operador de la red (eléctrica)}
   notes: "The company that runs the local power grid. It is often not the same company as your electricity supplier (*Stromanbieter*)."
   examples:
     - de: Der Netzbetreiber baut den neuen Zähler ein.
       en: The grid operator installs the new meter.
+      es: El operador de la red instala el nuevo contador.
 
 - id: noun.netzentgelt
   type: noun
@@ -255,11 +276,12 @@
   lemma: Netzentgelt
   gender: n
   plural: Netzentgelte
-  translations: {en: grid fee}
+  translations: {en: grid fee, es: peaje de acceso a la red}
   notes: "The part of the electricity price that pays for the power grid. Heat pumps can get a *reduziertes Netzentgelt*."
   examples:
     - de: Für die Wärmepumpe zahlen wir ein reduziertes Netzentgelt.
       en: We pay a reduced grid fee for the heat pump.
+      es: Por la bomba de calor pagamos un peaje de red reducido.
 
 - id: noun.stromzaehler
   type: noun
@@ -267,11 +289,12 @@
   lemma: Stromzähler
   gender: m
   plural: Stromzähler
-  translations: {en: electricity meter}
+  translations: {en: electricity meter, es: contador de la luz}
   notes: "A digital meter is often called *ein intelligenter Stromzähler* or *Smart Meter*."
   examples:
     - de: Wann wird der neue Stromzähler eingebaut?
       en: When will the new electricity meter be installed?
+      es: "¿Cuándo se instala el nuevo contador de la luz?"
 
 # --- Lesson 5: Absprachen ---------------------------------------------------------
 - id: noun.absprache
@@ -280,8 +303,9 @@
   lemma: Absprache
   gender: f
   plural: Absprachen
-  translations: {en: "arrangement, agreement"}
+  translations: {en: "arrangement, agreement", es: "acuerdo, lo acordado"}
   notes: "*etwas absprechen* = to agree on something. *Wie abgesprochen, …* = As agreed, …"
   examples:
     - de: Bitte schicken Sie uns die Absprachen per E-Mail.
       en: Please send us what we agreed by email.
+      es: "Mándennos por correo lo que hemos acordado, por favor."

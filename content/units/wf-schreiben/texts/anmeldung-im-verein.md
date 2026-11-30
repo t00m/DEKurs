@@ -5,6 +5,7 @@ level: B1
 title:
   de: Die Anmeldung im Verein
   en: Joining the club
+  es: La inscripción en el club
 glossary:
   - noun.anschrift
   - noun.unterschrift
@@ -39,14 +40,28 @@ translations:
     **Ms Berger:** Then you have to cancel in writing, three months before the end of the year. The club statutes require that. An email is enough, you don't need to send a registered letter.
     **Javier:** Good. Can I take a photo of the club rules? I'd like to copy out the most important points.
     **Ms Berger:** Of course. And here at the top it's described how the training works. By the way: fair play is a top priority with us!
+  es: |
+    **Sra. Berger (oficina del club):** Buenas tardes, señor Ruiz. Aquí tiene la solicitud de alta para Daniel. Rellénela en mayúsculas, por favor.
+    **Javier:** Con gusto. ¿Escribo el nombre completo o basta con «D.»?
+    **Sra. Berger:** Completo, por favor. Y aquí, la dirección: calle, número, código postal y localidad.
+    **Javier:** «Bergstraße»: ¿cómo se escribe, con «ß» o con «ss»?
+    **Sra. Berger:** Con «ß». Se ven las dos formas, pero aquí lo correcto es «ß».
+    **Javier:** Vaya, ahora lo he escrito mal. ¿Lo puedo tachar sin más?
+    **Sra. Berger:** No pasa nada, táchelo y escríbalo otra vez encima. Lo más importante es su firma abajo.
+    **Javier:** ¿Qué es esta segunda página?
+    **Sra. Berger:** Es la orden de domiciliación SEPA. La cuota se carga en su cuenta cada trimestre. Fírmela también, por favor.
+    **Javier:** ¿Y si Daniel ya no quiere jugar?
+    **Sra. Berger:** Entonces tiene que darle de baja por escrito, tres meses antes de que acabe el año. Así lo exigen los estatutos del club. Basta con un correo; no hace falta mandar una carta certificada.
+    **Javier:** Bien. ¿Puedo hacer una foto del reglamento del club? Me gustaría apuntarme los puntos más importantes.
+    **Sra. Berger:** Claro. Y aquí arriba se describe cómo funciona el entrenamiento. Por cierto: ¡aquí el juego limpio es lo primero!
 questions:
-  - prompt: {de: "Wie soll Javier das Formular ausfüllen?", en: "How should Javier fill in the form?"}
+  - prompt: {de: "Wie soll Javier das Formular ausfüllen?", en: "How should Javier fill in the form?", es: "¿Cómo debe rellenar Javier el formulario?"}
     answer: In Druckschrift.
-  - prompt: {de: "Was macht Javier, als er sich verschreibt?", en: "What does Javier do when he makes a mistake?"}
+  - prompt: {de: "Was macht Javier, als er sich verschreibt?", en: "What does Javier do when he makes a mistake?", es: "¿Qué hace Javier cuando se equivoca?"}
     answer: Er streicht es durch und schreibt es oben noch einmal.
-  - prompt: {de: "Wie bezahlt man den Beitrag?", en: "How is the fee paid?"}
+  - prompt: {de: "Wie bezahlt man den Beitrag?", en: "How is the fee paid?", es: "¿Cómo se paga la cuota?"}
     answer: Per Lastschrift, jedes Quartal.
-  - prompt: {de: "Wie muss man kündigen?", en: "How do you have to cancel?"}
+  - prompt: {de: "Wie muss man kündigen?", en: "How do you have to cancel?", es: "¿Cómo hay que darse de baja?"}
     answer: Schriftlich, drei Monate vor Jahresende. Eine E-Mail reicht.
 ---
 **Frau Berger (Geschäftsstelle):** Guten Abend, Herr Ruiz. Hier ist der

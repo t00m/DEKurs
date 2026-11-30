@@ -5,6 +5,7 @@ level: B1
 title:
   de: "Spickzettel: Fragen an die Kundenbetreuung"
   en: "Cheat sheet: questions for customer support"
+  es: "Chuleta: preguntas para el servicio de atención al cliente"
 glossary:
   - noun.schlussrechnung
   - noun.zusage
@@ -78,12 +79,40 @@ translations:
 
     ### At the end
     - Could you briefly summarize today's arrangements by email?
+  es: |
+    ### Factura y subvención
+    - ¿Cuándo recibimos el BnD-ID y la factura final?
+    - Haga la factura a nombre de Anna Becker, con la dirección Hauptstraße 1, 12345 Musterdorf, por favor.
+    - ¿Quién se encarga de actualizar o presentar los datos en la KfW?
+    - ¿Qué documentos tenemos que presentar?
+    - ¿A qué dirección mandamos la carta de concesión de la KfW?
+
+    ### Contrato y cuotas
+    - ¿Qué fecha de recepción cuenta oficialmente? ¿Hay un acta de recepción?
+    - ¿La primera cuota se cobra el 5 de enero?
+    - ¿Nos podría mandar en PDF el contrato completo y firmado?
+    - ¿Desde cuándo está vigente el contrato de mantenimiento?
+
+    ### Luz y red eléctrica
+    - ¿Quién informa a nuestra compañía eléctrica de la nueva calefacción: ustedes o nosotros?
+    - ¿Ya está hecha el alta con el operador de la red?
+    - ¿Cuándo se instala el nuevo contador de la luz?
+    - ¿Cómo podemos solicitar una tarifa de luz más barata?
+    - ¿Nos sale a cuenta una tarifa para bomba de calor o el peaje de red reducido?
+
+    ### Material y correo
+    - ¿Cuándo se recoge el material que llegó dos veces?
+    - ¿A qué dirección de correo mandamos los albaranes y las fotos?
+    - Nuestro correo ha rebotado. ¿Qué dirección funciona?
+
+    ### Al final
+    - ¿Podría resumir brevemente por correo lo que hemos acordado hoy?
 questions:
-  - prompt: {de: "Wie fragen Sie nach der Rechnung?", en: "How do you ask about the invoice?"}
+  - prompt: {de: "Wie fragen Sie nach der Rechnung?", en: "How do you ask about the invoice?", es: "¿Cómo preguntas por la factura?"}
     answer: Wann bekommen wir die Schlussrechnung?
-  - prompt: {de: "Wie fragen Sie, wer etwas macht?", en: "How do you ask who does something?"}
+  - prompt: {de: "Wie fragen Sie, wer etwas macht?", en: "How do you ask who does something?", es: "¿Cómo preguntas quién hace algo?"}
     answer: Wer kümmert sich darum?
-  - prompt: {de: "Wie fragen Sie, ob etwas schon fertig ist?", en: "How do you ask whether something is already done?"}
+  - prompt: {de: "Wie fragen Sie, ob etwas schon fertig ist?", en: "How do you ask whether something is already done?", es: "¿Cómo preguntas si algo ya está hecho?"}
     answer: Ist das schon erledigt?
 ---
 ### Rechnung und Förderung

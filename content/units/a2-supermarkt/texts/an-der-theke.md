@@ -5,6 +5,7 @@ level: A2
 title:
   de: An der Käse- und Wursttheke
   en: At the cheese and meat counter
+  es: En el mostrador de queso y embutido
 glossary:
   - noun.kundin
   - noun.kaese
@@ -44,14 +45,32 @@ translations:
     **Sales assistant:** I'm afraid it's already sold out. We'll get fresh mince again tomorrow morning.
     **Customer:** Pity. Then that's everything.
     **Sales assistant:** Here is your ticket. Please pay at the checkout.
+  es: |
+    **Dependienta:** ¡Buenos días! ¿A quién le toca?
+    **Clienta:** Creo que a mí. Quería un poco de queso.
+    **Dependienta:** Con gusto. ¿Qué tipo quiere?
+    **Clienta:** ¿Qué me recomienda? Es para un desayuno con amigos.
+    **Dependienta:** El queso de montaña está muy bueno y esta semana está de oferta.
+    **Clienta:** Entonces trescientos gramos de queso de montaña, por favor.
+    **Dependienta:** ¿En lonchas o en un trozo?
+    **Clienta:** En lonchas, por favor.
+    **Dependienta:** Ahora son trescientos cuarenta gramos. ¿Le importa que sea un poco más?
+    **Clienta:** No, no hay problema.
+    **Dependienta:** ¿Algo más?
+    **Clienta:** Sí, ocho lonchas de jamón, por favor. Muy finas, si es posible.
+    **Dependienta:** Con gusto… Aquí tiene.
+    **Clienta:** ¿Y le queda carne picada?
+    **Dependienta:** Lo siento, ya está agotada. Mañana por la mañana nos llega carne picada fresca.
+    **Clienta:** Qué pena. Entonces eso es todo.
+    **Dependienta:** Aquí tiene su tique. Pague en la caja, por favor.
 questions:
-  - prompt: {de: "Für wen kauft die Kundin den Käse?", en: "Who is the customer buying the cheese for?"}
+  - prompt: {de: "Für wen kauft die Kundin den Käse?", en: "Who is the customer buying the cheese for?", es: "¿Para quién compra el queso la clienta?"}
     answer: Für ein Frühstück mit Freunden.
-  - prompt: {de: "Wie viel Käse bekommt sie am Ende?", en: "How much cheese does she get in the end?"}
+  - prompt: {de: "Wie viel Käse bekommt sie am Ende?", en: "How much cheese does she get in the end?", es: "¿Cuánto queso recibe al final?"}
     answer: Dreihundertvierzig Gramm.
-  - prompt: {de: "Wie möchte sie den Schinken?", en: "How does she want the ham?"}
+  - prompt: {de: "Wie möchte sie den Schinken?", en: "How does she want the ham?", es: "¿Cómo quiere el jamón?"}
     answer: Ganz dünn geschnitten.
-  - prompt: {de: "Warum gibt es heute kein Hackfleisch?", en: "Why is there no minced meat today?"}
+  - prompt: {de: "Warum gibt es heute kein Hackfleisch?", en: "Why is there no minced meat today?", es: "¿Por qué hoy no hay carne picada?"}
     answer: Es ist ausverkauft.
 ---
 **Verkäuferin:** Guten Morgen! Wer ist dran?

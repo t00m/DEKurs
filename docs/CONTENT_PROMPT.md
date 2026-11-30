@@ -62,7 +62,7 @@ In your report, say only WHAT KIND of data you replaced and how often (e.g. "4 p
   cloze: text with {{answer}} or {{answer|alternative}} gaps + translations {en};
   choice: prompt {de, en}, options [...], answer (index);
   free_text: prompt {de, en}, model_answer.
-- Every noun/verb/word/text has an English translation. German must be correct: check gender, plural and verb forms (Duden/DWDS). Never guess.
+- Every noun/verb/word/text has an English translation. Also give Spanish (es, Spain Spanish; tú for du, usted/ustedes for Sie) next to every en: {en: coffee, es: café}, examples {de, en, es}, titles and prompts {de, en, es}, text translations {en: …, es: …} with the same number of lines. Grammar explanations stay in English only. German must be correct: check gender, plural and verb forms (Duden/DWDS). Never guess.
 - The first example (3–10 words) of each noun/verb/word becomes a word-order drill: make it natural and unambiguous.
 - Give cloze alternatives where German allows several answers.
 - YAML: quote values containing , ? : or quotes inside { … }, e.g. {en: "bill, check"}.

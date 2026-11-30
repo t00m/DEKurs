@@ -62,6 +62,7 @@ Fields shown as *LocalizedText* are mappings from locale to string:
 title:
   de: Im Café        # required (German is canonical)
   en: At the café    # helper language
+  es: En la cafetería
 ```
 
 Fields called `translations` hold the helper-language meaning only (no `de`):
@@ -69,9 +70,18 @@ Fields called `translations` hold the helper-language meaning only (no `de`):
 ```yaml
 translations:
   en: coffee
+  es: café
 ```
 
 A missing `en` translation is a **warning**, not an error.
+
+**Spanish (`es`)** is the second helper language (Spain Spanish; *tú* where
+the German says *du*, *usted/ustedes* where it says *Sie*). It is optional:
+wherever `es` is missing the app shows English instead, and the compiler does
+not warn. Every existing unit has it — please add `es` next to every `en`
+(titles, translations, examples, question prompts, text translations with the
+same number of lines). Grammar explanations (the Markdown body) stay in
+English.
 
 ## 4. `course.yaml` and `unit.yaml`
 
@@ -82,7 +92,7 @@ hides levels that have no units yet:
 id: dekurs
 title: {de: Deutschkurs, en: German course}
 source_locale: de
-helper_locales: [en]
+helper_locales: [en, es]
 levels: [A1, A2, B1, B2, C1, C2]
 ```
 

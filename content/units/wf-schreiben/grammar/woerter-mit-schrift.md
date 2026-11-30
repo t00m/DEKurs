@@ -5,17 +5,22 @@ level: B1
 title:
   de: "Schrift, Schreibung, Schreiben: Nomen aus schreiben"
   en: "Schrift, Schreibung, Schreiben: nouns from schreiben"
+  es: "Schrift, Schreibung, Schreiben: sustantivos de schreiben"
 examples:
   - de: Hier fehlt Ihre Unterschrift.
     en: Your signature is missing here.
+    es: Aquí falta su firma.
   - de: Die Beschreibung war sehr genau.
     en: The description was very precise.
+    es: La descripción era muy precisa.
   - de: Vielen Dank für Ihr Schreiben.
     en: Thank you for your letter.
+    es: Gracias por su carta.
   - de: Die Kündigung muss schriftlich sein.
     en: The notice must be in writing.
+    es: La baja tiene que ser por escrito.
 tables:
-  - title: {de: "Verb → Nomen", en: "Verb → noun"}
+  - title: {de: "Verb → Nomen", en: "Verb → noun", es: "Verbo → sustantivo"}
     columns: [Verb, "die …schrift (Ergebnis)", "die …schreibung (Vorgang)", "das …schreiben"]
     rows:
       - [schreiben, die Schrift, die Schreibung, das Schreiben]
@@ -30,7 +35,7 @@ tables:
       - [krankschreiben, –, die Krankschreibung, –]
       - [anschreiben, die Anschrift, –, das Anschreiben]
       - [recht schreiben, –, die Rechtschreibung, –]
-  - title: {de: "Komposita mit Schreib- und -schrift", en: "Compounds with Schreib- and -schrift"}
+  - title: {de: "Komposita mit Schreib- und -schrift", en: "Compounds with Schreib- and -schrift", es: Compuestos con Schreib- y -schrift}
     columns: [Wort, Bedeutung]
     rows:
       - [der Schreibtisch, desk]

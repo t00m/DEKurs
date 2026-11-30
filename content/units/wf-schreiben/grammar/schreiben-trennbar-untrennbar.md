@@ -5,25 +5,34 @@ level: B1
 title:
   de: "aufschreiben oder beschreiben? Trennbare und untrennbare Präfixe"
   en: "aufschreiben or beschreiben? Separable and inseparable prefixes"
+  es: "¿aufschreiben o beschreiben? Prefijos separables e inseparables"
 examples:
   - de: Ich schreibe die Adresse auf.
     en: I'm writing down the address.
+    es: Apunto la dirección.
   - de: Ich beschreibe den Weg.
     en: I'm describing the way.
+    es: Describo el camino.
   - de: Ich habe die Adresse aufgeschrieben.
     en: I wrote down the address.
+    es: He apuntado la dirección.
   - de: Ich habe den Vertrag unterschrieben.
     en: I signed the contract.
+    es: He firmado el contrato.
   - de: Kannst du mir die Nummer aufschreiben?
     en: Can you write the number down for me?
+    es: "¿Me apuntas el número?"
   - de: Ich glaube, dass er bei mir abgeschrieben hat.
     en: I think he copied from me.
+    es: Creo que me ha copiado.
   - de: Ich schreibe den Text um. (separable, rewrite)
     en: I'm rewriting the text.
+    es: Reescribo el texto.
   - de: Ich umschreibe das Wort. (inseparable, paraphrase)
     en: I'm paraphrasing the word.
+    es: Explico la palabra con otras palabras.
 tables:
-  - title: {de: Trennbare Verben (Betonung auf dem Präfix), en: Separable verbs (stress on the prefix)}
+  - title: {de: Trennbare Verben (Betonung auf dem Präfix), en: Separable verbs (stress on the prefix), es: Verbos separables (acento en el prefijo)}
     columns: [Infinitiv, Präsens, Perfekt, Bedeutung]
     rows:
       - [aufschreiben, schreibt auf, hat aufgeschrieben, to write down]
@@ -44,7 +53,7 @@ tables:
       - [zuschreiben, schreibt zu, hat zugeschrieben, to attribute]
       - [zusammenschreiben, schreibt zusammen, hat zusammengeschrieben, to write as one word]
       - [gutschreiben, schreibt gut, hat gutgeschrieben, to credit]
-  - title: {de: Untrennbare Verben (Betonung auf -schrei-), en: Inseparable verbs (stress on -schrei-)}
+  - title: {de: Untrennbare Verben (Betonung auf -schrei-), en: Inseparable verbs (stress on -schrei-), es: Verbos inseparables (acento en -schrei-)}
     columns: [Infinitiv, Präsens, Perfekt, Bedeutung]
     rows:
       - [beschreiben, beschreibt, hat beschrieben, to describe]
@@ -53,7 +62,7 @@ tables:
       - [sich verschreiben, verschreibt sich, hat sich verschrieben, to misspell]
       - [überschreiben, überschreibt, hat überschrieben, "to overwrite, to transfer"]
       - [umschreiben, umschreibt, hat umschrieben, to paraphrase]
-  - title: {de: Satzbau, en: Word order}
+  - title: {de: Satzbau, en: Word order, es: Orden de las palabras}
     columns: [Satzart, trennbar, untrennbar]
     rows:
       - [Hauptsatz, Ich schreibe es auf., Ich beschreibe es.]

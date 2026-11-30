@@ -1,6 +1,6 @@
 # DEKurs — Roadmap
 
-Status: **phases 0–7 done**, phase 8 in progress; distribution via **GitHub Pages**. Each phase ends with something usable.
+Status: **phases 0–8 done**; distribution via **GitHub Pages**. Each phase ends with something usable.
 See [ARCHITECTURE.md](ARCHITECTURE.md) for the design.
 
 ## Phase 0 — Content model
@@ -83,7 +83,7 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the design.
 - [x] **Search** (magnifier in the header, `/search?q=`): words, texts and grammar topics in one list; full text (German body, translations, questions, grammar explanations, examples, tables) for units on the device, titles for the others; matches highlighted.
 - [x] Compiler check: a text's glossary must match the text (glossary words found in the text; the unit's words in the text listed in the glossary). Existing units fixed.
 - [x] End-to-end test (Playwright, `npm run e2e`, CI job `e2e`): download a unit, go offline, read a text with tap-to-gloss, search, practise flashcards; progress survives a reload. Found and fixed: the service worker missed its cache for module scripts when the server sends `Vary: Origin`.
-- [ ] Spanish (`es`) as a helper language.
+- [x] Spanish (`es`) as a helper language: every existing unit translated (titles, words, examples, texts, questions, exercises); grammar explanations stay in English. Choose it in Settings → helper language.
 
 ## Open decisions
 
@@ -92,7 +92,7 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the design.
 | 1 | Phone distribution | GitHub Pages / self-hosted HTTPS / Tauri 2 | **Decided: GitHub Pages (PWA)** on Android and Linux; the Tauri project was removed |
 | 2 | UI i18n library | Paraglide vs svelte-i18n | **Decided: Paraglide 2** (compile-time, typed messages) |
 | 3 | Generated audio | Piper TTS yes/no, which voice | **Pending a manual listening check** by the owner (see below). Phase 4 uses the device's speech engine; recorded files already take precedence when a unit has them |
-| 4 | Additional helper languages | e.g. `es` | Any time; model already supports it |
+| 4 | Additional helper languages | e.g. `es` | **Done: `es`** (all units); grammar explanations stay in English; a Spanish UI is not planned yet |
 | 5 | Content licence | CC BY-SA 4.0 / CC BY 4.0 / other | **Decided: CC BY-SA 4.0** (`content/LICENSE`); names and places are fictional |
 | 6 | Framework upgrade | SvelteKit 3 / Vite 8 / Paraglide 3 | **Done: SvelteKit 3, Vite 8, TypeScript 6, vitest 5** (Paraglide stays on 2.x) |
 

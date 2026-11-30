@@ -1,10 +1,10 @@
 id: wf-schreiben
 level: A1
 order: 50   # position within the level (10, 20, 30 …)
-title: {de: "Wortfamilie: schreiben", en: "Word family: schreiben (to write)"}
+title: {de: "Wortfamilie: schreiben", en: "Word family: schreiben (to write)", es: "Familia de palabras: schreiben (escribir)"}
 lessons:
   - id: wf-schreiben-l1
-    title: {de: "schreiben: das Grundverb (A1–A2)", en: "schreiben: the base verb (A1–A2)"}
+    title: {de: "schreiben: das Grundverb (A1–A2)", en: "schreiben: the base verb (A1–A2)", es: "schreiben: el verbo básico (A1–A2)"}
     items:
       - verb.schreiben
       - word.wie-schreibt-man-das
@@ -19,7 +19,7 @@ lessons:
       - exercise.wf-schreiben-choice-1
 
   - id: wf-schreiben-l2
-    title: {de: "Trennbare Verben im Alltag (A1–A2)", en: "Everyday separable verbs (A1–A2)"}
+    title: {de: "Trennbare Verben im Alltag (A1–A2)", en: "Everyday separable verbs (A1–A2)", es: "Verbos separables del día a día (A1–A2)"}
     items:
       - verb.aufschreiben
       - verb.hinschreiben
@@ -40,7 +40,7 @@ lessons:
       - exercise.wf-schreiben-write-1
 
   - id: wf-schreiben-l3
-    title: {de: "Untrennbare Verben (A2–B2)", en: "Inseparable verbs (A2–B2)"}
+    title: {de: "Untrennbare Verben (A2–B2)", en: "Inseparable verbs (A2–B2)", es: "Verbos inseparables (A2–B2)"}
     items:
       - verb.beschreiben
       - verb.unterschreiben
@@ -56,7 +56,7 @@ lessons:
       - exercise.wf-schreiben-choice-4
 
   - id: wf-schreiben-l4
-    title: {de: "Weitere trennbare Verben (B1–B2)", en: "More separable verbs (B1–B2)"}
+    title: {de: "Weitere trennbare Verben (B1–B2)", en: "More separable verbs (B1–B2)", es: "Más verbos separables (B1–B2)"}
     items:
       - verb.anschreiben
       - verb.ausschreiben
@@ -79,7 +79,7 @@ lessons:
       - exercise.wf-schreiben-write-3
 
   - id: wf-schreiben-l5
-    title: {de: "Nomen und Adjektive: Schrift, Schreibung, schriftlich (A2–B2)", en: "Nouns and adjectives: Schrift, Schreibung, schriftlich (A2–B2)"}
+    title: {de: "Nomen und Adjektive: Schrift, Schreibung, schriftlich (A2–B2)", en: "Nouns and adjectives: Schrift, Schreibung, schriftlich (A2–B2)", es: "Sustantivos y adjetivos: Schrift, Schreibung, schriftlich (A2–B2)"}
     items:
       - noun.schrift
       - noun.handschrift
@@ -114,7 +114,7 @@ lessons:
       - exercise.wf-schreiben-choice-9
 
   - id: wf-schreiben-l6
-    title: {de: "Redewendungen und Spickzettel (B2)", en: "Idioms and cheat sheet (B2)"}
+    title: {de: "Redewendungen und Spickzettel (B2)", en: "Idioms and cheat sheet (B2)", es: Expresiones y chuleta (B2)}
     items:
       - word.wird-grossgeschrieben
       - word.sich-etwas-hinter-die-ohren-schreiben

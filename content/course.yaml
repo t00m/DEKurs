@@ -4,6 +4,6 @@
 id: dekurs
 title: {de: Deutschkurs, en: German course}
 source_locale: de
-helper_locales: [en]
+helper_locales: [en, es]
 
 levels: [A1, A2, B1, B2, C1, C2]

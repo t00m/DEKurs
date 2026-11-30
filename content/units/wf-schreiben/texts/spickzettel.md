@@ -5,6 +5,7 @@ level: B1
 title:
   de: "Spickzettel: die Wortfamilie schreiben"
   en: "Cheat sheet: the schreiben word family"
+  es: "Chuleta: la familia de palabras de schreiben"
 glossary:
   - verb.schreiben
   - verb.aufschreiben
@@ -74,6 +75,33 @@ translations:
     - The company is in the black / in the red.
     - Forget it!
     - I fully agree with that.
+  es: |
+    ### Formas básicas
+    - escribir – escribió – ha escrito
+    - Te escribo. / Le escribo al club.
+    - ¿Cómo se escribe? — Con «ß».
+    - ¡Escríbeme!
+
+    ### Separables (acento en el prefijo, ge- en medio)
+    - apuntar · copiar / dar por perdido · tomar apuntes · contestar por escrito
+    - dar la baja (médica) · escribir con mayúscula · escribir a / apuntar en la cuenta
+    - escribir completo / publicar (una oferta) · reescribir · matricularse · hacer un examen más tarde
+    - prescribir (normas) · copiar (de un texto) · atribuir · escribir junto · abonar
+
+    ### Inseparables (acento en -schrei-, sin ge-)
+    - describir · firmar · recetar · equivocarse al escribir
+    - sobrescribir / ceder (una propiedad) · parafrasear
+
+    ### Sustantivos
+    - firma · descripción · letra a mano · título · revista
+    - norma · ortografía · dirección · carta certificada · domiciliación · abono
+
+    ### Expresiones
+    - Aquí el juego limpio es lo primero.
+    - ¡Que no se te olvide!
+    - La empresa tiene beneficios / pérdidas.
+    - ¡Olvídalo!
+    - Estoy totalmente de acuerdo.
 ---
 ### Grundformen
 

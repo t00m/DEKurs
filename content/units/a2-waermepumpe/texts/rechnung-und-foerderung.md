@@ -5,6 +5,7 @@ level: B1
 title:
   de: Rechnung und Förderung
   en: Invoice and subsidy
+  es: Factura y subvención
 glossary:
   - noun.schlussrechnung
   - noun.rechnung
@@ -40,16 +41,31 @@ translations:
     **Ms Klein:** Yes. You have six months from the date of the last invoice.
     **Mr Becker:** And the approval letter from the KfW? Which address should we send it to?
     **Ms Klein:** Just send it to us by email. We need it for the contract.
+  es: |
+    **Sr. Becker:** Tengo una pregunta sobre la subvención. ¿Cuándo recibimos el BnD-ID y la factura final?
+    **Sra. Klein:** La factura final le llegará por correo en las próximas dos semanas. El BnD-ID se lo mandamos aparte.
+    **Sr. Becker:** Haga la factura a nombre de mi mujer, Anna Becker, por favor. Ella presentó la solicitud a la KfW.
+    **Sra. Klein:** Por supuesto. ¿Con qué dirección?
+    **Sr. Becker:** Hauptstraße 1, 12345 Musterdorf. Es la dirección de la casa con la bomba de calor.
+    **Sra. Klein:** Tomo nota.
+    **Sr. Becker:** ¿Quién se encarga de actualizar o presentar los datos en la KfW?
+    **Sra. Klein:** De eso se encargan ustedes mismos, en el portal de la KfW. Nosotros les damos todos los documentos.
+    **Sr. Becker:** ¿Qué documentos tenemos que presentar?
+    **Sra. Klein:** El BnD-ID, las facturas, un certificado de empadronamiento y una nota simple del registro de la propiedad.
+    **Sr. Becker:** ¿Hay algún plazo?
+    **Sra. Klein:** Sí. Tienen seis meses desde la fecha de la última factura.
+    **Sr. Becker:** ¿Y la carta de concesión de la KfW? ¿A qué dirección se la mandamos?
+    **Sra. Klein:** Mándenosla simplemente por correo. La necesitamos para el contrato.
 questions:
-  - prompt: {de: "Wie kommt die Schlussrechnung?", en: "How does the final invoice come?"}
+  - prompt: {de: "Wie kommt die Schlussrechnung?", en: "How does the final invoice come?", es: "¿Cómo llega la factura final?"}
     answer: Per E-Mail, in den nächsten zwei Wochen.
-  - prompt: {de: "Auf wen soll die Rechnung ausgestellt werden?", en: "Whose name should the invoice be in?"}
+  - prompt: {de: "Auf wen soll die Rechnung ausgestellt werden?", en: "Whose name should the invoice be in?", es: "¿A nombre de quién debe estar la factura?"}
     answer: Auf Anna Becker, die Frau von Herrn Becker.
-  - prompt: {de: "Wer reicht die Unterlagen bei der KfW ein?", en: "Who submits the documents to the KfW?"}
+  - prompt: {de: "Wer reicht die Unterlagen bei der KfW ein?", en: "Who submits the documents to the KfW?", es: "¿Quién presenta los documentos a la KfW?"}
     answer: Die Familie Becker selbst, im Portal der KfW.
-  - prompt: {de: "Wie lange haben Beckers Zeit?", en: "How much time do the Beckers have?"}
+  - prompt: {de: "Wie lange haben Beckers Zeit?", en: "How much time do the Beckers have?", es: "¿Cuánto tiempo tienen los Becker?"}
     answer: Sechs Monate ab dem Datum der letzten Rechnung.
-  - prompt: {de: "Wie schicken Beckers die Zusage der KfW?", en: "How do the Beckers send the KfW approval?"}
+  - prompt: {de: "Wie schicken Beckers die Zusage der KfW?", en: "How do the Beckers send the KfW approval?", es: "¿Cómo mandan los Becker la concesión de la KfW?"}
     answer: Per E-Mail.
 ---
 **Herr Becker:** Ich hätte eine Frage zur Förderung. Wann bekommen wir die BnD-ID und die Schlussrechnung?

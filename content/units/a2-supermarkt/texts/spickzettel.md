@@ -5,6 +5,7 @@ level: A2
 title:
   de: "Spickzettel: Theke, Pfand und Reklamation"
   en: "Cheat sheet: counter, deposit and complaints"
+  es: "Chuleta: mostrador, envases y reclamaciones"
 glossary:
   - word.wer-ist-dran
   - word.darf-es-ein-bisschen-mehr-sein
@@ -65,6 +66,32 @@ translations:
     - The yoghurt is past its date.
     - I'd like to exchange this. / I'd like my money back.
     - Do you still have the receipt? — Yes, here it is.
+  es: |
+    ### En el mostrador
+    - ¿A quién le toca? — Creo que a mí.
+    - Quería doscientos gramos de queso de montaña.
+    - Seis lonchas de jamón, muy finas, por favor.
+    - ¿En lonchas o en un trozo? — En lonchas, por favor.
+    - ¿Le importa que sea un poco más? — No, está bien.
+
+    ### Envases
+    - ¿Dónde puedo devolver los envases?
+    - La máquina no acepta la botella.
+    - ¿Puedo canjear el vale de envases en la caja?
+
+    ### Precios y ofertas
+    - Aquí es más barato que en la otra tienda.
+    - Los huevos ecológicos son casi tan baratos como los normales.
+    - ¿Esto está rebajado?
+    - ¿Cuándo llega el próximo envío?
+    - ¿Podría mirar en el almacén?
+
+    ### Problemas
+    - Pase usted primero. — ¡Gracias, qué amable!
+    - La leche se ha cortado. / El pan tiene moho. / Hay dos huevos rotos.
+    - El yogur está caducado.
+    - Quería cambiar esto. / Quería que me devolvieran el dinero.
+    - ¿Tiene todavía el tique? — Sí, aquí está.
 ---
 ### An der Theke
 - Wer ist dran? — Ich glaube, ich.

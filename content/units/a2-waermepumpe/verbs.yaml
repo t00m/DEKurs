@@ -13,10 +13,11 @@
   praeteritum: baute ein
   governs: akk
   present: {ich: baue ein, du: baust ein, er: baut ein, wir: bauen ein, ihr: baut ein, sie: bauen ein}
-  translations: {en: "to install, to fit"}
+  translations: {en: "to install, to fit", es: "instalar, montar"}
   examples:
     - de: Die Firma baut eine Wärmepumpe ein.
       en: The company is installing a heat pump.
+      es: La empresa instala una bomba de calor.
 
 - id: verb.liefern
   type: verb
@@ -27,10 +28,11 @@
   praeteritum: lieferte
   governs: akk
   present: {ich: liefere, du: lieferst, er: liefert, wir: liefern, ihr: liefert, sie: liefern}
-  translations: {en: to deliver}
+  translations: {en: to deliver, es: "entregar, suministrar"}
   examples:
     - de: Die Firma hat einige Teile doppelt geliefert.
       en: The company delivered some parts twice.
+      es: La empresa entregó algunas piezas dos veces.
 
 - id: verb.funktionieren
   type: verb
@@ -40,11 +42,12 @@
   partizip2: funktioniert
   praeteritum: funktionierte
   present: {ich: funktioniere, du: funktionierst, er: funktioniert, wir: funktionieren, ihr: funktioniert, sie: funktionieren}
-  translations: {en: "to work, to function"}
+  translations: {en: "to work, to function", es: funcionar}
   notes: "Verbs ending in *-ieren* form the Partizip II without *ge-*: *funktioniert, informiert, aktualisiert*."
   examples:
     - de: Welche E-Mail-Adresse funktioniert?
       en: Which email address works?
+      es: "¿Qué dirección de correo funciona?"
 
 - id: verb.schicken
   type: verb
@@ -55,11 +58,12 @@
   praeteritum: schickte
   governs: akk
   present: {ich: schicke, du: schickst, er: schickt, wir: schicken, ihr: schickt, sie: schicken}
-  translations: {en: to send}
+  translations: {en: to send, es: "mandar, enviar"}
   notes: "Who gets it is in the dative: *Können Sie **uns** den Vertrag schicken?* Or with *an* + accusative: *an diese Adresse schicken*."
   examples:
     - de: Wir schicken Ihnen die Fotos per E-Mail.
       en: We'll send you the photos by email.
+      es: Le mandamos las fotos por correo.
 
 - id: verb.zurueckkommen
   type: verb
@@ -71,10 +75,11 @@
   praeteritum: kam zurück
   irregular: true
   present: {ich: komme zurück, du: kommst zurück, er: kommt zurück, wir: kommen zurück, ihr: kommt zurück, sie: kommen zurück}
-  translations: {en: "to come back; (of an email) to bounce"}
+  translations: {en: "to come back; (of an email) to bounce", es: "volver; (un correo) rebotar"}
   examples:
     - de: Unsere E-Mail ist zurückgekommen.
       en: Our email bounced.
+      es: Nuestro correo ha rebotado.
 
 # --- Lesson 2 ----------------------------------------------------------------------
 - id: verb.ausstellen
@@ -87,11 +92,12 @@
   praeteritum: stellte aus
   governs: akk
   present: {ich: stelle aus, du: stellst aus, er: stellt aus, wir: stellen aus, ihr: stellt aus, sie: stellen aus}
-  translations: {en: "to issue (an invoice, a document); to exhibit"}
+  translations: {en: "to issue (an invoice, a document); to exhibit", es: "emitir, hacer (una factura, un documento); exponer"}
   notes: "*eine Rechnung **auf** jemanden ausstellen* = to make out an invoice in someone's name."
   examples:
     - de: Bitte stellen Sie die Rechnung auf meine Frau aus.
       en: Please make out the invoice in my wife's name.
+      es: "Haga la factura a nombre de mi mujer, por favor."
 
 - id: verb.einreichen
   type: verb
@@ -103,10 +109,11 @@
   praeteritum: reichte ein
   governs: akk
   present: {ich: reiche ein, du: reichst ein, er: reicht ein, wir: reichen ein, ihr: reicht ein, sie: reichen ein}
-  translations: {en: "to submit, to hand in"}
+  translations: {en: "to submit, to hand in", es: "presentar, entregar"}
   examples:
     - de: Welche Unterlagen müssen wir einreichen?
       en: Which documents do we have to submit?
+      es: "¿Qué documentos tenemos que presentar?"
 
 - id: verb.aktualisieren
   type: verb
@@ -117,10 +124,11 @@
   praeteritum: aktualisierte
   governs: akk
   present: {ich: aktualisiere, du: aktualisierst, er: aktualisiert, wir: aktualisieren, ihr: aktualisiert, sie: aktualisieren}
-  translations: {en: to update}
+  translations: {en: to update, es: actualizar}
   examples:
     - de: Wer aktualisiert die Angaben bei der KfW?
       en: Who updates the details with the KfW?
+      es: "¿Quién actualiza los datos en la KfW?"
 
 - id: verb.sich-kuemmern
   type: verb
@@ -132,11 +140,12 @@
   reflexive: true
   governs: um + akk
   present: {ich: kümmere mich, du: kümmerst dich, er: kümmert sich, wir: kümmern uns, ihr: kümmert euch, sie: kümmern sich}
-  translations: {en: "to take care of, to see to, to deal with"}
+  translations: {en: "to take care of, to see to, to deal with", es: "encargarse de, ocuparse de"}
   notes: "Always with *um* + accusative: *sich **um** die Anmeldung kümmern*. Short forms: *Wer kümmert sich **darum**?* — *Ich kümmere mich **darum**.*"
   examples:
     - de: Wir kümmern uns um die Anmeldung.
       en: We'll take care of the registration.
+      es: Nosotros nos encargamos del alta.
 
 # --- Lesson 3 ----------------------------------------------------------------------
 - id: verb.gelten
@@ -148,11 +157,12 @@
   praeteritum: galt
   irregular: true
   present: {ich: gelte, du: giltst, er: gilt, wir: gelten, ihr: geltet, sie: gelten}
-  translations: {en: "to be valid, to apply, to count"}
+  translations: {en: "to be valid, to apply, to count", es: "valer, ser válido, contar"}
   notes: "Vowel change e → i in *du giltst, er gilt*."
   examples:
     - de: Welches Datum gilt offiziell?
       en: Which date officially counts?
+      es: "¿Qué fecha cuenta oficialmente?"
 
 - id: verb.abbuchen
   type: verb
@@ -164,11 +174,12 @@
   praeteritum: buchte ab
   governs: akk
   present: {ich: buche ab, du: buchst ab, er: bucht ab, wir: buchen ab, ihr: bucht ab, sie: buchen ab}
-  translations: {en: "to debit (from an account)"}
+  translations: {en: "to debit (from an account)", es: "cargar, cobrar (en una cuenta)"}
   notes: "Usually in the passive: *Die Rate **wird** vom Konto **abgebucht**.*"
   examples:
     - de: Die Firma bucht die Rate jeden Monat ab.
       en: The company debits the instalment every month.
+      es: La empresa cobra la cuota todos los meses.
 
 # --- Lesson 4 ----------------------------------------------------------------------
 - id: verb.informieren
@@ -180,11 +191,12 @@
   praeteritum: informierte
   governs: akk
   present: {ich: informiere, du: informierst, er: informiert, wir: informieren, ihr: informiert, sie: informieren}
-  translations: {en: to inform}
+  translations: {en: to inform, es: informar}
   notes: "*jemanden **über** etwas (Akk.) informieren* = to inform someone about something."
   examples:
     - de: Wer informiert den Stromanbieter?
       en: Who informs the electricity supplier?
+      es: "¿Quién informa a la compañía eléctrica?"
 
 - id: verb.beantragen
   type: verb
@@ -195,11 +207,12 @@
   praeteritum: beantragte
   governs: akk
   present: {ich: beantrage, du: beantragst, er: beantragt, wir: beantragen, ihr: beantragt, sie: beantragen}
-  translations: {en: to apply for}
+  translations: {en: to apply for, es: solicitar}
   notes: "*be-* is not separable, so there is no *ge-*: *beantragt*. Noun: *der Antrag*."
   examples:
     - de: Wie können wir einen günstigeren Tarif beantragen?
       en: How can we apply for a cheaper tariff?
+      es: "¿Cómo podemos solicitar una tarifa más barata?"
 
 - id: verb.erledigen
   type: verb
@@ -210,11 +223,12 @@
   praeteritum: erledigte
   governs: akk
   present: {ich: erledige, du: erledigst, er: erledigt, wir: erledigen, ihr: erledigt, sie: erledigen}
-  translations: {en: "to deal with, to get done"}
+  translations: {en: "to deal with, to get done", es: "hacer, resolver, despachar"}
   notes: "Very common as an adjective: *Das ist schon erledigt.* = That's already done."
   examples:
     - de: Die Firma hat die Anmeldung schon erledigt.
       en: The company has already done the registration.
+      es: La empresa ya ha hecho el alta.
 
 - id: verb.sich-lohnen
   type: verb
@@ -225,11 +239,12 @@
   praeteritum: lohnte sich
   reflexive: true
   present: {ich: lohne mich, du: lohnst dich, er: lohnt sich, wir: lohnen uns, ihr: lohnt euch, sie: lohnen sich}
-  translations: {en: "to be worth it, to pay off"}
+  translations: {en: "to be worth it, to pay off", es: "merecer la pena, salir a cuenta"}
   notes: "In practice almost only in the 3rd person: *Das lohnt sich.* / *Lohnt sich das?* / *Es hat sich gelohnt.*"
   examples:
     - de: Ein günstiger Tarif lohnt sich immer.
       en: A cheap tariff is always worth it.
+      es: Una tarifa barata siempre sale a cuenta.
 
 # --- Lesson 5 ----------------------------------------------------------------------
 - id: verb.zusammenfassen
@@ -242,8 +257,9 @@
   praeteritum: fasste zusammen
   governs: akk
   present: {ich: fasse zusammen, du: fasst zusammen, er: fasst zusammen, wir: fassen zusammen, ihr: fasst zusammen, sie: fassen zusammen}
-  translations: {en: to summarize}
+  translations: {en: to summarize, es: resumir}
   notes: "Noun: *die Zusammenfassung* (summary)."
   examples:
     - de: Ich fasse die Absprachen kurz zusammen.
       en: I'll briefly summarize what we agreed.
+      es: Resumo brevemente lo que hemos acordado.

@@ -1,10 +1,10 @@
 id: a2-supermarkt
 level: A2
 order: 30   # position within the level (10, 20, 30 …)
-title: {de: "Einkaufen: Theke, Pfand und Reklamation", en: "Shopping: counter, deposit and complaints"}
+title: {de: "Einkaufen: Theke, Pfand und Reklamation", en: "Shopping: counter, deposit and complaints", es: "De compras: mostrador, envases y reclamaciones"}
 lessons:
   - id: a2-supermarkt-l1
-    title: {de: An der Käse- und Wursttheke, en: At the cheese and meat counter}
+    title: {de: An der Käse- und Wursttheke, en: At the cheese and meat counter, es: En el mostrador de queso y embutido}
     items:
       - noun.theke
       - noun.kunde
@@ -36,7 +36,7 @@ lessons:
       - exercise.a2-supermarkt-write-1
 
   - id: a2-supermarkt-l2
-    title: {de: Pfand und Leergut, en: Deposit and empties}
+    title: {de: Pfand und Leergut, en: Deposit and empties, es: Fianza y envases}
     items:
       - noun.leergut
       - noun.pfandflasche
@@ -57,7 +57,7 @@ lessons:
       - exercise.a2-supermarkt-choice-2
 
   - id: a2-supermarkt-l3
-    title: {de: Preise vergleichen, en: Comparing prices}
+    title: {de: Preise vergleichen, en: Comparing prices, es: Comparar precios}
     items:
       - noun.sonderangebot
       - noun.rabatt
@@ -86,7 +86,7 @@ lessons:
       - exercise.a2-supermarkt-write-2
 
   - id: a2-supermarkt-l4
-    title: {de: Probleme und Umtausch, en: Problems and exchanges}
+    title: {de: Probleme und Umtausch, en: Problems and exchanges, es: Problemas y cambios}
     items:
       - noun.schlange
       - noun.selbstbedienungskasse
@@ -112,6 +112,6 @@ lessons:
       - exercise.a2-supermarkt-write-3
 
   - id: a2-supermarkt-l5
-    title: {de: Alles auf einen Blick, en: Everything at a glance}
+    title: {de: Alles auf einen Blick, en: Everything at a glance, es: Todo de un vistazo}
     items:
       - text.a2-supermarkt-spickzettel

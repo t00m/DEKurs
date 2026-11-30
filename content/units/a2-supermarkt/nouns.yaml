@@ -10,10 +10,11 @@
   lemma: Theke
   gender: f
   plural: Theken
-  translations: {en: "counter (cheese, meat, fish)"}
+  translations: {en: "counter (cheese, meat, fish)", es: "mostrador (de queso, embutido, pescado)"}
   examples:
     - de: Den Käse kaufe ich immer an der Theke.
       en: I always buy cheese at the counter.
+      es: El queso siempre lo compro en el mostrador.
 
 - id: noun.kunde
   type: noun
@@ -21,7 +22,7 @@
   lemma: Kunde
   gender: m
   plural: Kunden
-  translations: {en: customer}
+  translations: {en: customer, es: cliente}
   notes: Weak noun (n-declension) — *den Kunden, dem Kunden, des Kunden*.
   declension:
     nom: {sg: der Kunde, pl: die Kunden}
@@ -31,6 +32,7 @@
   examples:
     - de: Der nächste Kunde, bitte!
       en: Next customer, please!
+      es: "¡El siguiente, por favor!"
 
 - id: noun.kundin
   type: noun
@@ -38,10 +40,11 @@
   lemma: Kundin
   gender: f
   plural: Kundinnen
-  translations: {en: "customer (female)"}
+  translations: {en: "customer (female)", es: clienta}
   examples:
     - de: Die Kundin möchte etwas umtauschen.
       en: The customer wants to exchange something.
+      es: La clienta quiere cambiar algo.
 
 - id: noun.aufschnitt
   type: noun
@@ -49,10 +52,11 @@
   lemma: Aufschnitt
   gender: m
   plural: null
-  translations: {en: "sliced cold meats or cheese"}
+  translations: {en: "sliced cold meats or cheese", es: "fiambre, embutido o queso en lonchas"}
   examples:
     - de: Zum Abendbrot essen wir Brot mit Aufschnitt.
       en: For supper we eat bread with cold cuts.
+      es: Para cenar comemos pan con embutido.
 
 - id: noun.scheibe
   type: noun
@@ -60,10 +64,11 @@
   lemma: Scheibe
   gender: f
   plural: Scheiben
-  translations: {en: slice}
+  translations: {en: slice, es: "loncha, rebanada"}
   examples:
     - de: Ich hätte gern sechs Scheiben Schinken.
       en: I'd like six slices of ham.
+      es: Quería seis lonchas de jamón.
 
 - id: noun.schinken
   type: noun
@@ -71,10 +76,11 @@
   lemma: Schinken
   gender: m
   plural: Schinken
-  translations: {en: ham}
+  translations: {en: ham, es: jamón (cocido)}
   examples:
     - de: Der Schinken ist heute im Angebot.
       en: The ham is on special offer today.
+      es: Hoy el jamón está de oferta.
 
 - id: noun.salami
   type: noun
@@ -82,10 +88,11 @@
   lemma: Salami
   gender: f
   plural: Salamis
-  translations: {en: salami}
+  translations: {en: salami, es: salami}
   examples:
     - de: Hundert Gramm Salami, bitte.
       en: A hundred grams of salami, please.
+      es: "Cien gramos de salami, por favor."
 
 - id: noun.hackfleisch
   type: noun
@@ -93,11 +100,12 @@
   lemma: Hackfleisch
   gender: n
   plural: null
-  translations: {en: "minced meat, ground meat"}
+  translations: {en: "minced meat, ground meat", es: carne picada}
   notes: Also *das Gehackte* or *das Hack*. *gemischtes Hackfleisch* is half beef, half pork.
   examples:
     - de: Ein Pfund Hackfleisch, bitte.
       en: A pound of minced meat, please.
+      es: "Medio kilo de carne picada, por favor."
 
 - id: noun.sorte
   type: noun
@@ -105,10 +113,11 @@
   lemma: Sorte
   gender: f
   plural: Sorten
-  translations: {en: "kind, type, variety"}
+  translations: {en: "kind, type, variety", es: "tipo, clase, variedad"}
   examples:
     - de: Welche Sorte möchten Sie?
       en: Which kind would you like?
+      es: "¿Qué tipo quiere?"
 
 - id: noun.waage
   type: noun
@@ -116,10 +125,11 @@
   lemma: Waage
   gender: f
   plural: Waagen
-  translations: {en: scales}
+  translations: {en: scales, es: "báscula, balanza"}
   examples:
     - de: Die Waage steht neben dem Obst.
       en: The scales are next to the fruit.
+      es: La báscula está al lado de la fruta.
 
 # --- Bottles and deposit ----------------------------------------------------------------
 - id: noun.leergut
@@ -128,10 +138,11 @@
   lemma: Leergut
   gender: n
   plural: null
-  translations: {en: "empties (bottles and crates with a deposit)"}
+  translations: {en: "empties (bottles and crates with a deposit)", es: envases retornables (botellas y cajas con fianza)}
   examples:
     - de: Wo kann ich das Leergut abgeben?
       en: Where can I return the empties?
+      es: "¿Dónde puedo devolver los envases?"
 
 - id: noun.pfandflasche
   type: noun
@@ -139,10 +150,11 @@
   lemma: Pfandflasche
   gender: f
   plural: Pfandflaschen
-  translations: {en: "deposit bottle, returnable bottle"}
+  translations: {en: "deposit bottle, returnable bottle", es: botella retornable}
   examples:
     - de: Wir bringen die Pfandflaschen zurück.
       en: We are taking the deposit bottles back.
+      es: Devolvemos las botellas retornables.
 
 - id: noun.kasten
   type: noun
@@ -150,11 +162,12 @@
   lemma: Kasten
   gender: m
   plural: Kästen
-  translations: {en: "crate (of drinks)"}
+  translations: {en: "crate (of drinks)", es: caja (de bebidas)}
   notes: Also *die Kiste*. *Ein Kasten Wasser* usually has twelve bottles.
   examples:
     - de: Ein Kasten Wasser ist ziemlich schwer.
       en: A crate of water is quite heavy.
+      es: Una caja de agua pesa bastante.
 
 - id: noun.automat
   type: noun
@@ -162,7 +175,7 @@
   lemma: Automat
   gender: m
   plural: Automaten
-  translations: {en: "machine (vending or return machine)"}
+  translations: {en: "machine (vending or return machine)", es: máquina (expendedora o de devolución de envases)}
   notes: Weak noun (n-declension). *Der Pfandautomat* takes back deposit bottles.
   declension:
     nom: {sg: der Automat, pl: die Automaten}
@@ -172,6 +185,7 @@
   examples:
     - de: Der Automat nimmt die Flasche nicht.
       en: The machine won't take the bottle.
+      es: La máquina no acepta la botella.
 
 # --- Prices and offers ----------------------------------------------------------------
 - id: noun.sonderangebot
@@ -180,10 +194,11 @@
   lemma: Sonderangebot
   gender: n
   plural: Sonderangebote
-  translations: {en: special offer}
+  translations: {en: special offer, es: oferta especial}
   examples:
     - de: Die Butter ist ein Sonderangebot.
       en: The butter is a special offer.
+      es: La mantequilla es una oferta especial.
 
 - id: noun.rabatt
   type: noun
@@ -191,10 +206,11 @@
   lemma: Rabatt
   gender: m
   plural: Rabatte
-  translations: {en: discount}
+  translations: {en: discount, es: descuento}
   examples:
     - de: Mit der Kundenkarte bekommen Sie zehn Prozent Rabatt.
       en: With the loyalty card you get a ten percent discount.
+      es: Con la tarjeta de cliente tiene un diez por ciento de descuento.
 
 - id: noun.filiale
   type: noun
@@ -202,10 +218,11 @@
   lemma: Filiale
   gender: f
   plural: Filialen
-  translations: {en: "branch (of a shop chain)"}
+  translations: {en: "branch (of a shop chain)", es: "sucursal, tienda (de una cadena)"}
   examples:
     - de: Die andere Filiale hat sonntags zu.
       en: The other branch is closed on Sundays.
+      es: La otra tienda cierra los domingos.
 
 - id: noun.lager
   type: noun
@@ -213,10 +230,11 @@
   lemma: Lager
   gender: n
   plural: Lager
-  translations: {en: "stockroom, warehouse"}
+  translations: {en: "stockroom, warehouse", es: almacén}
   examples:
     - de: Ich sehe mal im Lager nach.
       en: I'll have a look in the stockroom.
+      es: Voy a mirar en el almacén.
 
 # --- Problems and complaints -------------------------------------------------------------
 - id: noun.ware
@@ -225,10 +243,11 @@
   lemma: Ware
   gender: f
   plural: Waren
-  translations: {en: "goods, product"}
+  translations: {en: "goods, product", es: "mercancía, producto"}
   examples:
     - de: Die Ware ist leider beschädigt.
       en: I'm afraid the product is damaged.
+      es: "Lo siento, el producto está dañado."
 
 - id: noun.mindesthaltbarkeitsdatum
   type: noun
@@ -236,11 +255,12 @@
   lemma: Mindesthaltbarkeitsdatum
   gender: n
   plural: Mindesthaltbarkeitsdaten
-  translations: {en: best-before date}
+  translations: {en: best-before date, es: fecha de consumo preferente}
   notes: Usually shortened to *das MHD*. On the pack it says *mindestens haltbar bis …*
   examples:
     - de: Das Mindesthaltbarkeitsdatum steht auf dem Deckel.
       en: The best-before date is on the lid.
+      es: La fecha de consumo preferente está en la tapa.
 
 - id: noun.quittung
   type: noun
@@ -248,11 +268,12 @@
   lemma: Quittung
   gender: f
   plural: Quittungen
-  translations: {en: receipt}
+  translations: {en: receipt, es: "recibo, tique"}
   notes: In a supermarket people usually say *der Kassenbon* or *der Bon*.
   examples:
     - de: Ohne Quittung geht das leider nicht.
       en: I'm afraid that's not possible without a receipt.
+      es: "Lo siento, sin recibo no es posible."
 
 - id: noun.umtausch
   type: noun
@@ -260,10 +281,11 @@
   lemma: Umtausch
   gender: m
   plural: null
-  translations: {en: exchange}
+  translations: {en: exchange, es: cambio (de un producto)}
   examples:
     - de: Für den Umtausch brauchen Sie den Kassenbon.
       en: For an exchange you need the receipt.
+      es: Para un cambio necesita el tique.
 
 - id: noun.schlange
   type: noun
@@ -271,11 +293,12 @@
   lemma: Schlange
   gender: f
   plural: Schlangen
-  translations: {en: "queue, line; snake"}
+  translations: {en: "queue, line; snake", es: "cola, fila; serpiente"}
   notes: "*Schlange stehen* — to queue."
   examples:
     - de: An der Kasse ist eine lange Schlange.
       en: There's a long queue at the checkout.
+      es: Hay una cola larga en la caja.
 
 - id: noun.selbstbedienungskasse
   type: noun
@@ -283,8 +306,9 @@
   lemma: Selbstbedienungskasse
   gender: f
   plural: Selbstbedienungskassen
-  translations: {en: self-checkout}
+  translations: {en: self-checkout, es: caja de autopago}
   notes: Also *die SB-Kasse*.
   examples:
     - de: Die Selbstbedienungskasse funktioniert nicht.
       en: The self-checkout isn't working.
+      es: La caja de autopago no funciona.

@@ -5,6 +5,7 @@ level: A2
 title:
   de: Daniel ist krank
   en: Daniel is ill
+  es: Daniel está enfermo
 glossary:
   - verb.schreiben
   - verb.zurueckschreiben
@@ -39,14 +40,35 @@ translations:
     Dear Mr Ruiz,
     thank you for your message. Daniel can sit the test on 10 December. Please sign the sick note and give it to Daniel.
     Best wishes, Anna Koch
+  es: |
+    **WhatsApp de Javier al entrenador, lunes 7:40**
+
+    Hola, Thomas: Daniel está enfermo. El médico le ha dado la baja hasta el viernes. No puede ir al entrenamiento del martes ni del jueves. Un saludo, Javier
+
+    **Respuesta de Thomas, 8:15**
+
+    Hola, Javier, gracias por escribirme. ¡Que te mejores, Daniel! ¿Me puedes mandar un mensaje corto el viernes? Así sé si puede jugar el sábado.
+
+    **Javier a la profesora de Daniel, la Sra. Koch (correo)**
+
+    Estimada Sra. Koch:
+    mi hijo Daniel (6.º B) está enfermo y tiene un justificante médico hasta el viernes. El lunes llevaré el justificante al colegio. Daniel se ha perdido el examen de inglés del miércoles. ¿Puede hacerlo más tarde? Apúntele la fecha, por favor. Su amigo Leon toma apuntes en clase para él.
+    Atentamente
+    Javier Ruiz
+
+    **Respuesta de la Sra. Koch**
+
+    Estimado Sr. Ruiz:
+    gracias por su mensaje. Daniel puede hacer el examen el 10 de diciembre. Firme el justificante y déselo a Daniel, por favor.
+    Un saludo, Anna Koch
 questions:
-  - prompt: {de: "Bis wann ist Daniel krankgeschrieben?", en: "Until when does Daniel have a sick note?"}
+  - prompt: {de: "Bis wann ist Daniel krankgeschrieben?", en: "Until when does Daniel have a sick note?", es: "¿Hasta cuándo tiene Daniel la baja?"}
     answer: Bis Freitag.
-  - prompt: {de: "Was soll Javier am Freitag machen?", en: "What should Javier do on Friday?"}
+  - prompt: {de: "Was soll Javier am Freitag machen?", en: "What should Javier do on Friday?", es: "¿Qué debe hacer Javier el viernes?"}
     answer: Er soll dem Trainer eine kurze Nachricht schreiben.
-  - prompt: {de: "Wann schreibt Daniel den Englischtest nach?", en: "When will Daniel sit the English test?"}
+  - prompt: {de: "Wann schreibt Daniel den Englischtest nach?", en: "When will Daniel sit the English test?", es: "¿Cuándo hará Daniel el examen de inglés?"}
     answer: Am 10. Dezember.
-  - prompt: {de: "Wer schreibt im Unterricht für Daniel mit?", en: "Who takes notes in class for Daniel?"}
+  - prompt: {de: "Wer schreibt im Unterricht für Daniel mit?", en: "Who takes notes in class for Daniel?", es: "¿Quién toma apuntes en clase para Daniel?"}
     answer: Sein Freund Leon.
 ---
 **WhatsApp von Javier an den Trainer, Montag 7:40**

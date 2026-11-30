@@ -9,7 +9,7 @@
   pos: phrase
   level: A2
   lemma: Wer ist dran?
-  translations: {en: "Who's next?"}
+  translations: {en: "Who's next?", es: "¿A quién le toca?"}
   notes: Answer *Ich bin dran.* (It's my turn.) or *Ich glaube, ich.* (I think it's me.)
 
 - id: word.darf-es-ein-bisschen-mehr-sein
@@ -17,7 +17,7 @@
   pos: phrase
   level: A2
   lemma: Darf es ein bisschen mehr sein?
-  translations: {en: "Is a little more all right?"}
+  translations: {en: "Is a little more all right?", es: "¿Le importa que sea un poco más?"}
   notes: The classic question at the counter when the piece weighs a bit more than you asked for.
 
 - id: word.geschnitten-oder-am-stueck
@@ -25,29 +25,31 @@
   pos: phrase
   level: A2
   lemma: Geschnitten oder am Stück?
-  translations: {en: "Sliced or in one piece?"}
+  translations: {en: "Sliced or in one piece?", es: "¿En lonchas o en un trozo?"}
 
 - id: word.duenn
   type: word
   pos: adjective
   level: A2
   lemma: dünn
-  translations: {en: thin}
+  translations: {en: thin, es: "fino, delgado"}
   comparison: {comparative: dünner, superlative: am dünnsten}
   examples:
     - de: Den Schinken bitte ganz dünn schneiden.
       en: Please slice the ham very thin.
+      es: "Corte el jamón muy fino, por favor."
 
 - id: word.dick
   type: word
   pos: adjective
   level: A2
   lemma: dick
-  translations: {en: thick}
+  translations: {en: thick, es: "grueso, gordo"}
   comparison: {comparative: dicker, superlative: am dicksten}
   examples:
     - de: Die Scheiben sind zu dick.
       en: The slices are too thick.
+      es: Las lonchas son demasiado gruesas.
 
 # --- Comparing prices ------------------------------------------------------------------
 - id: word.als
@@ -55,41 +57,45 @@
   pos: conjunction
   level: A2
   lemma: als
-  translations: {en: "than (in comparisons)"}
+  translations: {en: "than (in comparisons)", es: que (en comparaciones)}
   examples:
     - de: Die Butter ist hier billiger als im Bioladen.
       en: The butter is cheaper here than in the organic shop.
+      es: Aquí la mantequilla es más barata que en la tienda ecológica.
 
 - id: word.so-wie
   type: word
   pos: phrase
   level: A2
   lemma: so … wie
-  translations: {en: "as … as"}
+  translations: {en: "as … as", es: "tan … como"}
   examples:
     - de: Der Käse ist so teuer wie der Schinken.
       en: The cheese is as expensive as the ham.
+      es: El queso es tan caro como el jamón.
 
 - id: word.reduziert
   type: word
   pos: adjective
   level: A2
   lemma: reduziert
-  translations: {en: "reduced (in price)"}
+  translations: {en: "reduced (in price)", es: rebajado}
   examples:
     - de: Das Brot von gestern ist reduziert.
       en: Yesterday's bread is reduced.
+      es: El pan de ayer está rebajado.
 
 - id: word.bio
   type: word
   pos: adjective
   level: A2
   lemma: bio
-  translations: {en: organic}
+  translations: {en: organic, es: "ecológico, bio"}
   notes: "Mostly used as a prefix — *Bio-Eier, Bioladen, Biomilch* — or after *sein*, as in *Ist das bio?*"
   examples:
     - de: Sind die Eier bio?
       en: Are the eggs organic?
+      es: "¿Los huevos son ecológicos?"
 
 # --- Problems and complaints -----------------------------------------------------------
 - id: word.sauer
@@ -97,50 +103,53 @@
   pos: adjective
   level: A2
   lemma: sauer
-  translations: {en: "sour; (milk) gone off; (person) annoyed"}
+  translations: {en: "sour; (milk) gone off; (person) annoyed", es: "ácido, agrio; (leche) cortado; (persona) enfadado"}
   comparison: {comparative: saurer, superlative: am sauersten}
   examples:
     - de: Die Milch ist sauer.
       en: The milk has gone off.
+      es: La leche se ha cortado.
 
 - id: word.schimmelig
   type: word
   pos: adjective
   level: A2
   lemma: schimmelig
-  translations: {en: mouldy}
+  translations: {en: mouldy, es: "con moho, enmohecido"}
   examples:
     - de: Das Brot ist schon schimmelig.
       en: The bread is already mouldy.
+      es: El pan ya tiene moho.
 
 - id: word.kaputt
   type: word
   pos: adjective
   level: A2
   lemma: kaputt
-  translations: {en: "broken, damaged"}
+  translations: {en: "broken, damaged", es: "roto, estropeado"}
   examples:
     - de: Zwei Eier sind kaputt.
       en: Two eggs are broken.
+      es: Hay dos huevos rotos.
 
 - id: word.das-tut-mir-leid
   type: word
   pos: phrase
   level: A2
   lemma: Das tut mir leid.
-  translations: {en: "I'm sorry."}
+  translations: {en: "I'm sorry.", es: Lo siento.}
 
 - id: word.haben-sie-den-kassenbon-noch
   type: word
   pos: phrase
   level: A2
   lemma: Haben Sie den Kassenbon noch?
-  translations: {en: "Do you still have the receipt?"}
+  translations: {en: "Do you still have the receipt?", es: "¿Tiene todavía el tique?"}
 
 - id: word.gehen-sie-ruhig-vor
   type: word
   pos: phrase
   level: A2
   lemma: Gehen Sie ruhig vor.
-  translations: {en: "Go ahead (of me)."}
+  translations: {en: "Go ahead (of me).", es: Pase usted primero.}
   notes: A friendly offer at the checkout to someone with only a few items. To a friend — *Geh ruhig vor.*

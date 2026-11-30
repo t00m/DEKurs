@@ -8,8 +8,8 @@ Codex, Cursor, chat assistants, humans). `CLAUDE.md` imports this file.
 A personal German course, built by and for one learner:
 
 - **German is always the language being learned.** English is the UI
-  language and the translation ("helper") language; more helper languages
-  can be added later.
+  language; English and Spanish are the translation ("helper") languages
+  (chosen in Settings; Spanish falls back to English where it is missing).
 - **Content** is hand-written (often by AI assistants) as Markdown/YAML in
   `content/`, validated and compiled by a Python **compiler** into JSON
   bundles, and shown by a SvelteKit **app** (PWA) with lessons, vocabulary
@@ -123,7 +123,9 @@ Read [`docs/CONTENT_FORMAT.md`](docs/CONTENT_FORMAT.md) first. In short:
 6. **German must be correct.** Check gender, plural and verb forms
    (Duden, DWDS). Declare paradigms explicitly; never guess.
 7. **Translations**: every noun/verb/word/text needs an `en` translation.
-   Grammar explanations (Markdown body) are written in English.
+   Add `es` (Spanish) next to every `en` as well — optional, the app falls
+   back to English, but all existing units have it. Grammar explanations
+   (Markdown body) are written in English only.
 8. **Examples feed drills**: the first example with 3–10 words of each noun,
    verb or word becomes a word-order drill (and a dictation drill on devices
    with German speech); every cloze alternative (`{{einen|nen}}`) is

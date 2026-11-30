@@ -6,58 +6,63 @@
   pos: adjective
   level: A2
   lemma: schriftlich
-  translations: {en: "written, in writing"}
+  translations: {en: "written, in writing", es: "escrito, por escrito"}
   tags: [wortfamilie-schreiben]
   notes: "Opposite: *mündlich*. *die schriftliche Prüfung* ↔ *die mündliche Prüfung*. *Bitte kündigen Sie schriftlich.*"
   examples:
     - de: Die Kündigung muss schriftlich sein.
       en: The notice of termination must be in writing.
+      es: La baja tiene que ser por escrito.
 
 - id: word.muendlich
   type: word
   pos: adjective
   level: A2
   lemma: mündlich
-  translations: {en: "oral, spoken"}
+  translations: {en: "oral, spoken", es: oral}
   tags: [wortfamilie-schreiben]
   notes: "Not from *schreiben*, but always the partner of *schriftlich*."
   examples:
     - de: Morgen habe ich die mündliche Prüfung.
       en: Tomorrow I have the oral exam.
+      es: Mañana tengo el examen oral.
 
 - id: word.handschriftlich
   type: word
   pos: adjective
   level: B1
   lemma: handschriftlich
-  translations: {en: "handwritten, by hand"}
+  translations: {en: "handwritten, by hand", es: "manuscrito, escrito a mano"}
   tags: [wortfamilie-schreiben]
   examples:
     - de: Der Lebenslauf muss nicht handschriftlich sein.
       en: The CV doesn't have to be handwritten.
+      es: No hace falta que el currículum sea a mano.
 
 - id: word.unbeschreiblich
   type: word
   pos: adjective
   level: B2
   lemma: unbeschreiblich
-  translations: {en: indescribable}
+  translations: {en: indescribable, es: indescriptible}
   tags: [wortfamilie-schreiben]
   examples:
     - de: Das Gefühl nach dem Sieg war unbeschreiblich.
       en: The feeling after the win was indescribable.
+      es: La sensación después de la victoria fue indescriptible.
 
 - id: word.schreibfaul
   type: word
   pos: adjective
   level: B2
   lemma: schreibfaul
-  translations: {en: "lazy about writing (letters, messages)"}
+  translations: {en: "lazy about writing (letters, messages)", es: "perezoso para escribir (cartas, mensajes)"}
   tags: [wortfamilie-schreiben]
   notes: "Compound *Schreib-* + *faul* (lazy). Like *lesefaul*, *mundfaul*."
   examples:
     - de: Mein Bruder ist so schreibfaul, er antwortet nie.
       en: My brother is so bad at writing, he never answers.
+      es: "Mi hermano es muy vago para escribir; nunca contesta."
 
 # --- Phrases -------------------------------------------------------------------
 - id: word.wie-schreibt-man-das
@@ -65,7 +70,7 @@
   pos: phrase
   level: A1
   lemma: Wie schreibt man das?
-  translations: {en: "How do you spell that?"}
+  translations: {en: "How do you spell that?", es: "¿Cómo se escribe?"}
   tags: [wortfamilie-schreiben]
   notes: "Answer by spelling: *Das schreibt man J-A-V-I-E-R.* Also: *Können Sie das bitte buchstabieren?*"
 
@@ -74,7 +79,7 @@
   pos: phrase
   level: A1
   lemma: Schreib mir eine Nachricht!
-  translations: {en: "Send me a message!"}
+  translations: {en: "Send me a message!", es: "¡Escríbeme!"}
   tags: [wortfamilie-schreiben]
   notes: "With *Sie*: *Schreiben Sie mir eine E-Mail.* With *ihr*: *Schreibt mir!* Colloquial: *Schreib mir bei WhatsApp.*"
 
@@ -83,7 +88,7 @@
   pos: phrase
   level: A2
   lemma: Mit freundlichen Grüßen
-  translations: {en: "Kind regards / Yours sincerely"}
+  translations: {en: "Kind regards / Yours sincerely", es: "Un saludo / Atentamente"}
   tags: [wortfamilie-schreiben]
   notes: |
     Standard closing of a formal letter or email, no comma after it, name on the next line.
@@ -95,31 +100,34 @@
   pos: phrase
   level: B2
   lemma: etwas wird großgeschrieben
-  translations: {en: "something is given top priority"}
+  translations: {en: "something is given top priority", es: "algo es lo primero, es una prioridad"}
   tags: [wortfamilie-schreiben]
   examples:
     - de: In unserem Verein wird Fairness großgeschrieben.
       en: Fair play is a top priority in our club.
+      es: En nuestro club el juego limpio es lo primero.
 
 - id: word.sich-etwas-hinter-die-ohren-schreiben
   type: word
   pos: phrase
   level: B2
   lemma: sich etwas hinter die Ohren schreiben
-  translations: {en: "to make sure you remember something (a lesson, a warning)"}
+  translations: {en: "to make sure you remember something (a lesson, a warning)", es: "grabarse algo (una lección, una advertencia)"}
   tags: [wortfamilie-schreiben]
   examples:
     - de: Das schreibst du dir hinter die Ohren!
       en: Don't you forget that!
+      es: "¡Que no se te olvide!"
 
 - id: word.schwarze-zahlen-schreiben
   type: word
   pos: phrase
   level: B2
   lemma: schwarze Zahlen schreiben
-  translations: {en: "to be in the black, to make a profit"}
+  translations: {en: "to be in the black, to make a profit", es: "tener números negros, tener beneficios"}
   tags: [wortfamilie-schreiben]
   notes: "Opposite: *rote Zahlen schreiben* / *in den roten Zahlen sein* (to make a loss)."
   examples:
     - de: Nach drei Jahren schreibt die Firma endlich schwarze Zahlen.
       en: After three years the company is finally in the black.
+      es: "Después de tres años, la empresa por fin tiene beneficios."

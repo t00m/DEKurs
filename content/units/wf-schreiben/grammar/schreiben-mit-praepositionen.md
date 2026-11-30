@@ -5,21 +5,28 @@ level: A2
 title:
   de: "schreiben: wem, was, an wen, worüber?"
   en: "schreiben: to whom, what, about what?"
+  es: "schreiben: ¿a quién, qué, sobre qué?"
 examples:
   - de: Ich schreibe dir eine Nachricht.
     en: I'm writing you a message.
+    es: Te escribo un mensaje.
   - de: Ich schreibe an den Trainer.
     en: I'm writing to the coach.
+    es: Le escribo al entrenador.
   - de: Sie schreibt einen Artikel über das Turnier.
     en: She is writing an article about the tournament.
+    es: Ella escribe un artículo sobre el torneo.
   - de: Er schreibt mit dem Kuli.
     en: He writes with a ballpoint pen.
+    es: Él escribe con bolígrafo.
   - de: Ich habe ihm gestern geschrieben.
     en: I wrote to him yesterday.
+    es: Le escribí ayer.
   - de: Das Wort steht auf der Tafel. Wer hat es an die Tafel geschrieben?
     en: The word is on the board. Who wrote it on the board?
+    es: "La palabra está en la pizarra. ¿Quién la ha escrito en la pizarra?"
 tables:
-  - title: {de: "schreiben + Ergänzung", en: "schreiben + complement"}
+  - title: {de: "schreiben + Ergänzung", en: "schreiben + complement", es: "schreiben + complemento"}
     columns: [Muster, Kasus, Beispiel]
     rows:
       - [jemandem schreiben, Dativ, Ich schreibe dir.]
@@ -30,7 +37,7 @@ tables:
       - [mit etwas schreiben, mit + Dativ, Ich schreibe mit dem Bleistift.]
       - [auf etwas schreiben, auf + Akkusativ, Schreib es auf den Zettel!]
       - [in etwas schreiben, in + Akkusativ, Ich schreibe es in mein Heft.]
-  - title: {de: "Zeitformen von schreiben", en: "Tenses of schreiben"}
+  - title: {de: "Zeitformen von schreiben", en: "Tenses of schreiben", es: Los tiempos de schreiben}
     columns: [Zeitform, ich, er / sie / es]
     rows:
       - [Präsens, schreibe, schreibt]

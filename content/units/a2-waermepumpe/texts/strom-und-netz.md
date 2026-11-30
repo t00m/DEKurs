@@ -5,6 +5,7 @@ level: B1
 title:
   de: Strom und Netz
   en: Electricity and the grid
+  es: La luz y la red eléctrica
 glossary:
   - noun.strom
   - noun.stromanbieter
@@ -42,16 +43,29 @@ translations:
     **Ms Klein:** Usually, yes. A heat pump needs a lot of electricity, so a cheap tariff is worth it.
     **Mr Becker:** Thank you very much! Could you briefly summarize today's arrangements by email?
     **Ms Klein:** Gladly. You'll get an email from me today.
+  es: |
+    **Sr. Becker:** ¿Quién informa a nuestra compañía eléctrica de la nueva calefacción: ustedes o nosotros?
+    **Sra. Klein:** A la compañía eléctrica la informan ustedes mismos. Nosotros nos encargamos del operador de la red.
+    **Sr. Becker:** ¿Ya está hecha el alta con el operador de la red?
+    **Sra. Klein:** Sí, ya está hecha.
+    **Sr. Becker:** ¿Cuándo se instala el nuevo contador de la luz?
+    **Sra. Klein:** El operador de la red se pondrá en contacto con ustedes. Normalmente tarda unas semanas.
+    **Sr. Becker:** ¿Cómo podemos solicitar una tarifa de luz más barata?
+    **Sra. Klein:** Pregunten a su compañía eléctrica por una tarifa para bomba de calor. Por la bomba de calor también pueden pagar un peaje de red reducido.
+    **Sr. Becker:** ¿Nos sale a cuenta?
+    **Sra. Klein:** Normalmente, sí. Una bomba de calor necesita mucha electricidad; por eso una tarifa barata sale a cuenta.
+    **Sr. Becker:** ¡Muchas gracias! ¿Podría resumir brevemente por correo lo que hemos acordado hoy?
+    **Sra. Klein:** Con mucho gusto. Hoy recibirán un correo mío.
 questions:
-  - prompt: {de: "Wer informiert den Stromanbieter?", en: "Who informs the electricity supplier?"}
+  - prompt: {de: "Wer informiert den Stromanbieter?", en: "Who informs the electricity supplier?", es: "¿Quién informa a la compañía eléctrica?"}
     answer: Familie Becker selbst.
-  - prompt: {de: "Worum kümmert sich die Firma?", en: "What does the company take care of?"}
+  - prompt: {de: "Worum kümmert sich die Firma?", en: "What does the company take care of?", es: "¿De qué se encarga la empresa?"}
     answer: Um den Netzbetreiber.
-  - prompt: {de: "Wer meldet sich wegen des Stromzählers?", en: "Who gets in touch about the electricity meter?"}
+  - prompt: {de: "Wer meldet sich wegen des Stromzählers?", en: "Who gets in touch about the electricity meter?", es: "¿Quién se pone en contacto por el contador de la luz?"}
     answer: Der Netzbetreiber.
-  - prompt: {de: "Warum lohnt sich ein günstiger Tarif?", en: "Why is a cheap tariff worth it?"}
+  - prompt: {de: "Warum lohnt sich ein günstiger Tarif?", en: "Why is a cheap tariff worth it?", es: "¿Por qué sale a cuenta una tarifa barata?"}
     answer: Eine Wärmepumpe braucht viel Strom.
-  - prompt: {de: "Was schickt Frau Klein heute noch?", en: "What will Ms Klein send today?"}
+  - prompt: {de: "Was schickt Frau Klein heute noch?", en: "What will Ms Klein send today?", es: "¿Qué va a mandar hoy la Sra. Klein?"}
     answer: Eine E-Mail mit den Absprachen.
 ---
 **Herr Becker:** Wer informiert unseren Stromanbieter über den Heizungstausch – Sie oder wir?

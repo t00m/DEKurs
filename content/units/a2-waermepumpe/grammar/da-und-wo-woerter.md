@@ -5,21 +5,28 @@ level: B1
 title:
   de: "darum, worum, darüber, worüber: da- und wo-Wörter"
   en: "darum, worum, darüber, worüber: da- and wo- compounds"
+  es: "darum, worum, darüber, worüber: compuestos con da- y wo-"
 examples:
   - de: Wer kümmert sich darum?
     en: Who takes care of that?
+    es: "¿Quién se encarga de eso?"
   - de: Wir kümmern uns um die Anmeldung beim Netzbetreiber.
     en: We take care of the registration with the grid operator.
+    es: Nosotros nos encargamos del alta con el operador de la red.
   - de: Worum müssen wir uns selbst kümmern?
     en: What do we have to take care of ourselves?
+    es: "¿De qué nos tenemos que encargar nosotros?"
   - de: Wir informieren den Stromanbieter darüber.
     en: We'll inform the electricity supplier about it.
+    es: Nosotros informamos de ello a la compañía eléctrica.
   - de: Wir warten noch darauf.
     en: We are still waiting for it.
+    es: Todavía lo estamos esperando.
   - de: Um wen kümmert sich Frau Klein?
     en: Who does Ms Klein look after?
+    es: "¿De quién se ocupa la Sra. Klein?"
 tables:
-  - title: {de: Verb mit Präposition, en: Verb with preposition}
+  - title: {de: Verb mit Präposition, en: Verb with preposition, es: Verbo con preposición}
     columns: [Verb, Frage (Sache), Antwort (Sache)]
     rows:
       - [sich kümmern um, "Worum?", darum]
@@ -27,7 +34,7 @@ tables:
       - [warten auf, "Worauf?", darauf]
       - [fragen nach, "Wonach?", danach]
       - [sprechen mit, "Womit?", damit]
-  - title: {de: Sachen und Personen, en: Things and people}
+  - title: {de: Sachen und Personen, en: Things and people, es: Cosas y personas}
     columns: [Sache, Person]
     rows:
       - ["Worum kümmert ihr euch?", "Um wen kümmert ihr euch?"]

@@ -7,7 +7,7 @@
   kind: cloze
   level: A2
   text: Ich hätte gern acht {{Scheiben}} Schinken.
-  translations: {en: I'd like eight slices of ham.}
+  translations: {en: I'd like eight slices of ham., es: Quería ocho lonchas de jamón.}
   items: [noun.scheibe, noun.schinken, grammar.mengenangaben]
 
 - id: exercise.a2-supermarkt-cloze-2
@@ -15,7 +15,7 @@
   kind: cloze
   level: A2
   text: Es sind jetzt 320 Gramm. Darf es ein bisschen {{mehr}} sein?
-  translations: {en: "It's 320 grams now. Is a little more all right?"}
+  translations: {en: "It's 320 grams now. Is a little more all right?", es: "Ahora son 320 gramos. ¿Le importa que sea un poco más?"}
   items: [word.darf-es-ein-bisschen-mehr-sein]
 
 - id: exercise.a2-supermarkt-cloze-3
@@ -23,14 +23,14 @@
   kind: cloze
   level: A2
   text: Können Sie den Käse bitte {{schneiden}}?
-  translations: {en: "Could you slice the cheese, please?"}
+  translations: {en: "Could you slice the cheese, please?", es: "¿Me podría cortar el queso, por favor?"}
   items: [verb.schneiden]
 
 - id: exercise.a2-supermarkt-choice-1
   type: exercise
   kind: choice
   level: A2
-  prompt: {de: "Die Verkäuferin fragt: „Wer ist dran?“ Was antworten Sie?", en: "The sales assistant asks: \"Who's next?\" What do you answer?"}
+  prompt: {de: "Die Verkäuferin fragt: „Wer ist dran?“ Was antworten Sie?", en: "The sales assistant asks: \"Who's next?\" What do you answer?", es: "La dependienta pregunta: «¿A quién le toca?». ¿Qué respondes?"}
   options: ["Ich glaube, ich.", "Ja, gern.", "Am Stück, bitte."]
   answer: 0
   items: [word.wer-ist-dran]
@@ -39,7 +39,7 @@
   type: exercise
   kind: free_text
   level: A2
-  prompt: {de: "Bestellen Sie an der Theke 200 Gramm Käse, geschnitten.", en: "Order 200 grams of cheese at the counter, sliced."}
+  prompt: {de: "Bestellen Sie an der Theke 200 Gramm Käse, geschnitten.", en: "Order 200 grams of cheese at the counter, sliced.", es: "Pide en el mostrador 200 gramos de queso, en lonchas."}
   model_answer: Ich hätte gern zweihundert Gramm Käse, geschnitten, bitte.
   items: [noun.theke, noun.gramm, word.geschnitten-oder-am-stueck]
 
@@ -49,7 +49,7 @@
   kind: cloze
   level: A2
   text: Ich bringe die leeren Flaschen {{zurück}}.
-  translations: {en: I'm taking the empty bottles back.}
+  translations: {en: I'm taking the empty bottles back., es: Devuelvo las botellas vacías.}
   items: [verb.zurueckbringen, grammar.trennbare-verben]
 
 - id: exercise.a2-supermarkt-cloze-5
@@ -57,7 +57,7 @@
   kind: cloze
   level: A2
   text: Den Pfandbon {{lösen}} Sie an der Kasse {{ein}}.
-  translations: {en: You redeem the deposit receipt at the checkout.}
+  translations: {en: You redeem the deposit receipt at the checkout., es: El vale de envases se canjea en la caja.}
   items: [verb.einloesen, grammar.trennbare-verben]
 
 - id: exercise.a2-supermarkt-cloze-6
@@ -65,14 +65,14 @@
   kind: cloze
   level: A2
   text: Entschuldigung, der {{Automat}} nimmt die Flasche nicht.
-  translations: {en: "Excuse me, the machine won't take the bottle."}
+  translations: {en: "Excuse me, the machine won't take the bottle.", es: "Perdone, la máquina no acepta la botella."}
   items: [noun.automat]
 
 - id: exercise.a2-supermarkt-choice-2
   type: exercise
   kind: choice
   level: A2
-  prompt: {de: "Was ist richtig?", en: "Which one is correct?"}
+  prompt: {de: "Was ist richtig?", en: "Which one is correct?", es: "¿Cuál es correcta?"}
   options: ["Ich habe die Flaschen zurückgebracht.", "Ich habe die Flaschen gezurückbracht.", "Ich habe die Flaschen zurückgebringt."]
   answer: 0
   items: [verb.zurueckbringen, grammar.trennbare-verben]
@@ -83,7 +83,7 @@
   kind: cloze
   level: A2
   text: Die Butter ist hier {{billiger|günstiger}} als im Bioladen.
-  translations: {en: The butter is cheaper here than in the organic shop.}
+  translations: {en: The butter is cheaper here than in the organic shop., es: Aquí la mantequilla es más barata que en la tienda ecológica.}
   items: [word.billig, word.als, grammar.komparativ]
 
 - id: exercise.a2-supermarkt-cloze-8
@@ -91,7 +91,7 @@
   kind: cloze
   level: A2
   text: Die Bio-Eier sind fast {{so}} billig {{wie}} die normalen Eier.
-  translations: {en: The organic eggs are almost as cheap as the normal eggs.}
+  translations: {en: The organic eggs are almost as cheap as the normal eggs., es: Los huevos ecológicos son casi tan baratos como los normales.}
   items: [word.so-wie, grammar.komparativ]
 
 - id: exercise.a2-supermarkt-cloze-9
@@ -99,14 +99,14 @@
   kind: cloze
   level: A2
   text: Der Bergkäse ist {{teurer}} als der Gouda.
-  translations: {en: The mountain cheese is more expensive than the Gouda.}
+  translations: {en: The mountain cheese is more expensive than the Gouda., es: El queso de montaña es más caro que el gouda.}
   items: [word.teuer, grammar.komparativ]
 
 - id: exercise.a2-supermarkt-choice-3
   type: exercise
   kind: choice
   level: A2
-  prompt: {de: "Welcher Kaffee ist am ___?", en: "Which coffee is the cheapest?"}
+  prompt: {de: "Welcher Kaffee ist am ___?", en: "Which coffee is the cheapest?", es: "¿Qué café es el más barato?"}
   options: [günstigsten, günstiger, günstig]
   answer: 0
   items: [word.guenstig, grammar.komparativ]
@@ -115,7 +115,7 @@
   type: exercise
   kind: choice
   level: A2
-  prompt: {de: "Der Käse ist ausverkauft. Was sagt die Mitarbeiterin?", en: "The cheese is sold out. What does the employee say?"}
+  prompt: {de: "Der Käse ist ausverkauft. Was sagt die Mitarbeiterin?", en: "The cheese is sold out. What does the employee say?", es: "El queso está agotado. ¿Qué dice la empleada?"}
   options: ["Einen Moment, ich sehe im Lager nach.", "Einen Moment, ich sehe im Lager an.", "Einen Moment, ich nachsehe im Lager."]
   answer: 0
   items: [verb.nachsehen, noun.lager]
@@ -124,7 +124,7 @@
   type: exercise
   kind: free_text
   level: A2
-  prompt: {de: "Vergleichen Sie zwei Preise: Die Milch kostet hier 1,09 €, im Bioladen 1,79 €.", en: "Compare two prices: the milk costs €1.09 here and €1.79 in the organic shop."}
+  prompt: {de: "Vergleichen Sie zwei Preise: Die Milch kostet hier 1,09 €, im Bioladen 1,79 €.", en: "Compare two prices: the milk costs €1.09 here and €1.79 in the organic shop.", es: "Compara dos precios: la leche cuesta 1,09 € aquí y 1,79 € en la tienda ecológica."}
   model_answer: Die Milch ist hier billiger als im Bioladen.
   items: [word.als, grammar.komparativ]
 
@@ -134,7 +134,7 @@
   kind: cloze
   level: A2
   text: Ich möchte die Milch {{umtauschen}}.
-  translations: {en: I'd like to exchange the milk.}
+  translations: {en: I'd like to exchange the milk., es: Quería cambiar la leche.}
   items: [verb.umtauschen, grammar.trennbare-verben]
 
 - id: exercise.a2-supermarkt-cloze-11
@@ -142,7 +142,7 @@
   kind: cloze
   level: A2
   text: Der Joghurt {{ist}} schon {{abgelaufen}}.
-  translations: {en: The yoghurt is already past its date.}
+  translations: {en: The yoghurt is already past its date., es: El yogur ya está caducado.}
   items: [verb.ablaufen, grammar.trennbare-verben]
 
 - id: exercise.a2-supermarkt-cloze-12
@@ -150,14 +150,14 @@
   kind: cloze
   level: A2
   text: Haben Sie den {{Kassenbon|Bon}} noch?
-  translations: {en: "Do you still have the receipt?"}
+  translations: {en: "Do you still have the receipt?", es: "¿Tiene todavía el tique?"}
   items: [noun.kassenbon, word.haben-sie-den-kassenbon-noch]
 
 - id: exercise.a2-supermarkt-choice-5
   type: exercise
   kind: choice
   level: A2
-  prompt: {de: "Das Brot hat grüne Flecken. Es ist …", en: "The bread has green spots. It is …"}
+  prompt: {de: "Das Brot hat grüne Flecken. Es ist …", en: "The bread has green spots. It is …", es: "El pan tiene manchas verdes. Está…"}
   options: [schimmelig, sauer, reduziert]
   answer: 0
   items: [word.schimmelig]
@@ -166,7 +166,7 @@
   type: exercise
   kind: choice
   level: A2
-  prompt: {de: "Eine Frau hat nur eine Sache. Sie haben einen vollen Wagen. Was sagen Sie?", en: "A woman has only one item. You have a full trolley. What do you say?"}
+  prompt: {de: "Eine Frau hat nur eine Sache. Sie haben einen vollen Wagen. Was sagen Sie?", en: "A woman has only one item. You have a full trolley. What do you say?", es: "Una mujer solo lleva una cosa. Tú tienes el carro lleno. ¿Qué dices?"}
   options: ["Gehen Sie ruhig vor.", "Wer ist dran?", "Das tut mir leid."]
   answer: 0
   items: [word.gehen-sie-ruhig-vor]
@@ -175,6 +175,6 @@
   type: exercise
   kind: free_text
   level: A2
-  prompt: {de: "Sie haben gestern Milch gekauft. Sie ist sauer. Erklären Sie das Problem an der Kasse.", en: "You bought milk yesterday. It has gone off. Explain the problem at the checkout."}
+  prompt: {de: "Sie haben gestern Milch gekauft. Sie ist sauer. Erklären Sie das Problem an der Kasse.", en: "You bought milk yesterday. It has gone off. Explain the problem at the checkout.", es: Ayer compraste leche. Se ha cortado. Explica el problema en la caja.}
   model_answer: Entschuldigung, ich habe gestern diese Milch gekauft. Sie ist schon sauer. Kann ich sie umtauschen?
   items: [word.sauer, verb.umtauschen]

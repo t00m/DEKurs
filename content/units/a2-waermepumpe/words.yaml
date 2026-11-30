@@ -6,50 +6,54 @@
   pos: adjective
   level: A2
   lemma: doppelt
-  translations: {en: "double, twice"}
+  translations: {en: "double, twice", es: "doble, dos veces"}
   examples:
     - de: Einige Teile kamen doppelt.
       en: Some parts came twice.
+      es: Algunas piezas llegaron dos veces.
 
 - id: word.per-e-mail
   type: word
   pos: phrase
   level: A2
   lemma: per E-Mail
-  translations: {en: by email}
+  translations: {en: by email, es: por correo (electrónico)}
   notes: "Also: *per Post* (by post), *per Lastschrift* (by direct debit)."
   examples:
     - de: Bitte schicken Sie uns alles per E-Mail.
       en: Please send us everything by email.
+      es: "Mándennos todo por correo, por favor."
 
 - id: word.die-unterlagen
   type: word
   pos: phrase
   level: B1
   lemma: die Unterlagen (Pl.)
-  translations: {en: "documents, paperwork"}
+  translations: {en: "documents, paperwork", es: "los documentos, los papeles"}
   notes: "Almost always plural: *Welche Unterlagen brauchen Sie?* (singular *die Unterlage* is rare in this meaning)."
   examples:
     - de: Welche Unterlagen brauchen wir für die KfW?
       en: Which documents do we need for the KfW?
+      es: "¿Qué documentos necesitamos para la KfW?"
 
 - id: word.beziehungsweise
   type: word
   pos: conjunction
   level: B1
   lemma: beziehungsweise (bzw.)
-  translations: {en: "or; or rather; respectively"}
+  translations: {en: "or; or rather; respectively", es: "o; o mejor dicho; respectivamente"}
   notes: "Very common in writing as *bzw.*: *aktualisieren bzw. einreichen* = update or (rather) submit."
   examples:
     - de: Wir zahlen per Lastschrift bzw. Überweisung.
       en: We pay by direct debit or rather by bank transfer.
+      es: "Pagamos por domiciliación o, mejor dicho, por transferencia."
 
 - id: word.wer-kuemmert-sich-darum
   type: word
   pos: phrase
   level: B1
   lemma: Wer kümmert sich darum?
-  translations: {en: "Who takes care of that?"}
+  translations: {en: "Who takes care of that?", es: "¿Quién se encarga de eso?"}
   notes: "Answer: *Ich kümmere mich darum.* / *Darum kümmern wir uns.*"
 
 - id: word.vollstaendig
@@ -57,22 +61,24 @@
   pos: adjective
   level: B1
   lemma: vollständig
-  translations: {en: "complete, full"}
+  translations: {en: "complete, full", es: completo}
   notes: "In everyday speech also *komplett*."
   examples:
     - de: Wir brauchen den vollständigen Vertrag.
       en: We need the complete contract.
+      es: Necesitamos el contrato completo.
 
 - id: word.ab-wann
   type: word
   pos: phrase
   level: A2
   lemma: Ab wann …?
-  translations: {en: "From when …? Starting when …?"}
+  translations: {en: "From when …? Starting when …?", es: "¿Desde cuándo…? ¿A partir de cuándo…?"}
   notes: "*Ab wann läuft der Vertrag?* — *Ab dem ersten Dezember.* Compare *seit wann* (since when, for something that has already started)."
   examples:
     - de: Ab wann läuft der Wartungsvertrag?
       en: From when does the maintenance contract run?
+      es: "¿Desde cuándo está vigente el contrato de mantenimiento?"
 
 - id: word.guenstig
   type: word
@@ -80,18 +86,19 @@
   level: A2
   lemma: günstig
   comparison: {comparative: günstiger, superlative: am günstigsten}
-  translations: {en: "cheap, inexpensive, good value"}
+  translations: {en: "cheap, inexpensive, good value", es: "barato, económico, asequible"}
   notes: "*günstig* sounds more positive than *billig* (which can mean poor quality)."
   examples:
     - de: Gibt es einen günstigeren Tarif?
       en: Is there a cheaper tariff?
+      es: "¿Hay alguna tarifa más barata?"
 
 - id: word.ist-das-schon-erledigt
   type: word
   pos: phrase
   level: B1
   lemma: Ist das schon erledigt?
-  translations: {en: "Has that already been done?"}
+  translations: {en: "Has that already been done?", es: "¿Eso ya está hecho?"}
   notes: "Answers: *Ja, das ist schon erledigt.* / *Nein, noch nicht.*"
 
 - id: word.lohnt-sich-das
@@ -99,5 +106,5 @@
   pos: phrase
   level: B1
   lemma: Lohnt sich das?
-  translations: {en: "Is it worth it?"}
+  translations: {en: "Is it worth it?", es: "¿Merece la pena?"}
   notes: "Answers: *Ja, das lohnt sich.* / *Nein, das lohnt sich nicht.*"

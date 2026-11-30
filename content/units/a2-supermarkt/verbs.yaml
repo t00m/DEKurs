@@ -12,10 +12,11 @@
   present: {ich: schneide, du: schneidest, er: schneidet, wir: schneiden, ihr: schneidet, sie: schneiden}
   irregular: true
   governs: akk
-  translations: {en: "to cut, to slice"}
+  translations: {en: "to cut, to slice", es: cortar}
   examples:
     - de: Können Sie den Käse bitte schneiden?
       en: Could you slice the cheese, please?
+      es: "¿Me podría cortar el queso, por favor?"
 
 - id: verb.wiegen
   type: verb
@@ -26,10 +27,11 @@
   praeteritum: wog
   present: {ich: wiege, du: wiegst, er: wiegt, wir: wiegen, ihr: wiegt, sie: wiegen}
   irregular: true
-  translations: {en: to weigh}
+  translations: {en: to weigh, es: pesar}
   examples:
     - de: Das Obst müssen Sie selbst wiegen.
       en: You have to weigh the fruit yourself.
+      es: La fruta la tiene que pesar usted mismo.
 
 - id: verb.zurueckbringen
   type: verb
@@ -42,10 +44,11 @@
   present: {ich: bringe zurück, du: bringst zurück, er: bringt zurück, wir: bringen zurück, ihr: bringt zurück, sie: bringen zurück}
   irregular: true
   governs: akk
-  translations: {en: "to bring back, to take back"}
+  translations: {en: "to bring back, to take back", es: "devolver, llevar de vuelta"}
   examples:
     - de: Ich bringe die leeren Flaschen zurück.
       en: I'm taking the empty bottles back.
+      es: Devuelvo las botellas vacías.
 
 - id: verb.einloesen
   type: verb
@@ -58,10 +61,11 @@
   present: {ich: löse ein, du: löst ein, er: löst ein, wir: lösen ein, ihr: löst ein, sie: lösen ein}
   irregular: false
   governs: akk
-  translations: {en: "to redeem, to cash in (a voucher or receipt)"}
+  translations: {en: "to redeem, to cash in (a voucher or receipt)", es: "canjear, cobrar (un vale o tique)"}
   examples:
     - de: Den Pfandbon lösen Sie an der Kasse ein.
       en: You redeem the deposit receipt at the checkout.
+      es: El vale de envases se canjea en la caja.
 
 - id: verb.vergleichen
   type: verb
@@ -73,10 +77,11 @@
   present: {ich: vergleiche, du: vergleichst, er: vergleicht, wir: vergleichen, ihr: vergleicht, sie: vergleichen}
   irregular: true
   governs: akk
-  translations: {en: to compare}
+  translations: {en: to compare, es: comparar}
   examples:
     - de: Ich vergleiche immer die Preise.
       en: I always compare the prices.
+      es: Siempre comparo los precios.
 
 - id: verb.sparen
   type: verb
@@ -87,10 +92,11 @@
   praeteritum: sparte
   present: {ich: spare, du: sparst, er: spart, wir: sparen, ihr: spart, sie: sparen}
   irregular: false
-  translations: {en: to save (money)}
+  translations: {en: to save (money), es: ahorrar}
   examples:
     - de: Mit der Kundenkarte sparen wir Geld.
       en: We save money with the loyalty card.
+      es: Con la tarjeta de cliente ahorramos dinero.
 
 - id: verb.nachsehen
   type: verb
@@ -102,11 +108,12 @@
   praeteritum: sah nach
   present: {ich: sehe nach, du: siehst nach, er: sieht nach, wir: sehen nach, ihr: seht nach, sie: sehen nach}
   irregular: true
-  translations: {en: "to have a look, to check"}
+  translations: {en: "to have a look, to check", es: "mirar, comprobar"}
   notes: "*nachschauen* means the same and is common in southern Germany."
   examples:
     - de: Einen Moment, ich sehe im Lager nach.
       en: Just a moment, I'll check in the stockroom.
+      es: "Un momento, voy a mirar en el almacén."
 
 - id: verb.umtauschen
   type: verb
@@ -119,10 +126,11 @@
   present: {ich: tausche um, du: tauschst um, er: tauscht um, wir: tauschen um, ihr: tauscht um, sie: tauschen um}
   irregular: false
   governs: akk
-  translations: {en: "to exchange (a product)"}
+  translations: {en: "to exchange (a product)", es: cambiar (un producto)}
   examples:
     - de: Kann ich die Milch umtauschen?
       en: Can I exchange the milk?
+      es: "¿Puedo cambiar la leche?"
 
 - id: verb.ablaufen
   type: verb
@@ -134,11 +142,12 @@
   praeteritum: lief ab
   present: {ich: laufe ab, du: läufst ab, er: läuft ab, wir: laufen ab, ihr: lauft ab, sie: laufen ab}
   irregular: true
-  translations: {en: "to expire, to run out"}
+  translations: {en: "to expire, to run out", es: "caducar, vencer"}
   notes: "*Der Joghurt ist abgelaufen* — the yoghurt is past its best-before date."
   examples:
     - de: Der Joghurt ist schon abgelaufen.
       en: The yoghurt is already past its date.
+      es: El yogur ya está caducado.
 
 - id: verb.scannen
   type: verb
@@ -150,7 +159,8 @@
   present: {ich: scanne, du: scannst, er: scannt, wir: scannen, ihr: scannt, sie: scannen}
   irregular: false
   governs: akk
-  translations: {en: to scan}
+  translations: {en: to scan, es: escanear}
   examples:
     - de: Der Automat scannt die Flasche nicht.
       en: The machine doesn't scan the bottle.
+      es: La máquina no escanea la botella.

@@ -5,6 +5,7 @@ level: B1
 title:
   de: Vertrag und Raten
   en: Contract and instalments
+  es: Contrato y cuotas
 glossary:
   - noun.vertrag
   - noun.wartungsvertrag
@@ -30,16 +31,27 @@ translations:
     **Ms Klein:** Of course. It has 40 pages. I'll send it to you today.
     **Mr Becker:** From when does the maintenance contract run?
     **Ms Klein:** From the handover. The first service is in two years.
+  es: |
+    **Sr. Becker:** ¿Qué fecha de recepción cuenta oficialmente? ¿Hay un acta de recepción?
+    **Sra. Klein:** Sí. Usted y el instalador firmaron el acta de recepción el último día. Esa fecha es la que cuenta.
+    **Sr. Becker:** ¿La primera cuota se cobra el 5 de enero?
+    **Sra. Klein:** Exacto. La cuota se carga siempre en su cuenta el día cinco del mes.
+    **Sr. Becker:** ¿Y de cuánto es la cuota?
+    **Sra. Klein:** De 189,50 euros al mes.
+    **Sr. Becker:** Solo tenemos una parte del contrato. ¿Nos podría mandar en PDF el contrato completo y firmado?
+    **Sra. Klein:** Por supuesto. Tiene 40 páginas. Se lo mando hoy.
+    **Sr. Becker:** ¿Desde cuándo está vigente el contrato de mantenimiento?
+    **Sra. Klein:** Desde la recepción. El primer mantenimiento es dentro de dos años.
 questions:
-  - prompt: {de: "Welches Datum gilt offiziell?", en: "Which date officially counts?"}
+  - prompt: {de: "Welches Datum gilt offiziell?", en: "Which date officially counts?", es: "¿Qué fecha cuenta oficialmente?"}
     answer: Das Datum im Abnahmeprotokoll, der letzte Tag der Arbeiten.
-  - prompt: {de: "Wann wird die Rate abgebucht?", en: "When is the instalment debited?"}
+  - prompt: {de: "Wann wird die Rate abgebucht?", en: "When is the instalment debited?", es: "¿Cuándo se cobra la cuota?"}
     answer: Immer am Fünften des Monats.
-  - prompt: {de: "Wie hoch ist die Rate?", en: "How much is the instalment?"}
+  - prompt: {de: "Wie hoch ist die Rate?", en: "How much is the instalment?", es: "¿De cuánto es la cuota?"}
     answer: 189,50 Euro im Monat.
-  - prompt: {de: "Wie viele Seiten hat der Vertrag?", en: "How many pages does the contract have?"}
+  - prompt: {de: "Wie viele Seiten hat der Vertrag?", en: "How many pages does the contract have?", es: "¿Cuántas páginas tiene el contrato?"}
     answer: Vierzig Seiten.
-  - prompt: {de: "Ab wann läuft der Wartungsvertrag?", en: "From when does the maintenance contract run?"}
+  - prompt: {de: "Ab wann läuft der Wartungsvertrag?", en: "From when does the maintenance contract run?", es: "¿Desde cuándo está vigente el contrato de mantenimiento?"}
     answer: Ab der Abnahme.
 ---
 **Herr Becker:** Welches Abnahmedatum gilt offiziell, und gibt es ein Abnahmeprotokoll?

@@ -8,12 +8,13 @@
   lemma: Kugelschreiber
   gender: m
   plural: Kugelschreiber
-  translations: {en: ballpoint pen}
+  translations: {en: ballpoint pen, es: "bolígrafo, boli"}
   tags: [wortfamilie-schreiben]
   notes: "Everyday word: *der Kuli* (pl. *die Kulis*). Also *der Stift* (pen, pencil)."
   examples:
     - de: Hast du mal einen Kuli für mich?
       en: Have you got a pen for me?
+      es: "¿Tienes un boli?"
 
 - id: noun.schreibtisch
   type: noun
@@ -21,11 +22,12 @@
   lemma: Schreibtisch
   gender: m
   plural: Schreibtische
-  translations: {en: desk}
+  translations: {en: desk, es: escritorio}
   tags: [wortfamilie-schreiben]
   examples:
     - de: Der Laptop liegt auf dem Schreibtisch.
       en: The laptop is on the desk.
+      es: El portátil está en el escritorio.
 
 - id: noun.unterschrift
   type: noun
@@ -33,12 +35,13 @@
   lemma: Unterschrift
   gender: f
   plural: Unterschriften
-  translations: {en: signature}
+  translations: {en: signature, es: firma}
   tags: [wortfamilie-schreiben]
   notes: "From *unterschreiben*. On forms: *Ort, Datum, Unterschrift*."
   examples:
     - de: Hier fehlt noch Ihre Unterschrift.
       en: Your signature is still missing here.
+      es: Aquí todavía falta su firma.
 
 - id: noun.beschreibung
   type: noun
@@ -46,12 +49,13 @@
   lemma: Beschreibung
   gender: f
   plural: Beschreibungen
-  translations: {en: description}
+  translations: {en: description, es: descripción}
   tags: [wortfamilie-schreiben]
   notes: "From *beschreiben*. *Stellenbeschreibung* = job description; *Produktbeschreibung* = product description."
   examples:
     - de: Die Beschreibung im Internet war sehr gut.
       en: The description on the internet was very good.
+      es: La descripción en internet era muy buena.
 
 - id: noun.schrift
   type: noun
@@ -59,12 +63,13 @@
   lemma: Schrift
   gender: f
   plural: Schriften
-  translations: {en: "writing, handwriting; script; font"}
+  translations: {en: "writing, handwriting; script; font", es: "escritura, letra; alfabeto; tipo de letra"}
   tags: [wortfamilie-schreiben]
   notes: "*die lateinische / kyrillische Schrift* (alphabet), *eine schöne Schrift haben* (nice handwriting), *die Schriftart* (font). *in Schrift und Wort* = written and spoken."
   examples:
     - de: Deine Schrift kann ich nicht lesen.
       en: I can't read your handwriting.
+      es: No entiendo tu letra.
 
 - id: noun.handschrift
   type: noun
@@ -72,11 +77,12 @@
   lemma: Handschrift
   gender: f
   plural: Handschriften
-  translations: {en: "handwriting; manuscript"}
+  translations: {en: "handwriting; manuscript", es: "letra (a mano); manuscrito"}
   tags: [wortfamilie-schreiben]
   examples:
     - de: Bitte in Druckschrift, nicht in Handschrift.
       en: Please in block capitals, not in handwriting.
+      es: "En mayúsculas, por favor, no a mano."
 
 - id: noun.ueberschrift
   type: noun
@@ -84,11 +90,12 @@
   lemma: Überschrift
   gender: f
   plural: Überschriften
-  translations: {en: "heading, headline, title"}
+  translations: {en: "heading, headline, title", es: "título, titular, encabezado"}
   tags: [wortfamilie-schreiben]
   examples:
     - de: Lesen Sie zuerst die Überschrift.
       en: Read the heading first.
+      es: Lee primero el título.
 
 - id: noun.zeitschrift
   type: noun
@@ -96,12 +103,13 @@
   lemma: Zeitschrift
   gender: f
   plural: Zeitschriften
-  translations: {en: magazine}
+  translations: {en: magazine, es: revista}
   tags: [wortfamilie-schreiben]
   notes: "*die Zeitung* = newspaper; *die Zeitschrift* = magazine."
   examples:
     - de: Im Wartezimmer liegen viele Zeitschriften.
       en: There are lots of magazines in the waiting room.
+      es: En la sala de espera hay muchas revistas.
 
 - id: noun.schreibfehler
   type: noun
@@ -109,12 +117,13 @@
   lemma: Schreibfehler
   gender: m
   plural: Schreibfehler
-  translations: {en: "spelling mistake, typo"}
+  translations: {en: "spelling mistake, typo", es: "error de escritura, errata"}
   tags: [wortfamilie-schreiben]
   notes: "In typing also *der Tippfehler*."
   examples:
     - de: In der E-Mail sind zwei Schreibfehler.
       en: There are two typos in the email.
+      es: En el correo hay dos erratas.
 
 - id: noun.krankschreibung
   type: noun
@@ -122,12 +131,13 @@
   lemma: Krankschreibung
   gender: f
   plural: Krankschreibungen
-  translations: {en: sick note}
+  translations: {en: sick note, es: "baja médica, justificante médico"}
   tags: [wortfamilie-schreiben]
   notes: "Official: *die Arbeitsunfähigkeitsbescheinigung (AU)*. Since 2023 employers usually get it electronically (*eAU*)."
   examples:
     - de: Ich brauche eine Krankschreibung für die Schule.
       en: I need a sick note for school.
+      es: Necesito un justificante médico para el colegio.
 
 - id: noun.schreiben
   type: noun
@@ -135,12 +145,13 @@
   lemma: Schreiben
   gender: n
   plural: Schreiben
-  translations: {en: "letter (formal), document; writing"}
+  translations: {en: "letter (formal), document; writing", es: "escrito, carta (formal); escritura"}
   tags: [wortfamilie-schreiben]
   notes: "Infinitive used as a noun. 1. the activity: *Lesen und Schreiben*. 2. a formal letter: *Ihr Schreiben vom 3. Mai* (your letter of 3 May)."
   examples:
     - de: Vielen Dank für Ihr Schreiben vom 12. November.
       en: Thank you for your letter of 12 November.
+      es: Gracias por su carta del 12 de noviembre.
 
 # --- B1 ------------------------------------------------------------------------
 - id: noun.rechtschreibung
@@ -149,12 +160,13 @@
   lemma: Rechtschreibung
   gender: f
   plural: null
-  translations: {en: "spelling, orthography"}
+  translations: {en: "spelling, orthography", es: ortografía}
   tags: [wortfamilie-schreiben]
   notes: "*recht* = right/correct + *Schreibung*. *die neue Rechtschreibung* = the 1996 spelling reform."
   examples:
     - de: Achte bitte auf die Rechtschreibung.
       en: Please pay attention to the spelling.
+      es: "Cuida la ortografía, por favor."
 
 - id: noun.schreibweise
   type: noun
@@ -162,11 +174,12 @@
   lemma: Schreibweise
   gender: f
   plural: Schreibweisen
-  translations: {en: "spelling (of a word), way of writing"}
+  translations: {en: "spelling (of a word), way of writing", es: "grafía, forma de escribir (una palabra)"}
   tags: [wortfamilie-schreiben]
   examples:
     - de: Für „Portemonnaie“ gibt es zwei Schreibweisen.
       en: There are two spellings of "Portemonnaie".
+      es: "«Portemonnaie» se puede escribir de dos maneras."
 
 - id: noun.anschrift
   type: noun
@@ -174,12 +187,13 @@
   lemma: Anschrift
   gender: f
   plural: Anschriften
-  translations: {en: "address (postal)"}
+  translations: {en: "address (postal)", es: "dirección (postal), señas"}
   tags: [wortfamilie-schreiben]
   notes: "Formal word for *die Adresse*, typical on forms."
   examples:
     - de: "Bitte geben Sie Ihre Anschrift an."
       en: Please state your address.
+      es: "Indique su dirección, por favor."
 
 - id: noun.vorschrift
   type: noun
@@ -187,12 +201,13 @@
   lemma: Vorschrift
   gender: f
   plural: Vorschriften
-  translations: {en: "rule, regulation"}
+  translations: {en: "rule, regulation", es: "norma, reglamento"}
   tags: [wortfamilie-schreiben]
   notes: "From *vorschreiben*. *Dienst nach Vorschrift* = work-to-rule. *Das ist Vorschrift.* = Those are the rules."
   examples:
     - de: In der Halle sind Straßenschuhe laut Vorschrift verboten.
       en: According to the rules, outdoor shoes are not allowed in the hall.
+      es: "Según el reglamento, en el pabellón no se puede entrar con zapatos de calle."
 
 - id: noun.mitschrift
   type: noun
@@ -200,11 +215,12 @@
   lemma: Mitschrift
   gender: f
   plural: Mitschriften
-  translations: {en: "notes (taken in a class or meeting)"}
+  translations: {en: "notes (taken in a class or meeting)", es: apuntes (de una clase o reunión)}
   tags: [wortfamilie-schreiben]
   examples:
     - de: Kannst du mir deine Mitschrift schicken?
       en: Can you send me your notes?
+      es: "¿Me mandas tus apuntes?"
 
 - id: noun.abschrift
   type: noun
@@ -212,12 +228,13 @@
   lemma: Abschrift
   gender: f
   plural: Abschriften
-  translations: {en: "copy (of a document)"}
+  translations: {en: "copy (of a document)", es: copia (de un documento)}
   tags: [wortfamilie-schreiben]
   notes: "*beglaubigte Abschrift* = certified copy. Today often *die Kopie*."
   examples:
     - de: Bitte schicken Sie eine beglaubigte Abschrift Ihres Zeugnisses.
       en: Please send a certified copy of your certificate.
+      es: "Envíe una copia compulsada de su título, por favor."
 
 - id: noun.einschreiben
   type: noun
@@ -225,12 +242,13 @@
   lemma: Einschreiben
   gender: n
   plural: Einschreiben
-  translations: {en: registered letter}
+  translations: {en: registered letter, es: carta certificada}
   tags: [wortfamilie-schreiben]
   notes: "*etwas per Einschreiben schicken*. *Einschreiben mit Rückschein* = with proof of delivery."
   examples:
     - de: Die Kündigung schicke ich per Einschreiben.
       en: I'll send the notice of termination by registered mail.
+      es: Mando la baja por carta certificada.
 
 - id: noun.lastschrift
   type: noun
@@ -238,12 +256,13 @@
   lemma: Lastschrift
   gender: f
   plural: Lastschriften
-  translations: {en: direct debit}
+  translations: {en: direct debit, es: "domiciliación bancaria, adeudo directo"}
   tags: [wortfamilie-schreiben]
   notes: "*das SEPA-Lastschriftmandat* = direct debit mandate (clubs, gyms, phone contracts). *per Lastschrift bezahlen*."
   examples:
     - de: Der Vereinsbeitrag wird per Lastschrift eingezogen.
       en: The club fee is collected by direct debit.
+      es: La cuota del club se cobra por domiciliación bancaria.
 
 - id: noun.schriftsteller
   type: noun
@@ -251,11 +270,12 @@
   lemma: Schriftsteller
   gender: m
   plural: Schriftsteller
-  translations: {en: writer}
+  translations: {en: writer, es: escritor}
   tags: [wortfamilie-schreiben]
   examples:
     - de: Thomas Mann ist ein berühmter Schriftsteller.
       en: Thomas Mann is a famous writer.
+      es: Thomas Mann es un escritor famoso.
 
 - id: noun.schriftstellerin
   type: noun
@@ -263,7 +283,7 @@
   lemma: Schriftstellerin
   gender: f
   plural: Schriftstellerinnen
-  translations: {en: "writer (female)"}
+  translations: {en: "writer (female)", es: escritora}
   tags: [wortfamilie-schreiben]
 
 # --- B2 ------------------------------------------------------------------------
@@ -273,11 +293,12 @@
   lemma: Ausschreibung
   gender: f
   plural: Ausschreibungen
-  translations: {en: "job advertisement; call for tenders"}
+  translations: {en: "job advertisement; call for tenders", es: "oferta de empleo; licitación, concurso"}
   tags: [wortfamilie-schreiben]
   examples:
     - de: Unsere Firma hat an der Ausschreibung teilgenommen.
       en: Our company took part in the call for tenders.
+      es: Nuestra empresa se presentó a la licitación.
 
 - id: noun.gutschrift
   type: noun
@@ -285,9 +306,10 @@
   lemma: Gutschrift
   gender: f
   plural: Gutschriften
-  translations: {en: "credit; credit note"}
+  translations: {en: "credit; credit note", es: "abono; nota de abono"}
   tags: [wortfamilie-schreiben]
   notes: "From *gutschreiben*. Opposite of *die Lastschrift*. In invoicing: *Rechnung* ↔ *Gutschrift*."
   examples:
     - de: Sie bekommen eine Gutschrift über 20 Euro.
       en: You'll get a credit note for 20 euros.
+      es: Recibe un abono de 20 euros.

@@ -6,6 +6,7 @@ tags: [fictional-contact-data]
 title:
   de: Zu viel Material
   en: Too much material
+  es: Demasiado material
 glossary:
   - noun.waermepumpe
   - noun.heizung
@@ -38,16 +39,32 @@ translations:
     **Ms Klein:** That one doesn't work any more. Please use the new one.
     **Mr Becker:** All right. I'll send you everything by email today.
     **Ms Klein:** Thank you! Then a forwarding company will call you and arrange a date for the collection.
+  es: |
+    **Sra. Klein:** ¡Buenos días, señor Becker! Soy la señora Klein, del servicio de atención al cliente. ¿Qué tal funciona la nueva bomba de calor?
+    **Sr. Becker:** ¡Buenos días, señora Klein! Muy bien, gracias. La calefacción lleva una semana funcionando sin problemas.
+    **Sra. Klein:** Me alegro. ¿Tiene alguna pregunta?
+    **Sr. Becker:** Sí. En la segunda entrega nos llegaron algunas piezas dos veces.
+    **Sra. Klein:** Ah, entiendo. Entonces, por supuesto, recogemos el material.
+    **Sr. Becker:** ¿Cuándo se recoge el material?
+    **Sra. Klein:** Yo me encargo. ¿Me puede mandar primero los albaranes y unas fotos?
+    **Sr. Becker:** Claro. ¿A qué dirección de correo se los mando?
+    **Sra. Klein:** A service@example.com.
+    **Sr. Becker:** Ya mandamos un correo, pero rebotó.
+    **Sra. Klein:** ¿Qué dirección usaron?
+    **Sr. Becker:** La dirección de la primera carta.
+    **Sra. Klein:** Esa ya no funciona. Use la nueva, por favor.
+    **Sr. Becker:** De acuerdo. Hoy le mando todo por correo.
+    **Sra. Klein:** ¡Gracias! Luego le llamará una empresa de transporte para acordar una fecha de recogida.
 questions:
-  - prompt: {de: "Wie funktioniert die neue Wärmepumpe?", en: "How is the new heat pump working?"}
+  - prompt: {de: "Wie funktioniert die neue Wärmepumpe?", en: "How is the new heat pump working?", es: "¿Qué tal funciona la nueva bomba de calor?"}
     answer: Sehr gut. Die Heizung läuft seit einer Woche ohne Probleme.
-  - prompt: {de: "Was ist bei der zweiten Lieferung passiert?", en: "What happened with the second delivery?"}
+  - prompt: {de: "Was ist bei der zweiten Lieferung passiert?", en: "What happened with the second delivery?", es: "¿Qué pasó con la segunda entrega?"}
     answer: Einige Teile kamen doppelt.
-  - prompt: {de: "Was soll Herr Becker schicken?", en: "What should Mr Becker send?"}
+  - prompt: {de: "Was soll Herr Becker schicken?", en: "What should Mr Becker send?", es: "¿Qué debe mandar el Sr. Becker?"}
     answer: Die Lieferreferenzen und ein paar Fotos.
-  - prompt: {de: "Warum kam die erste E-Mail zurück?", en: "Why did the first email bounce?"}
+  - prompt: {de: "Warum kam die erste E-Mail zurück?", en: "Why did the first email bounce?", es: "¿Por qué rebotó el primer correo?"}
     answer: Die alte Adresse funktioniert nicht mehr.
-  - prompt: {de: "Wer holt das Material ab?", en: "Who collects the material?"}
+  - prompt: {de: "Wer holt das Material ab?", en: "Who collects the material?", es: "¿Quién recoge el material?"}
     answer: Eine Spedition.
 ---
 **Frau Klein:** Guten Morgen, Herr Becker! Hier ist Frau Klein von der Kundenbetreuung. Wie funktioniert die neue Wärmepumpe?

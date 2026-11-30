@@ -7,7 +7,7 @@
   kind: cloze
   level: B1
   text: Wann wird das Material {{abgeholt}}?
-  translations: {en: "When will the material be collected?"}
+  translations: {en: "When will the material be collected?", es: "¿Cuándo se recoge el material?"}
   items: [verb.abholen, noun.material, grammar.passiv-praesens]
 
 - id: exercise.a2-waermepumpe-cloze-2
@@ -15,7 +15,7 @@
   kind: cloze
   level: A2
   text: Bei der zweiten Lieferung kamen einige Teile {{doppelt}}.
-  translations: {en: "With the second delivery some parts came twice."}
+  translations: {en: "With the second delivery some parts came twice.", es: En la segunda entrega algunas piezas llegaron dos veces.}
   items: [word.doppelt, noun.lieferung]
 
 - id: exercise.a2-waermepumpe-cloze-3
@@ -23,14 +23,14 @@
   kind: cloze
   level: A2
   text: Unsere E-Mail {{kam}} zurück. Welche Adresse {{funktioniert}}?
-  translations: {en: "Our email bounced. Which address works?"}
+  translations: {en: "Our email bounced. Which address works?", es: "Nuestro correo ha rebotado. ¿Qué dirección funciona?"}
   items: [verb.zurueckkommen, verb.funktionieren, noun.e-mail]
 
 - id: exercise.a2-waermepumpe-choice-1
   type: exercise
   kind: choice
   level: A2
-  prompt: {de: "„Unsere E-Mail kam zurück.“ Was bedeutet das?", en: "\"Unsere E-Mail kam zurück.\" What does it mean?"}
+  prompt: {de: "„Unsere E-Mail kam zurück.“ Was bedeutet das?", en: "\"Unsere E-Mail kam zurück.\" What does it mean?", es: "«Unsere E-Mail kam zurück.» ¿Qué significa?"}
   options: ["Our email bounced.", "Our email arrived.", "We got an answer to our email."]
   answer: 0
   items: [verb.zurueckkommen]
@@ -41,7 +41,7 @@
   kind: cloze
   level: B1
   text: Bitte stellen Sie die Rechnung {{auf}} meine Frau {{aus}}.
-  translations: {en: "Please make out the invoice in my wife's name."}
+  translations: {en: "Please make out the invoice in my wife's name.", es: "Haga la factura a nombre de mi mujer, por favor."}
   items: [verb.ausstellen, noun.rechnung]
 
 - id: exercise.a2-waermepumpe-cloze-5
@@ -49,7 +49,7 @@
   kind: cloze
   level: B1
   text: Wer kümmert sich {{darum|drum}}?
-  translations: {en: "Who takes care of that?"}
+  translations: {en: "Who takes care of that?", es: "¿Quién se encarga de eso?"}
   items: [word.wer-kuemmert-sich-darum, grammar.da-und-wo-woerter]
 
 - id: exercise.a2-waermepumpe-cloze-6
@@ -57,14 +57,14 @@
   kind: cloze
   level: B1
   text: Wir kümmern {{uns}} um die Anmeldung.
-  translations: {en: "We'll take care of the registration."}
+  translations: {en: "We'll take care of the registration.", es: Nosotros nos encargamos del alta.}
   items: [verb.sich-kuemmern, noun.anmeldung]
 
 - id: exercise.a2-waermepumpe-choice-2
   type: exercise
   kind: choice
   level: B1
-  prompt: {de: "Kümmern Sie sich um die Unterlagen? – Ja, wir kümmern uns ___.", en: "Will you take care of the documents? – Yes, we'll take care of ___."}
+  prompt: {de: "Kümmern Sie sich um die Unterlagen? – Ja, wir kümmern uns ___.", en: "Will you take care of the documents? – Yes, we'll take care of ___.", es: "¿Se encargan ustedes de los documentos? – Sí, nos encargamos ___."}
   options: [darum, worum, um sie]
   answer: 0
   items: [grammar.da-und-wo-woerter, verb.sich-kuemmern]
@@ -74,14 +74,14 @@
   kind: cloze
   level: B1
   text: Welche Unterlagen müssen wir bei der KfW {{einreichen}}?
-  translations: {en: "Which documents do we have to submit to the KfW?"}
+  translations: {en: "Which documents do we have to submit to the KfW?", es: "¿Qué documentos tenemos que presentar a la KfW?"}
   items: [verb.einreichen, word.die-unterlagen]
 
 - id: exercise.a2-waermepumpe-write-1
   type: exercise
   kind: free_text
   level: B1
-  prompt: {de: "Fragen Sie, wann Sie die Schlussrechnung bekommen.", en: "Ask when you will get the final invoice."}
+  prompt: {de: "Fragen Sie, wann Sie die Schlussrechnung bekommen.", en: "Ask when you will get the final invoice.", es: Pregunta cuándo recibiréis la factura final.}
   model_answer: Wann bekommen wir die Schlussrechnung?
   items: [noun.schlussrechnung, verb.bekommen]
 
@@ -91,7 +91,7 @@
   kind: cloze
   level: B1
   text: Welches Abnahmedatum {{gilt}} offiziell?
-  translations: {en: "Which acceptance date officially counts?"}
+  translations: {en: "Which acceptance date officially counts?", es: "¿Qué fecha de recepción cuenta oficialmente?"}
   items: [verb.gelten, noun.abnahme]
 
 - id: exercise.a2-waermepumpe-cloze-9
@@ -99,14 +99,14 @@
   kind: cloze
   level: B1
   text: Die erste Rate {{wird}} am 5. Januar {{abgebucht}}.
-  translations: {en: "The first instalment will be debited on 5 January."}
+  translations: {en: "The first instalment will be debited on 5 January.", es: La primera cuota se cobra el 5 de enero.}
   items: [verb.abbuchen, noun.rate, grammar.passiv-praesens]
 
 - id: exercise.a2-waermepumpe-choice-3
   type: exercise
   kind: choice
   level: B1
-  prompt: {de: "Partizip II von „abbuchen“?", en: "Past participle of \"abbuchen\"?"}
+  prompt: {de: "Partizip II von „abbuchen“?", en: "Past participle of \"abbuchen\"?", es: "¿Participio de «abbuchen»?"}
   options: [abgebucht, abbucht, gebucht ab]
   answer: 0
   items: [verb.abbuchen]
@@ -116,7 +116,7 @@
   kind: cloze
   level: B1
   text: Können Sie uns den {{vollständigen|kompletten}} Vertrag als PDF schicken?
-  translations: {en: "Can you send us the complete contract as a PDF?"}
+  translations: {en: "Can you send us the complete contract as a PDF?", es: "¿Nos puede mandar el contrato completo en PDF?"}
   items: [word.vollstaendig, noun.vertrag, verb.schicken]
 
 - id: exercise.a2-waermepumpe-cloze-11
@@ -124,14 +124,14 @@
   kind: cloze
   level: A2
   text: Ab {{wann}} läuft der Wartungsvertrag?
-  translations: {en: "From when does the maintenance contract run?"}
+  translations: {en: "From when does the maintenance contract run?", es: "¿Desde cuándo está vigente el contrato de mantenimiento?"}
   items: [word.ab-wann, noun.wartungsvertrag]
 
 - id: exercise.a2-waermepumpe-write-2
   type: exercise
   kind: free_text
   level: B1
-  prompt: {de: "Bitten Sie höflich um den vollständigen Vertrag als PDF.", en: "Politely ask for the complete contract as a PDF."}
+  prompt: {de: "Bitten Sie höflich um den vollständigen Vertrag als PDF.", en: "Politely ask for the complete contract as a PDF.", es: Pide con educación el contrato completo en PDF.}
   model_answer: Könnten Sie uns bitte den vollständigen Vertrag als PDF schicken?
   items: [grammar.hoefliche-bitten, noun.vertrag, word.vollstaendig]
 
@@ -141,7 +141,7 @@
   kind: cloze
   level: B1
   text: Wer informiert unseren {{Stromanbieter}} über den Heizungstausch?
-  translations: {en: "Who informs our electricity supplier about the new heating system?"}
+  translations: {en: "Who informs our electricity supplier about the new heating system?", es: "¿Quién informa a nuestra compañía eléctrica de la nueva calefacción?"}
   items: [noun.stromanbieter, verb.informieren, noun.heizungstausch]
 
 - id: exercise.a2-waermepumpe-cloze-13
@@ -149,7 +149,7 @@
   kind: cloze
   level: B1
   text: Ist die Anmeldung beim Netzbetreiber schon {{erledigt}}?
-  translations: {en: "Has the registration with the grid operator already been done?"}
+  translations: {en: "Has the registration with the grid operator already been done?", es: "¿Ya está hecha el alta con el operador de la red?"}
   items: [verb.erledigen, noun.netzbetreiber, word.ist-das-schon-erledigt]
 
 - id: exercise.a2-waermepumpe-cloze-14
@@ -157,14 +157,14 @@
   kind: cloze
   level: B1
   text: Wann {{wird}} der neue Stromzähler {{eingebaut}}?
-  translations: {en: "When will the new electricity meter be installed?"}
+  translations: {en: "When will the new electricity meter be installed?", es: "¿Cuándo se instala el nuevo contador de la luz?"}
   items: [verb.einbauen, noun.stromzaehler, grammar.passiv-praesens]
 
 - id: exercise.a2-waermepumpe-choice-4
   type: exercise
   kind: choice
   level: B1
-  prompt: {de: "Können Sie mir sagen, wann der Zähler ___?", en: "Can you tell me when the meter ___?"}
+  prompt: {de: "Können Sie mir sagen, wann der Zähler ___?", en: "Can you tell me when the meter ___?", es: "¿Me puede decir cuándo ___ el contador?"}
   options: [eingebaut wird, wird eingebaut, eingebaut werden]
   answer: 0
   items: [grammar.indirekte-fragen, grammar.passiv-praesens]
@@ -174,14 +174,14 @@
   kind: cloze
   level: B1
   text: Wie können wir einen {{günstigeren}} Stromtarif beantragen?
-  translations: {en: "How can we apply for a cheaper electricity tariff?"}
+  translations: {en: "How can we apply for a cheaper electricity tariff?", es: "¿Cómo podemos solicitar una tarifa de luz más barata?"}
   items: [word.guenstig, noun.stromtarif, verb.beantragen]
 
 - id: exercise.a2-waermepumpe-choice-5
   type: exercise
   kind: choice
   level: B1
-  prompt: {de: "„Lohnt sich ein Wärmepumpentarif für uns?“ Was bedeutet das?", en: "\"Lohnt sich ein Wärmepumpentarif für uns?\" What does it mean?"}
+  prompt: {de: "„Lohnt sich ein Wärmepumpentarif für uns?“ Was bedeutet das?", en: "\"Lohnt sich ein Wärmepumpentarif für uns?\" What does it mean?", es: "«Lohnt sich ein Wärmepumpentarif für uns?» ¿Qué significa?"}
   options: ["Is a heat pump tariff worth it for us?", "Do we have to pay a heat pump tariff?", "Where can we get a heat pump tariff?"]
   answer: 0
   items: [verb.sich-lohnen, noun.waermepumpentarif]
@@ -192,13 +192,13 @@
   kind: cloze
   level: B1
   text: Können Sie uns die Absprachen von heute kurz per E-Mail {{zusammenfassen}}?
-  translations: {en: "Could you briefly summarize today's arrangements by email?"}
+  translations: {en: "Could you briefly summarize today's arrangements by email?", es: "¿Podría resumir brevemente por correo lo que hemos acordado hoy?"}
   items: [verb.zusammenfassen, noun.absprache, word.per-e-mail]
 
 - id: exercise.a2-waermepumpe-write-3
   type: exercise
   kind: free_text
   level: B1
-  prompt: {de: "Fragen Sie, wer den Stromanbieter informiert: die Firma oder Sie.", en: "Ask who informs the electricity supplier: the company or you."}
+  prompt: {de: "Fragen Sie, wer den Stromanbieter informiert: die Firma oder Sie.", en: "Ask who informs the electricity supplier: the company or you.", es: "Pregunta quién informa a la compañía eléctrica: la empresa o vosotros."}
   model_answer: Wer informiert unseren Stromanbieter, Sie oder wir?
   items: [verb.informieren, noun.stromanbieter]

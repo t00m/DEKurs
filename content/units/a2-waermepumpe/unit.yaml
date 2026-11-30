@@ -1,10 +1,10 @@
 id: a2-waermepumpe
 level: A2
 order: 20   # position within the level (10, 20, 30 …)
-title: {de: "Die neue Wärmepumpe: Gespräch mit der Kundenbetreuung", en: "The new heat pump: a call with customer support"}
+title: {de: "Die neue Wärmepumpe: Gespräch mit der Kundenbetreuung", en: "The new heat pump: a call with customer support", es: "La nueva bomba de calor: una llamada al servicio de atención al cliente"}
 lessons:
   - id: a2-waermepumpe-l1
-    title: {de: Die neue Heizung und das Material, en: The new heating and the materials}
+    title: {de: Die neue Heizung und das Material, en: The new heating and the materials, es: La nueva calefacción y el material}
     items:
       - noun.waermepumpe
       - noun.heizung
@@ -29,7 +29,7 @@ lessons:
       - exercise.a2-waermepumpe-choice-1
 
   - id: a2-waermepumpe-l2
-    title: {de: Rechnung und Förderung, en: Invoice and subsidy}
+    title: {de: Rechnung und Förderung, en: Invoice and subsidy, es: Factura y subvención}
     items:
       - noun.schlussrechnung
       - noun.rechnung
@@ -60,7 +60,7 @@ lessons:
       - exercise.a2-waermepumpe-write-1
 
   - id: a2-waermepumpe-l3
-    title: {de: Vertrag und Raten, en: Contract and instalments}
+    title: {de: Vertrag und Raten, en: Contract and instalments, es: Contrato y cuotas}
     items:
       - noun.vertrag
       - noun.wartungsvertrag
@@ -86,7 +86,7 @@ lessons:
       - exercise.a2-waermepumpe-write-2
 
   - id: a2-waermepumpe-l4
-    title: {de: Strom und Netz, en: Electricity and the grid}
+    title: {de: Strom und Netz, en: Electricity and the grid, es: La luz y la red eléctrica}
     items:
       - noun.strom
       - noun.stromanbieter
@@ -112,7 +112,7 @@ lessons:
       - exercise.a2-waermepumpe-choice-5
 
   - id: a2-waermepumpe-l5
-    title: {de: Alles auf einen Blick, en: Everything at a glance}
+    title: {de: Alles auf einen Blick, en: Everything at a glance, es: Todo de un vistazo}
     items:
       - noun.absprache
       - verb.zusammenfassen

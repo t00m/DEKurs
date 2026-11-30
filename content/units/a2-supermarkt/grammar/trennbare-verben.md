@@ -5,26 +5,32 @@ level: A2
 title:
   de: Trennbare Verben
   en: Separable verbs
+  es: Verbos separables
 examples:
   - de: Ich bringe die leeren Flaschen zurück.
     en: I'm taking the empty bottles back.
+    es: Devuelvo las botellas vacías.
   - de: Den Pfandbon lösen Sie an der Kasse ein.
     en: You redeem the deposit receipt at the checkout.
+    es: El vale de envases se canjea en la caja.
   - de: Kann ich die Milch umtauschen?
     en: Can I exchange the milk?
+    es: "¿Puedo cambiar la leche?"
   - de: Der Joghurt ist schon abgelaufen.
     en: The yoghurt is already past its date.
+    es: El yogur ya está caducado.
   - de: Haben Sie schon im Lager nachgesehen?
     en: Have you already checked in the stockroom?
+    es: "¿Ya ha mirado en el almacén?"
 tables:
-  - title: {de: "Wo steht das Präfix?", en: "Where does the prefix go?"}
+  - title: {de: "Wo steht das Präfix?", en: "Where does the prefix go?", es: "¿Dónde va el prefijo?"}
     columns: [Satz, Beispiel]
     rows:
       - [Präsens, Ich tausche die Milch um.]
       - [Frage, "Tauschen Sie die Milch um?"]
       - [mit Modalverb, Ich möchte die Milch umtauschen.]
       - [Perfekt, Ich habe die Milch umgetauscht.]
-  - title: {de: Verben im Supermarkt, en: Verbs in the supermarket}
+  - title: {de: Verben im Supermarkt, en: Verbs in the supermarket, es: Verbos en el supermercado}
     columns: [Infinitiv, Präsens (er), Perfekt]
     rows:
       - [einkaufen, kauft ein, hat eingekauft]
