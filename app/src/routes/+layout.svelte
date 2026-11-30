@@ -8,12 +8,14 @@
   import { getLocale } from '$lib/paraglide/runtime.js';
   import { app } from '$lib/state.svelte';
   import { platform } from '$lib/platform';
+  import { speech } from '$lib/reading/speech.svelte';
 
   let { children } = $props();
 
   onMount(() => {
     document.documentElement.lang = getLocale();
     void app.init();
+    speech.init();
     // Offline app shell for the web build only; Tauri ships the shell in the package.
     if (!dev && platform.supportsServiceWorker) {
       navigator.serviceWorker.register(`${base}/service-worker.js`, { scope: `${base}/` }).catch(() => {});

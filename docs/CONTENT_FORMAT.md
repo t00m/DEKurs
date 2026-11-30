@@ -222,7 +222,8 @@ glossary: [noun.kaffee, verb.bestellen]   # IDs of items used in the text
 audio: media/audio/im-cafe.ogg            # optional
 translations:
   en: |
-    Full English translation …
+    Full English translation …   # same number of lines as the German
+                                   # text → the app offers "line by line"
 questions:
   - prompt: {de: Was trinkt Anna?, en: What does Anna drink?}
     answer: Einen Kaffee mit Milch.
@@ -237,7 +238,8 @@ downloaded; at build time the compiler can fetch public metadata
 ```yaml
 id: media.dw-learn-german
 type: media
-provider: web          # youtube | web | other
+provider: web          # youtube | audio | web | other  (audio = direct link
+                       # to an audio file, e.g. a podcast episode; streamed)
 url: https://learngerman.dw.com/
 title: {de: Deutsch lernen mit der DW, en: Learn German with DW}
 segments:              # optional, for audio/video

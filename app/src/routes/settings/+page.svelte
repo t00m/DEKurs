@@ -8,6 +8,7 @@
   import { platform } from '$lib/platform';
   import { app, DEFAULT_CONTENT_URL } from '$lib/state.svelte';
   import { review } from '$lib/review/review.svelte';
+  import { RATES, speech } from '$lib/reading/speech.svelte';
 
   // Language names are written in their own language and not translated.
   const UI_NAMES: Record<string, string> = { en: 'English', de: 'Deutsch' };
@@ -126,6 +127,28 @@
       <option value={String(r)}>{Math.round(r * 100)} %</option>
     {/each}
   </select>
+</section>
+
+<section class="card">
+  <h2>{m.settings_listening()}</h2>
+  {#if speech.available}
+    <label for="voice">{m.settings_voice()}</label>
+    <select id="voice" value={app.settings.ttsVoice} onchange={(e) => app.saveSettings({ ttsVoice: e.currentTarget.value })}>
+      <option value="">{m.settings_voice_auto()}</option>
+      {#each speech.voices as v (v.voiceURI)}
+        <option value={v.voiceURI}>{v.name} ({v.lang})</option>
+      {/each}
+    </select>
+    <label for="rate" class="spaced">{m.settings_rate()}</label>
+    <select id="rate" value={String(app.settings.ttsRate)} onchange={(e) => app.saveSettings({ ttsRate: Number(e.currentTarget.value) })}>
+      {#each RATES as r (r)}
+        <option value={String(r)}>{r === 0.7 ? m.rate_slow() : r === 0.85 ? m.rate_medium() : m.rate_normal()}</option>
+      {/each}
+    </select>
+    <p class="row"><button onclick={() => speech.say('Guten Tag! Wie geht es Ihnen?')}>▶ {m.settings_test_voice()}</button></p>
+  {:else}
+    <p class="hint muted">{m.settings_voice_none()}</p>
+  {/if}
 </section>
 
 <section class="card">

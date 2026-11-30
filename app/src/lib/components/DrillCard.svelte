@@ -11,6 +11,7 @@
   import {
     clozeParts,
     declensionAsk,
+    dictationText,
     orderSentence,
     orderTask,
     perfekt,
@@ -21,6 +22,7 @@
   import { formatInterval } from '$lib/review/format';
   import { app } from '$lib/state.svelte';
   import Tr from './Tr.svelte';
+  import { speech } from '$lib/reading/speech.svelte';
 
   let { entry, onresult }: { entry: DrillEntry; onresult: (grade: Grade) => void } = $props();
 
@@ -36,6 +38,7 @@
   const order = task.kind === 'order' ? orderTask(task) : undefined;
   const parts = task.kind === 'exercise' && (task.item as Exercise).kind === 'cloze' ? clozeParts(task.item as Exercise) : [];
   const gapCount = parts.filter((p) => p.answers).length;
+  const dictation = task.kind === 'dictation' ? orderSentence(task.item) : undefined;
   // translation of the example sentence used for the word-order drill
   const orderExample = (() => {
     const i = task.item;
@@ -85,11 +88,13 @@
       ? 'choice'
       : entry.kind === 'order'
         ? 'order'
-        : entry.kind === 'exercise' && exercise.kind === 'free_text'
-          ? 'free'
-          : entry.kind === 'exercise'
-            ? 'cloze'
-            : 'typed'
+        : entry.kind === 'dictation'
+          ? 'dictation'
+          : entry.kind === 'exercise' && exercise.kind === 'free_text'
+            ? 'free'
+            : entry.kind === 'exercise'
+              ? 'cloze'
+              : 'typed'
   );
   const hint = $derived(
     {
@@ -99,6 +104,7 @@
       present: m.drill_present,
       perfekt: m.drill_perfekt,
       order: m.drill_order,
+      dictation: m.drill_dictation,
       exercise: mode === 'cloze' ? m.drill_cloze : mode === 'choice' ? m.drill_choice : m.drill_free
     }[entry.kind]()
   );
@@ -111,6 +117,7 @@
 
   onMount(async () => {
     await tick();
+    if (dictation) void speech.say(dictation);
     form?.querySelector<HTMLInputElement | HTMLTextAreaElement>('input, textarea')?.focus();
   });
 
@@ -141,6 +148,8 @@
       results = [check(given, [order.solution.join(' ')])];
       // word order: capitalisation hints are part of the task, so "almost" counts as wrong
       if (results[0].verdict === 'almost') results = [{ ...results[0], verdict: 'wrong' }];
+    } else if (mode === 'dictation' && dictation) {
+      results = [{ ...check(dictationText(typed), [dictationText(dictation)]), expected: dictation }];
     } else if (mode === 'free') {
       revealedFree = true;
       return;
@@ -174,6 +183,8 @@
   const solutionText = $derived(
     mode === 'order' && order
       ? order.solution.join(' ') + order.end
+      : mode === 'dictation'
+        ? (dictation ?? '')
       : mode === 'cloze'
         ? parts.map((p) => (p.answers ? p.answers[0] : p.text)).join('')
         : mode === 'choice'
@@ -224,6 +235,26 @@
       {#if placed.length && !results}
         <button type="button" class="small" onclick={() => (placed = [])}>{m.drill_reset()}</button>
       {/if}
+    {:else if mode === 'dictation' && dictation}
+      <p class="play">
+        <button type="button" class="primary" onclick={() => speech.say(dictation)}>▶ {m.drill_play()}</button>
+        <button type="button" onclick={() => speech.say(dictation, 0.6)}>🐢 {m.drill_play_slow()}</button>
+      </p>
+      <textarea
+        bind:value={typed}
+        rows="2"
+        lang="de"
+        {...inputAttrs}
+        aria-label={m.drill_your_answer()}
+        disabled={!!results}
+        onkeydown={(e) => {
+          if (e.key === 'Enter' && !e.shiftKey) {
+            e.preventDefault();
+            form?.requestSubmit();
+          }
+        }}
+      ></textarea>
+      {#if results}<Tr texts={orderExample} block />{/if}
     {:else if mode === 'cloze'}
       <p class="sentence" lang="de">
         {#each parts as part, i (i)}
@@ -258,7 +289,7 @@
     {/if}
 
     <!-- ---------------- umlaut keys + check ---------------- -->
-    {#if (mode === 'typed' || mode === 'cloze' || mode === 'free') && !results && !revealedFree}
+    {#if (mode === 'typed' || mode === 'cloze' || mode === 'free' || mode === 'dictation') && !results && !revealedFree}
       <div class="keys" role="group" aria-label="ä ö ü ß">
         {#each ['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'] as char (char)}
           <button type="button" class="key" onmousedown={(e) => e.preventDefault()} onclick={() => insert(char)} aria-label={m.drill_insert({ char })}>{char}</button>
@@ -372,6 +403,12 @@
     background: var(--surface);
     color: var(--text);
     margin: var(--space-3) 0;
+  }
+  .play {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-2);
+    flex-wrap: wrap;
   }
   .keys {
     display: flex;

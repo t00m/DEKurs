@@ -27,13 +27,23 @@
 
   const videoId = $derived(item.provider === 'youtube' ? youtubeId(item.url) : undefined);
   let start = $state(0);
+  let audioEl = $state<HTMLAudioElement>();
+  function jump(seg: { start: string }) {
+    if (item.provider === 'audio' && audioEl) {
+      audioEl.currentTime = seconds(seg.start);
+      void audioEl.play();
+    } else start = seconds(seg.start);
+  }
   // Privacy-friendly embed domain; nothing is downloaded or stored.
   const embedUrl = $derived(
     videoId ? `https://www.youtube-nocookie.com/embed/${videoId}?rel=0${start ? `&start=${start}` : ''}` : undefined
   );
 </script>
 
-{#if embedUrl && app.online}
+{#if item.provider === 'audio' && app.online}
+  <!-- streamed from its source, not downloaded -->
+  <audio class="external" controls preload="metadata" src={item.url} bind:this={audioEl}></audio>
+{:else if embedUrl && app.online}
   <div class="video">
     <iframe
       src={embedUrl}
@@ -67,8 +77,8 @@
   <ul class="segments">
     {#each item.segments as seg, i (i)}
       <li>
-        {#if videoId}
-          <button onclick={() => (start = seconds(seg.start))}>{seg.start}{seg.end ? `–${seg.end}` : ''}</button>
+        {#if videoId || item.provider === 'audio'}
+          <button onclick={() => jump(seg)}>{seg.start}{seg.end ? `–${seg.end}` : ''}</button>
         {:else}
           <span class="badge">{seg.start}{seg.end ? `–${seg.end}` : ''}</span>
         {/if}
@@ -84,6 +94,10 @@
 <Notes notes={item.notes} />
 
 <style>
+  .external {
+    width: 100%;
+    margin: var(--space-4) 0;
+  }
   .video {
     position: relative;
     aspect-ratio: 16 / 9;

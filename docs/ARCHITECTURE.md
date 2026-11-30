@@ -158,7 +158,7 @@ Runs locally (`dekurs-compile`) and in GitHub Actions on every push.
 |---|---|
 | Vocabulary flashcards | **FSRS** scheduling (`ts-fsrs` 5). Two cards per noun/verb/word: *recognize* (German → meaning) and, once that has graduated, *produce* (meaning → German, with article). Due cards first, then new cards in course order (daily limit, default 10; the learning day starts at 04:00). Self-graded Again/Hard/Good/Easy with the next interval shown on each button. Code: `app/src/lib/review/`. |
 | Grammar drills | Generated from the data — article, plural, present tense, Perfekt, declension, word order (from example sentences) — plus the unit exercises (cloze, choice, free text). Each drill is an FSRS card `<item id>::<kind>` in the same review log; kinds are interleaved within a lesson; own daily limit (default 10). Code: `app/src/lib/drills/`. |
-| Reading / listening | Tap a word to see its glossary entry; translation on demand; video/audio timestamps; comprehension questions. |
+| Reading / listening | Tap-to-gloss in texts (forms from the data, longest phrase first; `app/src/lib/reading/gloss.ts`); translation hidden / below / line by line; listening via the device's speech engine (`speech.svelte.ts`, Web Speech API, hidden without a German voice), dictation drill; external audio and YouTube with segments; comprehension questions. |
 | Writing / speaking | Free text or microphone recording (MediaRecorder); compare with a model answer; **self-assessment** first. Automatic speech recognition / AI feedback is a later, online-only option. |
 
 Answer checking (`app/src/lib/drills/check.ts`) is German-aware and strict

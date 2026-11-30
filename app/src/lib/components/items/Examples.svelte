@@ -2,6 +2,7 @@
   import { m } from '$lib/paraglide/messages.js';
   import type { Example } from '$lib/content/types';
   import Tr from '../Tr.svelte';
+  import SpeakButton from '../SpeakButton.svelte';
 
   let { examples }: { examples: Example[] } = $props();
 </script>
@@ -11,7 +12,7 @@
   <ul>
     {#each examples as ex, i (i)}
       <li>
-        <span lang="de">{ex.de}</span>
+        <span lang="de">{ex.de}</span> <SpeakButton text={ex.de} small />
         <Tr texts={ex} block />
       </li>
     {/each}

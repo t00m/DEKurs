@@ -99,7 +99,7 @@ export interface Segment { start: string; end?: string; note?: LocalizedText }
 
 export interface Media extends ItemBase {
   type: 'media';
-  provider: 'youtube' | 'web' | 'other';
+  provider: 'youtube' | 'audio' | 'web' | 'other';
   url: string;
   title: LocalizedText;
   segments: Segment[];

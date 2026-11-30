@@ -24,7 +24,7 @@
         "script-src": "'self'",
         "style-src": "'self' 'unsafe-inline'",
         "img-src": "'self' blob: data: https:",
-        "media-src": "'self' blob:",
+        "media-src": "'self' blob: https:",
         "connect-src": "'self' ipc: http://ipc.localhost https:",
         "frame-src": "https://www.youtube-nocookie.com"
       }

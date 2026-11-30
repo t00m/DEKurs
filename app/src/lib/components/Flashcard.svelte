@@ -5,6 +5,7 @@
   import Headword from './Headword.svelte';
   import Tr from './Tr.svelte';
   import AudioPlayer from './items/AudioPlayer.svelte';
+  import SpeakButton from './SpeakButton.svelte';
 
   let { entry, revealed }: { entry: QueueEntry; revealed: boolean } = $props();
 
@@ -14,6 +15,7 @@
     recognize ? m.card_recognize_hint() : item.type === 'noun' ? m.card_produce_hint_noun() : m.card_produce_hint()
   );
   const example = $derived(item.examples[0]);
+  const german = $derived(item.type === 'noun' ? `${item.article} ${item.lemma}` : item.headword);
   const perfekt = $derived(
     item.type === 'verb' ? `${item.auxiliary === 'sein' ? 'ist' : 'hat'} ${item.partizip2}` : ''
   );
@@ -27,7 +29,7 @@
 
   <div class="question">
     {#if recognize}
-      <p class="big"><Headword {item} /></p>
+      <p class="big"><Headword {item} /> {#if !item.audio}<SpeakButton text={german} />{/if}</p>
     {:else}
       <p class="big"><Tr texts={item.translations} /></p>
     {/if}
@@ -39,7 +41,7 @@
       {#if recognize}
         <p class="big"><Tr texts={item.translations} /></p>
       {:else}
-        <p class="big"><Headword {item} /></p>
+        <p class="big"><Headword {item} /> {#if !item.audio}<SpeakButton text={german} />{/if}</p>
       {/if}
 
       <p class="details" lang="de">
@@ -52,7 +54,7 @@
 
       {#if example}
         <blockquote>
-          <span lang="de">{example.de}</span>
+          <span lang="de">{example.de}</span> <SpeakButton text={example.de} small />
           <Tr texts={example} block />
         </blockquote>
       {/if}

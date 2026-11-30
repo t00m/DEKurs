@@ -259,7 +259,7 @@ class Segment(Strict):
 
 class Media(ItemBase):
     type: Literal["media"]
-    provider: Literal["youtube", "web", "other"]
+    provider: Literal["youtube", "audio", "web", "other"]  # audio: direct link to an audio file (podcast episode)
     url: Annotated[str, Field(pattern=r"^https://")]
     title: dict[str, str]
     segments: list[Segment] = []

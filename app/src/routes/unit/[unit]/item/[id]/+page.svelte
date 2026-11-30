@@ -4,6 +4,7 @@
   import { m } from '$lib/paraglide/messages.js';
   import { useUnit } from '$lib/unit.svelte';
   import Headword from '$lib/components/Headword.svelte';
+  import SpeakButton from '$lib/components/SpeakButton.svelte';
   import Tr from '$lib/components/Tr.svelte';
   import NounView from '$lib/components/items/NounView.svelte';
   import VerbView from '$lib/components/items/VerbView.svelte';
@@ -50,7 +51,12 @@
     <span class="badge">{typeLabel[item.type]()}</span>
     {#if item.level}<span class="badge">{item.level}</span>{/if}
   </p>
-  <h1><Headword {item} /></h1>
+  <h1>
+    <Headword {item} />
+    {#if item.type === 'noun' || item.type === 'verb' || item.type === 'word'}
+      <SpeakButton text={item.type === 'noun' ? `${item.article} ${item.lemma}` : item.headword} />
+    {/if}
+  </h1>
   {#if subtitle}<Tr texts={subtitle} block />{/if}
 
   {#if item.type === 'noun'}

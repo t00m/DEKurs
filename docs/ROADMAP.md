@@ -48,9 +48,12 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the design.
 
 ## Phase 4 — Reading and listening
 
-- [ ] Tap-to-gloss words linked to vocab IDs; translation on demand.
-- [ ] External media (YouTube / social networks) with cached metadata and offline placeholder.
-- [ ] Timestamped segments; comprehension questions.
+- [x] Tap-to-gloss: words and phrases of the unit are recognised in texts, also inflected (forms from the data: plurals, declension, conjugation, Präteritum, Partizip II); a bottom sheet shows meaning, forms, listen and a link to the word.
+- [x] Translation on demand: hidden / below / line by line (when the translation has the same number of lines).
+- [x] Listening with the device's speech engine (Web Speech API): read a text aloud line by line with the current line highlighted (different voices per speaker), speaker buttons on words, examples, flashcards and questions; voice and speed in Settings; hidden when the device has no German voice. Recorded audio still wins when a unit has it.
+- [x] Dictation drill (hear an example sentence, type it), only offered on devices with German speech.
+- [x] External audio (`provider: audio`, e.g. a podcast episode) streamed with jump-to-segment buttons; YouTube segments as before; offline placeholder.
+- [x] Comprehension questions with show-answer and listen.
 
 ## Phase 5 — Sync
 
@@ -70,7 +73,7 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the design.
 |---|---|---|---|
 | 1 | Phone distribution | GitHub Pages / self-hosted HTTPS / Tauri 2 | **Decided: GitHub Pages (PWA)** on Android and Linux; Tauri 2 optional |
 | 2 | UI i18n library | Paraglide vs svelte-i18n | **Decided: Paraglide 2** (compile-time, typed messages) |
-| 3 | Generated audio | Piper TTS yes/no, which voice | Decide in phase 2 |
+| 3 | Generated audio | Piper TTS yes/no, which voice | Phase 4 uses the device's speech engine; pre-generated Piper audio remains an option for devices without a German voice |
 | 4 | Additional helper languages | e.g. `es` | Any time; model already supports it |
 | 6 | Framework upgrade | SvelteKit 3 / Vite 8 / Paraglide 3 | Built on SvelteKit 2 / Vite 7 / Paraglide 2; upgrade as a separate step |
 | 5 | Content licence | CC BY-SA 4.0 / CC BY 4.0 / other | Open |

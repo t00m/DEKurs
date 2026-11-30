@@ -9,6 +9,8 @@
  *   present     verb          "du … (nehmen)"  → nimmst            typed
  *   perfekt     verb          "er/sie/es … (trinken)" → hat getrunken  typed
  *   order       example       put the words of a sentence in order tiles
+ *   dictation   example       hear the sentence (speech), type it   typed
+ *                             — only when the device can speak German
  *   exercise    exercise      cloze (typed gaps) / choice / free text
  */
 import type { Exercise, Item, Noun, Person, Verb } from '$lib/content/types';
@@ -19,7 +21,7 @@ import { gapAnswers } from './check';
 export const DEFAULT_NEW_DRILLS_PER_DAY = 10;
 
 /** Round-robin order of kinds inside a lesson, for variety. */
-const KIND_ORDER: DrillKind[] = ['article', 'present', 'exercise', 'plural', 'order', 'perfekt', 'declension'];
+const KIND_ORDER: DrillKind[] = ['article', 'present', 'exercise', 'plural', 'order', 'perfekt', 'dictation', 'declension'];
 
 const ORDER_MIN_WORDS = 3;
 const ORDER_MAX_WORDS = 10;
@@ -34,7 +36,12 @@ export function orderSentence(item: Item): string | undefined {
     });
 }
 
-export function drillKinds(item: Item): DrillKind[] {
+export interface DrillOptions {
+  /** the device can speak German (enables dictation) */
+  speech?: boolean;
+}
+
+export function drillKinds(item: Item, opts: DrillOptions = {}): DrillKind[] {
   const kinds: DrillKind[] = [];
   if (item.type === 'noun') {
     kinds.push('article');
@@ -45,7 +52,10 @@ export function drillKinds(item: Item): DrillKind[] {
   } else if (item.type === 'exercise') {
     kinds.push('exercise');
   }
-  if (orderSentence(item)) kinds.push('order');
+  if (orderSentence(item)) {
+    kinds.push('order');
+    if (opts.speech) kinds.push('dictation');
+  }
   return kinds;
 }
 
@@ -69,7 +79,8 @@ export function buildDrillQueue(
   lessons: Item[][],
   cards: Map<string, StoredCard>,
   now: number,
-  newRemaining: number
+  newRemaining: number,
+  opts: DrillOptions = {}
 ): DrillQueue {
   const seen = new Set<string>();
   const ordered: DrillEntry[] = [];
@@ -78,7 +89,7 @@ export function buildDrillQueue(
     for (const item of lesson) {
       if (seen.has(item.id)) continue;
       seen.add(item.id);
-      for (const kind of drillKinds(item)) {
+      for (const kind of drillKinds(item, opts)) {
         const id = cardId(item.id, kind);
         byKind.set(kind, [...(byKind.get(kind) ?? []), { id, item, kind, card: cards.get(id) }]);
       }
@@ -106,6 +117,8 @@ export function buildDrillQueue(
       if (fresh.length < newRemaining) fresh.push(e);
       continue;
     }
+    // a dictation card is not shown on a device without German speech
+    if (e.kind === 'dictation' && !opts.speech) continue;
     const learning = e.card.state === State.Learning || e.card.state === State.Relearning;
     if (e.card.due <= now) due.push(e);
     else if (learning && e.card.due <= now + LEARN_AHEAD) ahead.push(e);
@@ -189,6 +202,11 @@ export function orderTask(entry: DrillEntry): OrderTask | undefined {
     if (tiles.join(' ') !== solution.join(' ')) break;
   }
   return { tiles, solution, end: m[2] };
+}
+
+/** Dictation is compared without punctuation and quotes (they are not heard). */
+export function dictationText(text: string): string {
+  return text.replace(/[.,;:!?…„“”"'‚‘’()–—-]/g, ' ').replace(/\s+/g, ' ').trim();
 }
 
 export interface ClozePart {

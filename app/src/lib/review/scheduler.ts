@@ -27,7 +27,15 @@ export const GRADES: Grade[] = [Rating.Again, Rating.Hard, Rating.Good, Rating.E
 export type Direction = 'recognize' | 'produce';
 
 /** Grammar drills (phase 3), scheduled with the same FSRS engine and review log. */
-export type DrillKind = 'article' | 'plural' | 'present' | 'perfekt' | 'declension' | 'order' | 'exercise';
+export type DrillKind =
+  | 'article'
+  | 'plural'
+  | 'present'
+  | 'perfekt'
+  | 'declension'
+  | 'order'
+  | 'dictation'
+  | 'exercise';
 
 export type CardKind = Direction | DrillKind;
 

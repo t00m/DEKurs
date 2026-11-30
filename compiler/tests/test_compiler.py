@@ -456,3 +456,11 @@ def test_personal_data_fails_the_check(tmp_path):
     content = make_content(tmp_path, {"a.yaml": TISCH + "  notes: 'Fragen an trainer.mueller@example.de'\n"})
     diag, _, _ = run(content)
     assert any("email address" in d.message and "public" in d.message for d in diag.errors)
+
+
+def test_audio_media_provider():
+    item = ITEM_ADAPTER.validate_python(
+        {"id": "media.podcast", "type": "media", "provider": "audio", "url": "https://example.org/folge-1.mp3",
+         "title": {"de": "Folge 1"}, "segments": [{"start": "0:30", "note": {"de": "Begrüßung"}}]}
+    )
+    assert item.provider == "audio" and item.segments[0].start == "0:30"

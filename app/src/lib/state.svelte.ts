@@ -38,6 +38,9 @@ export interface Settings {
   retention: number;
   /** Grammar drills: new drills introduced per learning day. */
   newDrillsPerDay: number;
+  /** Listening: speech rate (0.7–1) and chosen German voice ('' = automatic). */
+  ttsRate: number;
+  ttsVoice: string;
 }
 
 const DEFAULT_SETTINGS: Settings = {
@@ -45,7 +48,9 @@ const DEFAULT_SETTINGS: Settings = {
   helperLocale: DEFAULT_HELPER,
   newPerDay: DEFAULT_NEW_PER_DAY,
   retention: DEFAULT_RETENTION,
-  newDrillsPerDay: DEFAULT_NEW_DRILLS_PER_DAY
+  newDrillsPerDay: DEFAULT_NEW_DRILLS_PER_DAY,
+  ttsRate: 0.85,
+  ttsVoice: ''
 };
 
 class AppState {

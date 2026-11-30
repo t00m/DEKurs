@@ -38,6 +38,7 @@ app/                      SvelteKit 2 + Svelte 5 + TypeScript PWA
   src/lib/content/        sync (download/verify units), IndexedDB (Dexie)
   src/lib/review/         flashcards + FSRS scheduler, review log
   src/lib/drills/         grammar drills + German-aware answer checking
+  src/lib/reading/        tap-to-gloss, text lines, speech (Web Speech API)
   messages/en.json de.json  UI strings (Paraglide)
   src-tauri/              optional Tauri 2 packaging (Android), not used by default
 docs/                     ARCHITECTURE.md, CONTENT_FORMAT.md, ROADMAP.md,
@@ -113,13 +114,19 @@ Read [`docs/CONTENT_FORMAT.md`](docs/CONTENT_FORMAT.md) first. In short:
 7. **Translations**: every noun/verb/word/text needs an `en` translation.
    Grammar explanations (Markdown body) are written in English.
 8. **Examples feed drills**: the first example with 3–10 words of each noun,
-   verb or word becomes a word-order drill; every cloze alternative
-   (`{{einen|nen}}`) is accepted. Write natural, unambiguous sentences.
-9. **YAML**: quote values containing `,` `?` `:` or quotes inside `{ … }`
+   verb or word becomes a word-order drill (and a dictation drill on devices
+   with German speech); every cloze alternative (`{{einen|nen}}`) is
+   accepted. Write natural, unambiguous sentences.
+9. **Texts**: give the translation the **same number of lines** as the German
+   text (one translated line per line, same speaker labels) — the app then
+   offers a line-by-line view. List the text's words in `glossary`; every
+   word of the unit is tappable in the text, also in inflected forms that
+   the data declares (plural, declension, conjugation).
+10. **YAML**: quote values containing `,` `?` `:` or quotes inside `{ … }`
    (`{en: "bill, check"}`), or use block style.
-10. **Check before pushing** — must print `0 error(s), 0 warning(s)`:
+11. **Check before pushing** — must print `0 error(s), 0 warning(s)`:
     `PYTHONPATH=compiler/src python3 -m dekurs_compiler.cli --check --strict`
-11. **Commit only files under `content/`** and push the branch
+12. **Commit only files under `content/`** and push the branch
     (`content/<unit-id>`, or the branch your environment assigns).
 
 A good unit: 3–6 lessons; 20–45 new words (plus reused ones); 1–4 grammar
