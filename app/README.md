@@ -76,30 +76,3 @@ missing from the messages is a build error.
 Course content translations (the language shown next to German) are separate:
 they come from the content (`translations:` fields) and are chosen in
 **Settings → Translation language**.
-
-## Optional: native Android app (Tauri 2)
-
-Not needed when you use the installed PWA. The Tauri project is kept in
-`src-tauri/` in case a native APK is wanted later (e.g. secure storage for
-the sync token). Its build reads content from GitHub Pages
-(`tauri.conf.json` → `beforeBuildCommand`).
-
-One-time setup on your machine:
-
-1. Rust: `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
-2. Android Studio → SDK Manager: SDK Platform, Platform-Tools,
-   **NDK (Side by side)**, Command-line Tools.
-3. Environment (adjust paths/version):
-   ```bash
-   export JAVA_HOME=/opt/android-studio/jbr
-   export ANDROID_HOME=$HOME/Android/Sdk
-   export NDK_HOME=$ANDROID_HOME/ndk/<version>
-   rustup target add aarch64-linux-android armv7-linux-androideabi i686-linux-android x86_64-linux-android
-   ```
-4. `npm run tauri android init`
-
-Then `npm run tauri android dev` (phone/emulator, live reload) or
-`npm run tauri android build -- --apk`.
-
-A Tauri Linux build (`npm run tauri build`) needs the WebKitGTK development
-packages (e.g. `webkit2gtk4.1-devel` on Fedora/RHEL).

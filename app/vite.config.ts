@@ -52,26 +52,18 @@ export default defineConfig({
     sveltekit({
       preprocess: vitePreprocess(),
       // Single-page app: one index.html, routing in the browser.
-      // The same build is served on localhost (PWA), on GitHub Pages and packaged by Tauri.
+      // The same build is served on localhost (development) and on GitHub Pages.
       adapter: adapter({ pages: 'build', assets: 'build', fallback: 'index.html', strict: true }),
       // GitHub Pages serves the app under /<repository>/; BASE_PATH=/DEKurs for that build.
       // Absolute asset URLs (/_app/…): the fallback page is served for every deep link,
       // also from the Service Worker cache when offline.
       paths: { base: (process.env.BASE_PATH ?? '') as '' | `/${string}`, relative: false },
-      // Registered by hand in +layout.svelte: production web build only, never in Tauri.
+      // Registered by hand in +layout.svelte (production builds only).
       serviceWorker: { register: false }
     }),
     devContent()
   ],
-  // Fixed port: Tauri's devUrl points here. TAURI_DEV_HOST is set by
-  // `tauri android dev` so a phone/emulator can reach the dev server.
-  server: {
-    port: 5173,
-    strictPort: true,
-    host: process.env.TAURI_DEV_HOST || false,
-    hmr: process.env.TAURI_DEV_HOST ? { protocol: 'ws', host: process.env.TAURI_DEV_HOST, port: 5174 } : undefined,
-    watch: { ignored: ['**/src-tauri/**'] }
-  },
+  server: { port: 5173, strictPort: true },
   preview: { port: 4173, strictPort: true },
   test: {
     include: ['src/**/*.test.ts'],

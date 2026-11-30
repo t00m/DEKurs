@@ -1,39 +1,35 @@
 /**
- * Platform layer: the only place that knows whether we run as a web app (PWA on
- * localhost) or inside Tauri (Android). Course and exercise code must use this
- * module instead of calling browser or Tauri APIs directly.
+ * Platform layer: the one place that talks to browser capabilities (network,
+ * storage persistence, service worker, secrets, microphone). Course and
+ * exercise code use this module instead of calling those APIs directly, so a
+ * different packaging can be added later without touching them.
  *
- * Phase 1: both platforms use the WebView's fetch and IndexedDB.
- * Phase 5 will add Tauri secure storage for the sync token (see ARCHITECTURE.md §7).
+ * DEKurs runs as a web app (PWA) — installed from GitHub Pages on phones and
+ * computers, or served on localhost during development.
  */
 
 import { db } from '#lib/content/db';
 import { recordingSupported } from '#lib/speaking/recorder.svelte';
 
-export type PlatformKind = 'web' | 'tauri';
-
-export function detectPlatform(): PlatformKind {
-  return typeof window !== 'undefined' && '__TAURI_INTERNALS__' in window ? 'tauri' : 'web';
-}
+export type PlatformKind = 'web';
 
 export interface Platform {
   kind: PlatformKind;
-  /** HTTP. GitHub Pages and api.github.com allow cross-origin requests (needed by the Tauri build). */
+  /** HTTP. GitHub Pages and api.github.com allow cross-origin requests. */
   fetch: typeof fetch;
-  /** Whether this platform can use a Service Worker for the offline app shell. */
+  /** Whether a Service Worker can provide the offline app shell. */
   supportsServiceWorker: boolean;
-  /** Microphone recording (MediaRecorder); the Tauri Android build needs RECORD_AUDIO. */
+  /** Microphone recording (MediaRecorder, secure context). */
   supportsRecording: boolean;
   /**
    * Ask the browser not to evict our IndexedDB data under storage pressure.
-   * Returns true/false, or undefined when the platform has no such concept.
+   * Returns true/false, or undefined when the browser has no such concept.
    */
   persistStorage(): Promise<boolean | undefined>;
   isStoragePersisted(): Promise<boolean | undefined>;
   /**
-   * Secrets (the sync token). Web: IndexedDB of this site only, never sent
-   * anywhere but to the service they are for. A Tauri build may switch this
-   * to the OS keystore (Stronghold) without changing callers.
+   * Secrets (the sync token): kept in this site's IndexedDB only and never
+   * sent anywhere but to the service they are for.
    */
   secrets: {
     get(name: string): Promise<string | undefined>;
@@ -44,16 +40,14 @@ export interface Platform {
 
 const storage = () => (typeof navigator !== 'undefined' ? navigator.storage : undefined);
 
-export function createPlatform(kind: PlatformKind = detectPlatform()): Platform {
+export function createPlatform(): Platform {
   return {
-    kind,
+    kind: 'web',
     fetch: (input, init) => globalThis.fetch(input, init),
-    // Tauri ships the app shell inside the package; no Service Worker needed.
-    supportsServiceWorker: kind === 'web' && typeof navigator !== 'undefined' && 'serviceWorker' in navigator,
+    supportsServiceWorker: typeof navigator !== 'undefined' && 'serviceWorker' in navigator,
     supportsRecording: recordingSupported(),
-    // App data in Tauri is only removed on uninstall.
-    persistStorage: async () => (kind === 'tauri' ? undefined : storage()?.persist?.()),
-    isStoragePersisted: async () => (kind === 'tauri' ? undefined : storage()?.persisted?.()),
+    persistStorage: async () => storage()?.persist?.(),
+    isStoragePersisted: async () => storage()?.persisted?.(),
     secrets: {
       get: async (name) => (await db().getKV<string>(`secret:${name}`)) || undefined,
       set: async (name, value) => db().setKV(`secret:${name}`, value),

@@ -17,7 +17,7 @@
     document.documentElement.lang = getLocale();
     void app.init().then(() => sync.init());
     speech.init();
-    // Offline app shell for the web build only; Tauri ships the shell in the package.
+    // Offline app shell (production builds only).
     if (!dev && platform.supportsServiceWorker) {
       navigator.serviceWorker.register(`${resolve('/')}service-worker.js`, { scope: resolve('/') }).catch(() => {});
     }

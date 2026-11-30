@@ -26,7 +26,7 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the design.
 - [x] GitHub Pages deployment (`pages.yml`): app + content at `https://t00m.github.io/DEKurs/`, SPA deep links, persistent storage.
 - [x] Enable Pages (Settings → Pages → Source: GitHub Actions), merge to `main`.
 - [x] Automatic merge + deploy of content-only `ccr-*` branches (`automerge-content.yml`, union merge for `course.yaml`, strict validation).
-- [ ] Optional: Tauri 2 APK (project ready in `app/src-tauri`; needs the Android SDK — see `app/README.md`).
+- [x] Tauri 2 project removed (the installed PWA covers Android; its Linux dependencies pinned a vulnerable `glib`).
 
 **Done when:** a unit can be studied with the network disconnected.
 
@@ -75,7 +75,7 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the design.
 
 | # | Topic | Options | Status |
 |---|---|---|---|
-| 1 | Phone distribution | GitHub Pages / self-hosted HTTPS / Tauri 2 | **Decided: GitHub Pages (PWA)** on Android and Linux; Tauri 2 optional |
+| 1 | Phone distribution | GitHub Pages / self-hosted HTTPS / Tauri 2 | **Decided: GitHub Pages (PWA)** on Android and Linux; the Tauri project was removed |
 | 2 | UI i18n library | Paraglide vs svelte-i18n | **Decided: Paraglide 2** (compile-time, typed messages) |
 | 3 | Generated audio | Piper TTS yes/no, which voice | **Pending a manual listening check** by the owner (see below). Phase 4 uses the device's speech engine; recorded files already take precedence when a unit has them |
 | 4 | Additional helper languages | e.g. `es` | Any time; model already supports it |

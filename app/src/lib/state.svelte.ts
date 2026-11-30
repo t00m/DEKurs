@@ -23,7 +23,7 @@ import { DEFAULT_NEW_DRILLS_PER_DAY } from '#lib/drills/drills';
 /**
  * Content is published next to the app (<base>/content/), on GitHub Pages and
  * in `vite dev` / `vite preview`. VITE_CONTENT_URL overrides it at build time
- * (used for the Tauri build, which has no content of its own).
+ * (e.g. to use another content source for a special build).
  */
 export const DEFAULT_CONTENT_URL: string = import.meta.env.VITE_CONTENT_URL || `${resolve('/')}content/`;
 
@@ -67,7 +67,7 @@ class AppState {
   statuses = $state<Record<string, UnitStatus>>({});
   progress = $state<Record<string, Progress>>({});
   ready = $state(false);
-  /** true/false in a browser, undefined in Tauri (data kept until uninstall) */
+  /** true/false, or undefined if the browser has no persistent-storage API */
   persisted = $state<boolean | undefined>(undefined);
 
   get contentUrl(): string {

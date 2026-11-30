@@ -43,7 +43,6 @@ app/                      SvelteKit 3 + Svelte 5 + Vite 8 + TypeScript PWA
   src/lib/writing/        word-by-word comparison of free-text answers
   src/lib/speaking/       microphone recording, optional speech recognition
   messages/en.json de.json  UI strings (Paraglide)
-  src-tauri/              optional Tauri 2 packaging (Android), not used by default
 docs/                     ARCHITECTURE.md, CONTENT_FORMAT.md, ROADMAP.md,
                           CONTENT_PROMPT.md (prompt for external content)
 .github/workflows/        content.yml (validate), app.yml (check/test/build),

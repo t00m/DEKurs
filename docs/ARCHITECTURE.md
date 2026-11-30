@@ -14,7 +14,7 @@ Status: **phases 0–1 implemented** (content model, compiler, app shell); deplo
 | Helper (translation) language | English by default; independent of the UI language. |
 | Content | New format, stored in `content/` inside this repository (public). |
 | Progress | Stored locally per device; synced through a **private** GitHub repo. |
-| Hosting | **GitHub Pages**: the PWA and the compiled content at `https://t00m.github.io/DEKurs/`, installed from the browser on Linux and Android. Tauri 2 kept as an optional packaging. See §7. |
+| Hosting | **GitHub Pages**: the PWA and the compiled content at `https://t00m.github.io/DEKurs/`, installed from the browser on Linux and Android. See §7. |
 
 ## 2. Overview
 
@@ -143,7 +143,7 @@ Runs locally (`dekurs-compile`) and in GitHub Actions on every push.
   content under storage pressure; Settings shows the result.
 - **Storage**: IndexedDB (via Dexie) — content (units, media blobs, last
   manifest) and settings; progress tables follow in phase 2. Media is kept in
-  IndexedDB too (not Cache Storage), so web and Tauri use the same code.
+  IndexedDB too (not Cache Storage).
   Progress is never touched by "delete downloaded content".
 - **External media**: `youtube-nocookie.com` embeds / oEmbed HTML; offline
   shows a placeholder with cached title + thumbnail. **No downloading** of
@@ -192,7 +192,7 @@ learner can override with "I was right (typo)".
   replaying the whole log (`app/src/lib/sync/progress.ts`).
 - Access: GitHub **fine-grained personal access token**, restricted to that
   single repo, permission *Contents: read/write* only. Stored in IndexedDB
-  on each device (Tauri: secure storage); revocable at any time.
+  on each device; revocable at any time.
 - Sync works through the GitHub REST API (CORS-enabled) — no server needed:
   `GET /repos/{o}/{r}` (checks: private, push permission), `git/trees`
   (list), `git/blobs` (read), `PUT contents` (write). Public repositories are
@@ -203,37 +203,25 @@ learner can override with "I was right (typo)".
 
 ## 7. Distribution
 
-Decision (revised): **GitHub Pages is the main distribution**; the Tauri 2
-project stays in `app/src-tauri` as an optional native packaging.
+**GitHub Pages** is the only distribution: `https://t00m.github.io/DEKurs/`,
+installed as a PWA from the browser on Android and Linux. Every push to
+`main` deploys app + content (`pages.yml`). For development the same build
+runs on `localhost` (`npm run dev` / `npm run preview`).
 
-| Target | How | Notes |
-|---|---|---|
-| Android | Open `https://t00m.github.io/DEKurs/` in Chrome → *Install app*. | HTTPS from Pages, so the Service Worker and installation work. No SDK or APK needed. |
-| Linux desktop | Same URL in Chromium/Chrome/Firefox → install. | For development: `npm run dev` / `npm run preview` on `localhost`. |
-| Android (optional) | **Tauri 2** APK (`npm run tauri android build`). | Built on a machine with the Android SDK/NDK. Its build points `VITE_CONTENT_URL` at the Pages content (`tauri.conf.json` → `beforeBuildCommand`); GitHub Pages allows cross-origin requests. |
-
-Why Pages first: automatic updates on every push to `main`, no toolchain on
-the phone side, one origin for app + content. Trade-offs: the site is public
-(as is the repository), and browser storage can in principle be evicted —
-mitigated by persistent storage and by installing the app.
+A Tauri 2 packaging (native Android APK) was prepared earlier and removed
+again: the installed PWA covers the phone, and the Tauri Linux dependencies
+pinned a `glib` version with a known advisory. If a native build is ever
+needed, add it behind the platform layer (`app/src/lib/platform`) — course
+and exercise code never call browser APIs for storage, secrets, network or
+the microphone directly.
 
 One-time setup: repository **Settings → Pages → Source: GitHub Actions**.
-
-Consequences for the app code:
-
-- **Platform layer** (`app/src/lib/platform`): `fetch`, Service Worker
-  support and persistent storage, with *web* and *Tauri* behaviour. Course
-  and exercise code never call browser or Tauri APIs directly.
-- **Secrets** (phase 5): IndexedDB on the web, Tauri secure storage
-  (e.g. Stronghold) in the APK.
-- **Microphone** (phase 6): `getUserMedia` in the browser; the APK needs the
-  `RECORD_AUDIO` permission.
 
 ## 8. Repository layout (proposal)
 
 ```
 DEKurs/
-├── app/            SvelteKit PWA (+ src-tauri/, optional Tauri packaging)
+├── app/            SvelteKit PWA
 ├── compiler/       Python package (pyproject.toml, pydantic)
 ├── content/        course source
 ├── docs/           this documentation

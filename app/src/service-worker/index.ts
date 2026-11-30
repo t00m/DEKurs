@@ -4,7 +4,7 @@
 /// <reference lib="webworker" />
 
 /**
- * Offline app shell for the web build (not used in Tauri).
+ * Offline app shell of the web app (PWA).
  * Course content is NOT cached here: it lives in IndexedDB (see lib/content/sync.ts).
  */
 import { assets, immutable } from '$app/manifest';

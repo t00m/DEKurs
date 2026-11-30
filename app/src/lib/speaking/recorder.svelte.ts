@@ -3,8 +3,7 @@
  *
  * Recordings stay in memory only: they are never stored, synced or uploaded,
  * and their object URLs are revoked when the page is left. Needs a secure
- * context (HTTPS or localhost); the Tauri Android build would additionally
- * need the RECORD_AUDIO permission.
+ * context (HTTPS or localhost).
  */
 
 export const MAX_SECONDS = 20;
