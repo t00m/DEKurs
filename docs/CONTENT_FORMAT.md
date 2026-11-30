@@ -75,14 +75,15 @@ A missing `en` translation is a **warning**, not an error.
 
 ## 4. `course.yaml` and `unit.yaml`
 
-`content/course.yaml` — rarely changes (only for a new level):
+`content/course.yaml` — rarely changes; it lists all CEFR levels, and the app
+hides levels that have no units yet:
 
 ```yaml
 id: dekurs
 title: {de: Deutschkurs, en: German course}
 source_locale: de
 helper_locales: [en]
-levels: [A1, A2]
+levels: [A1, A2, B1, B2, C1, C2]
 ```
 
 `content/units/a1-01/unit.yaml` — one per unit; the folder name must equal `id`:

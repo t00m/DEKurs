@@ -96,7 +96,8 @@ Read [`docs/CONTENT_FORMAT.md`](docs/CONTENT_FORMAT.md) first. In short:
 
 1. **Start from the latest `main`**: `git fetch origin main && git merge origin/main`.
 2. **One unit = one folder**: `content/units/<unit-id>/`. Do not edit
-   `content/course.yaml` (only to add a new level) or other units' folders.
+   `content/course.yaml` (it already lists every level, A1–C2) or other
+   units' folders.
 3. **Unit IDs for new units**: `<level>-<topic>` in lowercase ASCII, e.g.
    `a1-arztbesuch`, `a2-wohnungssuche`, `b1-elternabend`. Descriptive IDs avoid
    collisions when several agents write units in parallel (numbered IDs like

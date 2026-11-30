@@ -29,7 +29,8 @@
       return null;
     }
   }
-  const levels = $derived(manifest?.course.levels ?? []);
+  // levels without units yet (e.g. C2) are not shown
+  const levels = $derived((manifest?.course.levels ?? []).filter((l) => l.units.length > 0));
   const level = $derived.by((): Level | undefined => {
     const ids = levels.map((l) => l.id);
     const wanted = page.url.searchParams.get('level') ?? rememberedLevel();
