@@ -417,3 +417,42 @@ def test_lookup_finds_by_german_english_and_ascii_spelling(tmp_path, capsys):
         assert "verb.duerfen" in capsys.readouterr().out
     main(["--content", str(content), "--lookup", "Kuchen"])
     assert "No item matches" in capsys.readouterr().out
+
+
+# ------------------------------------------------------------------ privacy (public repository)
+
+from dekurs_compiler.privacy import find_personal_data
+
+
+@pytest.mark.parametrize("text", [
+    "Schreib mir an anna.schmidt@gmx.de!",
+    "Ruf mich an: 0171 1234567.",
+    "Meine Nummer ist +49 30 12345678.",
+    "Tel. (030) 1234-5678",
+    "IBAN: DE89 3704 0044 0532 0130 00",
+])
+def test_personal_data_is_found(text):
+    assert find_personal_data({"id": "word.x", "notes": text, "tags": []})
+
+
+@pytest.mark.parametrize("text", [
+    "Der Kaffee kostet 3,20 Euro.",
+    "Das Turnier ist vom 12.04.2027 bis 15.04.2027.",
+    "Es steht 21:19, Anpfiff um 10:30 Uhr.",
+    "Wir fahren 2027 mit 18 Kindern und 4 Betreuern.",
+    "Die Halle hat 1200 Plätze, das Tor ist 2 m hoch.",
+])
+def test_ordinary_numbers_are_not_personal_data(text):
+    assert find_personal_data({"id": "word.x", "notes": text, "tags": []}) == []
+
+
+def test_media_urls_are_not_checked_and_opt_out_tag_works():
+    assert find_personal_data({"id": "media.x", "url": "https://example.org/a@b.cd/0171234567", "tags": []}) == []
+    data = {"id": "word.x", "notes": "max.mustermann@example.com", "tags": ["fictional-contact-data"]}
+    assert find_personal_data(data) == []
+
+
+def test_personal_data_fails_the_check(tmp_path):
+    content = make_content(tmp_path, {"a.yaml": TISCH + "  notes: 'Fragen an trainer.mueller@example.de'\n"})
+    diag, _, _ = run(content)
+    assert any("email address" in d.message and "public" in d.message for d in diag.errors)

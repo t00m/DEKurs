@@ -1,9 +1,11 @@
 name: automerge-content
 
-# Content sessions push new units to their own `ccr-*` branches. This workflow
-# merges such a branch into main automatically and redeploys GitHub Pages,
-# but only when:
-#   1. the branch changes nothing outside content/ (code changes need a human),
+# Content is written on separate branches: `ccr-*` and `claude/*` (Claude Code
+# cloud sessions) or `content/<unit-id>` (any other agent or person, see
+# AGENTS.md). This workflow merges such a branch into main automatically and
+# redeploys GitHub Pages, but only when:
+#   1. the branch changes nothing outside content/ — branches with code
+#      changes are skipped (not failed): code is reviewed and merged by hand,
 #   2. it merges without conflicts (each unit has its own folder,
 #      content/units/<id>/, so parallel units do not touch the same files),
 #   3. the merged content passes the strict compiler check (valid YAML,
@@ -14,7 +16,7 @@ name: automerge-content
 
 on:
   push:
-    branches: ["ccr-*"]
+    branches: ["ccr-*", "claude/**", "content/**"]
 
 permissions:
   contents: write   # push the merge to main
@@ -50,9 +52,10 @@ jobs:
           git diff --name-only "$base" "origin/$BRANCH" | tee changed.txt
           outside=$(grep -v '^content/' changed.txt || true)
           if [ -n "$outside" ]; then
-            echo "::error::$BRANCH changes files outside content/. Merge it by hand:"
+            echo "::notice::$BRANCH also changes files outside content/ — not merged automatically (code is reviewed by hand)."
             echo "$outside"
-            exit 1
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
           fi
           echo "skip=false" >> "$GITHUB_OUTPUT"
 

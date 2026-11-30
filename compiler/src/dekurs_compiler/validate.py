@@ -10,6 +10,7 @@ from .diagnostics import Diagnostics
 from .loader import LoadedItem, LoadedUnit
 from .merge import MergeConflict, merge_items
 from .models import Course, Exercise, Grammar, Text, UnitFile
+from .privacy import OPT_OUT_TAG, find_personal_data
 
 MEDIA_FIELDS = ("audio", "image")
 TRANSLATED_TYPES = {"noun", "verb", "word", "text"}
@@ -45,6 +46,9 @@ def check(
             path = getattr(item, media_field, None)
             if path and not (content_dir / path).is_file():
                 diag.error(entry.file, f"{item.id}: {media_field} file not found: {path}")
+        for finding in find_personal_data(item.model_dump(mode="json")):
+            diag.error(entry.file, f"{item.id}: {finding} — the repository is public: anonymise it "
+                       f"(or tag the item '{OPT_OUT_TAG}' if the value is clearly invented)")
         if item.type in TRANSLATED_TYPES and helper not in item.translations:
             diag.warning(entry.file, f"{item.id}: no '{helper}' translation")
     return CheckResult(by_id=by_id, levels=levels, merged=merged)

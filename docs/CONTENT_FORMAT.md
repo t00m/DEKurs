@@ -16,6 +16,10 @@ JSON bundles by the compiler (`compiler/`, command `dekurs-compile`).
   Progress is stored by ID, so **never change an ID** once used; rename files
   freely instead.
 - **Unknown fields are errors** (catches typos such as `plurl:`).
+- **Privacy**: the repository is public. Content must be anonymised
+  (`AGENTS.md` §6); the compiler rejects email addresses, phone numbers and
+  IBANs unless the item is tagged `fictional-contact-data` (for clearly
+  invented example values).
 - **Paths** to media are relative to `content/` (e.g. `media/audio/kaffee.ogg`).
 - **Folders**: one folder per unit, `content/units/<unit-id>/`, holding its
   `unit.yaml` and all its item files (`nouns.yaml`, `verbs.yaml`,
