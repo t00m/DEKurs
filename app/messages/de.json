@@ -350,5 +350,95 @@
   "rate_slow": "Langsam",
   "rate_medium": "Etwas langsamer",
   "rate_normal": "Normal",
-  "settings_test_voice": "Testen"
+  "settings_test_voice": "Testen",
+  "sync_title": "Zwischen Geräten synchronisieren",
+  "sync_intro": "Halte deinen Lernstand auf Handy und Computer gleich. Er wird in einem privaten GitHub-Repository von dir gespeichert: eine Protokolldatei pro Gerät, damit sich Geräte nie gegenseitig überschreiben.",
+  "sync_step1": "Lege auf GitHub ein privates Repository an, z. B. „dekurs-progress“.",
+  "sync_step2": "Erstelle ein Fine-grained Token: Repository access → Only select repositories → dein Lernstand-Repository; Permissions → Contents: Read and write.",
+  "sync_step3": "Trage beides unten ein. Mach dasselbe auf jedem Gerät (dasselbe Token geht).",
+  "sync_new_repo": "Neues Repository",
+  "sync_new_token": "Neues Token",
+  "sync_repo": "Repository (Besitzer/Name)",
+  "sync_token": "Token",
+  "sync_token_hint": "Wird nur auf diesem Gerät gespeichert und nur an GitHub gesendet. Du kannst es auf GitHub jederzeit widerrufen.",
+  "sync_connect": "Verbinden",
+  "sync_connected": "Verbunden mit {repo}",
+  "sync_now": "Jetzt synchronisieren",
+  "sync_running": "Synchronisiere …",
+  "sync_disconnect": "Trennen",
+  "sync_last": "Letzte Synchronisierung: {when}",
+  "sync_never": "Noch nicht synchronisiert.",
+  "sync_auto": "Synchronisiert automatisch beim Start der App und 30 Sekunden nach dem Üben.",
+  "sync_bad_repo": "Gib das Repository als Besitzer/Name ein, z. B. dein-name/dekurs-progress.",
+  "sync_err_auth": "Das Token ist ungültig oder abgelaufen. Erstelle auf GitHub ein neues.",
+  "sync_err_forbidden": "Das Token darf nicht in dieses Repository schreiben. Gib ihm Contents: Read and write für dieses Repository.",
+  "sync_err_not_found": "Repository nicht gefunden, oder das Token hat keinen Zugriff darauf.",
+  "sync_err_public": "Dieses Repository ist öffentlich. Nutze ein privates Repository für deinen Lernstand.",
+  "sync_err_network": "GitHub ist nicht erreichbar. Versuch es wieder, wenn du online bist.",
+  "sync_err_other": "Synchronisierung fehlgeschlagen. Versuch es später noch einmal.",
+  "backup_title": "Sicherung",
+  "backup_hint": "Speichere alle deine Antworten als Datei oder füge eine gespeicherte Datei auf diesem Gerät hinzu.",
+  "backup_export": "Lernstand speichern",
+  "backup_import": "Lernstand laden",
+  "backup_imported": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} neue Antwort hinzugefügt.",
+        "countPlural=other": "{count} neue Antworten hinzugefügt."
+      }
+    }
+  ],
+  "backup_invalid": "Das ist keine DEKurs-Lernstand-Datei.",
+  "sync_received": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} Antwort empfangen",
+        "countPlural=other": "{count} Antworten empfangen"
+      }
+    }
+  ],
+  "sync_sent": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} Datei gesendet",
+        "countPlural=other": "{count} Dateien gesendet"
+      }
+    }
+  ],
+  "sync_devices": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} Gerät",
+        "countPlural=other": "{count} Geräte"
+      }
+    }
+  ]
 }

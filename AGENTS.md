@@ -39,6 +39,7 @@ app/                      SvelteKit 2 + Svelte 5 + TypeScript PWA
   src/lib/review/         flashcards + FSRS scheduler, review log
   src/lib/drills/         grammar drills + German-aware answer checking
   src/lib/reading/        tap-to-gloss, text lines, speech (Web Speech API)
+  src/lib/sync/           progress sync via a private GitHub repo, backup file
   messages/en.json de.json  UI strings (Paraglide)
   src-tauri/              optional Tauri 2 packaging (Android), not used by default
 docs/                     ARCHITECTURE.md, CONTENT_FORMAT.md, ROADMAP.md,
@@ -64,8 +65,11 @@ app/ ──vite build──────────────────┴�
   `content/` and pass the strict check are merged into `main` automatically
   (`automerge-content.yml`), which redeploys the site. Branches that also
   change code are left alone — code is reviewed and merged by hand.
-- Learning progress lives only on the device (IndexedDB), keyed by item ID
-  and card kind. **Never rename an item ID** — progress would be lost.
+- Learning progress lives on the device (IndexedDB), keyed by item ID and
+  card kind, and is optionally synced through the learner's own **private**
+  progress repository (`logs/<device>/<YYYY-MM>.jsonl`, see
+  `docs/ARCHITECTURE.md` §6). That repository is not this one — never commit
+  progress or tokens here. **Never rename an item ID** — progress would be lost.
 
 ## 4. Commands
 
@@ -218,8 +222,9 @@ package"):
   is called `direction` for historical reasons — do not rename either.
 - **Base path**: the site lives under `/DEKurs/`; use `resolve()` from
   `$app/paths` for links, never hard-coded `/…` paths.
-- **Platform calls** (fetch, storage persistence, service worker) go through
-  `app/src/lib/platform`.
+- **Platform calls** (fetch, storage persistence, service worker, secrets)
+  go through `app/src/lib/platform`. The sync token is a secret: it is sent
+  only to `api.github.com` and never logged, exported or committed.
 - **Tests**: compiler `pytest`; app `vitest` (`npm test`) and
   `svelte-check` (`npm run check`, also compiles the Paraglide messages).
 - Keep `docs/` and this file up to date when behaviour changes.

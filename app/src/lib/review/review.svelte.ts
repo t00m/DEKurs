@@ -16,6 +16,8 @@ class ReviewState {
   /** downloaded units in course order */
   units = $state<UnitBundle[]>([]);
   loaded = $state(false);
+  /** called after every recorded answer (the sync schedules itself here) */
+  onAnswer: (() => void) | undefined;
 
   /** Reload cards and downloaded units (call when entering a review screen). */
   async load(): Promise<void> {
@@ -85,6 +87,7 @@ class ReviewState {
       retention: app.settings.retention
     });
     this.cards = new Map(this.cards).set(card.id, card);
+    this.onAnswer?.();
     return card;
   }
 

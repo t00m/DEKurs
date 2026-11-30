@@ -350,5 +350,95 @@
   "rate_slow": "Slow",
   "rate_medium": "A bit slower",
   "rate_normal": "Normal",
-  "settings_test_voice": "Test"
+  "settings_test_voice": "Test",
+  "sync_title": "Sync between devices",
+  "sync_intro": "Keep your progress the same on your phone and your computer. It is stored in a private GitHub repository of yours: one log file per device, so devices never overwrite each other.",
+  "sync_step1": "Create a private repository on GitHub, e.g. “dekurs-progress”.",
+  "sync_step2": "Create a fine-grained token: Repository access → Only select repositories → your progress repository; Permissions → Contents: Read and write.",
+  "sync_step3": "Enter both below. Do the same on each device (the same token can be used).",
+  "sync_new_repo": "New repository",
+  "sync_new_token": "New token",
+  "sync_repo": "Repository (owner/name)",
+  "sync_token": "Token",
+  "sync_token_hint": "Stored only on this device and sent only to GitHub. You can revoke it on GitHub at any time.",
+  "sync_connect": "Connect",
+  "sync_connected": "Connected to {repo}",
+  "sync_now": "Sync now",
+  "sync_running": "Syncing…",
+  "sync_disconnect": "Disconnect",
+  "sync_last": "Last sync: {when}",
+  "sync_never": "Not synced yet.",
+  "sync_auto": "Syncs automatically when the app starts and 30 seconds after you practise.",
+  "sync_bad_repo": "Enter the repository as owner/name, e.g. your-name/dekurs-progress.",
+  "sync_err_auth": "The token is invalid or has expired. Create a new one on GitHub.",
+  "sync_err_forbidden": "The token may not write to this repository. Give it Contents: Read and write for this repository.",
+  "sync_err_not_found": "Repository not found, or the token has no access to it.",
+  "sync_err_public": "This repository is public. Use a private repository for your progress.",
+  "sync_err_network": "GitHub is not reachable. Try again when you are online.",
+  "sync_err_other": "Sync failed. Try again later.",
+  "backup_title": "Backup",
+  "backup_hint": "Save all your answers as a file, or merge a saved file into this device.",
+  "backup_export": "Save progress file",
+  "backup_import": "Load progress file",
+  "backup_imported": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} new answer added.",
+        "countPlural=other": "{count} new answers added."
+      }
+    }
+  ],
+  "backup_invalid": "This is not a DEKurs progress file.",
+  "sync_received": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} answer received",
+        "countPlural=other": "{count} answers received"
+      }
+    }
+  ],
+  "sync_sent": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} file sent",
+        "countPlural=other": "{count} files sent"
+      }
+    }
+  ],
+  "sync_devices": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} device",
+        "countPlural=other": "{count} devices"
+      }
+    }
+  ]
 }

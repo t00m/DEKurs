@@ -178,14 +178,22 @@ learner can override with "I was right (typo)".
   when the target retention changes).
 - FSRS state is **recomputed from the event log**, so merging devices is
   deterministic.
-- Sync target: private repo `dekurs-progress`, file layout
-  `logs/<device_id>/<YYYY-MM>.jsonl`. Each device writes only its own files
-  → **no merge conflicts**.
+- Sync target: a private repository of the learner (e.g. `dekurs-progress`),
+  file layout `logs/<device_id>/<YYYY-MM>.jsonl` (UTC months, one JSON event
+  per line). Each device writes only its own files → **no merge conflicts**.
+  Other devices' files are downloaded only when their blob sha changed;
+  events are merged by `(deviceId, ts, cardId)` and the cards are rebuilt by
+  replaying the whole log (`app/src/lib/sync/progress.ts`).
 - Access: GitHub **fine-grained personal access token**, restricted to that
   single repo, permission *Contents: read/write* only. Stored in IndexedDB
   on each device (Tauri: secure storage); revocable at any time.
-- Sync works through the GitHub REST API (CORS-enabled) — no server needed.
-- Fallback: manual export/import of the log as a file.
+- Sync works through the GitHub REST API (CORS-enabled) — no server needed:
+  `GET /repos/{o}/{r}` (checks: private, push permission), `git/trees`
+  (list), `git/blobs` (read), `PUT contents` (write). Public repositories are
+  refused. Runs on start, when coming online, 30 s after the last answer and
+  on demand (`app/src/lib/sync/`).
+- Fallback and backup: export/import of the log as a `.jsonl` file
+  (first line is a header `{"format":"dekurs-progress","version":1}`).
 
 ## 7. Distribution
 

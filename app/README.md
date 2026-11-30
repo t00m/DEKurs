@@ -20,6 +20,21 @@ Design: [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md).
 Every push to `main` updates the site; the app shows *Update available* for
 changed units.
 
+## Sync between phone and computer (optional)
+
+Settings → *Sync between devices*:
+
+1. Create a **private** repository on GitHub, e.g. `dekurs-progress`
+   (empty is fine).
+2. Create a **fine-grained token** (GitHub → Settings → Developer settings →
+   Personal access tokens → Fine-grained): *Only select repositories* → the
+   progress repository; *Repository permissions* → *Contents: Read and write*.
+3. Enter `owner/name` and the token on each device.
+
+Each device writes its own log (`logs/<device>/<month>.jsonl`); the app merges
+the logs of all devices, so progress is the same everywhere. *Backup* saves or
+loads the same log as a file, without GitHub.
+
 ## Develop locally
 
 Requirements: Node.js 22+, Python 3.11+ with the content compiler

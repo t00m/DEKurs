@@ -17,6 +17,16 @@ export function formatInterval(ms: number, locale: string): string {
   return unit(Math.round((ms / (365 * DAY)) * 10) / 10, 'year', locale);
 }
 
+/** "2 minutes ago", "yesterday" — for past times. */
+export function formatAgo(at: number, now: number, locale: string): string {
+  const rtf = new Intl.RelativeTimeFormat(locale, { numeric: 'auto' });
+  const ms = Math.max(0, now - at);
+  if (ms < MIN) return rtf.format(0, 'second');
+  if (ms < HOUR) return rtf.format(-Math.round(ms / MIN), 'minute');
+  if (ms < DAY) return rtf.format(-Math.round(ms / HOUR), 'hour');
+  return rtf.format(-Math.round(ms / DAY), 'day');
+}
+
 /** "in 3 hours", "tomorrow", "in 5 days". */
 export function formatWhen(at: number, now: number, locale: string): string {
   const rtf = new Intl.RelativeTimeFormat(locale, { numeric: 'auto' });

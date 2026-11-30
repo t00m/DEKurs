@@ -9,12 +9,13 @@
   import { app } from '$lib/state.svelte';
   import { platform } from '$lib/platform';
   import { speech } from '$lib/reading/speech.svelte';
+  import { sync } from '$lib/sync/sync.svelte';
 
   let { children } = $props();
 
   onMount(() => {
     document.documentElement.lang = getLocale();
-    void app.init();
+    void app.init().then(() => sync.init());
     speech.init();
     // Offline app shell for the web build only; Tauri ships the shell in the package.
     if (!dev && platform.supportsServiceWorker) {

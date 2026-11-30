@@ -7,6 +7,8 @@
  * Phase 5 will add Tauri secure storage for the sync token (see ARCHITECTURE.md §7).
  */
 
+import { db } from '$lib/content/db';
+
 export type PlatformKind = 'web' | 'tauri';
 
 export function detectPlatform(): PlatformKind {
@@ -25,6 +27,16 @@ export interface Platform {
    */
   persistStorage(): Promise<boolean | undefined>;
   isStoragePersisted(): Promise<boolean | undefined>;
+  /**
+   * Secrets (the sync token). Web: IndexedDB of this site only, never sent
+   * anywhere but to the service they are for. A Tauri build may switch this
+   * to the OS keystore (Stronghold) without changing callers.
+   */
+  secrets: {
+    get(name: string): Promise<string | undefined>;
+    set(name: string, value: string): Promise<void>;
+    delete(name: string): Promise<void>;
+  };
 }
 
 const storage = () => (typeof navigator !== 'undefined' ? navigator.storage : undefined);
@@ -37,7 +49,14 @@ export function createPlatform(kind: PlatformKind = detectPlatform()): Platform 
     supportsServiceWorker: kind === 'web' && typeof navigator !== 'undefined' && 'serviceWorker' in navigator,
     // App data in Tauri is only removed on uninstall.
     persistStorage: async () => (kind === 'tauri' ? undefined : storage()?.persist?.()),
-    isStoragePersisted: async () => (kind === 'tauri' ? undefined : storage()?.persisted?.())
+    isStoragePersisted: async () => (kind === 'tauri' ? undefined : storage()?.persisted?.()),
+    secrets: {
+      get: async (name) => (await db().getKV<string>(`secret:${name}`)) || undefined,
+      set: async (name, value) => db().setKV(`secret:${name}`, value),
+      delete: async (name) => {
+        await db().kv.delete(`secret:${name}`);
+      }
+    }
   };
 }
 

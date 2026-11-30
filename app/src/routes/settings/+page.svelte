@@ -9,6 +9,54 @@
   import { app, DEFAULT_CONTENT_URL } from '$lib/state.svelte';
   import { review } from '$lib/review/review.svelte';
   import { RATES, speech } from '$lib/reading/speech.svelte';
+  import { sync, type SyncErrorCode } from '$lib/sync/sync.svelte';
+  import { exportProgress, importProgress } from '$lib/sync/backup';
+  import { formatAgo } from '$lib/review/format';
+
+  let repoInput = $state('');
+  let tokenInput = $state('');
+  let backupMessage = $state<string | null>(null);
+
+  const syncErrors: Record<SyncErrorCode, () => string> = {
+    auth: m.sync_err_auth,
+    forbidden: m.sync_err_forbidden,
+    'not-found': m.sync_err_not_found,
+    'public-repo': m.sync_err_public,
+    network: m.sync_err_network,
+    conflict: m.sync_err_other,
+    http: m.sync_err_other,
+    other: m.sync_err_other
+  };
+  const syncError = $derived(
+    sync.error ? (sync.error.message === 'repo' ? m.sync_bad_repo() : syncErrors[sync.error.code]()) : null
+  );
+
+  async function connect(event: SubmitEvent) {
+    event.preventDefault();
+    if (await sync.connect(repoInput, tokenInput)) tokenInput = '';
+  }
+
+  async function saveBackup() {
+    const { name, text } = await exportProgress(db());
+    const url = URL.createObjectURL(new Blob([text], { type: 'application/x-ndjson' }));
+    const a = Object.assign(document.createElement('a'), { href: url, download: name });
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  async function loadBackup(event: Event) {
+    const input = event.currentTarget as HTMLInputElement;
+    const file = input.files?.[0];
+    input.value = '';
+    if (!file) return;
+    try {
+      const added = await importProgress(db(), await file.text(), { retention: app.settings.retention });
+      await review.load();
+      backupMessage = m.backup_imported({ count: added });
+    } catch {
+      backupMessage = m.backup_invalid();
+    }
+  }
 
   // Language names are written in their own language and not translated.
   const UI_NAMES: Record<string, string> = { en: 'English', de: 'Deutsch' };
@@ -151,6 +199,62 @@
   {/if}
 </section>
 
+<section class="card" id="sync">
+  <h2>{m.sync_title()}</h2>
+  <p class="hint muted">{m.sync_intro()}</p>
+  {#if sync.configured && sync.repo}
+    <p><strong>✓ {m.sync_connected({ repo: `${sync.repo.owner}/${sync.repo.name}` })}</strong></p>
+    <p class="hint muted">
+      {#if sync.last}
+        {m.sync_last({ when: formatAgo(sync.last.at, Date.now(), getLocale()) })} ·
+        {m.sync_received({ count: sync.last.imported })} · {m.sync_sent({ count: sync.last.uploaded })} ·
+        {m.sync_devices({ count: sync.last.devices })}
+      {:else}
+        {m.sync_never()}
+      {/if}
+    </p>
+    <p class="hint muted">{m.sync_auto()}</p>
+    <p class="row">
+      <button class="primary" disabled={sync.running || !app.online} onclick={() => sync.run()}>
+        {sync.running ? m.sync_running() : m.sync_now()}
+      </button>
+      <button class="danger" onclick={() => sync.disconnect()}>{m.sync_disconnect()}</button>
+    </p>
+  {:else}
+    <ol class="steps">
+      <li>{m.sync_step1()} <a href="https://github.com/new" target="_blank" rel="noopener noreferrer">{m.sync_new_repo()} ↗</a></li>
+      <li>{m.sync_step2()} <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">{m.sync_new_token()} ↗</a></li>
+      <li>{m.sync_step3()}</li>
+    </ol>
+    <form onsubmit={connect}>
+      <label for="sync-repo">{m.sync_repo()}</label>
+      <input id="sync-repo" bind:value={repoInput} placeholder="your-name/dekurs-progress" autocapitalize="off" autocomplete="off" spellcheck="false" />
+      <label for="sync-token" class="spaced">{m.sync_token()}</label>
+      <p class="hint muted">{m.sync_token_hint()}</p>
+      <input id="sync-token" type="password" bind:value={tokenInput} autocomplete="off" spellcheck="false" />
+      <p class="row">
+        <button class="primary" type="submit" disabled={sync.running || !repoInput.trim() || !tokenInput.trim() || !app.online}>
+          {sync.running ? m.sync_running() : m.sync_connect()}
+        </button>
+      </p>
+    </form>
+  {/if}
+  {#if syncError}<p class="notice error" role="alert">{syncError}</p>{/if}
+</section>
+
+<section class="card">
+  <h2>{m.backup_title()}</h2>
+  <p class="hint muted">{m.backup_hint()}</p>
+  <p class="row">
+    <button onclick={saveBackup}>{m.backup_export()}</button>
+    <label class="button file">
+      {m.backup_import()}
+      <input type="file" accept=".jsonl,.json,application/x-ndjson,text/plain" onchange={loadBackup} />
+    </label>
+  </p>
+  {#if backupMessage}<p class="hint" role="status">{backupMessage}</p>{/if}
+</section>
+
 <section class="card">
   <form onsubmit={saveSource}>
     <label for="source">{m.settings_content_url()}</label>
@@ -196,6 +300,23 @@
   }
   label {
     font-weight: 600;
+  }
+  .steps {
+    padding-left: var(--space-5);
+    margin: var(--space-2) 0 var(--space-3);
+    font-size: 0.95rem;
+  }
+  .steps li + li {
+    margin-top: var(--space-1);
+  }
+  label.file {
+    font-weight: 400;
+  }
+  label.file input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
   }
   label.spaced {
     display: block;

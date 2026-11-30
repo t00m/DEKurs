@@ -57,9 +57,11 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the design.
 
 ## Phase 5 — Sync
 
-- [ ] Private repo `dekurs-progress`; fine-grained token setup screen.
-- [ ] Push own device logs / pull others; recompute FSRS state.
-- [ ] Manual export/import fallback.
+- [x] Private progress repository + fine-grained token (one repository, Contents: read & write); setup steps and links in Settings; public repositories are refused.
+- [x] Each device writes only `logs/<device>/<YYYY-MM>.jsonl` (no conflicts); other devices' logs are downloaded by blob sha, merged without duplicates, and the schedule is rebuilt from the merged log (identical on all devices).
+- [x] Automatic sync on start, when coming online and 30 s after practising; "Sync now"; status (last sync, answers received, files sent, devices).
+- [x] Backup: save / load a progress file (`.jsonl`), merged idempotently.
+- [x] Token stored only on the device (platform `secrets`), sent only to api.github.com; "Disconnect" deletes it.
 
 ## Phase 6 — Writing and speaking
 
