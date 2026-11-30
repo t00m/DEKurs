@@ -43,6 +43,7 @@
 {#if unit.bundle && progress && progress.total > 0}
   <div class="practise">
     <a class="button primary" href={`${resolve('/review')}?unit=${encodeURIComponent(unitId)}`}>{m.unit_practise()}</a>
+    <a class="button" href={`${resolve('/review/drills')}?unit=${encodeURIComponent(unitId)}`}>{m.unit_drills()}</a>
     <span class="muted small">{m.unit_progress({ started: progress.started, total: progress.total })}</span>
   </div>
 {/if}

@@ -23,16 +23,27 @@ export type { Grade };
 
 export const GRADES: Grade[] = [Rating.Again, Rating.Hard, Rating.Good, Rating.Easy];
 
-/** Recognise: German → meaning. Produce: meaning → German (with article). */
+/** Flashcards — recognize: German → meaning; produce: meaning → German (with article). */
 export type Direction = 'recognize' | 'produce';
 
-export function cardId(itemId: string, direction: Direction): string {
-  return `${itemId}::${direction}`;
+/** Grammar drills (phase 3), scheduled with the same FSRS engine and review log. */
+export type DrillKind = 'article' | 'plural' | 'present' | 'perfekt' | 'declension' | 'order' | 'exercise';
+
+export type CardKind = Direction | DrillKind;
+
+export const FLASHCARD_KINDS: readonly CardKind[] = ['recognize', 'produce'];
+
+export function isFlashcard(kind: CardKind): kind is Direction {
+  return kind === 'recognize' || kind === 'produce';
 }
 
-export function parseCardId(id: string): { itemId: string; direction: Direction } {
+export function cardId(itemId: string, kind: CardKind): string {
+  return `${itemId}::${kind}`;
+}
+
+export function parseCardId(id: string): { itemId: string; direction: CardKind } {
   const [itemId, direction] = id.split('::');
-  return { itemId, direction: direction as Direction };
+  return { itemId, direction: direction as CardKind };
 }
 
 /** ts-fsrs card with dates as epoch milliseconds (IndexedDB/JSON friendly). */
@@ -53,7 +64,8 @@ export interface FsrsState {
 export interface StoredCard {
   id: string;
   itemId: string;
-  direction: Direction;
+  /** card kind (named `direction` since phase 2; kept so stored progress stays valid) */
+  direction: CardKind;
   due: number;
   state: State;
   /** first review; used for the daily limit of new cards */

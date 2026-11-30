@@ -47,15 +47,20 @@ merges content-only branches that pass the strict check, then redeploys Pages).
    prefixed with the unit id: `text.a1-05-am-bahnhof`, `exercise.a1-05-cloze-1`,
    `a1-05-l1`. Never rename an existing ID.
 
-5. **YAML**: quote values that contain `,` `?` `:` or quotes inside `{ … }`
+5. **Examples feed drills.** The first example with 3–10 words of each noun,
+   verb or word becomes a word-order drill, and every cloze alternative
+   (`{{einen|nen}}`) is accepted as correct — write natural, unambiguous
+   sentences, and give alternatives where German allows several answers.
+
+6. **YAML**: quote values that contain `,` `?` `:` or quotes inside `{ … }`
    (`{en: "bill, check"}`), or use block style.
 
-6. **Check before you push** (must print `0 error(s), 0 warning(s)`):
+7. **Check before you push** (must print `0 error(s), 0 warning(s)`):
    ```bash
    PYTHONPATH=compiler/src python3 -m dekurs_compiler.cli --check --strict
    ```
 
-7. **Commit only files under `content/`** and push your branch. Branches that
+8. **Commit only files under `content/`** and push your branch. Branches that
    change anything else are not merged automatically.
 
 ## Changing code (compiler, app, workflows)

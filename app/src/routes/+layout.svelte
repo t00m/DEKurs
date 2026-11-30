@@ -20,7 +20,7 @@
     }
   });
 
-  const section = $derived(page.route.id === '/settings' ? 'settings' : page.route.id === '/review' ? 'review' : 'course');
+  const section = $derived(page.route.id === '/settings' ? 'settings' : page.route.id?.startsWith('/review') ? 'review' : 'course');
 </script>
 
 <a class="visually-hidden skip" href="#main">{m.skip_to_content()}</a>

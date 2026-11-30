@@ -40,9 +40,11 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the design.
 
 ## Phase 3 — Grammar drills
 
-- [ ] Article choice, conjugation, declension by case, cloze, word order.
-- [ ] German-aware answer checking ("almost correct" for umlaut/ß mistakes).
-- [ ] Drill results feed the same event log.
+- [x] Article choice, plural, present tense (changing person), Perfekt, declension (nouns with a table), word order (example sentences of 3–10 words).
+- [x] Hand-written exercises interactive: cloze (typed gaps, `{{a|b}}` alternatives), choice, free text (compare with the model answer, self-graded).
+- [x] German-aware answer checking: capitalisation and ae/oe/ue/ss transcriptions are "almost" (graded Hard); a missing umlaut and every other difference are wrong (no typo tolerance); "I was right" override.
+- [x] Drill results feed the same review log and FSRS scheduling (own daily limit of new drills).
+- [x] On-screen ä ö ü ß keys.
 
 ## Phase 4 — Reading and listening
 

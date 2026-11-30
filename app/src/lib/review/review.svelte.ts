@@ -5,8 +5,9 @@
 import { db } from '$lib/content/db';
 import type { Item, UnitBundle } from '$lib/content/types';
 import { app } from '$lib/state.svelte';
-import { buildQueue, introducedToday, progressFor, type Progress, type Queue, type QueueEntry } from './queue';
-import type { Grade, StoredCard } from './scheduler';
+import { buildDrillQueue, type DrillQueue } from '$lib/drills/drills';
+import { buildQueue, introducedToday, progressFor, type Progress, type Queue } from './queue';
+import { isFlashcard, type Grade, type StoredCard } from './scheduler';
 import { loadCards, rebuildCards, recordReview } from './store';
 
 class ReviewState {
@@ -38,6 +39,25 @@ class ReviewState {
     return out;
   }
 
+  /** Items of each lesson in course order, optionally of one unit. */
+  lessons(unitId?: string): Item[][] {
+    const out: Item[][] = [];
+    for (const b of this.units) {
+      if (unitId && b.unit.id !== unitId) continue;
+      for (const lesson of b.unit.lessons) out.push(lesson.items.map((id) => b.items[id]).filter(Boolean));
+    }
+    return out;
+  }
+
+  newDrillsRemaining(now: number): number {
+    const drillsToday = introducedToday(this.cards.values(), now, (c) => !isFlashcard(c.direction));
+    return Math.max(0, app.settings.newDrillsPerDay - drillsToday);
+  }
+
+  drillQueue(now: number, unitId?: string): DrillQueue {
+    return buildDrillQueue(this.lessons(unitId), this.cards, now, this.newDrillsRemaining(now));
+  }
+
   newRemaining(now: number): number {
     return Math.max(0, app.settings.newPerDay - introducedToday(this.cards.values(), now));
   }
@@ -56,8 +76,9 @@ class ReviewState {
     return progressFor(this.items(unitId), this.cards, app.settings.helperLocale);
   }
 
-  async answer(entry: QueueEntry, grade: Grade, now: number): Promise<StoredCard> {
-    const card = await recordReview(db(), this.cards.get(entry.id), entry.id, grade, now, {
+  /** Record an answer to a flashcard or drill (card id `<item id>::<kind>`). */
+  async answer(id: string, grade: Grade, now: number): Promise<StoredCard> {
+    const card = await recordReview(db(), this.cards.get(id), id, grade, now, {
       retention: app.settings.retention
     });
     this.cards = new Map(this.cards).set(card.id, card);

@@ -8,6 +8,7 @@
   import { app } from '$lib/state.svelte';
   import { review } from '$lib/review/review.svelte';
   import { dayStart, forecast, nextCard } from '$lib/review/queue';
+  import { nextDrill } from '$lib/drills/drills';
   import { GRADES, previewDue, Rating, type Grade } from '$lib/review/scheduler';
   import { reviewsSince } from '$lib/review/store';
   import { formatInterval, formatWhen } from '$lib/review/format';
@@ -24,6 +25,8 @@
   let today = $state(0);
 
   const queue = $derived(review.loaded ? review.queue(now, unitId) : null);
+  const drills = $derived(review.loaded ? review.drillQueue(now, unitId) : null);
+  const drillsHref = $derived(`${resolve('/review/drills')}${unitId ? `?unit=${encodeURIComponent(unitId)}` : ''}`);
   const current = $derived(queue ? nextCard(queue) : undefined);
   const preview = $derived(current ? previewDue(current.card, now, { retention: app.settings.retention }) : null);
   const progress = $derived(review.loaded ? review.progress(unitId) : null);
@@ -61,7 +64,7 @@
     if (!current || !revealed || busy) return;
     busy = true;
     try {
-      await review.answer(current, grade, Date.now());
+      await review.answer(current.id, grade, Date.now());
       answered++;
       now = Date.now();
       revealed = false;
@@ -146,6 +149,7 @@
     </div>
   {:else if queue}
     <section class="card start">
+      <h2>{m.flashcards_title()}</h2>
       <p class="counts">
         <strong>{m.review_due({ count: queue.due.length })}</strong>
         <span>{m.review_new({ count: queue.fresh.length })}</span>
@@ -158,6 +162,23 @@
         {#if queue.nextDue}<p class="muted small">{m.review_next_due({ when: formatWhen(queue.nextDue, now, getLocale()) })}</p>{/if}
       {/if}
     </section>
+
+    {#if drills}
+      <section class="card start">
+        <h2>{m.drills_title()}</h2>
+        <p class="counts">
+          <strong>{m.drills_due({ count: drills.due.length })}</strong>
+          <span>{m.drills_new({ count: drills.fresh.length })}</span>
+        </p>
+        {#if nextDrill(drills)}
+          <a class="button primary wide" href={drillsHref}>{m.review_start()}</a>
+        {:else}
+          <p>{m.drills_nothing()}</p>
+          {#if review.newDrillsRemaining(now) === 0}<p class="muted small">{m.drills_new_limit()}</p>{/if}
+          {#if drills.nextDue}<p class="muted small">{m.review_next_due({ when: formatWhen(drills.nextDue, now, getLocale()) })}</p>{/if}
+        {/if}
+      </section>
+    {/if}
 
     <section class="card stats">
       {#if progress}<p>{m.review_learned({ learned: progress.learned, total: progress.total, started: progress.started })}</p>{/if}
@@ -247,8 +268,10 @@
   .done {
     margin: var(--space-4) 0;
   }
-  .done h2 {
+  .done h2,
+  .start h2 {
     margin-top: 0;
+    font-size: 1.05rem;
   }
   .counts {
     display: flex;

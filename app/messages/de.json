@@ -159,8 +159,8 @@
   "about_none": "keine",
   "storage_persistent": "Geschützt: Der Browser löscht die Inhalte nicht automatisch.",
   "storage_not_persistent": "Der Browser kann heruntergeladene Inhalte löschen, wenn der Speicher knapp wird. Die App zu installieren verhindert das meist.",
-  "nav_review": "Wiederholen",
-  "review_title": "Wiederholen",
+  "nav_review": "Üben",
+  "review_title": "Üben",
   "review_scope_all": "Alle heruntergeladenen Einheiten",
   "review_scope_unit": "Nur „{unit}“",
   "review_show_all": "Alle Einheiten zeigen",
@@ -253,5 +253,80 @@
   "settings_new_per_day": "Neue Karten pro Tag",
   "settings_new_per_day_hint": "Jedes Wort hat zwei Karten: zuerst Deutsch → Bedeutung, später Bedeutung → Deutsch.",
   "settings_retention": "Ziel-Erinnerungsrate",
-  "settings_retention_hint": "Wie sicher du dich an eine Karte erinnern willst, wenn sie wiederkommt. Höher bedeutet mehr Wiederholungen. 90 % ist ein guter Standardwert."
+  "settings_retention_hint": "Wie sicher du dich an eine Karte erinnern willst, wenn sie wiederkommt. Höher bedeutet mehr Wiederholungen. 90 % ist ein guter Standardwert.",
+  "flashcards_title": "Wortschatz-Karteikarten",
+  "drills_title": "Grammatik-Übungen",
+  "drills_due": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} Übung fällig",
+        "countPlural=other": "{count} Übungen fällig"
+      }
+    }
+  ],
+  "drills_new": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} neue Übung",
+        "countPlural=other": "{count} neue Übungen"
+      }
+    }
+  ],
+  "drills_nothing": "Gerade gibt es keine Übungen.",
+  "drills_new_limit": "Die neuen Übungen für heute sind geschafft. Morgen gibt es mehr – oder erhöhe das Limit in den Einstellungen.",
+  "drills_done": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "Du hast {count} Übung gemacht.",
+        "countPlural=other": "Du hast {count} Übungen gemacht."
+      }
+    }
+  ],
+  "drills_back": "Zurück zu Üben",
+  "drill_article": "Welcher Artikel?",
+  "drill_plural": "Wie heißt der Plural?",
+  "drill_declension": "Welche Form?",
+  "drill_present": "Präsens: Setze das Verb ein",
+  "drill_perfekt": "Perfekt: Hilfsverb + Partizip II",
+  "drill_order": "Bring die Wörter in die richtige Reihenfolge",
+  "drill_cloze": "Ergänze die Lücken",
+  "drill_choice": "Wähle die richtige Antwort",
+  "drill_free": "Schreib deine Antwort und vergleiche sie",
+  "drill_check": "Prüfen",
+  "drill_continue": "Weiter",
+  "drill_correct": "Richtig!",
+  "drill_almost": "Fast richtig!",
+  "drill_wrong": "Leider falsch.",
+  "drill_reason_case": "Achte auf Groß- und Kleinschreibung.",
+  "drill_reason_umlaut": "Schreib die Umlaute ä, ö, ü.",
+  "drill_reason_eszett": "Im Standarddeutschen schreibt man hier ß.",
+  "drill_answer": "Lösung:",
+  "drill_override": "Ich hatte recht (Tippfehler)",
+  "drill_your_answer": "Deine Antwort",
+  "drill_reset": "Neu anfangen",
+  "drill_insert": "{char} einfügen",
+  "unit_drills": "Grammatik üben",
+  "settings_new_drills": "Neue Übungen pro Tag",
+  "settings_new_drills_hint": "Artikel, Plural, Verbformen, Satzbau und die Übungen der Einheiten."
 }

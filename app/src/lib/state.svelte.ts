@@ -18,6 +18,7 @@ import { base } from '$app/paths';
 import { platform } from '$lib/platform';
 import { DEFAULT_NEW_PER_DAY } from '$lib/review/queue';
 import { DEFAULT_RETENTION } from '$lib/review/scheduler';
+import { DEFAULT_NEW_DRILLS_PER_DAY } from '$lib/drills/drills';
 
 /**
  * Content is published next to the app (<base>/content/), on GitHub Pages and
@@ -33,15 +34,18 @@ export interface Settings {
   helperLocale: string;
   /** Flashcards: new cards introduced per learning day. */
   newPerDay: number;
-  /** Flashcards: FSRS target retention (0.8–0.95). */
+  /** Flashcards and drills: FSRS target retention (0.8–0.95). */
   retention: number;
+  /** Grammar drills: new drills introduced per learning day. */
+  newDrillsPerDay: number;
 }
 
 const DEFAULT_SETTINGS: Settings = {
   contentUrl: '',
   helperLocale: DEFAULT_HELPER,
   newPerDay: DEFAULT_NEW_PER_DAY,
-  retention: DEFAULT_RETENTION
+  retention: DEFAULT_RETENTION,
+  newDrillsPerDay: DEFAULT_NEW_DRILLS_PER_DAY
 };
 
 class AppState {

@@ -157,13 +157,17 @@ Runs locally (`dekurs-compile`) and in GitHub Actions on every push.
 | Type | Approach |
 |---|---|
 | Vocabulary flashcards | **FSRS** scheduling (`ts-fsrs` 5). Two cards per noun/verb/word: *recognize* (German → meaning) and, once that has graduated, *produce* (meaning → German, with article). Due cards first, then new cards in course order (daily limit, default 10; the learning day starts at 04:00). Self-graded Again/Hard/Good/Easy with the next interval shown on each button. Code: `app/src/lib/review/`. |
-| Grammar drills | Generated from structured data: choose the article, conjugate, decline by case, fill the gap (cloze), word order. |
+| Grammar drills | Generated from the data — article, plural, present tense, Perfekt, declension, word order (from example sentences) — plus the unit exercises (cloze, choice, free text). Each drill is an FSRS card `<item id>::<kind>` in the same review log; kinds are interleaved within a lesson; own daily limit (default 10). Code: `app/src/lib/drills/`. |
 | Reading / listening | Tap a word to see its glossary entry; translation on demand; video/audio timestamps; comprehension questions. |
 | Writing / speaking | Free text or microphone recording (MediaRecorder); compare with a model answer; **self-assessment** first. Automatic speech recognition / AI feedback is a later, online-only option. |
 
-Answer checking must be German-aware: tolerate optional case-insensitivity
-where sensible, accept `ss` for `ß` only when configured, never accept a
-wrong umlaut silently (mark as "almost correct").
+Answer checking (`app/src/lib/drills/check.ts`) is German-aware and strict
+about grammar: wrong capitalisation and the standard transcriptions
+(ae/oe/ue for ä/ö/ü, ss for ß) are "almost correct" (graded Hard, the right
+spelling is shown); a *missing* umlaut is wrong because it is often the
+grammar itself (Mutter/Mütter, hatte/hätte); there is no typo tolerance,
+because one letter is often the mistake (einen/eine, nimmst/nimmt). The
+learner can override with "I was right (typo)".
 
 ## 6. Progress and sync
 

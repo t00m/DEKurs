@@ -98,6 +98,20 @@
       void app.saveSettings({ newPerDay: n });
     }}
   />
+  <label for="new-drills" class="spaced">{m.settings_new_drills()}</label>
+  <p class="hint muted">{m.settings_new_drills_hint()}</p>
+  <input
+    id="new-drills"
+    type="number"
+    min="0"
+    max="100"
+    inputmode="numeric"
+    value={app.settings.newDrillsPerDay}
+    onchange={(e) => {
+      const n = Math.max(0, Math.min(100, Math.round(Number(e.currentTarget.value) || 0)));
+      void app.saveSettings({ newDrillsPerDay: n });
+    }}
+  />
   <label for="retention" class="spaced">{m.settings_retention()}</label>
   <p class="hint muted">{m.settings_retention_hint()}</p>
   <select

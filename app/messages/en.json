@@ -159,8 +159,8 @@
   "about_none": "none",
   "storage_persistent": "Protected: the browser will not delete it automatically.",
   "storage_not_persistent": "The browser may delete downloaded content when the device runs low on space. Installing the app usually prevents this.",
-  "nav_review": "Review",
-  "review_title": "Review",
+  "nav_review": "Practice",
+  "review_title": "Practice",
   "review_scope_all": "All downloaded units",
   "review_scope_unit": "Only “{unit}”",
   "review_show_all": "Show all units",
@@ -253,5 +253,80 @@
   "settings_new_per_day": "New cards per day",
   "settings_new_per_day_hint": "Each word has two cards: German → meaning first, later meaning → German.",
   "settings_retention": "Target retention",
-  "settings_retention_hint": "How sure you want to be to remember a card when it comes back. Higher means more reviews. 90 % is a good default."
+  "settings_retention_hint": "How sure you want to be to remember a card when it comes back. Higher means more reviews. 90 % is a good default.",
+  "flashcards_title": "Vocabulary flashcards",
+  "drills_title": "Grammar drills",
+  "drills_due": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} drill due",
+        "countPlural=other": "{count} drills due"
+      }
+    }
+  ],
+  "drills_new": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} new drill",
+        "countPlural=other": "{count} new drills"
+      }
+    }
+  ],
+  "drills_nothing": "No drills right now.",
+  "drills_new_limit": "You have done today's new drills. More tomorrow, or raise the limit in Settings.",
+  "drills_done": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "You completed {count} drill.",
+        "countPlural=other": "You completed {count} drills."
+      }
+    }
+  ],
+  "drills_back": "Back to Practice",
+  "drill_article": "Which article?",
+  "drill_plural": "What is the plural?",
+  "drill_declension": "Which form?",
+  "drill_present": "Present tense: fill in the verb",
+  "drill_perfekt": "Perfekt: auxiliary + past participle",
+  "drill_order": "Put the words in the right order",
+  "drill_cloze": "Fill in the gaps",
+  "drill_choice": "Choose the right answer",
+  "drill_free": "Write your answer, then compare it",
+  "drill_check": "Check",
+  "drill_continue": "Continue",
+  "drill_correct": "Correct!",
+  "drill_almost": "Almost!",
+  "drill_wrong": "Not quite.",
+  "drill_reason_case": "Watch the capital letters.",
+  "drill_reason_umlaut": "Write the umlaut letters ä, ö, ü.",
+  "drill_reason_eszett": "Standard German writes ß here.",
+  "drill_answer": "Answer:",
+  "drill_override": "I was right (typo)",
+  "drill_your_answer": "Your answer",
+  "drill_reset": "Start again",
+  "drill_insert": "Insert {char}",
+  "unit_drills": "Grammar drills",
+  "settings_new_drills": "New drills per day",
+  "settings_new_drills_hint": "Articles, plurals, verb forms, word order and the exercises of each unit."
 }

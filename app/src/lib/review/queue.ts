@@ -14,7 +14,7 @@
  */
 import { helperText } from '$lib/content/i18n';
 import type { Item, Noun, Verb, Word } from '$lib/content/types';
-import { cardId, State, type Direction, type StoredCard } from './scheduler';
+import { cardId, isFlashcard, State, type Direction, type StoredCard } from './scheduler';
 
 export type VocabItem = Noun | Verb | Word;
 
@@ -122,10 +122,15 @@ export function dayStart(now: number): number {
   return start.getTime();
 }
 
-export function introducedToday(cards: Iterable<StoredCard>, now: number): number {
+/** Cards first answered today; `filter` selects flashcards or drills. */
+export function introducedToday(
+  cards: Iterable<StoredCard>,
+  now: number,
+  filter: (c: StoredCard) => boolean = (c) => isFlashcard(c.direction)
+): number {
   const start = dayStart(now);
   let n = 0;
-  for (const c of cards) if (c.introducedAt >= start) n++;
+  for (const c of cards) if (c.introducedAt >= start && filter(c)) n++;
   return n;
 }
 
