@@ -94,6 +94,19 @@ def test_manifest_hashes_match(tmp_path):
         assert hashlib.sha256(data).hexdigest() == unit["sha256"]
 
 
+def test_index_has_dictionary_fields(tmp_path):
+    assert main(["--content", str(REPO_CONTENT), "--out", str(tmp_path / "dist")]) == 0
+    index = {e["id"]: e for e in json.loads((tmp_path / "dist" / "index.json").read_text())}
+    noun = next(e for e in index.values() if e["type"] == "noun" and "plural" in e)
+    assert noun["article"] in ("der", "die", "das") and noun["translations"]["en"]
+    word = next(e for e in index.values() if e["type"] == "word")
+    assert word["pos"] and word["translations"]["en"]
+    grammar = next(e for e in index.values() if e["type"] == "grammar")
+    assert grammar["title"]["de"] and "translations" not in grammar
+    exercise = next(e for e in index.values() if e["type"] == "exercise")
+    assert "translations" not in exercise and "title" not in exercise
+
+
 # ------------------------------------------------------------------ models
 
 

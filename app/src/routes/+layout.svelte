@@ -23,16 +23,25 @@
     }
   });
 
-  const section = $derived(page.route.id === '/settings' ? 'settings' : page.route.id?.startsWith('/review') ? 'review' : 'course');
+  const section = $derived(
+    page.route.id === '/settings'
+      ? 'settings'
+      : page.route.id?.startsWith('/review')
+        ? 'review'
+        : page.route.id === '/words'
+          ? 'words'
+          : 'course'
+  );
 </script>
 
 <a class="visually-hidden skip" href="#main">{m.skip_to_content()}</a>
 
 <header>
   <div class="bar">
-    <a class="brand" href={resolve('/')}><span class="flag" aria-hidden="true"></span>DEKurs</a>
+    <a class="brand" href={resolve('/')} aria-label="DEKurs"><span class="flag" aria-hidden="true"></span><span class="name">DEKurs</span></a>
     <nav>
       <a href={resolve('/')} aria-current={section === 'course' ? 'page' : undefined}>{m.nav_course()}</a>
+      <a href={resolve('/words')} aria-current={section === 'words' ? 'page' : undefined}>{m.nav_words()}</a>
       <a href={resolve('/review')} aria-current={section === 'review' ? 'page' : undefined}>{m.nav_review()}</a>
       <a
         class="icon"
@@ -75,7 +84,7 @@
     justify-content: space-between;
     gap: var(--space-3);
   }
-  /* narrow phones: three menu entries must fit next to the logo */
+  /* narrow phones: four menu entries must fit next to the logo */
   @media (max-width: 440px) {
     .bar {
       padding-inline: var(--space-3);
@@ -86,6 +95,12 @@
     }
     .brand {
       font-size: 1rem;
+    }
+  }
+  /* very narrow phones: the flag alone stands for the name */
+  @media (max-width: 360px) {
+    .brand .name {
+      display: none;
     }
   }
   .brand {

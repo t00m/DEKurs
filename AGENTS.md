@@ -40,6 +40,7 @@ app/                      SvelteKit 3 + Svelte 5 + Vite 8 + TypeScript PWA
   src/lib/drills/         grammar drills + German-aware answer checking
   src/lib/reading/        tap-to-gloss, text lines, speech (Web Speech API)
   src/lib/sync/           progress sync via a private GitHub repo, backup file
+  src/lib/dictionary/     Words: dictionary from index.json, part of speech + level
   src/lib/writing/        word-by-word comparison of free-text answers
   src/lib/speaking/       microphone recording, optional speech recognition
   messages/en.json de.json  UI strings (Paraglide)

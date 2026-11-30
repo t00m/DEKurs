@@ -475,5 +475,48 @@
   "settings_speaking": "Sprechen",
   "about_content_licence": "Kursinhalte:",
   "about_code_licence": "Code:",
-  "about_fictional": "Alle Namen, Personen und Orte im Kurs sind erfunden."
+  "about_fictional": "Alle Namen, Personen und Orte im Kurs sind erfunden.",
+  "nav_words": "Wörter",
+  "words_title": "Wörter",
+  "words_intro": "Alle Wörter des Kurses. Suche oder wähle eine Wortart und ein Niveau.",
+  "words_search": "Auf Deutsch oder in deiner Sprache suchen",
+  "words_count": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} Wort",
+        "countPlural=other": "{count} Wörter"
+      }
+    }
+  ],
+  "words_none": "Keine Wörter gefunden.",
+  "words_unavailable": "Die Wortliste ist noch nicht auf diesem Gerät. Verbinde dich einmal mit dem Internet, um sie zu laden.",
+  "words_clear": "Löschen",
+  "filter_all": "Alle",
+  "filter_pos": "Wortart",
+  "filter_level": "Niveau",
+  "cat_noun": "Nomen",
+  "cat_verb": "Verben",
+  "cat_adjective": "Adjektive",
+  "cat_adverb": "Adverbien",
+  "cat_pronoun": "Pronomen",
+  "cat_preposition": "Präpositionen",
+  "cat_conjunction": "Konjunktionen",
+  "cat_particle": "Partikeln",
+  "cat_numeral": "Zahlwörter",
+  "cat_interjection": "Interjektionen",
+  "cat_phrase": "Redewendungen",
+  "levels_label": "Niveaus",
+  "level_overview": "Überblick über Niveau {level}",
+  "level_units": "Einheiten",
+  "level_no_units": "Für dieses Niveau gibt es noch keine Einheiten.",
+  "level_all_words": "Alle Wörter von {level}",
+  "item_in_unit": "Dieser Eintrag gehört zur Einheit {unit}, die noch nicht auf diesem Gerät ist.",
+  "words_more": "Mehr anzeigen"
 }

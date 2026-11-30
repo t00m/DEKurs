@@ -290,7 +290,9 @@ file.)
 ```
 dist/
 ├── manifest.json        schema_version, content_version, course, units, media
-├── index.json           one line per item: id, type, headword, level, units
+├── index.json           one line per item: id, type, headword, level, units;
+│                        nouns/verbs/words also article, plural, pos, translations;
+│                        grammar/texts/media their title (the app's Words dictionary)
 ├── units/<unit>.json    unit + lessons + every item it uses
 └── media/…              copied media files
 ```

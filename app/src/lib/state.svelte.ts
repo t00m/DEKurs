@@ -6,6 +6,7 @@ import { DEFAULT_HELPER } from '#lib/content/i18n';
 import {
   ContentError,
   downloadUnit,
+  loadIndex,
   loadManifest,
   removeUnit,
   unitStatuses,
@@ -13,7 +14,7 @@ import {
   type Source,
   type UnitStatus
 } from '#lib/content/sync';
-import type { Manifest } from '#lib/content/types';
+import type { IndexEntry, Manifest } from '#lib/content/types';
 import { resolve } from '$app/paths';
 import { platform } from '#lib/platform';
 import { DEFAULT_NEW_PER_DAY } from '#lib/review/queue';
@@ -60,6 +61,8 @@ class AppState {
   online = $state(typeof navigator === 'undefined' ? true : navigator.onLine);
   settings = $state<Settings>({ ...DEFAULT_SETTINGS });
   manifest = $state<Manifest | null>(null);
+  /** every item of the course (dictionary); null until loaded or when unavailable */
+  index = $state.raw<IndexEntry[] | null>(null);
   /** true when the manifest shown is the stored copy because the network failed */
   manifestOffline = $state(false);
   loading = $state(false);
@@ -107,6 +110,7 @@ class AppState {
       this.manifest = result?.manifest ?? null;
       this.manifestOffline = result?.offline ?? false;
       if (result?.error) this.error = result.error.message;
+      if (result) this.index = await loadIndex(db(), this.source, result.manifest);
     } catch (err) {
       this.manifest = null;
       this.error = err instanceof Error ? err.message : String(err);

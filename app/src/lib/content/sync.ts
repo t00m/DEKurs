@@ -6,7 +6,7 @@
  * SHA-256 in the manifest before it is stored.
  */
 import type { DekursDB } from './db';
-import { SUPPORTED_SCHEMA, type Item, type Manifest, type UnitBundle } from './types';
+import { SUPPORTED_SCHEMA, type IndexEntry, type Item, type Manifest, type UnitBundle } from './types';
 
 export type UnitStatus = 'missing' | 'current' | 'outdated';
 
@@ -84,6 +84,28 @@ export async function loadManifest(db: DekursDB, src: Source): Promise<ManifestR
     const stored = await db.storedManifest();
     if (!stored) throw error;
     return { manifest: stored, offline: true, error };
+  }
+}
+
+interface StoredIndex {
+  sha256: string;
+  entries: IndexEntry[];
+}
+
+/**
+ * The course index (every item, for the dictionary). Downloaded when the
+ * manifest lists a new version, otherwise the stored copy is used; when the
+ * download fails, the last stored copy (possibly older) is returned, or null.
+ */
+export async function loadIndex(db: DekursDB, src: Source, manifest: Manifest): Promise<IndexEntry[] | null> {
+  const stored = await db.getKV<StoredIndex>('index');
+  if (stored && stored.sha256 === manifest.index.sha256) return stored.entries;
+  try {
+    const entries = decode<IndexEntry[]>(await getVerified(src, manifest.index.file, manifest.index.sha256));
+    await db.setKV('index', { sha256: manifest.index.sha256, entries } satisfies StoredIndex);
+    return entries;
+  } catch {
+    return stored?.entries ?? null;
   }
 }
 
@@ -185,6 +207,6 @@ export async function clearContent(db: DekursDB): Promise<void> {
   await db.transaction('rw', db.units, db.media, db.kv, async () => {
     await db.units.clear();
     await db.media.clear();
-    await db.kv.delete('manifest');
+    await db.kv.bulkDelete(['manifest', 'index']);
   });
 }

@@ -1,6 +1,6 @@
 # DEKurs — Roadmap
 
-Status: **phases 0–6 done**; distribution via **GitHub Pages**. Each phase ends with something usable.
+Status: **phases 0–7 done**; distribution via **GitHub Pages**. Each phase ends with something usable.
 See [ARCHITECTURE.md](ARCHITECTURE.md) for the design.
 
 ## Phase 0 — Content model
@@ -70,6 +70,13 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the design.
 - [x] Role play for dialogues: pick a role, the app speaks the other roles and records yours, then plays the whole conversation; option to hide your own lines.
 - [x] Optional pronunciation check with the browser's speech recognition (Settings, off by default; online; in Chrome the audio goes to Google): what was understood, compared word by word, with a suggested grade.
 - [x] Recordings stay in memory only — never stored, synced or uploaded.
+
+## Phase 7 — Browsing the course
+
+- [x] **Words** (menu): dictionary of every noun, verb and word of the course (from `index.json`, kept offline), A–Z by headword without the article; search in German (umlauts, ae/oe/ue and ß/ss ignored; plurals found) and in the helper language.
+- [x] Browse by **part of speech** (nouns, verbs, adjectives, adverbs, …) and **level** with combinable filter chips (`/words?pos=adjective&level=A1`).
+- [x] **Levels**: tabs on the Course page (last one remembered) and a page per level (`/level/A1`): units, vocabulary by part of speech, grammar topics, texts.
+- [x] An entry of a unit that is not downloaded offers the download.
 
 ## Open decisions
 

@@ -119,7 +119,7 @@ Runs locally (`dekurs-compile`) and in GitHub Actions on every push.
    (open source, German voices, runs on Linux). Hand-recorded audio always
    wins over generated audio.
 5. **Emit** `manifest.json` (content version + per-file SHA-256) and one JSON
-   bundle per unit, plus a search index.
+   bundle per unit, plus a search index (`index.json`, also the app's Words dictionary).
 6. **Publish**: the Pages workflow copies the output to `content/` of the site.
 
 ## 5. App (SvelteKit + TypeScript PWA)

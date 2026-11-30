@@ -4,6 +4,7 @@ import {
   clearContent,
   ContentError,
   downloadUnit,
+  loadIndex,
   loadManifest,
   mediaPaths,
   removeUnit,
@@ -34,13 +35,15 @@ function bundle(id: string, audio?: string): UnitBundle {
 }
 
 /** In-memory content server; returns the fetch function and the files map. */
-async function server(units: Record<string, UnitBundle>, media: Record<string, Uint8Array> = {}) {
+async function server(units: Record<string, UnitBundle>, media: Record<string, Uint8Array> = {}, index: unknown[] = []) {
   const files = new Map<string, Uint8Array>();
+  const indexData = enc(JSON.stringify(index));
+  files.set('index.json', indexData);
   const manifest: Manifest = {
     schema_version: 1,
     content_version: 'v1',
     course: { id: 'c', title: { de: 'Kurs' }, source_locale: 'de', helper_locales: ['en'], levels: [] },
-    index: { file: 'index.json', sha256: '', size: 0 },
+    index: { file: 'index.json', sha256: await hash(indexData), size: indexData.length },
     units: [],
     media: []
   };
@@ -108,6 +111,34 @@ describe('loadManifest', () => {
     const s = await server({});
     s.files.set('manifest.json', enc(JSON.stringify({ schema_version: 99 })));
     await expect(loadManifest(db, s.src)).rejects.toMatchObject({ code: 'schema' });
+  });
+});
+
+describe('loadIndex', () => {
+  const entry = { id: 'noun.tisch', type: 'noun', headword: 'der Tisch', level: 'A1', units: ['u1'], article: 'der' };
+
+  it('downloads the index once and reuses it while the manifest is unchanged', async () => {
+    const s = await server({}, {}, [entry]);
+    const { manifest } = (await loadManifest(db, s.src))!;
+    expect((await loadIndex(db, s.src, manifest))?.[0].id).toBe('noun.tisch');
+    const before = s.requests.length;
+    expect(await loadIndex(db, s.src, manifest)).toHaveLength(1);
+    expect(s.requests.length).toBe(before);
+  });
+
+  it('keeps the stored index when the download fails', async () => {
+    const s = await server({}, {}, [entry]);
+    const { manifest } = (await loadManifest(db, s.src))!;
+    await loadIndex(db, s.src, manifest);
+    s.setDown(true);
+    expect(await loadIndex(db, s.src, { ...manifest, index: { ...manifest.index, sha256: 'new' } })).toHaveLength(1);
+  });
+
+  it('refuses an index that does not match its checksum', async () => {
+    const s = await server({}, {}, [entry]);
+    const { manifest } = (await loadManifest(db, s.src))!;
+    s.files.set('index.json', enc('[]'));
+    expect(await loadIndex(db, s.src, manifest)).toBeNull();
   });
 });
 

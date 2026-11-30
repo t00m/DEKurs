@@ -475,5 +475,48 @@
   "settings_speaking": "Speaking",
   "about_content_licence": "Course content:",
   "about_code_licence": "Code:",
-  "about_fictional": "All names, people and places in the course are fictional."
+  "about_fictional": "All names, people and places in the course are fictional.",
+  "nav_words": "Words",
+  "words_title": "Words",
+  "words_intro": "Every word of the course. Search, or pick a part of speech and a level.",
+  "words_search": "Search in German or in your language",
+  "words_count": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} word",
+        "countPlural=other": "{count} words"
+      }
+    }
+  ],
+  "words_none": "No words found.",
+  "words_unavailable": "The word list is not on this device yet. Connect to the internet once to load it.",
+  "words_clear": "Clear",
+  "filter_all": "All",
+  "filter_pos": "Part of speech",
+  "filter_level": "Level",
+  "cat_noun": "Nouns",
+  "cat_verb": "Verbs",
+  "cat_adjective": "Adjectives",
+  "cat_adverb": "Adverbs",
+  "cat_pronoun": "Pronouns",
+  "cat_preposition": "Prepositions",
+  "cat_conjunction": "Conjunctions",
+  "cat_particle": "Particles",
+  "cat_numeral": "Numerals",
+  "cat_interjection": "Interjections",
+  "cat_phrase": "Phrases",
+  "levels_label": "Levels",
+  "level_overview": "Overview of level {level}",
+  "level_units": "Units",
+  "level_no_units": "There are no units for this level yet.",
+  "level_all_words": "All words of {level}",
+  "item_in_unit": "This entry belongs to the unit {unit}, which is not on this device yet.",
+  "words_more": "Show more"
 }

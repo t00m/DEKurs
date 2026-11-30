@@ -10,7 +10,7 @@ from typing import Any
 
 from . import SCHEMA_VERSION
 from .loader import LoadedItem
-from .models import Course, Noun
+from .models import Course, Noun, Word
 from .validate import CheckResult, _references
 
 
@@ -24,6 +24,30 @@ def item_json(item: Any) -> dict[str, Any]:
     if isinstance(item, Noun):
         data["article"] = item.article
     return data
+
+
+def index_entry(item_id: str, item: Any, units: list[str]) -> dict[str, Any]:
+    """One line of index.json: enough for the app's dictionary (Words) without the unit bundles."""
+    entry: dict[str, Any] = {
+        "id": item_id,
+        "type": item.type,
+        "headword": item.headword,
+        "level": item.level,
+        "units": units,
+    }
+    if isinstance(item, Noun):
+        entry["article"] = item.article
+        if item.plural:
+            entry["plural"] = item.plural
+    if isinstance(item, Word):
+        entry["pos"] = item.pos
+    translations = getattr(item, "translations", None)
+    if item.type in ("noun", "verb", "word") and translations:
+        entry["translations"] = dict(translations)
+    title = getattr(item, "title", None)
+    if item.type in ("grammar", "text", "media") and title:
+        entry["title"] = dict(title)
+    return entry
 
 
 def _closure(start: list[str], by_id: dict[str, LoadedItem]) -> list[str]:
@@ -88,16 +112,7 @@ def build(course: Course, result: CheckResult, content_dir: Path, out_dir: Path)
                 "items": len(ids),
             })
 
-    index = [
-        {
-            "id": item_id,
-            "type": entry.item.type,
-            "headword": entry.item.headword,
-            "level": entry.item.level,
-            "units": item_units.get(item_id, []),
-        }
-        for item_id, entry in sorted(by_id.items())
-    ]
+    index = [index_entry(item_id, entry.item, item_units.get(item_id, [])) for item_id, entry in sorted(by_id.items())]
     index_data = _dump(index)
     (out_dir / "index.json").write_bytes(index_data)
 

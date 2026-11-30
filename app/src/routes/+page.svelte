@@ -1,5 +1,8 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
+  import { page } from '$app/state';
+  import type { Level } from '#lib/content/types';
+  import { isLevel } from '#lib/dictionary/dictionary';
   import { m } from '#lib/paraglide/messages.js';
   import { app } from '#lib/state.svelte';
   import Tr from '#lib/components/Tr.svelte';
@@ -16,6 +19,31 @@
     void review.load();
   });
   const queue = $derived(review.loaded ? review.queue(Date.now()) : null);
+
+  // Level tabs: the level in the address, else the last one opened, else the first.
+  const LEVEL_KEY = 'dekurs.courseLevel';
+  function rememberedLevel(): string | null {
+    try {
+      return localStorage.getItem(LEVEL_KEY);
+    } catch {
+      return null;
+    }
+  }
+  const levels = $derived(manifest?.course.levels ?? []);
+  const level = $derived.by((): Level | undefined => {
+    const ids = levels.map((l) => l.id);
+    const wanted = page.url.searchParams.get('level') ?? rememberedLevel();
+    return isLevel(wanted) && ids.includes(wanted) ? wanted : ids[0];
+  });
+  $effect(() => {
+    if (!level) return;
+    try {
+      localStorage.setItem(LEVEL_KEY, level);
+    } catch {
+      /* private mode: not remembered */
+    }
+  });
+  const shownLevels = $derived(levels.filter((l) => l.id === level));
 </script>
 
 <svelte:head><title>DEKurs</title></svelte:head>
@@ -45,10 +73,27 @@
 
   <p class="muted">{m.course_intro()}</p>
 
-  {#each manifest.course.levels as level (level.id)}
-    <h2>{m.level({ level: level.id })}</h2>
+  {#if levels.length > 1}
+    <nav aria-label={m.levels_label()}>
+      <ul class="chips levels">
+        {#each levels as l (l.id)}
+          <li>
+            <a class="chip" href={`${resolve('/')}?level=${l.id}`} aria-current={l.id === level ? 'true' : undefined}>
+              {l.id} <span class="count">{l.units.length}</span>
+            </a>
+          </li>
+        {/each}
+      </ul>
+    </nav>
+  {/if}
+
+  {#each shownLevels as lvl (lvl.id)}
+    <div class="level-head">
+      <h2>{m.level({ level: lvl.id })}</h2>
+      <a href={resolve('/level/[level]', { level: lvl.id })}>{m.level_overview({ level: lvl.id })} →</a>
+    </div>
     <ul class="units">
-      {#each level.units as unitId (unitId)}
+      {#each lvl.units as unitId (unitId)}
         {@const unit = units.get(unitId)}
         {#if unit}
           <li class="card">
@@ -95,6 +140,19 @@
     text-decoration: none;
     margin: var(--space-4) 0;
     border-color: var(--accent);
+  }
+  .levels {
+    margin-top: var(--space-4);
+  }
+  .level-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0 var(--space-3);
+  }
+  .level-head a {
+    font-size: 0.95rem;
   }
   .units {
     list-style: none;

@@ -156,3 +156,21 @@ export interface Manifest {
   units: UnitRef[];
   media: MediaRef[];
 }
+
+/** One line of index.json: every item of the course, without the unit bundles (dictionary). */
+export interface IndexEntry {
+  id: string;
+  type: ItemType;
+  headword: string;
+  level?: Level | null;
+  units: string[];
+  /** nouns */
+  article?: 'der' | 'die' | 'das';
+  plural?: string;
+  /** words: adjective, adverb, … */
+  pos?: string;
+  /** nouns, verbs, words */
+  translations?: Translations;
+  /** grammar, texts, media */
+  title?: LocalizedText;
+}
