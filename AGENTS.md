@@ -41,6 +41,8 @@ app/                      SvelteKit 3 + Svelte 5 + Vite 8 + TypeScript PWA
   src/lib/reading/        tap-to-gloss, text lines, speech (Web Speech API)
   src/lib/sync/           progress sync via a private GitHub repo, backup file
   src/lib/dictionary/     Words: dictionary from index.json, part of speech + level
+  src/lib/search/         Search: texts and grammar (full text of downloaded units)
+  e2e/                    Playwright end-to-end tests (offline flow)
   src/lib/writing/        word-by-word comparison of free-text answers
   src/lib/speaking/       microphone recording, optional speech recognition
   messages/en.json de.json  UI strings (Paraglide)
@@ -88,6 +90,7 @@ cd compiler && PYTHONPATH=src python3 -m pytest -q
 # app
 cd app && npm ci && npm run check && npm test && npm run build
 npm run content && npm run dev      # dev server on :5173, content from ../dist
+npm run e2e                         # Playwright: production build + offline flow
 ```
 
 ## 5. Writing content — rules
@@ -243,6 +246,7 @@ package"):
   Microphone recordings stay in memory only (never stored, synced or
   uploaded); speech recognition is opt-in because the browser may send audio
   to its vendor.
-- **Tests**: compiler `pytest`; app `vitest` (`npm test`) and
-  `svelte-check` (`npm run check`, also compiles the Paraglide messages).
+- **Tests**: compiler `pytest`; app `vitest` (`npm test`),
+  `svelte-check` (`npm run check`, also compiles the Paraglide messages) and
+  Playwright (`npm run e2e`, needs Python with the compiler's dependencies).
 - Keep `docs/` and this file up to date when behaviour changes.

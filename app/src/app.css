@@ -188,6 +188,7 @@ select {
   white-space: nowrap;
 }
 .chip[aria-current='page'],
+.chip[aria-pressed='true'],
 .chip[aria-current='true'],
 .chip[aria-selected='true'] {
   background: var(--accent);

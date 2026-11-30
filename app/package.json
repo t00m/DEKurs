@@ -11,11 +11,15 @@
     "check": "paraglide-js compile --project ./project.inlang --outdir ./src/lib/paraglide && svelte-kit sync && svelte-check --tsconfig ./tsconfig.json && tsc --noEmit -p src/service-worker/tsconfig.json",
     "test": "vitest run",
     "content": "cd .. && dekurs-compile --content content --out dist",
-    "build:pages": "BASE_PATH=/DEKurs vite build"
+    "build:pages": "BASE_PATH=/DEKurs vite build",
+    "e2e:content": "cd .. && PYTHONPATH=compiler/src python3 -m dekurs_compiler.cli --content content --out dist",
+    "e2e:serve": "npm run e2e:content && BASE_PATH=/DEKurs vite build && BASE_PATH=/DEKurs vite preview",
+    "e2e": "playwright test"
   },
   "devDependencies": {
     "@inlang/paraglide-js": "^2.15.1",
     "@inlang/plugin-message-format": "^4.6.2",
+    "@playwright/test": "1.63.0",
     "@sveltejs/adapter-static": "^4.0.1",
     "@sveltejs/kit": "^3.4.1",
     "@sveltejs/vite-plugin-svelte": "^7.3.2",

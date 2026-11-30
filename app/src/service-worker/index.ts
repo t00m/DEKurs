@@ -48,8 +48,10 @@ sw.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Build assets are immutable per version: cache first.
+  // Build assets are immutable per version: cache first. `ignoreVary`: module
+  // scripts are requested with an Origin header, so a server that answers with
+  // `Vary: Origin` (e.g. `vite preview`) would otherwise never match the cache.
   event.respondWith(
-    caches.match(request).then((cached) => cached ?? fetch(request))
+    caches.match(request, { ignoreVary: true }).then((cached) => cached ?? fetch(request))
   );
 });

@@ -1,6 +1,6 @@
 # DEKurs — Roadmap
 
-Status: **phases 0–7 done**; distribution via **GitHub Pages**. Each phase ends with something usable.
+Status: **phases 0–7 done**, phase 8 in progress; distribution via **GitHub Pages**. Each phase ends with something usable.
 See [ARCHITECTURE.md](ARCHITECTURE.md) for the design.
 
 ## Phase 0 — Content model
@@ -77,6 +77,13 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the design.
 - [x] Browse by **part of speech** (nouns, verbs, adjectives, adverbs, …) and **level** with combinable filter chips (`/words?pos=adjective&level=A1`).
 - [x] **Levels**: tabs on the Course page (last one remembered) and a page per level (`/level/A1`): units, vocabulary by part of speech, grammar topics, texts.
 - [x] An entry of a unit that is not downloaded offers the download.
+
+## Phase 8 — Search and quality
+
+- [x] **Search** (magnifier in the header, `/search?q=`): words, texts and grammar topics in one list; full text (German body, translations, questions, grammar explanations, examples, tables) for units on the device, titles for the others; matches highlighted.
+- [x] Compiler check: a text's glossary must match the text (glossary words found in the text; the unit's words in the text listed in the glossary). Existing units fixed.
+- [x] End-to-end test (Playwright, `npm run e2e`, CI job `e2e`): download a unit, go offline, read a text with tap-to-gloss, search, practise flashcards; progress survives a reload. Found and fixed: the service worker missed its cache for module scripts when the server sends `Vary: Origin`.
+- [ ] Spanish (`es`) as a helper language.
 
 ## Open decisions
 

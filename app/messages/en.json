@@ -518,5 +518,45 @@
   "level_no_units": "There are no units for this level yet.",
   "level_all_words": "All words of {level}",
   "item_in_unit": "This entry belongs to the unit {unit}, which is not on this device yet.",
-  "words_more": "Show more"
+  "words_more": "Show more",
+  "nav_search": "Search",
+  "search_title": "Search",
+  "search_intro": "Words, texts and grammar of the whole course, in German or in your language.",
+  "search_placeholder": "Search the course",
+  "search_scope": "Search in",
+  "search_texts": "Texts",
+  "search_grammar": "Grammar",
+  "search_texts_grammar": "Texts and grammar",
+  "search_count": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} result",
+        "countPlural=other": "{count} results"
+      }
+    }
+  ],
+  "search_none": "Nothing found.",
+  "search_all_words": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "Show the word in Words",
+        "countPlural=other": "Show all {count} words in Words"
+      }
+    }
+  ],
+  "search_titles_only": "Texts and grammar of units that are not on this device are searched by title only. Download a unit to search its full text."
 }

@@ -518,5 +518,45 @@
   "level_no_units": "Für dieses Niveau gibt es noch keine Einheiten.",
   "level_all_words": "Alle Wörter von {level}",
   "item_in_unit": "Dieser Eintrag gehört zur Einheit {unit}, die noch nicht auf diesem Gerät ist.",
-  "words_more": "Mehr anzeigen"
+  "words_more": "Mehr anzeigen",
+  "nav_search": "Suche",
+  "search_title": "Suche",
+  "search_intro": "Wörter, Texte und Grammatik des ganzen Kurses, auf Deutsch oder in deiner Sprache.",
+  "search_placeholder": "Im Kurs suchen",
+  "search_scope": "Suchen in",
+  "search_texts": "Texte",
+  "search_grammar": "Grammatik",
+  "search_texts_grammar": "Texte und Grammatik",
+  "search_count": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "{count} Treffer",
+        "countPlural=other": "{count} Treffer"
+      }
+    }
+  ],
+  "search_none": "Nichts gefunden.",
+  "search_all_words": [
+    {
+      "declarations": [
+        "input count",
+        "local countPlural = count: plural"
+      ],
+      "selectors": [
+        "countPlural"
+      ],
+      "match": {
+        "countPlural=one": "Das Wort unter Wörter zeigen",
+        "countPlural=other": "Alle {count} Wörter unter Wörter zeigen"
+      }
+    }
+  ],
+  "search_titles_only": "Texte und Grammatik von Einheiten, die nicht auf diesem Gerät sind, werden nur nach dem Titel durchsucht. Lade eine Einheit herunter, um ihren ganzen Text zu durchsuchen."
 }

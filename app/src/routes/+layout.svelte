@@ -30,7 +30,9 @@
         ? 'review'
         : page.route.id === '/words'
           ? 'words'
-          : 'course'
+          : page.route.id === '/search'
+            ? 'search'
+            : 'course'
   );
 </script>
 
@@ -43,6 +45,18 @@
       <a href={resolve('/')} aria-current={section === 'course' ? 'page' : undefined}>{m.nav_course()}</a>
       <a href={resolve('/words')} aria-current={section === 'words' ? 'page' : undefined}>{m.nav_words()}</a>
       <a href={resolve('/review')} aria-current={section === 'review' ? 'page' : undefined}>{m.nav_review()}</a>
+      <a
+        class="icon"
+        href={resolve('/search')}
+        aria-current={section === 'search' ? 'page' : undefined}
+        aria-label={m.nav_search()}
+        title={m.nav_search()}
+      >
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m20 20-4-4" />
+        </svg>
+      </a>
       <a
         class="icon"
         href={resolve('/settings')}
