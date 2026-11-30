@@ -99,6 +99,19 @@ class Speech {
     }
   }
 
+  /** Speak one line with the voice of speaker number `speakerIndex` (for role play). */
+  async sayAs(text: string, speakerIndex: number, rate = app.settings.ttsRate): Promise<boolean> {
+    this.stop();
+    const token = ++this.token;
+    this.speaking = true;
+    try {
+      const ok = await this.utter(text, speakerIndex, rate);
+      return ok && token === this.token;
+    } finally {
+      if (token === this.token) this.speaking = false;
+    }
+  }
+
   stop(): void {
     this.token++;
     synth()?.cancel();

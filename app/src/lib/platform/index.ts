@@ -8,6 +8,7 @@
  */
 
 import { db } from '$lib/content/db';
+import { recordingSupported } from '$lib/speaking/recorder.svelte';
 
 export type PlatformKind = 'web' | 'tauri';
 
@@ -21,6 +22,8 @@ export interface Platform {
   fetch: typeof fetch;
   /** Whether this platform can use a Service Worker for the offline app shell. */
   supportsServiceWorker: boolean;
+  /** Microphone recording (MediaRecorder); the Tauri Android build needs RECORD_AUDIO. */
+  supportsRecording: boolean;
   /**
    * Ask the browser not to evict our IndexedDB data under storage pressure.
    * Returns true/false, or undefined when the platform has no such concept.
@@ -47,6 +50,7 @@ export function createPlatform(kind: PlatformKind = detectPlatform()): Platform 
     fetch: (input, init) => globalThis.fetch(input, init),
     // Tauri ships the app shell inside the package; no Service Worker needed.
     supportsServiceWorker: kind === 'web' && typeof navigator !== 'undefined' && 'serviceWorker' in navigator,
+    supportsRecording: recordingSupported(),
     // App data in Tauri is only removed on uninstall.
     persistStorage: async () => (kind === 'tauri' ? undefined : storage()?.persist?.()),
     isStoragePersisted: async () => (kind === 'tauri' ? undefined : storage()?.persisted?.()),

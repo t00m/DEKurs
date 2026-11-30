@@ -65,9 +65,11 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the design.
 
 ## Phase 6 — Writing and speaking
 
-- [ ] Free-text answers compared with a model answer; self-assessment.
-- [ ] Microphone recording, playback next to the model audio.
-- [ ] (Later, optional, online-only) speech recognition / AI feedback.
+- [x] Free-text answers compared word by word with the model answer (missing / extra words; case and ae/oe/ue/ss transcriptions ignored, missing umlauts count), with a suggested grade; the learner grades.
+- [x] "Say it" drill: say an example sentence, record it, play it next to the model voice ("me, then the model"), self-graded; offered only on devices that can record; grading never depends on a working microphone.
+- [x] Role play for dialogues: pick a role, the app speaks the other roles and records yours, then plays the whole conversation; option to hide your own lines.
+- [x] Optional pronunciation check with the browser's speech recognition (Settings, off by default; online; in Chrome the audio goes to Google): what was understood, compared word by word, with a suggested grade.
+- [x] Recordings stay in memory only — never stored, synced or uploaded.
 
 ## Open decisions
 

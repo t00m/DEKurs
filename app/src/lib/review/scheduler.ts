@@ -35,6 +35,7 @@ export type DrillKind =
   | 'declension'
   | 'order'
   | 'dictation'
+  | 'speak'
   | 'exercise';
 
 export type CardKind = Direction | DrillKind;

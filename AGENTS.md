@@ -40,6 +40,8 @@ app/                      SvelteKit 2 + Svelte 5 + TypeScript PWA
   src/lib/drills/         grammar drills + German-aware answer checking
   src/lib/reading/        tap-to-gloss, text lines, speech (Web Speech API)
   src/lib/sync/           progress sync via a private GitHub repo, backup file
+  src/lib/writing/        word-by-word comparison of free-text answers
+  src/lib/speaking/       microphone recording, optional speech recognition
   messages/en.json de.json  UI strings (Paraglide)
   src-tauri/              optional Tauri 2 packaging (Android), not used by default
 docs/                     ARCHITECTURE.md, CONTENT_FORMAT.md, ROADMAP.md,
@@ -225,6 +227,9 @@ package"):
 - **Platform calls** (fetch, storage persistence, service worker, secrets)
   go through `app/src/lib/platform`. The sync token is a secret: it is sent
   only to `api.github.com` and never logged, exported or committed.
+  Microphone recordings stay in memory only (never stored, synced or
+  uploaded); speech recognition is opt-in because the browser may send audio
+  to its vendor.
 - **Tests**: compiler `pytest`; app `vitest` (`npm test`) and
   `svelte-check` (`npm run check`, also compiles the Paraglide messages).
 - Keep `docs/` and this file up to date when behaviour changes.

@@ -14,6 +14,8 @@
   import GlossSheet from '../GlossSheet.svelte';
   import SpeakButton from '../SpeakButton.svelte';
   import Tr from '../Tr.svelte';
+  import RolePlay from '../RolePlay.svelte';
+  import { platform } from '$lib/platform';
 
   let { item, items, unitId }: { item: Text; items: Record<string, Item>; unitId: string } = $props();
 
@@ -24,12 +26,15 @@
   let picked = $state<Item | null>(null);
   let shownAnswers = $state<Record<number, boolean>>({});
   let container = $state<HTMLElement>();
+  let rolePlay = $state(false);
+  let hiddenSpeaker = $state<string | null>(null);
 
   const lines = $derived(textLines(item.body));
   const translation = $derived(helperText(item.translations, app.settings.helperLocale));
   const translationLang = $derived(helperLang(item.translations, app.settings.helperLocale));
   const aligned = $derived(alignLines(item.body, translation));
   const index = $derived(buildFormIndex(Object.values(items), item.glossary));
+  const isDialogue = $derived(new Set(lines.map((l) => l.speaker).filter(Boolean)).size >= 2);
 
   // make known words tappable after every (re)render of the lines
   $effect(() => {
@@ -75,6 +80,9 @@
       {listening ? `■ ${m.listen_stop()}` : `▶ ${m.listen_text()}`}
     </button>
   {/if}
+  {#if platform.supportsRecording && isDialogue && !rolePlay}
+    <button onclick={() => { speech.stop(); listening = false; rolePlay = true; }}>🎭 {m.roleplay()}</button>
+  {/if}
   {#if translation}
     <div class="modes" role="radiogroup" aria-label={m.reading_translation()}>
       <span class="label muted">{m.reading_translation()}:</span>
@@ -85,17 +93,26 @@
   {/if}
 </div>
 <p class="hint muted">{m.reading_tap_hint()}</p>
+{#if rolePlay}
+  <RolePlay {lines} bind:current bind:hidden={hiddenSpeaker} onclose={() => (rolePlay = false)} />
+{/if}
 
 <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_noninteractive_element_interactions -->
 <article class="card text" lang="de" bind:this={container} {onclick}>
   {#each lines as line, i (i)}
-    <div class="line" class:current={i === current} class:heading={line.heading} data-line={i}>
+    <div
+      class="line"
+      class:current={i === current}
+      class:heading={line.heading}
+      class:concealed={hiddenSpeaker !== null && line.speaker === hiddenSpeaker}
+      data-line={i}
+    >
       {#if line.heading}
         <h3 data-gloss>{@html renderInline(line.md)}</h3>
       {:else}
         <p data-gloss class:bullet={line.bullet}>
           {#if line.speaker}<strong class="speaker">{line.speaker}:</strong>{/if}
-          {@html renderInline(line.md)}
+          <span class="say">{@html renderInline(line.md)}</span>
         </p>
       {/if}
       {#if mode === 'lines' && aligned}
@@ -177,6 +194,10 @@
     margin: 0 calc(-1 * var(--space-2));
     border-radius: 6px;
     scroll-margin: 5rem;
+  }
+  /* role play: hide the learner's words, keep the speaker label */
+  .line.concealed .say {
+    filter: blur(5px);
   }
   .line.current {
     background: color-mix(in srgb, var(--accent) 14%, transparent);

@@ -12,6 +12,7 @@
   import { sync, type SyncErrorCode } from '$lib/sync/sync.svelte';
   import { exportProgress, importProgress } from '$lib/sync/backup';
   import { formatAgo } from '$lib/review/format';
+  import { recognitionSupported } from '$lib/speaking/recognition';
 
   let repoInput = $state('');
   let tokenInput = $state('');
@@ -199,6 +200,24 @@
   {/if}
 </section>
 
+<section class="card">
+  <h2>{m.settings_speaking()}</h2>
+  {#if recognitionSupported()}
+    <label class="check">
+      <input
+        type="checkbox"
+        checked={app.settings.recognition}
+        onchange={(e) => app.saveSettings({ recognition: e.currentTarget.checked })}
+      />
+      {m.settings_recognition()}
+    </label>
+    <p class="hint muted">{m.settings_recognition_hint()}</p>
+  {:else}
+    <p class="hint muted">{m.settings_recognition_unavailable()}</p>
+  {/if}
+  <p class="hint muted">{m.speak_privacy()}</p>
+</section>
+
 <section class="card" id="sync">
   <h2>{m.sync_title()}</h2>
   <p class="hint muted">{m.sync_intro()}</p>
@@ -308,6 +327,15 @@
   }
   .steps li + li {
     margin-top: var(--space-1);
+  }
+  label.check {
+    display: flex;
+    gap: var(--space-2);
+    align-items: center;
+  }
+  label.check input {
+    width: auto;
+    min-height: 0;
   }
   label.file {
     font-weight: 400;

@@ -10,6 +10,8 @@
  *   perfekt     verb          "er/sie/es … (trinken)" → hat getrunken  typed
  *   order       example       put the words of a sentence in order tiles
  *   dictation   example       hear the sentence (speech), type it   typed
+ *   speak       example       say the sentence, record it, compare with
+ *                             the model voice, self-graded (needs a microphone)
  *                             — only when the device can speak German
  *   exercise    exercise      cloze (typed gaps) / choice / free text
  */
@@ -21,7 +23,7 @@ import { gapAnswers } from './check';
 export const DEFAULT_NEW_DRILLS_PER_DAY = 10;
 
 /** Round-robin order of kinds inside a lesson, for variety. */
-const KIND_ORDER: DrillKind[] = ['article', 'present', 'exercise', 'plural', 'order', 'perfekt', 'dictation', 'declension'];
+const KIND_ORDER: DrillKind[] = ['article', 'present', 'exercise', 'plural', 'order', 'perfekt', 'dictation', 'speak', 'declension'];
 
 const ORDER_MIN_WORDS = 3;
 const ORDER_MAX_WORDS = 10;
@@ -39,6 +41,8 @@ export function orderSentence(item: Item): string | undefined {
 export interface DrillOptions {
   /** the device can speak German (enables dictation) */
   speech?: boolean;
+  /** the device can record audio (enables speaking practice) */
+  microphone?: boolean;
 }
 
 export function drillKinds(item: Item, opts: DrillOptions = {}): DrillKind[] {
@@ -55,6 +59,7 @@ export function drillKinds(item: Item, opts: DrillOptions = {}): DrillKind[] {
   if (orderSentence(item)) {
     kinds.push('order');
     if (opts.speech) kinds.push('dictation');
+    if (opts.microphone) kinds.push('speak');
   }
   return kinds;
 }
@@ -119,6 +124,7 @@ export function buildDrillQueue(
     }
     // a dictation card is not shown on a device without German speech
     if (e.kind === 'dictation' && !opts.speech) continue;
+    if (e.kind === 'speak' && !opts.microphone) continue;
     const learning = e.card.state === State.Learning || e.card.state === State.Relearning;
     if (e.card.due <= now) due.push(e);
     else if (learning && e.card.due <= now + LEARN_AHEAD) ahead.push(e);

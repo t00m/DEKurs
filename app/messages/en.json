@@ -440,5 +440,37 @@
         "countPlural=other": "{count} devices"
       }
     }
-  ]
+  ],
+  "grade_suggested": "suggested",
+  "diff_missing": "missing",
+  "diff_extra": "not in the model",
+  "diff_legend_match": "same",
+  "drill_speak": "Say the sentence out loud",
+  "speak_model": "Listen",
+  "speak_record": "Record",
+  "speak_record_again": "Record again",
+  "speak_stop": "Stop",
+  "speak_mine": "My recording",
+  "speak_compare": "Me, then the model",
+  "speak_denied": "The microphone is blocked. Allow it for this site in the browser settings.",
+  "speak_error": "The microphone could not be started.",
+  "speak_check": "Check my pronunciation",
+  "speak_listening": "Listening… (tap to stop)",
+  "speak_check_failed": "Speech recognition did not work. Try again, or grade yourself.",
+  "speak_heard": "Understood",
+  "speak_privacy": "Recordings stay on this device, only until you leave this page.",
+  "roleplay": "Role play",
+  "roleplay_choose": "Choose your role:",
+  "roleplay_show_mine": "Show my lines",
+  "roleplay_your_turn": "Your turn — speak, then tap Next.",
+  "roleplay_next": "Next",
+  "roleplay_stop": "Stop role play",
+  "roleplay_done": "Done! Listen to the whole conversation with your voice.",
+  "roleplay_play": "Play the conversation",
+  "roleplay_again": "Again",
+  "roleplay_hint": "The app speaks the other roles and records yours.",
+  "settings_recognition": "Pronunciation check (speech recognition)",
+  "settings_recognition_hint": "Shows what the browser understood when you speak, compared word by word. Needs a connection; in Chrome the audio is sent to Google for recognition. Off by default.",
+  "settings_recognition_unavailable": "This browser has no speech recognition.",
+  "settings_speaking": "Speaking"
 }

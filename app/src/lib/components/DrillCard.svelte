@@ -5,7 +5,6 @@
 <script lang="ts">
   import { onMount, tick, untrack } from 'svelte';
   import { m } from '$lib/paraglide/messages.js';
-  import { getLocale } from '$lib/paraglide/runtime.js';
   import type { Exercise, Noun, Verb } from '$lib/content/types';
   import { check, combine, gradeFor, type CheckResult, type Verdict } from '$lib/drills/check';
   import {
@@ -18,10 +17,13 @@
     presentPerson,
     type DrillEntry
   } from '$lib/drills/drills';
-  import { GRADES, previewDue, Rating, type Grade } from '$lib/review/scheduler';
-  import { formatInterval } from '$lib/review/format';
+  import { Rating, type Grade } from '$lib/review/scheduler';
   import { app } from '$lib/state.svelte';
   import Tr from './Tr.svelte';
+  import GradeButtons from './GradeButtons.svelte';
+  import SpeakPractice from './SpeakPractice.svelte';
+  import WordDiff from './WordDiff.svelte';
+  import { compareWords, suggestedRating } from '$lib/writing/compare';
   import { speech } from '$lib/reading/speech.svelte';
 
   let { entry, onresult }: { entry: DrillEntry; onresult: (grade: Grade) => void } = $props();
@@ -39,6 +41,7 @@
   const parts = task.kind === 'exercise' && (task.item as Exercise).kind === 'cloze' ? clozeParts(task.item as Exercise) : [];
   const gapCount = parts.filter((p) => p.answers).length;
   const dictation = task.kind === 'dictation' ? orderSentence(task.item) : undefined;
+  const speakSentence = task.kind === 'speak' ? orderSentence(task.item) : undefined;
   // translation of the example sentence used for the word-order drill
   const orderExample = (() => {
     const i = task.item;
@@ -90,6 +93,8 @@
         ? 'order'
         : entry.kind === 'dictation'
           ? 'dictation'
+          : entry.kind === 'speak'
+            ? 'speak'
           : entry.kind === 'exercise' && exercise.kind === 'free_text'
             ? 'free'
             : entry.kind === 'exercise'
@@ -105,6 +110,7 @@
       perfekt: m.drill_perfekt,
       order: m.drill_order,
       dictation: m.drill_dictation,
+      speak: m.drill_speak,
       exercise: mode === 'cloze' ? m.drill_cloze : mode === 'choice' ? m.drill_choice : m.drill_free
     }[entry.kind]()
   );
@@ -113,7 +119,6 @@
       ? `${{ nom: m.case_nom, akk: m.case_akk, dat: m.case_dat, gen: m.case_gen }[decl.kase]()} · ${decl.number === 'sg' ? m.number_sg() : m.number_pl()}`
       : ''
   );
-  const preview = $derived(previewDue(entry.card, Date.now(), { retention: app.settings.retention }));
 
   onMount(async () => {
     await tick();
@@ -255,6 +260,8 @@
         }}
       ></textarea>
       {#if results}<Tr texts={orderExample} block />{/if}
+    {:else if mode === 'speak' && speakSentence}
+      <SpeakPractice sentence={speakSentence} example={orderExample} card={entry.card} {onresult} />
     {:else if mode === 'cloze'}
       <p class="sentence" lang="de">
         {#each parts as part, i (i)}
@@ -296,7 +303,7 @@
         {/each}
       </div>
     {/if}
-    {#if mode !== 'choice' && !results && !revealedFree}
+    {#if mode !== 'choice' && mode !== 'speak' && !results && !revealedFree}
       <button class="primary wide" type="submit" disabled={mode === 'order' && placed.length < (order?.tiles.length ?? 0)}>{m.drill_check()}</button>
     {/if}
   </form>
@@ -316,18 +323,15 @@
         {/if}
       </p>
     </div>
-  {:else if revealedFree}
+  {:else if revealedFree && exercise.model_answer}
+    {@const comparison = compareWords(free, exercise.model_answer)}
     <div class="feedback free" role="status">
-      <p><span class="muted">{m.exercise_model_answer()}:</span> <strong lang="de">{exercise.model_answer}</strong></p>
-      <p class="muted small">{m.grade_question()}</p>
-      <div class="grades">
-        {#each GRADES as grade (grade)}
-          <button class="grade g{grade}" onclick={() => onresult(grade)}>
-            <span>{{ [Rating.Again]: m.grade_again, [Rating.Hard]: m.grade_hard, [Rating.Good]: m.grade_good, [Rating.Easy]: m.grade_easy }[grade]()}</span>
-            <small>{formatInterval(preview[grade] - Date.now(), getLocale())}</small>
-          </button>
-        {/each}
-      </div>
+      <WordDiff {comparison} label={m.drill_your_answer()} />
+      <GradeButtons
+        card={entry.card}
+        {onresult}
+        suggested={suggestedRating(comparison)}
+      />
     </div>
   {/if}
 </article>
@@ -514,24 +518,4 @@
     gap: var(--space-2);
     margin: var(--space-3) 0 0 !important;
   }
-  .grades {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: var(--space-2);
-  }
-  .grade {
-    flex-direction: column;
-    gap: 0;
-    padding: var(--space-2) var(--space-1);
-    justify-content: center;
-    border-top-width: 4px;
-  }
-  .grade small {
-    color: var(--text-muted);
-    font-size: 0.8rem;
-  }
-  .g1 { border-top-color: var(--danger); }
-  .g2 { border-top-color: var(--warn); }
-  .g3 { border-top-color: var(--ok); }
-  .g4 { border-top-color: var(--focus); }
 </style>

@@ -440,5 +440,37 @@
         "countPlural=other": "{count} Geräte"
       }
     }
-  ]
+  ],
+  "grade_suggested": "Vorschlag",
+  "diff_missing": "fehlt",
+  "diff_extra": "nicht im Muster",
+  "diff_legend_match": "gleich",
+  "drill_speak": "Sprich den Satz laut",
+  "speak_model": "Anhören",
+  "speak_record": "Aufnehmen",
+  "speak_record_again": "Neu aufnehmen",
+  "speak_stop": "Stopp",
+  "speak_mine": "Meine Aufnahme",
+  "speak_compare": "Ich, dann das Muster",
+  "speak_denied": "Das Mikrofon ist blockiert. Erlaube es für diese Seite in den Browser-Einstellungen.",
+  "speak_error": "Das Mikrofon konnte nicht gestartet werden.",
+  "speak_check": "Aussprache prüfen",
+  "speak_listening": "Ich höre zu … (zum Beenden tippen)",
+  "speak_check_failed": "Die Spracherkennung hat nicht funktioniert. Versuch es noch einmal oder bewerte dich selbst.",
+  "speak_heard": "Verstanden",
+  "speak_privacy": "Aufnahmen bleiben auf diesem Gerät, nur bis du diese Seite verlässt.",
+  "roleplay": "Rollenspiel",
+  "roleplay_choose": "Wähle deine Rolle:",
+  "roleplay_show_mine": "Meine Zeilen zeigen",
+  "roleplay_your_turn": "Du bist dran – sprich, dann tippe auf Weiter.",
+  "roleplay_next": "Weiter",
+  "roleplay_stop": "Rollenspiel beenden",
+  "roleplay_done": "Fertig! Hör dir das ganze Gespräch mit deiner Stimme an.",
+  "roleplay_play": "Gespräch abspielen",
+  "roleplay_again": "Nochmal",
+  "roleplay_hint": "Die App spricht die anderen Rollen und nimmt deine auf.",
+  "settings_recognition": "Aussprache prüfen (Spracherkennung)",
+  "settings_recognition_hint": "Zeigt, was der Browser verstanden hat, wenn du sprichst – Wort für Wort verglichen. Braucht eine Verbindung; in Chrome wird der Ton zur Erkennung an Google gesendet. Standardmäßig aus.",
+  "settings_recognition_unavailable": "Dieser Browser hat keine Spracherkennung.",
+  "settings_speaking": "Sprechen"
 }

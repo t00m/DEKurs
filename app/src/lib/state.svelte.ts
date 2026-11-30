@@ -41,6 +41,8 @@ export interface Settings {
   /** Listening: speech rate (0.7–1) and chosen German voice ('' = automatic). */
   ttsRate: number;
   ttsVoice: string;
+  /** Speaking: check pronunciation with the browser's speech recognition (online; off by default). */
+  recognition: boolean;
 }
 
 const DEFAULT_SETTINGS: Settings = {
@@ -50,7 +52,8 @@ const DEFAULT_SETTINGS: Settings = {
   retention: DEFAULT_RETENTION,
   newDrillsPerDay: DEFAULT_NEW_DRILLS_PER_DAY,
   ttsRate: 0.85,
-  ttsVoice: ''
+  ttsVoice: '',
+  recognition: false
 };
 
 class AppState {
