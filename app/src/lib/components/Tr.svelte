@@ -1,8 +1,8 @@
 <!-- Helper-language text shown next to German (falls back to English). -->
 <script lang="ts">
-  import { helperLang, helperText } from '$lib/content/i18n';
-  import { app } from '$lib/state.svelte';
-  import type { Translations } from '$lib/content/types';
+  import { helperLang, helperText } from '#lib/content/i18n';
+  import { app } from '#lib/state.svelte';
+  import type { Translations } from '#lib/content/types';
 
   let { texts, block = false }: { texts: Translations | undefined; block?: boolean } = $props();
 

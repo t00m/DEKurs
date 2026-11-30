@@ -1,6 +1,6 @@
 <!-- German headword; nouns show their article in its gender colour. -->
 <script lang="ts">
-  import type { Item } from '$lib/content/types';
+  import type { Item } from '#lib/content/types';
 
   let { item }: { item: Item } = $props();
 </script>

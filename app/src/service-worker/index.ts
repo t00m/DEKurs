@@ -7,12 +7,15 @@
  * Offline app shell for the web build (not used in Tauri).
  * Course content is NOT cached here: it lives in IndexedDB (see lib/content/sync.ts).
  */
-import { base, build, files, version } from '$service-worker';
+import { assets, immutable } from '$app/manifest';
+import { version } from '$app/env';
+import { resolve } from '$app/paths';
 
 const sw = self as unknown as ServiceWorkerGlobalScope;
 const CACHE = `dekurs-shell-${version}`;
-const ROOT = `${base}/`;
-const SHELL = [ROOT, ...build, ...files];
+// paths in $app/manifest are relative to the base path (e.g. /DEKurs/)
+const ROOT = resolve('/');
+const SHELL = [ROOT, ...[...immutable, ...assets].map((f) => ROOT + f.path.replace(/^\//, ''))];
 
 sw.addEventListener('install', (event) => {
   event.waitUntil(
@@ -37,7 +40,7 @@ sw.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
   if (url.origin !== sw.location.origin) return; // content source, YouTube, … go to the network
-  if (url.pathname.startsWith(`${base}/content/`)) return; // course content: stored in IndexedDB
+  if (url.pathname.startsWith(`${ROOT}content/`)) return; // course content: stored in IndexedDB
 
   // Navigations (SPA): network first, fall back to the cached app shell.
   if (request.mode === 'navigate') {

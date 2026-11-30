@@ -1,10 +1,10 @@
 <!-- Self-grading: Again / Hard / Good / Easy with the next interval; optional suggestion. -->
 <script lang="ts">
-  import { m } from '$lib/paraglide/messages.js';
-  import { getLocale } from '$lib/paraglide/runtime.js';
-  import { GRADES, previewDue, Rating, type Grade, type StoredCard } from '$lib/review/scheduler';
-  import { formatInterval } from '$lib/review/format';
-  import { app } from '$lib/state.svelte';
+  import { m } from '#lib/paraglide/messages.js';
+  import { getLocale } from '#lib/paraglide/runtime.js';
+  import { GRADES, previewDue, Rating, type Grade, type StoredCard } from '#lib/review/scheduler';
+  import { formatInterval } from '#lib/review/format';
+  import { app } from '#lib/state.svelte';
 
   let { card, onresult, suggested }: { card: StoredCard | undefined; onresult: (g: Grade) => void; suggested?: Grade } =
     $props();

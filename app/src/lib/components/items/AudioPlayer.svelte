@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { useMediaUrl } from '$lib/media.svelte';
+  import { useMediaUrl } from '#lib/media.svelte';
 
   let { path }: { path: string | undefined } = $props();
   const media = useMediaUrl(() => path);

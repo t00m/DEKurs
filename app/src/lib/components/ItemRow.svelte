@@ -1,6 +1,6 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import type { Item } from '$lib/content/types';
+  import type { Item } from '#lib/content/types';
   import Headword from './Headword.svelte';
   import Tr from './Tr.svelte';
 

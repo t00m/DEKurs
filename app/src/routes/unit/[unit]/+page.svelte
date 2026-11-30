@@ -1,13 +1,13 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import { m } from '$lib/paraglide/messages.js';
-  import { app } from '$lib/state.svelte';
-  import { groupItems, useUnit, type Section } from '$lib/unit.svelte';
-  import ItemRow from '$lib/components/ItemRow.svelte';
-  import Tr from '$lib/components/Tr.svelte';
-  import UnitActions from '$lib/components/UnitActions.svelte';
+  import { m } from '#lib/paraglide/messages.js';
+  import { app } from '#lib/state.svelte';
+  import { groupItems, useUnit, type Section } from '#lib/unit.svelte';
+  import ItemRow from '#lib/components/ItemRow.svelte';
+  import Tr from '#lib/components/Tr.svelte';
+  import UnitActions from '#lib/components/UnitActions.svelte';
   import { resolve } from '$app/paths';
-  import { review } from '$lib/review/review.svelte';
+  import { review } from '#lib/review/review.svelte';
 
   const unitId = $derived(page.params.unit ?? '');
   const unit = useUnit(() => unitId);

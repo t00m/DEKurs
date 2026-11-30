@@ -2,14 +2,14 @@
   import '../app.css';
   import { onMount } from 'svelte';
   import { page } from '$app/state';
-  import { dev } from '$app/environment';
-  import { base, resolve } from '$app/paths';
-  import { m } from '$lib/paraglide/messages.js';
-  import { getLocale } from '$lib/paraglide/runtime.js';
-  import { app } from '$lib/state.svelte';
-  import { platform } from '$lib/platform';
-  import { speech } from '$lib/reading/speech.svelte';
-  import { sync } from '$lib/sync/sync.svelte';
+  import { dev } from '$app/env';
+  import { resolve } from '$app/paths';
+  import { m } from '#lib/paraglide/messages.js';
+  import { getLocale } from '#lib/paraglide/runtime.js';
+  import { app } from '#lib/state.svelte';
+  import { platform } from '#lib/platform';
+  import { speech } from '#lib/reading/speech.svelte';
+  import { sync } from '#lib/sync/sync.svelte';
 
   let { children } = $props();
 
@@ -19,7 +19,7 @@
     speech.init();
     // Offline app shell for the web build only; Tauri ships the shell in the package.
     if (!dev && platform.supportsServiceWorker) {
-      navigator.serviceWorker.register(`${base}/service-worker.js`, { scope: `${base}/` }).catch(() => {});
+      navigator.serviceWorker.register(`${resolve('/')}service-worker.js`, { scope: resolve('/') }).catch(() => {});
     }
   });
 

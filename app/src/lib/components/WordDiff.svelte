@@ -1,7 +1,7 @@
 <!-- Model sentence vs. the learner's words: matched, missing and extra words. -->
 <script lang="ts">
-  import { m } from '$lib/paraglide/messages.js';
-  import type { Comparison } from '$lib/writing/compare';
+  import { m } from '#lib/paraglide/messages.js';
+  import type { Comparison } from '#lib/writing/compare';
 
   let { comparison, label }: { comparison: Comparison; label: string } = $props();
 </script>

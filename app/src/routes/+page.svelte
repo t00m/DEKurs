@@ -1,11 +1,11 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import { m } from '$lib/paraglide/messages.js';
-  import { app } from '$lib/state.svelte';
-  import Tr from '$lib/components/Tr.svelte';
-  import UnitActions from '$lib/components/UnitActions.svelte';
-  import { review } from '$lib/review/review.svelte';
-  import { nextCard } from '$lib/review/queue';
+  import { m } from '#lib/paraglide/messages.js';
+  import { app } from '#lib/state.svelte';
+  import Tr from '#lib/components/Tr.svelte';
+  import UnitActions from '#lib/components/UnitActions.svelte';
+  import { review } from '#lib/review/review.svelte';
+  import { nextCard } from '#lib/review/queue';
 
   const manifest = $derived(app.manifest);
   const units = $derived(new Map(manifest?.units.map((u) => [u.id, u]) ?? []));

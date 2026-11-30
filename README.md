@@ -10,4 +10,5 @@ repetition).
   from a Claude Project or another chat assistant: [`docs/CONTENT_PROMPT.md`](docs/CONTENT_PROMPT.md)
 - **Design and plans:** [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md), [`docs/ROADMAP.md`](docs/ROADMAP.md)
 
-Code: GPL-3.0 (see `LICENSE`). Content licence: to be decided.
+Code: GPL-3.0 (see `LICENSE`). Course content: CC BY-SA 4.0 (see `content/LICENSE`).
+All names, people and places in the course are fictional.

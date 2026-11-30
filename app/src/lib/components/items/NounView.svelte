@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { m } from '$lib/paraglide/messages.js';
-  import type { Noun } from '$lib/content/types';
-  import { useMediaUrl } from '$lib/media.svelte';
+  import { m } from '#lib/paraglide/messages.js';
+  import type { Noun } from '#lib/content/types';
+  import { useMediaUrl } from '#lib/media.svelte';
   import AudioPlayer from './AudioPlayer.svelte';
   import Examples from './Examples.svelte';
   import Notes from './Notes.svelte';

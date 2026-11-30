@@ -34,7 +34,7 @@ compiler/                 Python 3.11+ package `dekurs_compiler` (pydantic)
   src/dekurs_compiler/    models.py (schemas), loader, validate, merge (duplicate
                           words), privacy (personal-data check), build, cli
   tests/                  pytest
-app/                      SvelteKit 2 + Svelte 5 + TypeScript PWA
+app/                      SvelteKit 3 + Svelte 5 + Vite 8 + TypeScript PWA
   src/lib/content/        sync (download/verify units), IndexedDB (Dexie)
   src/lib/review/         flashcards + FSRS scheduler, review log
   src/lib/drills/         grammar drills + German-aware answer checking
@@ -102,8 +102,9 @@ Read [`docs/CONTENT_FORMAT.md`](docs/CONTENT_FORMAT.md) first. In short:
    collisions when several agents write units in parallel (numbered IDs like
    `a1-05` collide easily). The folder name must equal the ID.
 4. **`order`** places the unit within its level: the next free multiple of
-   10 (existing: A1 10–50, A2 10). Ties are sorted by ID, so a collision is
-   harmless.
+   10 — look at the existing `content/units/*/unit.yaml` files
+   (`grep -h -A1 '^level:' content/units/*/unit.yaml`). Ties are sorted by
+   ID, so a collision is harmless.
 5. **Item IDs are global** — `<type>.<slug>`, lowercase ASCII
    (`ä→ae ö→oe ü→ue ß→ss`): `noun.kaffee`, `verb.duerfen`. Before defining
    a word or grammar topic, look it up (`--lookup`, or the published index
@@ -132,7 +133,11 @@ Read [`docs/CONTENT_FORMAT.md`](docs/CONTENT_FORMAT.md) first. In short:
    (`{en: "bill, check"}`), or use block style.
 11. **Check before pushing** — must print `0 error(s), 0 warning(s)`:
     `PYTHONPATH=compiler/src python3 -m dekurs_compiler.cli --check --strict`
-12. **Commit only files under `content/`** and push the branch
+12. **Licence**: content is CC BY-SA 4.0 (`content/LICENSE`). Write your
+    own material, or use sources whose licence allows it (CC BY, CC BY-SA,
+    public domain) with attribution in the item's `notes`. Names and places
+    stay fictional (§6).
+13. **Commit only files under `content/`** and push the branch
     (`content/<unit-id>`, or the branch your environment assigns).
 
 A good unit: 3–6 lessons; 20–45 new words (plus reused ones); 1–4 grammar
@@ -223,7 +228,12 @@ package"):
   Dexie version; card IDs are `<item id>::<kind>` and the stored card field
   is called `direction` for historical reasons — do not rename either.
 - **Base path**: the site lives under `/DEKurs/`; use `resolve()` from
-  `$app/paths` for links, never hard-coded `/…` paths.
+  `$app/paths` for links, never hard-coded `/…` paths (`base` no longer
+  exists in SvelteKit 3; derive it from `resolve('/')` if needed).
+- **SvelteKit 3**: configuration in `app/vite.config.ts` (`sveltekit({...})`,
+  no `svelte.config.js`); imports from `src/lib` use `#lib/…` (not `$lib`);
+  `$app/env` (not `$app/environment`); the service worker is
+  `src/service-worker/index.ts` and uses `$app/manifest`.
 - **Platform calls** (fetch, storage persistence, service worker, secrets)
   go through `app/src/lib/platform`. The sync token is a secret: it is sent
   only to `api.github.com` and never logged, exported or committed.

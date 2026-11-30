@@ -12,8 +12,8 @@
  *   order, limited per day. Cards still in learning that become due within
  *   LEARN_AHEAD are shown early when nothing else is left.
  */
-import { helperText } from '$lib/content/i18n';
-import type { Item, Noun, Verb, Word } from '$lib/content/types';
+import { helperText } from '#lib/content/i18n';
+import type { Item, Noun, Verb, Word } from '#lib/content/types';
 import { cardId, isFlashcard, State, type Direction, type StoredCard } from './scheduler';
 
 export type VocabItem = Noun | Verb | Word;

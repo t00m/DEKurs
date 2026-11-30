@@ -472,5 +472,8 @@
   "settings_recognition": "Aussprache prüfen (Spracherkennung)",
   "settings_recognition_hint": "Zeigt, was der Browser verstanden hat, wenn du sprichst – Wort für Wort verglichen. Braucht eine Verbindung; in Chrome wird der Ton zur Erkennung an Google gesendet. Standardmäßig aus.",
   "settings_recognition_unavailable": "Dieser Browser hat keine Spracherkennung.",
-  "settings_speaking": "Sprechen"
+  "settings_speaking": "Sprechen",
+  "about_content_licence": "Kursinhalte:",
+  "about_code_licence": "Code:",
+  "about_fictional": "Alle Namen, Personen und Orte im Kurs sind erfunden."
 }

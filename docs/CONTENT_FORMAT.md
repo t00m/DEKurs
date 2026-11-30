@@ -16,6 +16,8 @@ JSON bundles by the compiler (`compiler/`, command `dekurs-compile`).
   Progress is stored by ID, so **never change an ID** once used; rename files
   freely instead.
 - **Unknown fields are errors** (catches typos such as `plurl:`).
+- **Licence**: course content is CC BY-SA 4.0 (`content/LICENSE`); only
+  original material or sources with a compatible licence, with attribution.
 - **Privacy**: the repository is public. Content must be anonymised
   (`AGENTS.md` §6); the compiler rejects email addresses, phone numbers and
   IBANs unless the item is tagged `fictional-contact-data` (for clearly

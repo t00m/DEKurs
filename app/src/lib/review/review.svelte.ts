@@ -2,12 +2,12 @@
  * Reactive learning progress for the UI: cached cards, course vocabulary from
  * the downloaded units, and answering cards.
  */
-import { db } from '$lib/content/db';
-import type { Item, UnitBundle } from '$lib/content/types';
-import { app } from '$lib/state.svelte';
-import { buildDrillQueue, type DrillQueue } from '$lib/drills/drills';
-import { speech } from '$lib/reading/speech.svelte';
-import { platform } from '$lib/platform';
+import { db } from '#lib/content/db';
+import type { Item, UnitBundle } from '#lib/content/types';
+import { app } from '#lib/state.svelte';
+import { buildDrillQueue, type DrillQueue } from '#lib/drills/drills';
+import { speech } from '#lib/reading/speech.svelte';
+import { platform } from '#lib/platform';
 import { buildQueue, introducedToday, progressFor, type Progress, type Queue } from './queue';
 import { isFlashcard, type Grade, type StoredCard } from './scheduler';
 import { loadCards, rebuildCards, recordReview } from './store';

@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { m } from '$lib/paraglide/messages.js';
-  import type { Word } from '$lib/content/types';
+  import { m } from '#lib/paraglide/messages.js';
+  import type { Word } from '#lib/content/types';
   import AudioPlayer from './AudioPlayer.svelte';
   import Examples from './Examples.svelte';
   import Notes from './Notes.svelte';

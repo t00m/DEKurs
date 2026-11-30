@@ -1,8 +1,8 @@
 /**
  * Application state shared by all pages (Svelte 5 runes).
  */
-import { db } from '$lib/content/db';
-import { DEFAULT_HELPER } from '$lib/content/i18n';
+import { db } from '#lib/content/db';
+import { DEFAULT_HELPER } from '#lib/content/i18n';
 import {
   ContentError,
   downloadUnit,
@@ -12,20 +12,20 @@ import {
   type Progress,
   type Source,
   type UnitStatus
-} from '$lib/content/sync';
-import type { Manifest } from '$lib/content/types';
-import { base } from '$app/paths';
-import { platform } from '$lib/platform';
-import { DEFAULT_NEW_PER_DAY } from '$lib/review/queue';
-import { DEFAULT_RETENTION } from '$lib/review/scheduler';
-import { DEFAULT_NEW_DRILLS_PER_DAY } from '$lib/drills/drills';
+} from '#lib/content/sync';
+import type { Manifest } from '#lib/content/types';
+import { resolve } from '$app/paths';
+import { platform } from '#lib/platform';
+import { DEFAULT_NEW_PER_DAY } from '#lib/review/queue';
+import { DEFAULT_RETENTION } from '#lib/review/scheduler';
+import { DEFAULT_NEW_DRILLS_PER_DAY } from '#lib/drills/drills';
 
 /**
  * Content is published next to the app (<base>/content/), on GitHub Pages and
  * in `vite dev` / `vite preview`. VITE_CONTENT_URL overrides it at build time
  * (used for the Tauri build, which has no content of its own).
  */
-export const DEFAULT_CONTENT_URL: string = import.meta.env.VITE_CONTENT_URL || `${base}/content/`;
+export const DEFAULT_CONTENT_URL: string = import.meta.env.VITE_CONTENT_URL || `${resolve('/')}content/`;
 
 export interface Settings {
   /** Empty string = use the build's default content source. */

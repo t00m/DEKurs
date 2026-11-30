@@ -66,6 +66,7 @@ In your report, say only WHAT KIND of data you replaced and how often (e.g. "4 p
 - The first example (3–10 words) of each noun/verb/word becomes a word-order drill: make it natural and unambiguous.
 - Give cloze alternatives where German allows several answers.
 - YAML: quote values containing , ? : or quotes inside { … }, e.g. {en: "bill, check"}.
+- Licence: everything you write is published under CC BY-SA 4.0. Write original material; do not copy texts from books, websites or apps.
 - Size: 3–6 lessons, 20–45 new words (plus reused ones), 1–4 grammar topics, 1–5 texts (dialogues with questions), 10–30 exercises, and a last lesson "Alles auf einen Blick" with a cheat-sheet text of the key phrases.
 
 ## Answer format — a unit package, exactly like this

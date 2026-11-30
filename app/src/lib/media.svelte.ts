@@ -1,4 +1,4 @@
-import { db } from '$lib/content/db';
+import { db } from '#lib/content/db';
 
 /** Object URL for a downloaded media file (audio, image), revoked when no longer used. */
 export function useMediaUrl(getPath: () => string | undefined) {

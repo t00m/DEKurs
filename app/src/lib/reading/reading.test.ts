@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import type { Item, Noun, Verb, Word } from '$lib/content/types';
-import { buildDrillQueue, dictationText, drillKinds } from '$lib/drills/drills';
-import { applyReview, Rating, type StoredCard } from '$lib/review/scheduler';
+import type { Item, Noun, Verb, Word } from '#lib/content/types';
+import { buildDrillQueue, dictationText, drillKinds } from '#lib/drills/drills';
+import { applyReview, Rating, type StoredCard } from '#lib/review/scheduler';
 import { buildFormIndex, findMatches, formsOf, segment, words } from './gloss';
 import { alignLines, plain, textLines } from './lines';
 

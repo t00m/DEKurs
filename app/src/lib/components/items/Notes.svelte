@@ -1,7 +1,7 @@
 <!-- Author notes are written in the helper language (Markdown). -->
 <script lang="ts">
-  import { m } from '$lib/paraglide/messages.js';
-  import { renderMarkdown } from '$lib/markdown';
+  import { m } from '#lib/paraglide/messages.js';
+  import { renderMarkdown } from '#lib/markdown';
 
   let { notes }: { notes: string | undefined } = $props();
 </script>

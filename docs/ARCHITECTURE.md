@@ -101,8 +101,8 @@ Exact schemas: `compiler/src/dekurs_compiler/models.py` (pydantic); human-readab
 ### 3.4 Licensing
 
 - Code: GPL (existing `LICENSE`).
-- Content: a separate content licence, e.g. **CC BY-SA 4.0**, in
-  `content/LICENSE`. Only commit media that may be published.
+- Content: **CC BY-SA 4.0** (`content/LICENSE`). Only commit material whose
+  licence allows it (CC BY, CC BY-SA, public domain), with attribution.
 
 ## 4. Content compiler (Python)
 
@@ -123,6 +123,12 @@ Runs locally (`dekurs-compile`) and in GitHub Actions on every push.
 6. **Publish**: the Pages workflow copies the output to `content/` of the site.
 
 ## 5. App (SvelteKit + TypeScript PWA)
+
+- **Stack**: SvelteKit 3, Svelte 5, Vite 8, TypeScript 6, Paraglide 2.
+  SvelteKit is configured in `app/vite.config.ts` (`sveltekit({...})`; there is
+  no `svelte.config.js` any more); app modules are imported as `#lib/…`
+  (Node subpath imports, `package.json` → `imports`); the service worker
+  lives in `app/src/service-worker/` with its own `tsconfig.json`.
 
 - **Static build** (`adapter-static`, SPA fallback, absolute asset paths), no server-side code.
 - **Styling**: plain CSS with design tokens (`app/src/app.css`), light/dark from the system; noun articles coloured by gender (der/die/das) but always shown as text.

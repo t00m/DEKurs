@@ -12,7 +12,7 @@
  *            German grammar one letter is often the mistake
  *            (einen/eine, nimmst/nimmt, dem/den).
  */
-import { Rating, type Grade } from '$lib/review/scheduler';
+import { Rating, type Grade } from '#lib/review/scheduler';
 
 export type Verdict = 'correct' | 'almost' | 'wrong';
 export type AlmostReason = 'case' | 'umlaut' | 'eszett';

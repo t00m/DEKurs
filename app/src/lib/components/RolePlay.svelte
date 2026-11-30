@@ -6,10 +6,10 @@
 -->
 <script lang="ts">
   import { onDestroy } from 'svelte';
-  import { m } from '$lib/paraglide/messages.js';
-  import type { TextLine } from '$lib/reading/lines';
-  import { speech } from '$lib/reading/speech.svelte';
-  import { playUrl, Recorder, type Recording } from '$lib/speaking/recorder.svelte';
+  import { m } from '#lib/paraglide/messages.js';
+  import type { TextLine } from '#lib/reading/lines';
+  import { speech } from '#lib/reading/speech.svelte';
+  import { playUrl, Recorder, type Recording } from '#lib/speaking/recorder.svelte';
 
   let {
     lines,

@@ -1,18 +1,18 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
   import { page } from '$app/state';
-  import { m } from '$lib/paraglide/messages.js';
-  import { useUnit } from '$lib/unit.svelte';
-  import Headword from '$lib/components/Headword.svelte';
-  import SpeakButton from '$lib/components/SpeakButton.svelte';
-  import Tr from '$lib/components/Tr.svelte';
-  import NounView from '$lib/components/items/NounView.svelte';
-  import VerbView from '$lib/components/items/VerbView.svelte';
-  import WordView from '$lib/components/items/WordView.svelte';
-  import GrammarView from '$lib/components/items/GrammarView.svelte';
-  import TextView from '$lib/components/items/TextView.svelte';
-  import MediaView from '$lib/components/items/MediaView.svelte';
-  import ExerciseView from '$lib/components/items/ExerciseView.svelte';
+  import { m } from '#lib/paraglide/messages.js';
+  import { useUnit } from '#lib/unit.svelte';
+  import Headword from '#lib/components/Headword.svelte';
+  import SpeakButton from '#lib/components/SpeakButton.svelte';
+  import Tr from '#lib/components/Tr.svelte';
+  import NounView from '#lib/components/items/NounView.svelte';
+  import VerbView from '#lib/components/items/VerbView.svelte';
+  import WordView from '#lib/components/items/WordView.svelte';
+  import GrammarView from '#lib/components/items/GrammarView.svelte';
+  import TextView from '#lib/components/items/TextView.svelte';
+  import MediaView from '#lib/components/items/MediaView.svelte';
+  import ExerciseView from '#lib/components/items/ExerciseView.svelte';
 
   const unitId = $derived(page.params.unit ?? '');
   const itemId = $derived(page.params.id ?? '');

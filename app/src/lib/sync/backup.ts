@@ -1,7 +1,7 @@
 /** Progress backup as a file (also a manual way to move progress between devices). */
-import type { DekursDB } from '$lib/content/db';
-import type { SchedulerOptions } from '$lib/review/scheduler';
-import { rebuildCards } from '$lib/review/store';
+import type { DekursDB } from '#lib/content/db';
+import type { SchedulerOptions } from '#lib/review/scheduler';
+import { rebuildCards } from '#lib/review/store';
 import { importEvents, parse, serialize, type SyncEvent } from './progress';
 
 export const BACKUP_FORMAT = 'dekurs-progress';

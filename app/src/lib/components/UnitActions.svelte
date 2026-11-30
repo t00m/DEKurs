@@ -1,8 +1,8 @@
 <!-- Download / update / remove buttons and status of one unit. -->
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import { m } from '$lib/paraglide/messages.js';
-  import { app } from '$lib/state.svelte';
+  import { m } from '#lib/paraglide/messages.js';
+  import { app } from '#lib/state.svelte';
 
   let { unitId, showOpen = false }: { unitId: string; showOpen?: boolean } = $props();
 

@@ -5,14 +5,14 @@
 -->
 <script lang="ts">
   import { onDestroy } from 'svelte';
-  import { m } from '$lib/paraglide/messages.js';
-  import type { Example } from '$lib/content/types';
-  import { speech } from '$lib/reading/speech.svelte';
-  import { playUrl, Recorder, type Recording } from '$lib/speaking/recorder.svelte';
-  import { recognitionSupported, recognize } from '$lib/speaking/recognition';
-  import type { Grade, StoredCard } from '$lib/review/scheduler';
-  import { compareWords, suggestedRating, type Comparison } from '$lib/writing/compare';
-  import { app } from '$lib/state.svelte';
+  import { m } from '#lib/paraglide/messages.js';
+  import type { Example } from '#lib/content/types';
+  import { speech } from '#lib/reading/speech.svelte';
+  import { playUrl, Recorder, type Recording } from '#lib/speaking/recorder.svelte';
+  import { recognitionSupported, recognize } from '#lib/speaking/recognition';
+  import type { Grade, StoredCard } from '#lib/review/scheduler';
+  import { compareWords, suggestedRating, type Comparison } from '#lib/writing/compare';
+  import { app } from '#lib/state.svelte';
   import GradeButtons from './GradeButtons.svelte';
   import Tr from './Tr.svelte';
   import WordDiff from './WordDiff.svelte';

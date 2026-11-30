@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import type { Exercise, Item, Noun, Verb } from '$lib/content/types';
-import { applyReview, Rating, State, type StoredCard } from '$lib/review/scheduler';
+import type { Exercise, Item, Noun, Verb } from '#lib/content/types';
+import { applyReview, Rating, State, type StoredCard } from '#lib/review/scheduler';
 import { check, combine, gapAnswers, gradeFor, normalize } from './check';
 import {
   buildDrillQueue,

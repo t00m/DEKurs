@@ -3,11 +3,11 @@
  * automatic sync (on start, when coming online, shortly after practising)
  * and the last result.
  */
-import { db } from '$lib/content/db';
-import { platform } from '$lib/platform';
-import { review } from '$lib/review/review.svelte';
-import { deviceId } from '$lib/review/store';
-import { app } from '$lib/state.svelte';
+import { db } from '#lib/content/db';
+import { platform } from '#lib/platform';
+import { review } from '#lib/review/review.svelte';
+import { deviceId } from '#lib/review/store';
+import { app } from '#lib/state.svelte';
 import { GitHubError, GitHubRemote, parseRepo, type RepoRef } from './github';
 import { resetSyncState, syncProgress, type SyncResult } from './progress';
 

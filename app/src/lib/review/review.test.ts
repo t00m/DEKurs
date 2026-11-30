@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { DekursDB } from '$lib/content/db';
-import type { Item, Noun, Verb } from '$lib/content/types';
+import { DekursDB } from '#lib/content/db';
+import type { Item, Noun, Verb } from '#lib/content/types';
 import {
   buildQueue,
   dayStart,

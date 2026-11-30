@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { m } from '$lib/paraglide/messages.js';
-  import type { Example } from '$lib/content/types';
+  import { m } from '#lib/paraglide/messages.js';
+  import type { Example } from '#lib/content/types';
   import Tr from '../Tr.svelte';
   import SpeakButton from '../SpeakButton.svelte';
 

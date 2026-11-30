@@ -1,7 +1,7 @@
 <!-- One flashcard. Front: the question; back (revealed): answer + grammar details. -->
 <script lang="ts">
-  import { m } from '$lib/paraglide/messages.js';
-  import type { QueueEntry } from '$lib/review/queue';
+  import { m } from '#lib/paraglide/messages.js';
+  import type { QueueEntry } from '#lib/review/queue';
   import Headword from './Headword.svelte';
   import Tr from './Tr.svelte';
   import AudioPlayer from './items/AudioPlayer.svelte';

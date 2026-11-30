@@ -12,9 +12,9 @@
  *   and rebuilds the card schedule from the merged log as soon as something
  *   new arrived (replay is deterministic, so all devices agree).
  */
-import type { DekursDB } from '$lib/content/db';
-import { GRADES, type Grade, type ReviewEvent, type SchedulerOptions } from '$lib/review/scheduler';
-import { rebuildCards } from '$lib/review/store';
+import type { DekursDB } from '#lib/content/db';
+import { GRADES, type Grade, type ReviewEvent, type SchedulerOptions } from '#lib/review/scheduler';
+import { rebuildCards } from '#lib/review/store';
 import type { Remote, RemoteFile } from './github';
 
 const LOG_PATH = /^logs\/([A-Za-z0-9-]+)\/(\d{4}-\d{2})\.jsonl$/;

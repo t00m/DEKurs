@@ -10,7 +10,7 @@
  * Matching prefers the longest phrase, then an exact-case match (das Essen /
  * essen), then items from the text's glossary.
  */
-import type { Item } from '$lib/content/types';
+import type { Item } from '#lib/content/types';
 
 const ARTICLES = new Set(['der', 'die', 'das', 'den', 'dem', 'des', 'ein', 'eine', 'einen', 'einem', 'einer', 'eines']);
 const MAX_PHRASE = 6;

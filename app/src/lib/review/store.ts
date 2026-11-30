@@ -1,5 +1,5 @@
 /** Learning progress in IndexedDB: the review log and the cached card states. */
-import type { DekursDB } from '$lib/content/db';
+import type { DekursDB } from '#lib/content/db';
 import { applyReview, replay, type Grade, type ReviewEvent, type SchedulerOptions, type StoredCard } from './scheduler';
 
 export async function loadCards(db: DekursDB): Promise<Map<string, StoredCard>> {

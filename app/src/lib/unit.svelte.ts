@@ -1,7 +1,7 @@
-import { db } from '$lib/content/db';
-import { storedUnit } from '$lib/content/sync';
-import type { Item, ItemType, UnitBundle } from '$lib/content/types';
-import { app } from '$lib/state.svelte';
+import { db } from '#lib/content/db';
+import { storedUnit } from '#lib/content/sync';
+import type { Item, ItemType, UnitBundle } from '#lib/content/types';
+import { app } from '#lib/state.svelte';
 
 /** Reactive access to a downloaded unit; reloads when the unit is downloaded/updated/removed. */
 export function useUnit(getId: () => string) {

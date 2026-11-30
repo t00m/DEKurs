@@ -8,7 +8,7 @@
     "dev": "vite dev",
     "build": "vite build",
     "preview": "vite preview",
-    "check": "paraglide-js compile --project ./project.inlang --outdir ./src/lib/paraglide && svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "check": "paraglide-js compile --project ./project.inlang --outdir ./src/lib/paraglide && svelte-kit sync && svelte-check --tsconfig ./tsconfig.json && tsc --noEmit -p src/service-worker/tsconfig.json",
     "test": "vitest run",
     "content": "cd .. && dekurs-compile --content content --out dist",
     "tauri": "tauri",
@@ -17,22 +17,25 @@
   "devDependencies": {
     "@inlang/paraglide-js": "^2.15.1",
     "@inlang/plugin-message-format": "^4.6.2",
-    "@sveltejs/adapter-static": "^3.0.10",
-    "@sveltejs/kit": "^2.59.1",
-    "@sveltejs/vite-plugin-svelte": "^6.2.4",
+    "@sveltejs/adapter-static": "^4.0.1",
+    "@sveltejs/kit": "^3.4.1",
+    "@sveltejs/vite-plugin-svelte": "^7.3.2",
     "@tauri-apps/cli": "^2.11.3",
     "@types/node": "^22.20.7",
     "fake-indexeddb": "^6.2.8",
     "svelte": "^5.59.2",
-    "svelte-check": "^4.4.7",
-    "typescript": "^5.9.3",
-    "vite": "^7.3.2",
-    "vitest": "^4.0.18"
+    "svelte-check": "^4.7.8",
+    "typescript": "^6.0.0",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "dexie": "^4.4.7",
     "dompurify": "^3.5.0",
     "marked": "^18.0.3",
     "ts-fsrs": "^5.4.2"
+  },
+  "imports": {
+    "#lib/*": "./src/lib/*"
   }
 }

@@ -1,6 +1,6 @@
 # DEKurs — Roadmap
 
-Status: **phase 0 done** (except the content licence); **phase 1 done**; distribution switched to **GitHub Pages**. Each phase ends with something usable.
+Status: **phases 0–6 done**; distribution via **GitHub Pages**. Each phase ends with something usable.
 See [ARCHITECTURE.md](ARCHITECTURE.md) for the design.
 
 ## Phase 0 — Content model
@@ -10,7 +10,7 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the design.
 - [x] Write one sample **A1 unit** by hand (20 nouns, 7 verbs, 10 words/phrases, 1 grammar topic, 1 text, 1 external link, 6 exercises). A real YouTube video still to be added.
 - [x] Compiler: validate, normalise (NFC), resolve references, emit JSON bundles + `manifest.json`.
 - [x] GitHub Actions: run the compiler on push; content is deployed with the app to GitHub Pages.
-- [ ] Add `content/LICENSE` (content licence) — **to decide**.
+- [x] Add `content/LICENSE` — **CC BY-SA 4.0**.
 
 **Done when:** a broken content file fails CI with a clear message, and a valid one produces bundles.
 
@@ -77,7 +77,24 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the design.
 |---|---|---|---|
 | 1 | Phone distribution | GitHub Pages / self-hosted HTTPS / Tauri 2 | **Decided: GitHub Pages (PWA)** on Android and Linux; Tauri 2 optional |
 | 2 | UI i18n library | Paraglide vs svelte-i18n | **Decided: Paraglide 2** (compile-time, typed messages) |
-| 3 | Generated audio | Piper TTS yes/no, which voice | Phase 4 uses the device's speech engine; pre-generated Piper audio remains an option for devices without a German voice |
+| 3 | Generated audio | Piper TTS yes/no, which voice | **Pending a manual listening check** by the owner (see below). Phase 4 uses the device's speech engine; recorded files already take precedence when a unit has them |
 | 4 | Additional helper languages | e.g. `es` | Any time; model already supports it |
-| 6 | Framework upgrade | SvelteKit 3 / Vite 8 / Paraglide 3 | Built on SvelteKit 2 / Vite 7 / Paraglide 2; upgrade as a separate step |
-| 5 | Content licence | CC BY-SA 4.0 / CC BY 4.0 / other | Open |
+| 5 | Content licence | CC BY-SA 4.0 / CC BY 4.0 / other | **Decided: CC BY-SA 4.0** (`content/LICENSE`); names and places are fictional |
+| 6 | Framework upgrade | SvelteKit 3 / Vite 8 / Paraglide 3 | **Done: SvelteKit 3, Vite 8, TypeScript 6, vitest 5** (Paraglide stays on 2.x) |
+
+### Piper — how to do the manual check (decision 3)
+
+On a Linux machine (not needed for the app itself):
+
+```bash
+python3 -m venv ~/piper && . ~/piper/bin/activate
+pip install piper-tts
+# German voices: https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE
+# download e.g. de_DE-thorsten-medium.onnx and .onnx.json, then:
+echo "Ich hätte gern einen Kaffee, bitte." | piper --model de_DE-thorsten-medium.onnx --output_file test.wav
+```
+
+Compare a few sentences with the phone's voice. Check each voice's licence
+before publishing audio generated with it. If the quality is good, the
+compiler can generate `media/audio/*.ogg` for words and example sentences
+(recorded audio already takes precedence over the device voice in the app).

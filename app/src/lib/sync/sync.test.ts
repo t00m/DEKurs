@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { DekursDB } from '$lib/content/db';
-import { Rating, type Grade } from '$lib/review/scheduler';
-import { loadCards, recordReview } from '$lib/review/store';
+import { DekursDB } from '#lib/content/db';
+import { Rating, type Grade } from '#lib/review/scheduler';
+import { loadCards, recordReview } from '#lib/review/store';
 import { exportProgress, importProgress } from './backup';
 import { GitHubError, GitHubRemote, parseRepo, _test, type Remote, type RemoteFile } from './github';
 import { logPath, monthOf, parse, serialize, syncProgress } from './progress';

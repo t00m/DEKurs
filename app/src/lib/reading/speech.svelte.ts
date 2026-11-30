@@ -6,7 +6,7 @@
  * also works offline. If the device has no German voice, `speech.available`
  * stays false and the UI hides every speech control.
  */
-import { app } from '$lib/state.svelte';
+import { app } from '#lib/state.svelte';
 
 export const RATES = [0.7, 0.85, 1] as const;
 

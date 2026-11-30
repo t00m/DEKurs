@@ -1,7 +1,7 @@
 <!-- Speaks German text with the device's voice; hidden when there is no German voice. -->
 <script lang="ts">
-  import { m } from '$lib/paraglide/messages.js';
-  import { speech } from '$lib/reading/speech.svelte';
+  import { m } from '#lib/paraglide/messages.js';
+  import { speech } from '#lib/reading/speech.svelte';
 
   let { text, rate, small = false }: { text: string; rate?: number; small?: boolean } = $props();
 

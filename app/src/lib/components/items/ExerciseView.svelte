@@ -1,7 +1,7 @@
 <!-- Read-only preview; interactive practice comes in phases 3 and 6. -->
 <script lang="ts">
-  import { m } from '$lib/paraglide/messages.js';
-  import type { Exercise, Item } from '$lib/content/types';
+  import { m } from '#lib/paraglide/messages.js';
+  import type { Exercise, Item } from '#lib/content/types';
   import RelatedLinks from './RelatedLinks.svelte';
   import Tr from '../Tr.svelte';
 

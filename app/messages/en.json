@@ -472,5 +472,8 @@
   "settings_recognition": "Pronunciation check (speech recognition)",
   "settings_recognition_hint": "Shows what the browser understood when you speak, compared word by word. Needs a connection; in Chrome the audio is sent to Google for recognition. Off by default.",
   "settings_recognition_unavailable": "This browser has no speech recognition.",
-  "settings_speaking": "Speaking"
+  "settings_speaking": "Speaking",
+  "about_content_licence": "Course content:",
+  "about_code_licence": "Code:",
+  "about_fictional": "All names, people and places in the course are fictional."
 }

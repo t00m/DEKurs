@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { m } from '$lib/paraglide/messages.js';
-  import type { Media } from '$lib/content/types';
-  import { app } from '$lib/state.svelte';
+  import { m } from '#lib/paraglide/messages.js';
+  import type { Media } from '#lib/content/types';
+  import { app } from '#lib/state.svelte';
   import Notes from './Notes.svelte';
   import Tr from '../Tr.svelte';
 

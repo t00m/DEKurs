@@ -1,5 +1,5 @@
 import Dexie, { type EntityTable } from 'dexie';
-import type { ReviewEvent, StoredCard } from '$lib/review/scheduler';
+import type { ReviewEvent, StoredCard } from '#lib/review/scheduler';
 import type { Manifest, UnitBundle } from './types';
 
 /** A downloaded unit. `sha256` is the hash listed in the manifest it came from. */

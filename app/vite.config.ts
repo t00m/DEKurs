@@ -1,4 +1,6 @@
 import { sveltekit } from '@sveltejs/kit/vite';
+import adapter from '@sveltejs/adapter-static';
+import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 import { paraglideVitePlugin } from '@inlang/paraglide-js';
 import { defineConfig } from 'vitest/config';
 import type { Plugin } from 'vite';
@@ -46,7 +48,19 @@ export default defineConfig({
       // UI language: saved choice → browser language → English
       strategy: ['localStorage', 'preferredLanguage', 'baseLocale']
     }),
-    sveltekit(),
+    // SvelteKit 3: the configuration lives here (svelte.config.js is no longer used)
+    sveltekit({
+      preprocess: vitePreprocess(),
+      // Single-page app: one index.html, routing in the browser.
+      // The same build is served on localhost (PWA), on GitHub Pages and packaged by Tauri.
+      adapter: adapter({ pages: 'build', assets: 'build', fallback: 'index.html', strict: true }),
+      // GitHub Pages serves the app under /<repository>/; BASE_PATH=/DEKurs for that build.
+      // Absolute asset URLs (/_app/…): the fallback page is served for every deep link,
+      // also from the Service Worker cache when offline.
+      paths: { base: (process.env.BASE_PATH ?? '') as '' | `/${string}`, relative: false },
+      // Registered by hand in +layout.svelte: production web build only, never in Tauri.
+      serviceWorker: { register: false }
+    }),
     devContent()
   ],
   // Fixed port: Tauri's devUrl points here. TAURI_DEV_HOST is set by

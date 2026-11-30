@@ -7,8 +7,8 @@
  * Phase 5 will add Tauri secure storage for the sync token (see ARCHITECTURE.md §7).
  */
 
-import { db } from '$lib/content/db';
-import { recordingSupported } from '$lib/speaking/recorder.svelte';
+import { db } from '#lib/content/db';
+import { recordingSupported } from '#lib/speaking/recorder.svelte';
 
 export type PlatformKind = 'web' | 'tauri';
 

@@ -2,13 +2,13 @@
   import { onMount } from 'svelte';
   import { page } from '$app/state';
   import { resolve } from '$app/paths';
-  import { m } from '$lib/paraglide/messages.js';
-  import { getLocale } from '$lib/paraglide/runtime.js';
-  import { review } from '$lib/review/review.svelte';
-  import { nextDrill } from '$lib/drills/drills';
-  import { formatWhen } from '$lib/review/format';
-  import type { Grade } from '$lib/review/scheduler';
-  import DrillCard from '$lib/components/DrillCard.svelte';
+  import { m } from '#lib/paraglide/messages.js';
+  import { getLocale } from '#lib/paraglide/runtime.js';
+  import { review } from '#lib/review/review.svelte';
+  import { nextDrill } from '#lib/drills/drills';
+  import { formatWhen } from '#lib/review/format';
+  import type { Grade } from '#lib/review/scheduler';
+  import DrillCard from '#lib/components/DrillCard.svelte';
 
   const unitId = $derived(page.url.searchParams.get('unit') ?? undefined);
   const back = $derived(unitId ? `${resolve('/review')}?unit=${encodeURIComponent(unitId)}` : resolve('/review'));

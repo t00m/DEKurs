@@ -1,21 +1,21 @@
 <script lang="ts">
   import { onDestroy, tick } from 'svelte';
-  import { m } from '$lib/paraglide/messages.js';
-  import { renderInline, renderMarkdown } from '$lib/markdown';
-  import { helperLang, helperText } from '$lib/content/i18n';
-  import type { Item, Text } from '$lib/content/types';
-  import { app } from '$lib/state.svelte';
-  import { buildFormIndex } from '$lib/reading/gloss';
-  import { glossify } from '$lib/reading/glossify';
-  import { alignLines, textLines } from '$lib/reading/lines';
-  import { speech } from '$lib/reading/speech.svelte';
+  import { m } from '#lib/paraglide/messages.js';
+  import { renderInline, renderMarkdown } from '#lib/markdown';
+  import { helperLang, helperText } from '#lib/content/i18n';
+  import type { Item, Text } from '#lib/content/types';
+  import { app } from '#lib/state.svelte';
+  import { buildFormIndex } from '#lib/reading/gloss';
+  import { glossify } from '#lib/reading/glossify';
+  import { alignLines, textLines } from '#lib/reading/lines';
+  import { speech } from '#lib/reading/speech.svelte';
   import AudioPlayer from './AudioPlayer.svelte';
   import RelatedLinks from './RelatedLinks.svelte';
   import GlossSheet from '../GlossSheet.svelte';
   import SpeakButton from '../SpeakButton.svelte';
   import Tr from '../Tr.svelte';
   import RolePlay from '../RolePlay.svelte';
-  import { platform } from '$lib/platform';
+  import { platform } from '#lib/platform';
 
   let { item, items, unitId }: { item: Text; items: Record<string, Item>; unitId: string } = $props();
 

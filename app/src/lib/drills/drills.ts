@@ -15,9 +15,9 @@
  *                             — only when the device can speak German
  *   exercise    exercise      cloze (typed gaps) / choice / free text
  */
-import type { Exercise, Item, Noun, Person, Verb } from '$lib/content/types';
-import { LEARN_AHEAD } from '$lib/review/queue';
-import { cardId, State, type DrillKind, type StoredCard } from '$lib/review/scheduler';
+import type { Exercise, Item, Noun, Person, Verb } from '#lib/content/types';
+import { LEARN_AHEAD } from '#lib/review/queue';
+import { cardId, State, type DrillKind, type StoredCard } from '#lib/review/scheduler';
 import { gapAnswers } from './check';
 
 export const DEFAULT_NEW_DRILLS_PER_DAY = 10;

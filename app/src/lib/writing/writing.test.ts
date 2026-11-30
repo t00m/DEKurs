@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import type { Noun } from '$lib/content/types';
-import { drillKinds } from '$lib/drills/drills';
+import type { Noun } from '#lib/content/types';
+import { drillKinds } from '#lib/drills/drills';
 import { compareWords, suggestedRating, suggestGrade } from './compare';
 
 const model = 'Ich hätte gern einen Tee und ein Stück Kuchen, bitte.';

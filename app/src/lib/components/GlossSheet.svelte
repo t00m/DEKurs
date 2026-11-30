@@ -1,8 +1,8 @@
 <!-- Bottom sheet with the meaning of a tapped word. -->
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import { m } from '$lib/paraglide/messages.js';
-  import type { Item } from '$lib/content/types';
+  import { m } from '#lib/paraglide/messages.js';
+  import type { Item } from '#lib/content/types';
   import Headword from './Headword.svelte';
   import SpeakButton from './SpeakButton.svelte';
   import Tr from './Tr.svelte';

@@ -4,9 +4,9 @@
 -->
 <script lang="ts">
   import { onMount, tick, untrack } from 'svelte';
-  import { m } from '$lib/paraglide/messages.js';
-  import type { Exercise, Noun, Verb } from '$lib/content/types';
-  import { check, combine, gradeFor, type CheckResult, type Verdict } from '$lib/drills/check';
+  import { m } from '#lib/paraglide/messages.js';
+  import type { Exercise, Noun, Verb } from '#lib/content/types';
+  import { check, combine, gradeFor, type CheckResult, type Verdict } from '#lib/drills/check';
   import {
     clozeParts,
     declensionAsk,
@@ -16,15 +16,15 @@
     perfekt,
     presentPerson,
     type DrillEntry
-  } from '$lib/drills/drills';
-  import { Rating, type Grade } from '$lib/review/scheduler';
-  import { app } from '$lib/state.svelte';
+  } from '#lib/drills/drills';
+  import { Rating, type Grade } from '#lib/review/scheduler';
+  import { app } from '#lib/state.svelte';
   import Tr from './Tr.svelte';
   import GradeButtons from './GradeButtons.svelte';
   import SpeakPractice from './SpeakPractice.svelte';
   import WordDiff from './WordDiff.svelte';
-  import { compareWords, suggestedRating } from '$lib/writing/compare';
-  import { speech } from '$lib/reading/speech.svelte';
+  import { compareWords, suggestedRating } from '#lib/writing/compare';
+  import { speech } from '#lib/reading/speech.svelte';
 
   let { entry, onresult }: { entry: DrillEntry; onresult: (grade: Grade) => void } = $props();
 

@@ -1,18 +1,18 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { m } from '$lib/paraglide/messages.js';
-  import { getLocale, locales, setLocale } from '$lib/paraglide/runtime.js';
-  import { db } from '$lib/content/db';
-  import { DEFAULT_HELPER, HELPER_NAMES } from '$lib/content/i18n';
-  import { clearContent, storageInfo, type StorageInfo } from '$lib/content/sync';
-  import { platform } from '$lib/platform';
-  import { app, DEFAULT_CONTENT_URL } from '$lib/state.svelte';
-  import { review } from '$lib/review/review.svelte';
-  import { RATES, speech } from '$lib/reading/speech.svelte';
-  import { sync, type SyncErrorCode } from '$lib/sync/sync.svelte';
-  import { exportProgress, importProgress } from '$lib/sync/backup';
-  import { formatAgo } from '$lib/review/format';
-  import { recognitionSupported } from '$lib/speaking/recognition';
+  import { m } from '#lib/paraglide/messages.js';
+  import { getLocale, locales, setLocale } from '#lib/paraglide/runtime.js';
+  import { db } from '#lib/content/db';
+  import { DEFAULT_HELPER, HELPER_NAMES } from '#lib/content/i18n';
+  import { clearContent, storageInfo, type StorageInfo } from '#lib/content/sync';
+  import { platform } from '#lib/platform';
+  import { app, DEFAULT_CONTENT_URL } from '#lib/state.svelte';
+  import { review } from '#lib/review/review.svelte';
+  import { RATES, speech } from '#lib/reading/speech.svelte';
+  import { sync, type SyncErrorCode } from '#lib/sync/sync.svelte';
+  import { exportProgress, importProgress } from '#lib/sync/backup';
+  import { formatAgo } from '#lib/review/format';
+  import { recognitionSupported } from '#lib/speaking/recognition';
 
   let repoInput = $state('');
   let tokenInput = $state('');
@@ -308,6 +308,14 @@
     {m.about_content_version({ version: app.manifest?.content_version ?? m.about_none() })}<br />
     {m.about_platform({ platform: platform.kind })}
   </p>
+  <p class="muted small-print">
+    {m.about_content_licence()}
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>
+    · {m.about_code_licence()}
+    <a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener noreferrer">GPL-3.0</a>
+    · <a href="https://github.com/t00m/DEKurs" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <br />{m.about_fictional()}
+  </p>
 </section>
 
 <style>
@@ -356,6 +364,9 @@
   }
   .ok {
     color: var(--ok);
+  }
+  .small-print {
+    font-size: 0.85rem;
   }
   .row {
     display: flex;

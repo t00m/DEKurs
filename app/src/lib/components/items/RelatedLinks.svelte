@@ -1,7 +1,7 @@
 <!-- Links to other items of the same unit (glossary, related, …). -->
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import type { Item } from '$lib/content/types';
+  import type { Item } from '#lib/content/types';
   import Headword from '../Headword.svelte';
 
   let { title, ids, items, unitId }: { title: string; ids: string[]; items: Record<string, Item>; unitId: string } =

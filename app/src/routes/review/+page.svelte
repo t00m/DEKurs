@@ -2,17 +2,17 @@
   import { onMount } from 'svelte';
   import { page } from '$app/state';
   import { resolve } from '$app/paths';
-  import { m } from '$lib/paraglide/messages.js';
-  import { getLocale } from '$lib/paraglide/runtime.js';
-  import { db } from '$lib/content/db';
-  import { app } from '$lib/state.svelte';
-  import { review } from '$lib/review/review.svelte';
-  import { dayStart, forecast, nextCard } from '$lib/review/queue';
-  import { nextDrill } from '$lib/drills/drills';
-  import { GRADES, previewDue, Rating, type Grade } from '$lib/review/scheduler';
-  import { reviewsSince } from '$lib/review/store';
-  import { formatInterval, formatWhen } from '$lib/review/format';
-  import Flashcard from '$lib/components/Flashcard.svelte';
+  import { m } from '#lib/paraglide/messages.js';
+  import { getLocale } from '#lib/paraglide/runtime.js';
+  import { db } from '#lib/content/db';
+  import { app } from '#lib/state.svelte';
+  import { review } from '#lib/review/review.svelte';
+  import { dayStart, forecast, nextCard } from '#lib/review/queue';
+  import { nextDrill } from '#lib/drills/drills';
+  import { GRADES, previewDue, Rating, type Grade } from '#lib/review/scheduler';
+  import { reviewsSince } from '#lib/review/store';
+  import { formatInterval, formatWhen } from '#lib/review/format';
+  import Flashcard from '#lib/components/Flashcard.svelte';
 
   const unitId = $derived(page.url.searchParams.get('unit') ?? undefined);
   const unitTitle = $derived(review.units.find((u) => u.unit.id === unitId)?.unit.title.de ?? unitId);

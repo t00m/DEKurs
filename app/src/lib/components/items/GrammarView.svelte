@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { m } from '$lib/paraglide/messages.js';
-  import { renderMarkdown } from '$lib/markdown';
-  import type { Grammar, Item } from '$lib/content/types';
+  import { m } from '#lib/paraglide/messages.js';
+  import { renderMarkdown } from '#lib/markdown';
+  import type { Grammar, Item } from '#lib/content/types';
   import Examples from './Examples.svelte';
   import Notes from './Notes.svelte';
   import RelatedLinks from './RelatedLinks.svelte';
