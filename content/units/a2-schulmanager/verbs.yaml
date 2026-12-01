@@ -1,0 +1,226 @@
+# Unit a2-schulmanager "Der Schulmanager" — verbs
+# Reused: verb.unterschreiben, verb.ueberweisen, verb.bekommen
+# present: er = er/sie/es, sie = sie/Sie
+
+# --- Lesson 1 ----------------------------------------------------------------------
+- id: verb.einfuehren
+  type: verb
+  level: B1
+  infinitive: einführen
+  separable_prefix: ein
+  auxiliary: haben
+  partizip2: eingeführt
+  praeteritum: führte ein
+  irregular: false
+  governs: akk
+  present: {ich: führe ein, du: führst ein, er: führt ein, wir: führen ein, ihr: führt ein, sie: führen ein}
+  translations: {en: "to introduce (a system, a rule)", es: "introducir, implantar"}
+  examples:
+    - de: Die Schule führt ein neues Portal ein.
+      en: The school is introducing a new portal.
+      es: El colegio implanta un nuevo portal.
+
+- id: verb.registrieren
+  type: verb
+  level: A2
+  infinitive: registrieren
+  auxiliary: haben
+  partizip2: registriert
+  praeteritum: registrierte
+  irregular: false
+  governs: akk
+  present: {ich: registriere, du: registrierst, er: registriert, wir: registrieren, ihr: registriert, sie: registrieren}
+  translations: {en: to register, es: registrar}
+  notes: "Often reflexive: *Ich **registriere mich** im Portal.* State: *Mehr als die Hälfte der Kinder **ist registriert**.*"
+  examples:
+    - de: Wir registrieren unseren Sohn heute.
+      en: We're registering our son today.
+      es: Hoy registramos a nuestro hijo.
+
+- id: verb.erhalten
+  type: verb
+  level: A2
+  infinitive: erhalten
+  auxiliary: haben
+  partizip2: erhalten
+  praeteritum: erhielt
+  irregular: true
+  governs: akk
+  present: {ich: erhalte, du: erhältst, er: erhält, wir: erhalten, ihr: erhaltet, sie: erhalten}
+  translations: {en: to receive, es: recibir}
+  notes: "Formal for *bekommen*. Infinitive and Partizip II look the same: *Sie **haben** einen Brief **erhalten**.*"
+  examples:
+    - de: Sie erhalten den Code per E-Mail.
+      en: You'll receive the code by email.
+      es: Recibirá el código por correo.
+
+# --- Lesson 2 ----------------------------------------------------------------------
+- id: verb.krankmelden
+  type: verb
+  level: A2
+  infinitive: krankmelden
+  separable_prefix: krank
+  auxiliary: haben
+  partizip2: krankgemeldet
+  praeteritum: meldete krank
+  irregular: false
+  governs: akk
+  present: {ich: melde krank, du: meldest krank, er: meldet krank, wir: melden krank, ihr: meldet krank, sie: melden krank}
+  translations: {en: "to report (someone) sick, to call in sick", es: "avisar de que alguien está enfermo, dar parte de baja"}
+  notes: "Parents *melden ihr Kind krank*; an adult *meldet sich krank* at work."
+  examples:
+    - de: Ich melde meinen Sohn heute krank.
+      en: I'm reporting my son sick today.
+      es: Hoy aviso de que mi hijo está enfermo.
+
+- id: verb.ausdrucken
+  type: verb
+  level: A2
+  infinitive: ausdrucken
+  separable_prefix: aus
+  auxiliary: haben
+  partizip2: ausgedruckt
+  praeteritum: druckte aus
+  irregular: false
+  governs: akk
+  present: {ich: drucke aus, du: druckst aus, er: druckt aus, wir: drucken aus, ihr: druckt aus, sie: drucken aus}
+  translations: {en: to print (out), es: imprimir}
+  examples:
+    - de: Ich drucke das Formular zu Hause aus.
+      en: I'll print the form at home.
+      es: Imprimo el formulario en casa.
+
+- id: verb.entlasten
+  type: verb
+  level: B1
+  infinitive: entlasten
+  auxiliary: haben
+  partizip2: entlastet
+  praeteritum: entlastete
+  irregular: false
+  governs: akk
+  present: {ich: entlaste, du: entlastest, er: entlastet, wir: entlasten, ihr: entlastet, sie: entlasten}
+  translations: {en: "to relieve, to take the load off", es: "descargar (de trabajo), aliviar"}
+  examples:
+    - de: Das Portal entlastet das Sekretariat.
+      en: The portal takes the load off the school office.
+      es: El portal descarga de trabajo a la secretaría.
+
+- id: verb.fehlen
+  type: verb
+  level: A2
+  infinitive: fehlen
+  auxiliary: haben
+  partizip2: gefehlt
+  praeteritum: fehlte
+  irregular: false
+  present: {ich: fehle, du: fehlst, er: fehlt, wir: fehlen, ihr: fehlt, sie: fehlen}
+  translations: {en: "to be absent, to be missing", es: "faltar (a clase), estar ausente"}
+  examples:
+    - de: Lukas fehlt heute in der Schule.
+      en: Lukas is absent from school today.
+      es: Lukas falta hoy al colegio.
+
+# --- Lesson 3 ----------------------------------------------------------------------
+- id: verb.ausfallen
+  type: verb
+  level: A2
+  infinitive: ausfallen
+  separable_prefix: aus
+  auxiliary: sein
+  partizip2: ausgefallen
+  praeteritum: fiel aus
+  irregular: true
+  present: {ich: falle aus, du: fällst aus, er: fällt aus, wir: fallen aus, ihr: fallt aus, sie: fallen aus}
+  translations: {en: "to be cancelled (lesson, train)", es: "suspenderse, no haber (clase)"}
+  notes: "Perfekt with *sein*: *Die Stunde **ist ausgefallen**.* The school notice often uses the formal *Die Stunde **entfällt***."
+  examples:
+    - de: Die sechste Stunde fällt aus.
+      en: Sixth period is cancelled.
+      es: No hay sexta hora.
+
+- id: verb.eintragen
+  type: verb
+  level: B1
+  infinitive: eintragen
+  separable_prefix: ein
+  auxiliary: haben
+  partizip2: eingetragen
+  praeteritum: trug ein
+  irregular: true
+  governs: akk
+  present: {ich: trage ein, du: trägst ein, er: trägt ein, wir: tragen ein, ihr: tragt ein, sie: tragen ein}
+  translations: {en: "to enter (in a list, a calendar), to put down", es: "anotar, apuntar, registrar"}
+  examples:
+    - de: Die Lehrerin trägt den Termin im Portal ein.
+      en: The teacher enters the date in the portal.
+      es: La profesora anota la fecha en el portal.
+
+- id: verb.zuruecknehmen
+  type: verb
+  level: B1
+  infinitive: zurücknehmen
+  separable_prefix: zurück
+  auxiliary: haben
+  partizip2: zurückgenommen
+  praeteritum: nahm zurück
+  irregular: true
+  governs: akk
+  present: {ich: nehme zurück, du: nimmst zurück, er: nimmt zurück, wir: nehmen zurück, ihr: nehmt zurück, sie: nehmen zurück}
+  translations: {en: "to take back, to withdraw, to cancel (a change)", es: "retirar, anular, deshacer (un cambio)"}
+  examples:
+    - de: Die Schule nimmt die Änderung zurück.
+      en: The school is withdrawing the change.
+      es: El colegio anula el cambio.
+
+# --- Lesson 4 ----------------------------------------------------------------------
+- id: verb.begleichen
+  type: verb
+  level: B2
+  infinitive: begleichen
+  auxiliary: haben
+  partizip2: beglichen
+  praeteritum: beglich
+  irregular: true
+  governs: akk
+  present: {ich: begleiche, du: begleichst, er: begleicht, wir: begleichen, ihr: begleicht, sie: begleichen}
+  translations: {en: "to settle, to pay (a bill)", es: "saldar, pagar (una factura)"}
+  notes: "Formal, mainly in letters: *eine Rechnung begleichen* = *eine Rechnung bezahlen*."
+  examples:
+    - de: Wir haben die Rechnung schon beglichen.
+      en: We have already settled the bill.
+      es: Ya hemos pagado la factura.
+
+- id: verb.zuordnen
+  type: verb
+  level: B1
+  infinitive: zuordnen
+  separable_prefix: zu
+  auxiliary: haben
+  partizip2: zugeordnet
+  praeteritum: ordnete zu
+  irregular: false
+  governs: akk
+  present: {ich: ordne zu, du: ordnest zu, er: ordnet zu, wir: ordnen zu, ihr: ordnet zu, sie: ordnen zu}
+  translations: {en: "to assign, to match (to something)", es: "asignar, relacionar"}
+  examples:
+    - de: Ohne Verwendungszweck ordnet die Schule die Zahlung nicht zu.
+      en: Without a payment reference the school can't match the payment.
+      es: Sin concepto el colegio no puede asignar el pago.
+
+- id: verb.bestaetigen
+  type: verb
+  level: A2
+  infinitive: bestätigen
+  auxiliary: haben
+  partizip2: bestätigt
+  praeteritum: bestätigte
+  irregular: false
+  governs: akk
+  present: {ich: bestätige, du: bestätigst, er: bestätigt, wir: bestätigen, ihr: bestätigt, sie: bestätigen}
+  translations: {en: "to confirm, to acknowledge", es: "confirmar, acusar recibo"}
+  notes: "School letters sometimes say *quittieren* (to acknowledge receipt) — same meaning here."
+  examples:
+    - de: Bitte bestätigen Sie den Elternbrief im Portal.
+      en: Please confirm the letter to parents in the portal.
+      es: Confirme la carta a los padres en el portal, por favor.
