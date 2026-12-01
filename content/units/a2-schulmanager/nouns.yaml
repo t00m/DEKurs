@@ -1,0 +1,305 @@
+# Unit a2-schulmanager "Der Schulmanager" — nouns
+# Reused: noun.kind, noun.klasse, noun.sohn, noun.formular, noun.unterschrift,
+# noun.rechnung, noun.konto, noun.ueberweisung, noun.e-mail, noun.elternabend
+
+# --- Lesson 1: Das Schulportal ---------------------------------------------------
+- id: noun.portal
+  type: noun
+  level: A2
+  lemma: Portal
+  gender: n
+  plural: Portale
+  translations: {en: "portal (website)", es: "portal (web)"}
+  notes: "Schools often call their online platform *das Elternportal* or *das Schulportal*."
+  examples:
+    - de: Die Schule hat ein neues Portal.
+      en: The school has a new portal.
+      es: El colegio tiene un portal nuevo.
+
+- id: noun.registrierung
+  type: noun
+  level: A2
+  lemma: Registrierung
+  gender: f
+  plural: Registrierungen
+  translations: {en: registration, es: registro}
+  examples:
+    - de: Die Registrierung dauert nur fünf Minuten.
+      en: The registration only takes five minutes.
+      es: El registro solo dura cinco minutos.
+
+- id: noun.registrierungscode
+  type: noun
+  level: B1
+  lemma: Registrierungscode
+  gender: m
+  plural: Registrierungscodes
+  translations: {en: registration code, es: código de registro}
+  notes: "*Der Code* is masculine, so the compound is too: **der** Registrierungscode."
+  examples:
+    - de: Wir haben zwei Registrierungscodes bekommen.
+      en: We received two registration codes.
+      es: Hemos recibido dos códigos de registro.
+
+- id: noun.zugang
+  type: noun
+  level: A2
+  lemma: Zugang
+  gender: m
+  plural: Zugänge
+  translations: {en: "access; login", es: "acceso; cuenta de acceso"}
+  notes: "*Einen Zugang haben* = to have a login/account. *Zugang zu* + Dativ: *Zugang **zum** Portal*."
+  examples:
+    - de: Jeder Elternteil kann einen eigenen Zugang haben.
+      en: Each parent can have their own login.
+      es: Cada progenitor puede tener su propio acceso.
+
+- id: noun.elternteil
+  type: noun
+  level: B1
+  lemma: Elternteil
+  gender: m
+  plural: Elternteile
+  translations: {en: "parent (one of the two)", es: progenitor}
+  notes: "*Die Eltern* has no singular, so official letters use **der** Elternteil for one parent."
+  examples:
+    - de: Ein Elternteil muss das Formular unterschreiben.
+      en: One parent has to sign the form.
+      es: Uno de los padres tiene que firmar el formulario.
+
+- id: noun.benachrichtigung
+  type: noun
+  level: B1
+  lemma: Benachrichtigung
+  gender: f
+  plural: Benachrichtigungen
+  translations: {en: notification, es: notificación}
+  examples:
+    - de: Ich bekomme jeden Tag eine Benachrichtigung.
+      en: I get a notification every day.
+      es: Recibo una notificación todos los días.
+
+- id: noun.sekretariat
+  type: noun
+  level: A2
+  lemma: Sekretariat
+  gender: n
+  plural: Sekretariate
+  translations: {en: "school office, secretary's office", es: secretaría}
+  examples:
+    - de: Bitte rufen Sie im Sekretariat an.
+      en: Please call the school office.
+      es: Llame a la secretaría, por favor.
+
+- id: noun.schulleitung
+  type: noun
+  level: B1
+  lemma: Schulleitung
+  gender: f
+  plural: Schulleitungen
+  translations: {en: "school management, head teacher(s)", es: dirección del colegio}
+  notes: "The head is *der Schulleiter / die Schulleiterin*; the deputy is *der stellvertretende Schulleiter*."
+  examples:
+    - de: Der Brief kommt von der Schulleitung.
+      en: The letter is from the school management.
+      es: La carta es de la dirección del colegio.
+
+# --- Lesson 2: Die Krankmeldung ---------------------------------------------------
+- id: noun.krankmeldung
+  type: noun
+  level: A2
+  lemma: Krankmeldung
+  gender: f
+  plural: Krankmeldungen
+  translations: {en: "sick note, notification of illness", es: "aviso de enfermedad, parte de baja"}
+  notes: "At school the parents send *die Krankmeldung*; a doctor's certificate is *das Attest*."
+  examples:
+    - de: Die Krankmeldung geht jetzt online.
+      en: You can now report a child sick online.
+      es: Ahora el aviso de enfermedad se puede hacer en línea.
+
+- id: noun.entschuldigung
+  type: noun
+  level: A2
+  lemma: Entschuldigung
+  gender: f
+  plural: Entschuldigungen
+  translations: {en: "written excuse (for missing school); apology", es: "justificante (de falta); disculpa"}
+  notes: "At school *die Entschuldigung* is the signed note that excuses an absence. Not to be confused with the interjection *Entschuldigung!* (Excuse me!)."
+  examples:
+    - de: Lukas bringt morgen die Entschuldigung mit.
+      en: Lukas will bring the excuse note tomorrow.
+      es: Lukas trae mañana el justificante.
+
+- id: noun.attest
+  type: noun
+  level: B1
+  lemma: Attest
+  gender: n
+  plural: Atteste
+  translations: {en: "doctor's certificate", es: certificado médico}
+  examples:
+    - de: Nach drei Tagen braucht die Schule ein Attest.
+      en: After three days the school needs a doctor's certificate.
+      es: Después de tres días el colegio necesita un certificado médico.
+
+# --- Lesson 3: Der Stundenplan ändert sich ------------------------------------------
+- id: noun.stundenplan
+  type: noun
+  level: A2
+  lemma: Stundenplan
+  gender: m
+  plural: Stundenpläne
+  translations: {en: timetable, es: horario}
+  examples:
+    - de: Der Stundenplan ändert sich ab Montag.
+      en: The timetable changes from Monday.
+      es: El horario cambia a partir del lunes.
+
+- id: noun.stunde
+  type: noun
+  level: A1
+  lemma: Stunde
+  gender: f
+  plural: Stunden
+  translations: {en: "hour; lesson, period (at school)", es: "hora; clase (en el colegio)"}
+  notes: "At school *die Stunde* is one lesson (45 minutes): *in der zweiten Stunde* = in second period."
+  examples:
+    - de: In der dritten Stunde haben wir Mathe.
+      en: We have maths in third period.
+      es: En la tercera hora tenemos matemáticas.
+
+- id: noun.vertretungsstunde
+  type: noun
+  level: B1
+  lemma: Vertretungsstunde
+  gender: f
+  plural: Vertretungsstunden
+  translations: {en: "lesson with a substitute teacher, cover lesson", es: clase de sustitución}
+  examples:
+    - de: Heute gibt es zwei Vertretungsstunden.
+      en: There are two cover lessons today.
+      es: Hoy hay dos clases de sustitución.
+
+- id: noun.vertretung
+  type: noun
+  level: B1
+  lemma: Vertretung
+  gender: f
+  plural: Vertretungen
+  translations: {en: "substitute, cover; substitution", es: "sustituto, sustitución"}
+  notes: "*Der Vertretungsplan* lists which lessons are covered and which are cancelled."
+  examples:
+    - de: Frau Klein ist krank und braucht eine Vertretung.
+      en: Ms Klein is ill and needs a substitute.
+      es: La señora Klein está enferma y necesita un sustituto.
+
+- id: noun.klassenarbeit
+  type: noun
+  level: A2
+  lemma: Klassenarbeit
+  gender: f
+  plural: Klassenarbeiten
+  translations: {en: "class test (written exam)", es: examen (escrito en clase)}
+  examples:
+    - de: Am Freitag schreiben wir eine Klassenarbeit.
+      en: We're writing a class test on Friday.
+      es: El viernes tenemos un examen.
+
+- id: noun.aenderung
+  type: noun
+  level: A2
+  lemma: Änderung
+  gender: f
+  plural: Änderungen
+  translations: {en: change, es: cambio}
+  examples:
+    - de: Die Änderung gilt nur für heute.
+      en: The change is only for today.
+      es: El cambio solo vale para hoy.
+
+# --- Lesson 4: Elternbriefe und Zahlungen ------------------------------------------
+- id: noun.elternbrief
+  type: noun
+  level: A2
+  lemma: Elternbrief
+  gender: m
+  plural: Elternbriefe
+  translations: {en: letter to parents, es: carta a los padres}
+  examples:
+    - de: Wir haben einen neuen Elternbrief bekommen.
+      en: We've received a new letter to parents.
+      es: Hemos recibido una nueva carta para los padres.
+
+- id: noun.jahrbuch
+  type: noun
+  level: A2
+  lemma: Jahrbuch
+  gender: n
+  plural: Jahrbücher
+  translations: {en: yearbook, es: anuario}
+  examples:
+    - de: Das Jahrbuch kostet zwölf Euro.
+      en: The yearbook costs twelve euros.
+      es: El anuario cuesta doce euros.
+
+- id: noun.betrag
+  type: noun
+  level: B1
+  lemma: Betrag
+  gender: m
+  plural: Beträge
+  translations: {en: amount (of money), es: importe}
+  examples:
+    - de: Bitte überweisen Sie den Betrag bis Freitag.
+      en: Please transfer the amount by Friday.
+      es: Transfiera el importe antes del viernes, por favor.
+
+- id: noun.verwendungszweck
+  type: noun
+  level: B1
+  lemma: Verwendungszweck
+  gender: m
+  plural: Verwendungszwecke
+  translations: {en: "payment reference (on a bank transfer)", es: concepto (de una transferencia)}
+  examples:
+    - de: Bitte geben Sie den Verwendungszweck an.
+      en: Please state the payment reference.
+      es: Indique el concepto, por favor.
+
+- id: noun.zahlungserinnerung
+  type: noun
+  level: B1
+  lemma: Zahlungserinnerung
+  gender: f
+  plural: Zahlungserinnerungen
+  translations: {en: payment reminder, es: recordatorio de pago}
+  notes: "Softer than *die Mahnung* (formal dunning letter), which usually comes later and may cost a fee."
+  examples:
+    - de: Heute kam eine Zahlungserinnerung von der Schule.
+      en: A payment reminder from the school came today.
+      es: Hoy ha llegado un recordatorio de pago del colegio.
+
+- id: noun.berufsberatung
+  type: noun
+  level: B1
+  lemma: Berufsberatung
+  gender: f
+  plural: Berufsberatungen
+  translations: {en: careers advice, es: orientación profesional}
+  examples:
+    - de: Die Berufsberatung ist im Raum 12.
+      en: The careers advice is in room 12.
+      es: La orientación profesional es en el aula 12.
+
+- id: noun.schulfest
+  type: noun
+  level: A2
+  lemma: Schulfest
+  gender: n
+  plural: Schulfeste
+  translations: {en: "school festival, school fair", es: fiesta del colegio}
+  examples:
+    - de: Das Schulfest beginnt um zehn Uhr.
+      en: The school fair starts at ten o'clock.
+      es: La fiesta del colegio empieza a las diez.

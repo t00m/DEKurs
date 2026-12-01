@@ -1,0 +1,94 @@
+# Unit a2-schulmanager "Der Schulmanager" — other words and phrases
+# Reused: word.getrennt, word.frei, word.wenn, word.falls, word.per-e-mail, word.leider
+
+- id: word.die-erziehungsberechtigten
+  type: word
+  pos: phrase
+  level: B1
+  lemma: die Erziehungsberechtigten (Pl.)
+  translations: {en: "parents or legal guardians", es: "los padres o tutores legales"}
+  notes: "An adjective used as a noun: *ein Erziehungsberechtigter*, *eine Erziehungsberechtigte*. School letters start with *Sehr geehrte Eltern und Erziehungsberechtigte*."
+  examples:
+    - de: Die Erziehungsberechtigten müssen unterschreiben.
+      en: The parents or guardians have to sign.
+      es: Los padres o tutores tienen que firmar.
+
+- id: word.online
+  type: word
+  pos: adverb
+  level: A2
+  lemma: online
+  translations: {en: online, es: en línea}
+  examples:
+    - de: Sie können Ihr Kind online krankmelden.
+      en: You can report your child sick online.
+      es: Puede avisar en línea de que su hijo está enfermo.
+
+- id: word.krank
+  type: word
+  pos: adjective
+  level: A1
+  lemma: krank
+  translations: {en: "ill, sick", es: enfermo}
+  comparison: {comparative: kränker, superlative: am kränksten}
+  examples:
+    - de: Mein Sohn ist seit gestern krank.
+      en: My son has been ill since yesterday.
+      es: Mi hijo está enfermo desde ayer.
+
+- id: word.zusaetzlich
+  type: word
+  pos: adjective
+  level: B1
+  lemma: zusätzlich
+  translations: {en: "additional, extra", es: "adicional, extra"}
+  examples:
+    - de: Am Dienstag gibt es eine zusätzliche Stunde.
+      en: There's an extra lesson on Tuesday.
+      es: El martes hay una clase adicional.
+
+- id: word.umgehend
+  type: word
+  pos: adverb
+  level: B2
+  lemma: umgehend
+  translations: {en: "immediately, without delay", es: "de inmediato, sin demora"}
+  notes: "Formal letter style for *sofort*."
+  examples:
+    - de: Bitte zahlen Sie den Betrag umgehend.
+      en: Please pay the amount immediately.
+      es: Pague el importe de inmediato, por favor.
+
+- id: word.einzeln
+  type: word
+  pos: adverb
+  level: A2
+  lemma: einzeln
+  translations: {en: "separately, one by one", es: "por separado, uno por uno"}
+  examples:
+    - de: Bitte überweisen Sie alle Beträge einzeln.
+      en: Please transfer each amount separately.
+      es: Transfiera cada importe por separado, por favor.
+
+- id: word.gegenstandslos
+  type: word
+  pos: adjective
+  level: B2
+  lemma: gegenstandslos
+  translations: {en: "irrelevant, void (no longer applies)", es: "sin efecto, sin objeto"}
+  notes: "Fixed formula at the end of reminders: *Falls Sie bereits bezahlt haben, betrachten Sie dieses Schreiben bitte als **gegenstandslos**.* = If you have already paid, please ignore this letter."
+  examples:
+    - de: Dann ist dieses Schreiben gegenstandslos.
+      en: In that case this letter can be ignored.
+      es: En ese caso esta carta queda sin efecto.
+
+- id: word.mehrere
+  type: word
+  pos: pronoun
+  level: A2
+  lemma: mehrere
+  translations: {en: "several", es: "varios, varias"}
+  examples:
+    - de: Wir haben mehrere Kinder an der Schule.
+      en: We have several children at the school.
+      es: Tenemos varios hijos en el colegio.

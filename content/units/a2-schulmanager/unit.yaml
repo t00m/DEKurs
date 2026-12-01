@@ -1,0 +1,121 @@
+id: a2-schulmanager
+level: A2
+order: 40   # position within the level (10, 20, 30 …)
+title: {de: "Der Schulmanager: Nachrichten von der Schule", en: "The school portal: messages from school", es: "El portal escolar: mensajes del colegio"}
+lessons:
+  - id: a2-schulmanager-l1
+    title: {de: Das neue Schulportal, en: The new school portal, es: El nuevo portal escolar}
+    items:
+      - noun.portal
+      - noun.registrierung
+      - noun.registrierungscode
+      - noun.zugang
+      - noun.elternteil
+      - noun.benachrichtigung
+      - noun.sekretariat
+      - noun.schulleitung
+      - noun.elternbrief
+      - noun.klassenarbeit
+      - noun.entschuldigung
+      - verb.einfuehren
+      - verb.registrieren
+      - verb.erhalten
+      - verb.entlasten
+      - verb.bestaetigen
+      - word.die-erziehungsberechtigten
+      - word.online
+      - word.getrennt
+      - word.per-e-mail
+      - grammar.passiv-praesens
+      - text.a2-schulmanager-rundmail
+      - exercise.a2-schulmanager-cloze-1
+      - exercise.a2-schulmanager-cloze-2
+      - exercise.a2-schulmanager-cloze-3
+      - exercise.a2-schulmanager-choice-1
+      - exercise.a2-schulmanager-cloze-4
+
+  - id: a2-schulmanager-l2
+    title: {de: Das Kind krankmelden, en: Reporting your child sick, es: Avisar de que tu hijo está enfermo}
+    items:
+      - noun.krankmeldung
+      - noun.attest
+      - noun.unterschrift
+      - noun.formular
+      - noun.sohn
+      - noun.klasse
+      - verb.krankmelden
+      - verb.ausdrucken
+      - verb.fehlen
+      - verb.unterschreiben
+      - word.krank
+      - word.wenn
+      - word.falls
+      - word.leider
+      - grammar.wenn-und-falls
+      - text.a2-schulmanager-krankmeldung
+      - exercise.a2-schulmanager-cloze-5
+      - exercise.a2-schulmanager-cloze-6
+      - exercise.a2-schulmanager-cloze-7
+      - exercise.a2-schulmanager-choice-2
+      - exercise.a2-schulmanager-write-1
+
+  - id: a2-schulmanager-l3
+    title: {de: Der Stundenplan ändert sich, en: The timetable changes, es: El horario cambia}
+    items:
+      - noun.stundenplan
+      - noun.stunde
+      - noun.vertretungsstunde
+      - noun.vertretung
+      - noun.aenderung
+      - verb.ausfallen
+      - verb.eintragen
+      - verb.zuruecknehmen
+      - word.zusaetzlich
+      - word.frei
+      - grammar.ordinalzahlen
+      - grammar.passiv-praeteritum
+      - text.a2-schulmanager-vertretung
+      - exercise.a2-schulmanager-cloze-8
+      - exercise.a2-schulmanager-cloze-9
+      - exercise.a2-schulmanager-cloze-10
+      - exercise.a2-schulmanager-cloze-11
+      - exercise.a2-schulmanager-cloze-12
+      - exercise.a2-schulmanager-choice-3
+      - exercise.a2-schulmanager-choice-4
+      - exercise.a2-schulmanager-cloze-13
+
+  - id: a2-schulmanager-l4
+    title: {de: Elternbriefe und Zahlungen, en: Letters to parents and payments, es: Cartas a los padres y pagos}
+    items:
+      - noun.zahlungserinnerung
+      - noun.jahrbuch
+      - noun.betrag
+      - noun.verwendungszweck
+      - noun.berufsberatung
+      - noun.schulfest
+      - noun.rechnung
+      - noun.konto
+      - noun.ueberweisung
+      - verb.begleichen
+      - verb.zuordnen
+      - verb.ueberweisen
+      - word.umgehend
+      - word.einzeln
+      - word.mehrere
+      - word.gegenstandslos
+      - grammar.datum-und-zeitraum
+      - text.a2-schulmanager-zahlungserinnerung
+      - exercise.a2-schulmanager-cloze-14
+      - exercise.a2-schulmanager-cloze-15
+      - exercise.a2-schulmanager-cloze-16
+      - exercise.a2-schulmanager-choice-5
+      - exercise.a2-schulmanager-choice-6
+      - exercise.a2-schulmanager-cloze-17
+      - exercise.a2-schulmanager-write-2
+
+  - id: a2-schulmanager-l5
+    title: {de: Alles auf einen Blick, en: Everything at a glance, es: Todo de un vistazo}
+    items:
+      - text.a2-schulmanager-spickzettel
+      - exercise.a2-schulmanager-cloze-18
+      - exercise.a2-schulmanager-write-3
