@@ -1,0 +1,120 @@
+id: a1-tankstelle
+level: A1
+order: 70   # position within the level (10, 20, 30 …)
+title: {de: "Im Shop der Tankstelle: Kaffee, Tabak und mehr", en: "At the petrol station shop: coffee, tobacco and more", es: "En la tienda de la gasolinera: café, tabaco y más"}
+lessons:
+  - id: a1-tankstelle-l1
+    title: {de: An der Tankstelle, en: At the petrol station, es: En la gasolinera}
+    items:
+      - noun.tankstelle
+      - noun.shop
+      - noun.saeule
+      - noun.zapfsaeule
+      - noun.benzin
+      - noun.diesel
+      - noun.snack
+      - noun.schokoriegel
+      - noun.zeitung
+      - noun.auto
+      - noun.kasse
+      - noun.mitarbeiterin
+      - verb.tanken
+      - verb.volltanken
+      - word.welche-saeule
+      - word.bedienen-sie-sich
+      - word.was-darf-es-sein
+      - word.da-hinten
+      - text.a1-tankstelle-nur-der-shop
+      - exercise.a1-tankstelle-choice-1
+      - exercise.a1-tankstelle-choice-2
+      - exercise.a1-tankstelle-cloze-1
+      - exercise.a1-tankstelle-cloze-2
+      - exercise.a1-tankstelle-cloze-3
+
+  - id: a1-tankstelle-l2
+    title: {de: Kaffee zum Mitnehmen, en: Coffee to go, es: Café para llevar}
+    items:
+      - noun.kaffee
+      - noun.kaffeeautomat
+      - noun.becher
+      - noun.deckel
+      - noun.groesse
+      - noun.milch
+      - noun.zucker
+      - verb.trinken
+      - verb.mitnehmen
+      - word.zum-mitnehmen
+      - word.mit-milch-und-zucker
+      - word.schwarz
+      - word.gross
+      - word.klein
+      - word.ich-haette-gern
+      - word.vorsicht-heiss
+      - grammar.akkusativ-unbestimmter-artikel
+      - text.a1-tankstelle-kaffee
+      - exercise.a1-tankstelle-cloze-4
+      - exercise.a1-tankstelle-cloze-5
+      - exercise.a1-tankstelle-cloze-6
+      - exercise.a1-tankstelle-choice-3
+      - exercise.a1-tankstelle-write-1
+
+  - id: a1-tankstelle-l3
+    title: {de: "Tabak, Blättchen und Filter", en: "Tobacco, rolling papers and filters", es: "Tabaco, papel de liar y filtros"}
+    items:
+      - noun.tabak
+      - noun.drehtabak
+      - noun.zigarette
+      - noun.blaettchen
+      - noun.zigarettenpapier
+      - noun.filter
+      - noun.paeckchen
+      - noun.packung
+      - noun.marke
+      - noun.feuerzeug
+      - noun.ausweis
+      - verb.rauchen
+      - verb.drehen
+      - verb.zeigen
+      - verb.brauchen
+      - word.welche-marke
+      - word.darf-ich-ihren-ausweis-sehen
+      - grammar.welcher-und-dieser
+      - grammar.mengenangaben
+      - exercise.a1-tankstelle-cloze-7
+      - exercise.a1-tankstelle-cloze-8
+      - exercise.a1-tankstelle-cloze-9
+      - exercise.a1-tankstelle-cloze-10
+      - exercise.a1-tankstelle-choice-4
+      - exercise.a1-tankstelle-choice-5
+      - exercise.a1-tankstelle-write-2
+
+  - id: a1-tankstelle-l4
+    title: {de: "An der Kasse: alles zusammen", en: "At the till: everything together", es: "En la caja: todo junto"}
+    items:
+      - word.sonst-noch-etwas
+      - word.das-ist-alles
+      - word.das-wars
+      - word.das-macht
+      - word.zusammen
+      - word.mit-karte-oder-bar
+      - word.bar
+      - word.stimmt-so
+      - word.brauchen-sie-den-bon
+      - word.einen-schoenen-tag-noch
+      - word.danke-ihnen-auch
+      - noun.karte
+      - noun.kassenbon
+      - verb.zahlen
+      - verb.kosten
+      - grammar.preise-sagen
+      - text.a1-tankstelle-tabak-und-filter
+      - exercise.a1-tankstelle-cloze-11
+      - exercise.a1-tankstelle-cloze-12
+      - exercise.a1-tankstelle-choice-6
+      - exercise.a1-tankstelle-choice-7
+      - exercise.a1-tankstelle-write-3
+
+  - id: a1-tankstelle-l5
+    title: {de: Alles auf einen Blick, en: Everything at a glance, es: Todo de un vistazo}
+    items:
+      - text.a1-tankstelle-spickzettel
