@@ -1,0 +1,110 @@
+# Unit a1-tankstelle "Im Shop der Tankstelle" — other words and phrases
+# Reused: word.was-darf-es-sein, word.da-hinten, word.gross, word.klein,
+# word.ich-haette-gern, word.vorsicht-heiss, word.sonst-noch-etwas, word.das-macht,
+# word.zusammen, word.mit-karte-oder-bar, word.bar, word.stimmt-so,
+# word.brauchen-sie-den-bon, word.einen-schoenen-tag-noch, word.danke-ihnen-auch
+
+- id: word.welche-saeule
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Welche Säule?
+  translations: {en: "Which pump?", es: "¿Qué surtidor?"}
+  notes: "The cashier's first question: did you fill up, and at which pump? If you only shop: *Ich habe nicht getankt.*"
+  examples:
+    - de: Guten Tag! Welche Säule?
+      en: Hello! Which pump?
+      es: "¡Buenos días! ¿Qué surtidor?"
+
+- id: word.bedienen-sie-sich
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Bedienen Sie sich!
+  translations: {en: Help yourself!, es: ¡Sírvase usted mismo!}
+  examples:
+    - de: Der Kaffee ist da hinten. Bedienen Sie sich!
+      en: The coffee is back there. Help yourself!
+      es: "El café está ahí al fondo. ¡Sírvase!"
+
+- id: word.zum-mitnehmen
+  type: word
+  pos: phrase
+  level: A1
+  lemma: zum Mitnehmen
+  translations: {en: "to go, to take away", es: para llevar}
+  examples:
+    - de: Einen Kaffee zum Mitnehmen, bitte.
+      en: A coffee to go, please.
+      es: Un café para llevar, por favor.
+
+- id: word.mit-milch-und-zucker
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Mit Milch und Zucker?
+  translations: {en: "With milk and sugar?", es: "¿Con leche y azúcar?"}
+  examples:
+    - de: Mit Milch und Zucker? – Nur mit Milch, bitte.
+      en: With milk and sugar? – Just milk, please.
+      es: "¿Con leche y azúcar? – Solo con leche, por favor."
+
+- id: word.schwarz
+  type: word
+  pos: adjective
+  level: A1
+  lemma: schwarz
+  translations: {en: "black; (coffee) without milk or sugar", es: "negro; (café) solo"}
+  comparison: {comparative: schwärzer, superlative: am schwärzesten}
+  notes: "*Ich trinke den Kaffee schwarz.* — I drink my coffee black."
+  examples:
+    - de: Ich trinke meinen Kaffee schwarz.
+      en: I drink my coffee black.
+      es: Tomo el café solo.
+
+- id: word.welche-marke
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Welche Marke?
+  translations: {en: "Which brand?", es: "¿Qué marca?"}
+  notes: "If you don't know the name, point: *Diese hier, bitte.* (this one here)."
+  examples:
+    - de: Welche Marke? – Diese hier, bitte.
+      en: Which brand? – This one here, please.
+      es: "¿Qué marca? – Esta de aquí, por favor."
+
+- id: word.darf-ich-ihren-ausweis-sehen
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Darf ich Ihren Ausweis sehen?
+  translations: {en: "May I see your ID?", es: "¿Me permite ver su carné?"}
+  notes: Tobacco and alcohol are sold only to adults; staff may ask anyone who looks young.
+  examples:
+    - de: Darf ich Ihren Ausweis sehen? – Ja, klar.
+      en: May I see your ID? – Yes, sure.
+      es: "¿Me permite ver su carné? – Sí, claro."
+
+- id: word.das-ist-alles
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Das ist alles.
+  translations: {en: "That's everything.", es: Eso es todo.}
+  examples:
+    - de: Sonst noch etwas? – Nein, das ist alles.
+      en: Anything else? – No, that's everything.
+      es: "¿Algo más? – No, eso es todo."
+
+- id: word.das-wars
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Das war's.
+  translations: {en: "That's it.", es: Ya está.}
+  notes: Colloquial short form of *Das war es.* — same meaning as *Das ist alles.*
+  examples:
+    - de: Danke, das war's.
+      en: Thanks, that's it.
+      es: Gracias, ya está.

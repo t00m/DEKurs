@@ -1,0 +1,83 @@
+# Unit a1-tankstelle "Im Shop der Tankstelle" — verbs
+# Reused: verb.trinken, verb.mitnehmen, verb.brauchen, verb.zahlen, verb.kosten
+# present: er = er/sie/es, sie = sie/Sie
+- id: verb.tanken
+  type: verb
+  level: A1
+  infinitive: tanken
+  auxiliary: haben
+  partizip2: getankt
+  praeteritum: tankte
+  present: {ich: tanke, du: tankst, er: tankt, wir: tanken, ihr: tankt, sie: tanken}
+  irregular: false
+  translations: {en: "to fill up (with fuel), to refuel", es: "repostar, echar gasolina"}
+  examples:
+    - de: Wir tanken heute an der Autobahn.
+      en: We're filling up on the motorway today.
+      es: Hoy repostamos en la autopista.
+
+- id: verb.volltanken
+  type: verb
+  level: A1
+  infinitive: volltanken
+  separable_prefix: voll
+  auxiliary: haben
+  partizip2: vollgetankt
+  praeteritum: tankte voll
+  present: {ich: tanke voll, du: tankst voll, er: tankt voll, wir: tanken voll, ihr: tankt voll, sie: tanken voll}
+  irregular: false
+  translations: {en: to fill the tank up, es: llenar el depósito}
+  examples:
+    - de: Ich tanke das Auto voll.
+      en: I'm filling the car up.
+      es: Lleno el depósito del coche.
+
+- id: verb.rauchen
+  type: verb
+  level: A1
+  infinitive: rauchen
+  auxiliary: haben
+  partizip2: geraucht
+  praeteritum: rauchte
+  present: {ich: rauche, du: rauchst, er: raucht, wir: rauchen, ihr: raucht, sie: rauchen}
+  irregular: false
+  governs: akk
+  translations: {en: to smoke, es: fumar}
+  notes: "*Rauchen verboten!* — No smoking! At a petrol station you never smoke near the pumps."
+  examples:
+    - de: Hier darf man nicht rauchen.
+      en: You're not allowed to smoke here.
+      es: Aquí no se puede fumar.
+
+- id: verb.drehen
+  type: verb
+  level: A1
+  infinitive: drehen
+  auxiliary: haben
+  partizip2: gedreht
+  praeteritum: drehte
+  present: {ich: drehe, du: drehst, er: dreht, wir: drehen, ihr: dreht, sie: drehen}
+  irregular: false
+  governs: akk
+  translations: {en: "to turn; to roll (a cigarette)", es: "girar; liar (un cigarrillo)"}
+  examples:
+    - de: Er dreht seine Zigaretten.
+      en: He rolls his cigarettes.
+      es: Él se lía los cigarrillos.
+
+- id: verb.zeigen
+  type: verb
+  level: A1
+  infinitive: zeigen
+  auxiliary: haben
+  partizip2: gezeigt
+  praeteritum: zeigte
+  present: {ich: zeige, du: zeigst, er: zeigt, wir: zeigen, ihr: zeigt, sie: zeigen}
+  irregular: false
+  governs: akk
+  translations: {en: to show, es: enseñar}
+  notes: "Person in the dative, thing in the accusative: *Ich zeige **Ihnen** **meinen Ausweis**.*"
+  examples:
+    - de: Ich zeige Ihnen meinen Ausweis.
+      en: I'll show you my ID.
+      es: Le enseño mi carné.

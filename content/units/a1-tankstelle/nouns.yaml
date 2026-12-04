@@ -1,0 +1,285 @@
+# Unit a1-tankstelle "Im Shop der Tankstelle" — nouns
+# Reused: noun.auto, noun.kasse, noun.mitarbeiterin, noun.kaffee, noun.becher,
+# noun.milch, noun.zucker, noun.packung, noun.karte, noun.kassenbon
+
+# --- At the petrol station -----------------------------------------------------
+- id: noun.tankstelle
+  type: noun
+  level: A1
+  lemma: Tankstelle
+  gender: f
+  plural: Tankstellen
+  translations: {en: "petrol station, gas station", es: gasolinera}
+  examples:
+    - de: Die Tankstelle hat einen kleinen Shop.
+      en: The petrol station has a small shop.
+      es: La gasolinera tiene una tienda pequeña.
+
+- id: noun.shop
+  type: noun
+  level: A1
+  lemma: Shop
+  gender: m
+  plural: Shops
+  translations: {en: shop, es: tienda}
+  notes: At a petrol station the shop is simply *der Shop* (also *der Tankstellenshop*).
+  examples:
+    - de: Der Shop ist rund um die Uhr geöffnet.
+      en: The shop is open around the clock.
+      es: La tienda abre las veinticuatro horas.
+
+- id: noun.saeule
+  type: noun
+  level: A1
+  lemma: Säule
+  gender: f
+  plural: Säulen
+  translations: {en: "pump (at a petrol station), pillar", es: "surtidor, columna"}
+  notes: At the till you say only the number of the pump — *Säule drei*.
+  examples:
+    - de: Ich habe an Säule drei getankt.
+      en: I filled up at pump three.
+      es: He repostado en el surtidor tres.
+
+- id: noun.zapfsaeule
+  type: noun
+  level: A1
+  lemma: Zapfsäule
+  gender: f
+  plural: Zapfsäulen
+  translations: {en: petrol pump, es: surtidor}
+  examples:
+    - de: Das Auto steht an der Zapfsäule.
+      en: The car is at the petrol pump.
+      es: El coche está en el surtidor.
+
+- id: noun.benzin
+  type: noun
+  level: A1
+  lemma: Benzin
+  gender: n
+  plural: null
+  translations: {en: "petrol, gasoline", es: gasolina}
+  examples:
+    - de: Das Benzin ist heute sehr teuer.
+      en: Petrol is very expensive today.
+      es: La gasolina está muy cara hoy.
+
+- id: noun.diesel
+  type: noun
+  level: A1
+  lemma: Diesel
+  gender: m
+  plural: null
+  translations: {en: diesel (fuel), es: diésel}
+  examples:
+    - de: Mein Auto braucht Diesel.
+      en: My car takes diesel.
+      es: Mi coche usa diésel.
+
+- id: noun.snack
+  type: noun
+  level: A1
+  lemma: Snack
+  gender: m
+  plural: Snacks
+  translations: {en: snack, es: tentempié}
+  examples:
+    - de: Die Snacks sind neben der Kasse.
+      en: The snacks are next to the till.
+      es: Los tentempiés están al lado de la caja.
+
+- id: noun.schokoriegel
+  type: noun
+  level: A1
+  lemma: Schokoriegel
+  gender: m
+  plural: Schokoriegel
+  translations: {en: chocolate bar, es: barrita de chocolate}
+  examples:
+    - de: Ich nehme noch einen Schokoriegel.
+      en: I'll take a chocolate bar too.
+      es: Me llevo también una barrita de chocolate.
+
+- id: noun.zeitung
+  type: noun
+  level: A1
+  lemma: Zeitung
+  gender: f
+  plural: Zeitungen
+  translations: {en: newspaper, es: periódico}
+  examples:
+    - de: Er kauft jeden Morgen eine Zeitung.
+      en: He buys a newspaper every morning.
+      es: Compra un periódico cada mañana.
+
+# --- Coffee ----------------------------------------------------------------------
+- id: noun.kaffeeautomat
+  type: noun
+  level: A1
+  lemma: Kaffeeautomat
+  gender: m
+  plural: Kaffeeautomaten
+  translations: {en: coffee machine, es: máquina de café}
+  notes: Like *der Automat*, it takes *-en* in every case except the nominative singular — *neben dem Kaffeeautomaten*.
+  declension:
+    nom: {sg: der Kaffeeautomat, pl: die Kaffeeautomaten}
+    akk: {sg: den Kaffeeautomaten, pl: die Kaffeeautomaten}
+    dat: {sg: dem Kaffeeautomaten, pl: den Kaffeeautomaten}
+    gen: {sg: des Kaffeeautomaten, pl: der Kaffeeautomaten}
+  examples:
+    - de: Der Kaffeeautomat ist da hinten.
+      en: The coffee machine is back there.
+      es: La máquina de café está ahí al fondo.
+
+- id: noun.deckel
+  type: noun
+  level: A1
+  lemma: Deckel
+  gender: m
+  plural: Deckel
+  translations: {en: lid, es: tapa}
+  examples:
+    - de: Haben Sie einen Deckel für den Becher?
+      en: Do you have a lid for the cup?
+      es: "¿Tiene una tapa para el vaso?"
+
+- id: noun.groesse
+  type: noun
+  level: A1
+  lemma: Größe
+  gender: f
+  plural: Größen
+  translations: {en: size, es: tamaño}
+  examples:
+    - de: Welche Größe möchten Sie?
+      en: Which size would you like?
+      es: "¿Qué tamaño quiere?"
+
+# --- Tobacco ---------------------------------------------------------------------
+- id: noun.tabak
+  type: noun
+  level: A1
+  lemma: Tabak
+  gender: m
+  plural: null
+  translations: {en: tobacco, es: tabaco}
+  notes: The plural *Tabake* exists only for kinds of tobacco. Tobacco is sold behind the counter in Germany, only to adults (18+).
+  examples:
+    - de: Der Tabak liegt hinter der Kasse.
+      en: The tobacco is behind the till.
+      es: El tabaco está detrás de la caja.
+
+- id: noun.drehtabak
+  type: noun
+  level: A1
+  lemma: Drehtabak
+  gender: m
+  plural: null
+  translations: {en: rolling tobacco, es: tabaco de liar}
+  notes: From *drehen* (to roll). Colloquially also *der Tabak zum Drehen*.
+  examples:
+    - de: Ich brauche drei Päckchen Drehtabak.
+      en: I need three packs of rolling tobacco.
+      es: Necesito tres paquetes de tabaco de liar.
+
+- id: noun.zigarette
+  type: noun
+  level: A1
+  lemma: Zigarette
+  gender: f
+  plural: Zigaretten
+  translations: {en: cigarette, es: cigarrillo}
+  examples:
+    - de: Ich drehe mir eine Zigarette.
+      en: I'm rolling myself a cigarette.
+      es: Me lío un cigarrillo.
+
+- id: noun.blaettchen
+  type: noun
+  level: A1
+  lemma: Blättchen
+  gender: n
+  plural: Blättchen
+  translations: {en: rolling paper, es: papel de liar}
+  notes: The everyday word for rolling papers (literally "little leaf"). In the shop you usually say *eine Packung Blättchen* or simply *Blättchen*. Many people also say *Papers*.
+  examples:
+    - de: Eine Packung Blättchen, bitte.
+      en: A packet of rolling papers, please.
+      es: Un librito de papel de liar, por favor.
+
+- id: noun.zigarettenpapier
+  type: noun
+  level: A1
+  lemma: Zigarettenpapier
+  gender: n
+  plural: Zigarettenpapiere
+  translations: {en: cigarette paper, es: papel de fumar}
+  notes: The more formal word, as printed on the packet; in the shop people say *Blättchen*.
+  examples:
+    - de: Das Zigarettenpapier ist sehr dünn.
+      en: The cigarette paper is very thin.
+      es: El papel de fumar es muy fino.
+
+- id: noun.filter
+  type: noun
+  level: A1
+  lemma: Filter
+  gender: m
+  plural: Filter
+  translations: {en: filter (tip), es: filtro}
+  notes: Rolling filters come in a bag (*eine Tüte Filter*) or a packet. *Slim* filters are the thin ones. In technical language you also find *das Filter*.
+  examples:
+    - de: Haben Sie auch Filter zum Drehen?
+      en: Do you also have filter tips for rolling?
+      es: "¿Tiene también filtros para liar?"
+
+- id: noun.paeckchen
+  type: noun
+  level: A1
+  lemma: Päckchen
+  gender: n
+  plural: Päckchen
+  translations: {en: "pack, small packet; small parcel", es: "paquete, paquetito; paquete postal pequeño"}
+  notes: Like *die Packung*, used for quantities without "of" — *drei Päckchen Tabak*. At the post office *ein Päckchen* is a small parcel.
+  examples:
+    - de: Ein Päckchen Tabak kostet neun Euro fünfzig.
+      en: A pack of tobacco costs nine euros fifty.
+      es: Un paquete de tabaco cuesta nueve euros con cincuenta.
+
+- id: noun.marke
+  type: noun
+  level: A1
+  lemma: Marke
+  gender: f
+  plural: Marken
+  translations: {en: brand, es: marca}
+  examples:
+    - de: Welche Marke rauchen Sie?
+      en: Which brand do you smoke?
+      es: "¿Qué marca fuma usted?"
+
+- id: noun.feuerzeug
+  type: noun
+  level: A1
+  lemma: Feuerzeug
+  gender: n
+  plural: Feuerzeuge
+  translations: {en: lighter, es: mechero}
+  examples:
+    - de: Ich brauche auch ein Feuerzeug.
+      en: I also need a lighter.
+      es: También necesito un mechero.
+
+- id: noun.ausweis
+  type: noun
+  level: A1
+  lemma: Ausweis
+  gender: m
+  plural: Ausweise
+  translations: {en: "ID card, identification", es: "carné, documento de identidad"}
+  notes: Short for *der Personalausweis*; also any ID (*der Führerschein* works too).
+  examples:
+    - de: Der Kassierer möchte meinen Ausweis sehen.
+      en: The cashier wants to see my ID.
+      es: El cajero quiere ver mi carné.
