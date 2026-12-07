@@ -1,0 +1,71 @@
+# Unit a2-schuljahr "Das neue Schuljahr" — other words and phrases
+# Reused: word.inklusive
+
+- id: word.die-ferien
+  type: word
+  pos: phrase
+  level: A1
+  lemma: die Ferien
+  translations: {en: "the (school) holidays", es: "las vacaciones (escolares)"}
+  notes: "Plural only (no singular in this sense): *die Herbstferien, die Weihnachtsferien, die Osterferien, die Sommerferien*. *in den Ferien* = during the holidays."
+  examples:
+    - de: Die Ferien beginnen am Montag.
+      en: The holidays start on Monday.
+      es: Las vacaciones empiezan el lunes.
+
+- id: word.unterrichtsfrei
+  type: word
+  pos: adjective
+  level: B1
+  lemma: unterrichtsfrei
+  translations: {en: "no lessons, no school", es: "sin clase"}
+  examples:
+    - de: Am Freitag ist unterrichtsfrei.
+      en: There are no lessons on Friday.
+      es: El viernes no hay clase.
+
+- id: word.verpflichtend
+  type: word
+  pos: adjective
+  level: B1
+  lemma: verpflichtend
+  translations: {en: "compulsory, mandatory", es: obligatorio}
+  notes: "Synonyms in school letters: *Pflicht*, *Anwesenheitspflicht* (attendance is compulsory)."
+  examples:
+    - de: Die Teilnahme ist für alle verpflichtend.
+      en: Attendance is compulsory for everyone.
+      es: La asistencia es obligatoria para todos.
+
+- id: word.hitzefrei
+  type: word
+  pos: adjective
+  level: B1
+  lemma: hitzefrei
+  translations: {en: "sent home early because of the heat", es: "sin clase por el calor"}
+  examples:
+    - de: Heute haben wir hitzefrei.
+      en: Today we're off school because of the heat.
+      es: Hoy salimos antes por el calor.
+
+- id: word.zustande-kommen
+  type: word
+  pos: phrase
+  level: B1
+  lemma: zustande kommen
+  translations: {en: "to come about, to happen", es: "llegar a realizarse"}
+  notes: "Usually negative in letters: *Das Sponsoring kommt leider nicht zustande* = the sponsorship is not happening."
+  examples:
+    - de: Das Sponsoring kommt leider nicht zustande.
+      en: Unfortunately the sponsorship isn't happening.
+      es: Por desgracia, el patrocinio no sale adelante.
+
+- id: word.nach-zahlungseingang
+  type: word
+  pos: phrase
+  level: B1
+  lemma: nach Zahlungseingang
+  translations: {en: "once payment has been received", es: "una vez recibido el pago"}
+  examples:
+    - de: Wir bestellen erst nach Zahlungseingang.
+      en: We only order once payment has been received.
+      es: Solo pedimos una vez recibido el pago.

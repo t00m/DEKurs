@@ -1,0 +1,69 @@
+# Unit a2-schuljahr "Das neue Schuljahr" — verbs
+# Reused: verb.eintragen, verb.nachschreiben, verb.ueberweisen, verb.bestellen, verb.kosten
+
+- id: verb.stattfinden
+  type: verb
+  level: A2
+  infinitive: stattfinden
+  separable_prefix: statt
+  auxiliary: haben
+  partizip2: stattgefunden
+  praeteritum: fand statt
+  present: {ich: finde statt, du: findest statt, er: findet statt, wir: finden statt, ihr: findet statt, sie: finden statt}
+  irregular: true
+  translations: {en: "to take place", es: "tener lugar, celebrarse"}
+  notes: "Almost always used in the 3rd person: *Das Fest findet statt.*"
+  examples:
+    - de: Der Elternabend findet am Dienstag statt.
+      en: The parents' meeting takes place on Tuesday.
+      es: La reunión de padres es el martes.
+
+- id: verb.verschieben
+  type: verb
+  level: B1
+  infinitive: verschieben
+  auxiliary: haben
+  partizip2: verschoben
+  praeteritum: verschob
+  present: {ich: verschiebe, du: verschiebst, er: verschiebt, wir: verschieben, ihr: verschiebt, sie: verschieben}
+  irregular: true
+  governs: akk
+  translations: {en: "to postpone, to move", es: "aplazar, cambiar de fecha"}
+  examples:
+    - de: Die Schule verschiebt das Schulfest.
+      en: The school is postponing the school festival.
+      es: El colegio aplaza la fiesta escolar.
+
+- id: verb.nachbestellen
+  type: verb
+  level: B1
+  infinitive: nachbestellen
+  separable_prefix: nach
+  auxiliary: haben
+  partizip2: nachbestellt
+  praeteritum: bestellte nach
+  present: {ich: bestelle nach, du: bestellst nach, er: bestellt nach, wir: bestellen nach, ihr: bestellt nach, sie: bestellen nach}
+  irregular: false
+  governs: akk
+  translations: {en: "to reorder, to order more", es: "volver a pedir, pedir más"}
+  examples:
+    - de: Wir bestellen ein T-Shirt nach.
+      en: We are ordering another T-shirt.
+      es: Pedimos otra camiseta.
+
+- id: verb.mitteilen
+  type: verb
+  level: B1
+  infinitive: mitteilen
+  separable_prefix: mit
+  auxiliary: haben
+  partizip2: mitgeteilt
+  praeteritum: teilte mit
+  present: {ich: teile mit, du: teilst mit, er: teilt mit, wir: teilen mit, ihr: teilt mit, sie: teilen mit}
+  irregular: false
+  governs: "dat + akk"
+  translations: {en: "to inform, to let know", es: "comunicar, avisar"}
+  examples:
+    - de: Bitte teilen Sie mir die Größe mit.
+      en: Please let me know the size.
+      es: Por favor, comuníqueme la talla.

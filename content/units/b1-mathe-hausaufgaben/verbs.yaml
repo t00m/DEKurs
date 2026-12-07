@@ -1,0 +1,230 @@
+# Unit b1-mathe-hausaufgaben "Mathe-Hausaufgaben" — verbs
+# Reused: verb.zusammenfassen
+
+- id: verb.loesen
+  type: verb
+  level: A2
+  infinitive: lösen
+  auxiliary: haben
+  partizip2: gelöst
+  praeteritum: löste
+  present: {ich: löse, du: löst, er: löst, wir: lösen, ihr: löst, sie: lösen}
+  irregular: false
+  governs: akk
+  translations: {en: "to solve", es: resolver}
+  examples:
+    - de: Ben löst die Gleichung allein.
+      en: Ben solves the equation on his own.
+      es: Ben resuelve la ecuación solo.
+
+- id: verb.rechnen
+  type: verb
+  level: A2
+  infinitive: rechnen
+  auxiliary: haben
+  partizip2: gerechnet
+  praeteritum: rechnete
+  present: {ich: rechne, du: rechnest, er: rechnet, wir: rechnen, ihr: rechnet, sie: rechnen}
+  irregular: false
+  translations: {en: "to calculate, to do sums", es: "calcular, hacer cuentas"}
+  examples:
+    - de: Ich rechne das schnell im Kopf.
+      en: I'll quickly work that out in my head.
+      es: Lo calculo rápido de cabeza.
+
+- id: verb.einsetzen
+  type: verb
+  level: B1
+  infinitive: einsetzen
+  separable_prefix: ein
+  auxiliary: haben
+  partizip2: eingesetzt
+  praeteritum: setzte ein
+  present: {ich: setze ein, du: setzt ein, er: setzt ein, wir: setzen ein, ihr: setzt ein, sie: setzen ein}
+  irregular: false
+  governs: "in + akk"
+  translations: {en: "to substitute, to insert", es: "sustituir, insertar"}
+  examples:
+    - de: Setz die Lösung in die Gleichung ein.
+      en: Substitute the solution into the equation.
+      es: Sustituye la solución en la ecuación.
+
+- id: verb.vereinfachen
+  type: verb
+  level: B1
+  infinitive: vereinfachen
+  auxiliary: haben
+  partizip2: vereinfacht
+  praeteritum: vereinfachte
+  present: {ich: vereinfache, du: vereinfachst, er: vereinfacht, wir: vereinfachen, ihr: vereinfacht, sie: vereinfachen}
+  irregular: false
+  governs: akk
+  translations: {en: "to simplify", es: simplificar}
+  examples:
+    - de: Vereinfache den Term so weit wie möglich.
+      en: Simplify the term as far as possible.
+      es: Simplifica el término todo lo posible.
+
+- id: verb.ausmultiplizieren
+  type: verb
+  level: B1
+  infinitive: ausmultiplizieren
+  separable_prefix: aus
+  auxiliary: haben
+  partizip2: ausmultipliziert
+  praeteritum: multiplizierte aus
+  present: {ich: multipliziere aus, du: multiplizierst aus, er: multipliziert aus, wir: multiplizieren aus, ihr: multipliziert aus, sie: multiplizieren aus}
+  irregular: false
+  governs: akk
+  translations: {en: "to multiply out, to expand", es: "desarrollar (multiplicando)"}
+  notes: "Verbs in *-ieren* have no *ge-* in the Partizip II: *multipliziert*, *ausmultipliziert*."
+  examples:
+    - de: Wir multiplizieren die Klammer aus.
+      en: We multiply out the bracket.
+      es: Desarrollamos el paréntesis.
+
+- id: verb.quadrieren
+  type: verb
+  level: B1
+  infinitive: quadrieren
+  auxiliary: haben
+  partizip2: quadriert
+  praeteritum: quadrierte
+  present: {ich: quadriere, du: quadrierst, er: quadriert, wir: quadrieren, ihr: quadriert, sie: quadrieren}
+  irregular: false
+  governs: akk
+  translations: {en: "to square", es: elevar al cuadrado}
+  examples:
+    - de: Beim Quadrieren wird jedes Minus positiv.
+      en: When you square, every minus becomes positive.
+      es: Al elevar al cuadrado, todo menos se vuelve positivo.
+
+- id: verb.umformen
+  type: verb
+  level: B1
+  infinitive: umformen
+  separable_prefix: um
+  auxiliary: haben
+  partizip2: umgeformt
+  praeteritum: formte um
+  present: {ich: forme um, du: formst um, er: formt um, wir: formen um, ihr: formt um, sie: formen um}
+  irregular: false
+  governs: akk
+  translations: {en: "to rearrange, to transform", es: "transformar, despejar"}
+  examples:
+    - de: Forme die Gleichung nach x um.
+      en: Rearrange the equation for x.
+      es: Despeja la x en la ecuación.
+
+- id: verb.addieren
+  type: verb
+  level: B1
+  infinitive: addieren
+  auxiliary: haben
+  partizip2: addiert
+  praeteritum: addierte
+  present: {ich: addiere, du: addierst, er: addiert, wir: addieren, ihr: addiert, sie: addieren}
+  irregular: false
+  governs: akk
+  translations: {en: "to add", es: sumar}
+  examples:
+    - de: Wir addieren auf beiden Seiten drei.
+      en: We add three on both sides.
+      es: Sumamos tres en ambos lados.
+
+- id: verb.subtrahieren
+  type: verb
+  level: B1
+  infinitive: subtrahieren
+  auxiliary: haben
+  partizip2: subtrahiert
+  praeteritum: subtrahierte
+  present: {ich: subtrahiere, du: subtrahierst, er: subtrahiert, wir: subtrahieren, ihr: subtrahiert, sie: subtrahieren}
+  irregular: false
+  governs: akk
+  translations: {en: "to subtract", es: restar}
+  examples:
+    - de: Subtrahiere auf beiden Seiten fünf.
+      en: Subtract five on both sides.
+      es: Resta cinco en ambos lados.
+
+- id: verb.berechnen
+  type: verb
+  level: B1
+  infinitive: berechnen
+  auxiliary: haben
+  partizip2: berechnet
+  praeteritum: berechnete
+  present: {ich: berechne, du: berechnest, er: berechnet, wir: berechnen, ihr: berechnet, sie: berechnen}
+  irregular: false
+  governs: akk
+  translations: {en: "to calculate, to work out", es: calcular}
+  examples:
+    - de: Berechne den Flächeninhalt des Kreises.
+      en: Calculate the area of the circle.
+      es: Calcula el área del círculo.
+
+- id: verb.zeichnen
+  type: verb
+  level: A2
+  infinitive: zeichnen
+  auxiliary: haben
+  partizip2: gezeichnet
+  praeteritum: zeichnete
+  present: {ich: zeichne, du: zeichnest, er: zeichnet, wir: zeichnen, ihr: zeichnet, sie: zeichnen}
+  irregular: false
+  governs: akk
+  translations: {en: "to draw", es: dibujar}
+  examples:
+    - de: Zeichne die Figur in dein Heft.
+      en: Draw the figure in your exercise book.
+      es: Dibuja la figura en tu cuaderno.
+
+- id: verb.messen
+  type: verb
+  level: A2
+  infinitive: messen
+  auxiliary: haben
+  partizip2: gemessen
+  praeteritum: maß
+  present: {ich: messe, du: misst, er: misst, wir: messen, ihr: messt, sie: messen}
+  irregular: true
+  governs: akk
+  translations: {en: "to measure", es: medir}
+  examples:
+    - de: Miss den Winkel mit dem Geodreieck.
+      en: Measure the angle with the set square.
+      es: Mide el ángulo con la escuadra.
+
+- id: verb.umrechnen
+  type: verb
+  level: B1
+  infinitive: umrechnen
+  separable_prefix: um
+  auxiliary: haben
+  partizip2: umgerechnet
+  praeteritum: rechnete um
+  present: {ich: rechne um, du: rechnest um, er: rechnet um, wir: rechnen um, ihr: rechnet um, sie: rechnen um}
+  irregular: false
+  governs: "in + akk"
+  translations: {en: "to convert", es: convertir}
+  examples:
+    - de: Rechne die Länge in Zentimeter um.
+      en: Convert the length into centimetres.
+      es: Convierte la longitud a centímetros.
+
+- id: verb.entsprechen
+  type: verb
+  level: B1
+  infinitive: entsprechen
+  auxiliary: haben
+  partizip2: entsprochen
+  praeteritum: entsprach
+  present: {ich: entspreche, du: entsprichst, er: entspricht, wir: entsprechen, ihr: entsprecht, sie: entsprechen}
+  irregular: true
+  governs: dat
+  translations: {en: "to correspond to, to equal", es: "equivaler a, corresponder a"}
+  examples:
+    - de: Ein Liter entspricht tausend Millilitern.
+      en: One litre equals a thousand millilitres.
+      es: Un litro equivale a mil mililitros.

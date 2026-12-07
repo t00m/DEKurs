@@ -1,0 +1,78 @@
+id: a2-schuljahr
+level: A2
+order: 50   # position within the level (10, 20, 30 …)
+title: {de: "Das neue Schuljahr: Termine und Sportkleidung", en: "The new school year: dates and sports kit", es: "El nuevo curso: fechas y equipación deportiva"}
+lessons:
+  - id: a2-schuljahr-l1
+    title: {de: Der Schulkalender, en: The school calendar, es: El calendario escolar}
+    items:
+      - noun.schuljahr
+      - noun.halbjahr
+      - noun.zeugnis
+      - noun.elternsprechtag
+      - noun.termin
+      - noun.nachschreibetermin
+      - noun.feiertag
+      - noun.hitze
+      - noun.klassenarbeit
+      - noun.elternabend
+      - verb.stattfinden
+      - verb.verschieben
+      - verb.eintragen
+      - verb.nachschreiben
+      - word.die-ferien
+      - word.unterrichtsfrei
+      - word.verpflichtend
+      - word.hitzefrei
+      - grammar.datum-und-zeitraum
+      - text.a2-schuljahr-rundbrief
+      - exercise.a2-schuljahr-cloze-1
+      - exercise.a2-schuljahr-cloze-2
+      - exercise.a2-schuljahr-cloze-3
+      - exercise.a2-schuljahr-choice-1
+      - exercise.a2-schuljahr-choice-2
+      - exercise.a2-schuljahr-cloze-4
+      - exercise.a2-schuljahr-write-1
+
+  - id: a2-schuljahr-l2
+    title: {de: Neue Sportkleidung für den Verein, en: New sports kit for the club, es: Nueva equipación para el club}
+    items:
+      - noun.trainingsanzug
+      - noun.jacke
+      - noun.hose
+      - noun.t-shirt
+      - noun.trikot
+      - noun.wappen
+      - noun.aufdruck
+      - noun.sponsor
+      - noun.zahlungseingang
+      - noun.groesse
+      - noun.betrag
+      - noun.konto
+      - noun.verwendungszweck
+      - noun.mannschaft
+      - noun.trainer
+      - verb.nachbestellen
+      - verb.mitteilen
+      - verb.ueberweisen
+      - verb.bestellen
+      - verb.kosten
+      - word.zustande-kommen
+      - word.nach-zahlungseingang
+      - word.inklusive
+      - grammar.passiv-praesens
+      - text.a2-schuljahr-sportkleidung
+      - exercise.a2-schuljahr-cloze-5
+      - exercise.a2-schuljahr-cloze-6
+      - exercise.a2-schuljahr-cloze-7
+      - exercise.a2-schuljahr-cloze-8
+      - exercise.a2-schuljahr-choice-3
+      - exercise.a2-schuljahr-choice-4
+      - exercise.a2-schuljahr-write-2
+
+  - id: a2-schuljahr-l3
+    title: {de: Alles auf einen Blick, en: Everything at a glance, es: Todo de un vistazo}
+    items:
+      - text.a2-schuljahr-spickzettel
+      - exercise.a2-schuljahr-cloze-9
+      - exercise.a2-schuljahr-cloze-10

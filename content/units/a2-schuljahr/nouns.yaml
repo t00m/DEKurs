@@ -1,0 +1,204 @@
+# Unit a2-schuljahr "Das neue Schuljahr" — nouns
+# Reused: noun.klassenarbeit, noun.elternabend, noun.trikot, noun.groesse,
+# noun.ueberweisung, noun.verwendungszweck, noun.betrag, noun.konto,
+# noun.verein, noun.mannschaft, noun.trainer
+
+# --- Lesson 1: Der Schulkalender ---------------------------------------------
+- id: noun.schuljahr
+  type: noun
+  level: A2
+  lemma: Schuljahr
+  gender: n
+  plural: Schuljahre
+  translations: {en: school year, es: curso escolar}
+  examples:
+    - de: Das neue Schuljahr beginnt im August.
+      en: The new school year starts in August.
+      es: El nuevo curso empieza en agosto.
+
+- id: noun.halbjahr
+  type: noun
+  level: A2
+  lemma: Halbjahr
+  gender: n
+  plural: Halbjahre
+  translations: {en: "half-year, term (semester)", es: "semestre"}
+  examples:
+    - de: Im ersten Halbjahr schreibt Ben vier Klassenarbeiten.
+      en: In the first half of the year Ben has four class tests.
+      es: En el primer semestre Ben tiene cuatro exámenes.
+
+- id: noun.zeugnis
+  type: noun
+  level: A2
+  lemma: Zeugnis
+  gender: n
+  plural: Zeugnisse
+  translations: {en: "school report; certificate", es: "boletín de notas; certificado"}
+  notes: "*die Zeugnisausgabe* = the day the reports are handed out (usually a short school day)."
+  examples:
+    - de: Am Freitag gibt es Zeugnisse.
+      en: Reports are handed out on Friday.
+      es: El viernes dan las notas.
+
+- id: noun.elternsprechtag
+  type: noun
+  level: A2
+  lemma: Elternsprechtag
+  gender: m
+  plural: Elternsprechtage
+  translations: {en: "parent-teacher day", es: "día de tutorías con los padres"}
+  notes: "Parents book short talks (*Gespräche*) with the teachers. Compare *der Elternabend* (a meeting for all parents of a class)."
+  examples:
+    - de: Beim Elternsprechtag sprechen wir mit der Mathelehrerin.
+      en: On parent-teacher day we talk to the maths teacher.
+      es: En el día de tutorías hablamos con la profesora de matemáticas.
+
+- id: noun.termin
+  type: noun
+  level: A2
+  lemma: Termin
+  gender: m
+  plural: Termine
+  translations: {en: "date; appointment", es: "fecha; cita"}
+  examples:
+    - de: Ich trage alle Termine in den Kalender ein.
+      en: I'm putting all the dates in the calendar.
+      es: Apunto todas las fechas en el calendario.
+
+- id: noun.nachschreibetermin
+  type: noun
+  level: B1
+  lemma: Nachschreibetermin
+  gender: m
+  plural: Nachschreibetermine
+  translations: {en: "make-up test date", es: "fecha de recuperación (de un examen)"}
+  notes: "If a pupil misses a *Klassenarbeit*, they write it later (*nachschreiben*) on a *Nachschreibetermin*, often on a Saturday."
+  examples:
+    - de: Der Nachschreibetermin ist an einem Samstag.
+      en: The make-up test is on a Saturday.
+      es: El examen de recuperación es un sábado.
+
+- id: noun.feiertag
+  type: noun
+  level: A2
+  lemma: Feiertag
+  gender: m
+  plural: Feiertage
+  translations: {en: public holiday, es: día festivo}
+  examples:
+    - de: Am Feiertag ist keine Schule.
+      en: There is no school on the public holiday.
+      es: El día festivo no hay colegio.
+
+- id: noun.hitze
+  type: noun
+  level: A2
+  lemma: Hitze
+  gender: f
+  plural: null
+  translations: {en: heat, es: calor}
+  notes: "*hitzefrei haben* = to be sent home early because it is too hot."
+  examples:
+    - de: Bei großer Hitze ist der Unterricht kürzer.
+      en: In very hot weather lessons are shorter.
+      es: Cuando hace mucho calor las clases son más cortas.
+
+# --- Lesson 2: Neue Sportkleidung --------------------------------------------
+- id: noun.trainingsanzug
+  type: noun
+  level: A2
+  lemma: Trainingsanzug
+  gender: m
+  plural: Trainingsanzüge
+  translations: {en: tracksuit, es: chándal}
+  examples:
+    - de: Der Trainingsanzug kostet 48 Euro.
+      en: The tracksuit costs 48 euros.
+      es: El chándal cuesta 48 euros.
+
+- id: noun.jacke
+  type: noun
+  level: A1
+  lemma: Jacke
+  gender: f
+  plural: Jacken
+  translations: {en: jacket, es: chaqueta}
+  examples:
+    - de: Die Jacke ist grau.
+      en: The jacket is grey.
+      es: La chaqueta es gris.
+
+- id: noun.hose
+  type: noun
+  level: A1
+  lemma: Hose
+  gender: f
+  plural: Hosen
+  translations: {en: "trousers, pants", es: pantalón}
+  notes: "German uses the singular for one pair: *eine Hose* = a pair of trousers. *die kurze Hose* / *die Shorts* = shorts."
+  examples:
+    - de: Die Hose ist schwarz.
+      en: The trousers are black.
+      es: El pantalón es negro.
+
+- id: noun.t-shirt
+  type: noun
+  level: A1
+  lemma: T-Shirt
+  gender: n
+  plural: T-Shirts
+  translations: {en: T-shirt, es: camiseta}
+  examples:
+    - de: Das T-Shirt kostet 21 Euro.
+      en: The T-shirt costs 21 euros.
+      es: La camiseta cuesta 21 euros.
+
+- id: noun.wappen
+  type: noun
+  level: B1
+  lemma: Wappen
+  gender: n
+  plural: Wappen
+  translations: {en: "crest, badge", es: "escudo"}
+  examples:
+    - de: Auf dem Trikot ist das Wappen des Vereins.
+      en: The club crest is on the shirt.
+      es: En la camiseta está el escudo del club.
+
+- id: noun.aufdruck
+  type: noun
+  level: B1
+  lemma: Aufdruck
+  gender: m
+  plural: Aufdrucke
+  translations: {en: "print (on clothing)", es: "estampado, impresión"}
+  examples:
+    - de: Der Aufdruck kostet extra.
+      en: The print costs extra.
+      es: El estampado se paga aparte.
+
+- id: noun.sponsor
+  type: noun
+  level: B1
+  lemma: Sponsor
+  gender: m
+  plural: Sponsoren
+  translations: {en: sponsor, es: patrocinador}
+  notes: "*das Sponsoring* = sponsorship: *Das Sponsoring kommt nicht zustande.*"
+  examples:
+    - de: Der Verein sucht einen neuen Sponsor.
+      en: The club is looking for a new sponsor.
+      es: El club busca un nuevo patrocinador.
+
+- id: noun.zahlungseingang
+  type: noun
+  level: B1
+  lemma: Zahlungseingang
+  gender: m
+  plural: Zahlungseingänge
+  translations: {en: "receipt of payment", es: "recepción del pago"}
+  examples:
+    - de: Nach Zahlungseingang wird bestellt.
+      en: The order is placed once payment has been received.
+      es: Se hace el pedido una vez recibido el pago.
