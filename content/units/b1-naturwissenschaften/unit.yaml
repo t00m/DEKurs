@@ -1,0 +1,99 @@
+id: b1-naturwissenschaften
+level: B1
+order: 20   # position within the level (10, 20, 30 …)
+title: {de: "Chemie und Biologie: Teilchen, Blut und Atmung", en: "Chemistry and biology: particles, blood and breathing", es: "Química y Biología: partículas, sangre y respiración"}
+lessons:
+  - id: b1-naturwissenschaften-l1
+    title: {de: Das Teilchenmodell, en: The particle model, es: El modelo de partículas}
+    items:
+      - noun.teilchen
+      - noun.stoff
+      - noun.modell
+      - noun.bewegung
+      - noun.abstand
+      - noun.temperatur
+      - verb.bestehen
+      - verb.sich-bewegen
+      - word.winzig
+      - word.staendig
+      - word.je-desto
+      - grammar.je-desto
+      - text.b1-naturwissenschaften-teilchenmodell
+      - exercise.b1-naturwissenschaften-cloze-1
+      - exercise.b1-naturwissenschaften-cloze-2
+      - exercise.b1-naturwissenschaften-cloze-3
+      - exercise.b1-naturwissenschaften-write-1
+
+  - id: b1-naturwissenschaften-l2
+    title: {de: "Fest, flüssig, gasförmig", en: "Solid, liquid, gaseous", es: "Sólido, líquido, gaseoso"}
+    items:
+      - noun.aggregatzustand
+      - noun.gas
+      - noun.fluessigkeit
+      - noun.dampf
+      - noun.eis
+      - noun.wasser
+      - verb.schmelzen
+      - verb.verdampfen
+      - verb.kondensieren
+      - verb.erstarren
+      - word.fest
+      - word.fluessig
+      - word.gasfoermig
+      - text.b1-naturwissenschaften-aggregatzustaende
+      - exercise.b1-naturwissenschaften-cloze-4
+      - exercise.b1-naturwissenschaften-cloze-5
+      - exercise.b1-naturwissenschaften-choice-1
+      - exercise.b1-naturwissenschaften-choice-2
+
+  - id: b1-naturwissenschaften-l3
+    title: {de: Das Blut, en: Blood, es: La sangre}
+    items:
+      - noun.blut
+      - noun.blutplasma
+      - noun.blutkoerperchen
+      - noun.blutplaettchen
+      - noun.blutgefaess
+      - noun.sauerstoff
+      - noun.kohlenstoffdioxid
+      - noun.krankheitserreger
+      - noun.wunde
+      - noun.zelle
+      - verb.enthalten
+      - verb.transportieren
+      - verb.bekaempfen
+      - grammar.relativsaetze
+      - text.b1-naturwissenschaften-blut
+      - exercise.b1-naturwissenschaften-cloze-6
+      - exercise.b1-naturwissenschaften-cloze-7
+      - exercise.b1-naturwissenschaften-cloze-8
+      - exercise.b1-naturwissenschaften-choice-3
+      - exercise.b1-naturwissenschaften-choice-4
+
+  - id: b1-naturwissenschaften-l4
+    title: {de: Die Atmung, en: Breathing, es: La respiración}
+    items:
+      - noun.atmung
+      - noun.lunge
+      - noun.luft
+      - noun.koerper
+      - noun.herz
+      - noun.organ
+      - noun.energie
+      - verb.atmen
+      - verb.einatmen
+      - verb.ausatmen
+      - verb.aufnehmen
+      - verb.abgeben
+      - text.b1-naturwissenschaften-atmung
+      - exercise.b1-naturwissenschaften-cloze-9
+      - exercise.b1-naturwissenschaften-cloze-10
+      - exercise.b1-naturwissenschaften-cloze-11
+      - exercise.b1-naturwissenschaften-write-2
+
+  - id: b1-naturwissenschaften-l5
+    title: {de: Alles auf einen Blick, en: Everything at a glance, es: Todo de un vistazo}
+    items:
+      - text.b1-naturwissenschaften-spickzettel
+      - exercise.b1-naturwissenschaften-choice-5
+      - exercise.b1-naturwissenschaften-write-3

@@ -1,0 +1,68 @@
+# Unit b1-naturwissenschaften "Chemie und Biologie" — other words and phrases
+
+- id: word.fest
+  type: word
+  pos: adjective
+  level: A2
+  lemma: fest
+  translations: {en: "solid; firm, fixed", es: "sólido; firme, fijo"}
+  examples:
+    - de: Eis ist ein fester Stoff.
+      en: Ice is a solid substance.
+      es: El hielo es una sustancia sólida.
+
+- id: word.fluessig
+  type: word
+  pos: adjective
+  level: B1
+  lemma: flüssig
+  translations: {en: liquid, es: líquido}
+  examples:
+    - de: Bei zwanzig Grad ist Wasser flüssig.
+      en: At twenty degrees water is liquid.
+      es: A veinte grados el agua es líquida.
+
+- id: word.gasfoermig
+  type: word
+  pos: adjective
+  level: B1
+  lemma: gasförmig
+  translations: {en: gaseous, es: gaseoso}
+  examples:
+    - de: Wasserdampf ist gasförmig.
+      en: Water vapour is gaseous.
+      es: El vapor de agua es gaseoso.
+
+- id: word.staendig
+  type: word
+  pos: adverb
+  level: B1
+  lemma: ständig
+  translations: {en: "constantly, all the time", es: "constantemente, todo el rato"}
+  examples:
+    - de: Die Teilchen bewegen sich ständig.
+      en: The particles are constantly moving.
+      es: Las partículas se mueven constantemente.
+
+- id: word.winzig
+  type: word
+  pos: adjective
+  level: B1
+  lemma: winzig
+  translations: {en: tiny, es: diminuto}
+  examples:
+    - de: Die Teilchen sind winzig klein.
+      en: The particles are tiny.
+      es: Las partículas son diminutas.
+
+- id: word.je-desto
+  type: word
+  pos: conjunction
+  level: B1
+  lemma: je … desto
+  translations: {en: "the … the (more … the more)", es: "cuanto más … más"}
+  notes: "*je* + comparative starts a subordinate clause (verb at the end); *desto* + comparative is followed by the verb. *umso* can replace *desto*."
+  examples:
+    - de: Je wärmer es ist, desto schneller schmilzt das Eis.
+      en: The warmer it is, the faster the ice melts.
+      es: Cuanto más calor hace, más rápido se derrite el hielo.

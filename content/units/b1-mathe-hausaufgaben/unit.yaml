@@ -1,0 +1,108 @@
+id: b1-mathe-hausaufgaben
+level: B1
+order: 10   # position within the level (10, 20, 30 …)
+title: {de: "Mathe-Hausaufgaben: Terme, Formeln, Figuren", en: "Maths homework: terms, formulas, shapes", es: "Deberes de matemáticas: términos, fórmulas, figuras"}
+lessons:
+  - id: b1-mathe-hausaufgaben-l1
+    title: {de: Terme und Gleichungen, en: Terms and equations, es: Términos y ecuaciones}
+    items:
+      - noun.term
+      - noun.gleichung
+      - noun.variable
+      - noun.loesung
+      - noun.probe
+      - noun.klammer
+      - noun.zahl
+      - noun.seite
+      - noun.ergebnis
+      - verb.loesen
+      - verb.rechnen
+      - verb.einsetzen
+      - verb.vereinfachen
+      - verb.zusammenfassen
+      - verb.addieren
+      - verb.subtrahieren
+      - word.plus
+      - word.minus
+      - word.mal
+      - word.geteilt-durch
+      - word.gleich
+      - word.auf-beiden-seiten
+      - grammar.rechnungen-vorlesen
+      - text.b1-mathe-hausaufgaben-kuechentisch
+      - exercise.b1-mathe-hausaufgaben-cloze-1
+      - exercise.b1-mathe-hausaufgaben-cloze-2
+      - exercise.b1-mathe-hausaufgaben-cloze-3
+      - exercise.b1-mathe-hausaufgaben-choice-1
+      - exercise.b1-mathe-hausaufgaben-choice-2
+
+  - id: b1-mathe-hausaufgaben-l2
+    title: {de: Binomische Formeln und Umformungen, en: Binomial formulas and rearranging, es: Fórmulas binómicas y transformaciones}
+    items:
+      - noun.formel
+      - noun.vorzeichen
+      - noun.umformung
+      - noun.klassenarbeit
+      - verb.ausmultiplizieren
+      - verb.quadrieren
+      - verb.umformen
+      - word.binomisch
+      - word.hoch-zwei
+      - grammar.arbeitsanweisungen
+      - text.b1-mathe-hausaufgaben-binomisch
+      - exercise.b1-mathe-hausaufgaben-cloze-4
+      - exercise.b1-mathe-hausaufgaben-cloze-5
+      - exercise.b1-mathe-hausaufgaben-cloze-6
+      - exercise.b1-mathe-hausaufgaben-choice-3
+      - exercise.b1-mathe-hausaufgaben-choice-4
+
+  - id: b1-mathe-hausaufgaben-l3
+    title: {de: "Geometrie: Winkel, Umfang, Fläche", en: "Geometry: angles, perimeter, area", es: "Geometría: ángulos, perímetro, área"}
+    items:
+      - noun.winkel
+      - noun.winkelsumme
+      - noun.dreieck
+      - noun.rechteck
+      - noun.quadrat
+      - noun.kreis
+      - noun.umfang
+      - noun.flaeche
+      - verb.berechnen
+      - verb.zeichnen
+      - verb.messen
+      - word.rechtwinklig
+      - word.ungefaehr
+      - text.b1-mathe-hausaufgaben-winkelsumme
+      - exercise.b1-mathe-hausaufgaben-cloze-7
+      - exercise.b1-mathe-hausaufgaben-cloze-8
+      - exercise.b1-mathe-hausaufgaben-cloze-9
+      - exercise.b1-mathe-hausaufgaben-choice-5
+      - exercise.b1-mathe-hausaufgaben-write-1
+
+  - id: b1-mathe-hausaufgaben-l4
+    title: {de: Einheiten umrechnen, en: Converting units, es: Convertir unidades}
+    items:
+      - noun.einheit
+      - noun.meter
+      - noun.zentimeter
+      - noun.quadratmeter
+      - noun.kubikmeter
+      - noun.milliliter
+      - noun.liter
+      - noun.volumen
+      - noun.wuerfel
+      - noun.fehler
+      - verb.umrechnen
+      - verb.entsprechen
+      - text.b1-mathe-hausaufgaben-einheiten
+      - exercise.b1-mathe-hausaufgaben-cloze-10
+      - exercise.b1-mathe-hausaufgaben-cloze-11
+      - exercise.b1-mathe-hausaufgaben-choice-6
+      - exercise.b1-mathe-hausaufgaben-choice-7
+
+  - id: b1-mathe-hausaufgaben-l5
+    title: {de: Alles auf einen Blick, en: Everything at a glance, es: Todo de un vistazo}
+    items:
+      - text.b1-mathe-hausaufgaben-spickzettel
+      - exercise.b1-mathe-hausaufgaben-cloze-12
+      - exercise.b1-mathe-hausaufgaben-write-2

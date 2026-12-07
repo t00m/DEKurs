@@ -1,0 +1,115 @@
+# Unit b1-mathe-hausaufgaben "Mathe-Hausaufgaben" — other words and phrases
+
+- id: word.plus
+  type: word
+  pos: conjunction
+  level: A1
+  lemma: plus
+  translations: {en: plus, es: más}
+  examples:
+    - de: Drei plus vier ist sieben.
+      en: Three plus four is seven.
+      es: Tres más cuatro son siete.
+
+- id: word.minus
+  type: word
+  pos: conjunction
+  level: A1
+  lemma: minus
+  translations: {en: minus, es: menos}
+  notes: "Also a noun for the sign: *das Minus* (*ein Minus vor der Klammer*)."
+  examples:
+    - de: Zehn minus drei ist sieben.
+      en: Ten minus three is seven.
+      es: Diez menos tres son siete.
+
+- id: word.mal
+  type: word
+  pos: adverb
+  level: A1
+  lemma: mal
+  translations: {en: "times (multiplied by)", es: "por (multiplicado por)"}
+  examples:
+    - de: Drei mal vier ist zwölf.
+      en: Three times four is twelve.
+      es: Tres por cuatro son doce.
+
+- id: word.geteilt-durch
+  type: word
+  pos: phrase
+  level: A2
+  lemma: geteilt durch
+  translations: {en: divided by, es: dividido entre}
+  examples:
+    - de: Zwölf geteilt durch drei ist vier.
+      en: Twelve divided by three is four.
+      es: Doce dividido entre tres son cuatro.
+
+- id: word.hoch-zwei
+  type: word
+  pos: phrase
+  level: B1
+  lemma: hoch zwei
+  translations: {en: "squared, to the power of two", es: "al cuadrado"}
+  notes: "*a²* is read *a hoch zwei* or *a Quadrat*; *a³* is *a hoch drei*."
+  examples:
+    - de: Fünf hoch zwei ist fünfundzwanzig.
+      en: Five squared is twenty-five.
+      es: Cinco al cuadrado son veinticinco.
+
+- id: word.binomisch
+  type: word
+  pos: adjective
+  level: B1
+  lemma: binomisch
+  translations: {en: binomial, es: binómico}
+  examples:
+    - de: Wir lernen die binomischen Formeln.
+      en: We are learning the binomial formulas.
+      es: Estamos aprendiendo las fórmulas binómicas.
+
+- id: word.auf-beiden-seiten
+  type: word
+  pos: phrase
+  level: B1
+  lemma: auf beiden Seiten
+  translations: {en: on both sides, es: en ambos lados}
+  notes: "The key rule for equations: whatever you do, do it *auf beiden Seiten*."
+  examples:
+    - de: Teile auf beiden Seiten durch zwei.
+      en: Divide both sides by two.
+      es: Divide entre dos en ambos lados.
+
+- id: word.rechtwinklig
+  type: word
+  pos: adjective
+  level: B1
+  lemma: rechtwinklig
+  translations: {en: right-angled, es: rectángulo (con ángulo recto)}
+  examples:
+    - de: Das Dreieck ist rechtwinklig.
+      en: The triangle is right-angled.
+      es: El triángulo es rectángulo.
+
+- id: word.gleich
+  type: word
+  pos: adjective
+  level: A2
+  lemma: gleich
+  translations: {en: "equal, the same; equals", es: "igual; es igual a"}
+  notes: "*3 + 4 = 7* is read *drei plus vier gleich sieben* or *… ist sieben*."
+  examples:
+    - de: Beide Seiten sind gleich lang.
+      en: Both sides are the same length.
+      es: Los dos lados miden lo mismo.
+
+- id: word.ungefaehr
+  type: word
+  pos: adverb
+  level: A2
+  lemma: ungefähr
+  translations: {en: "about, approximately", es: "aproximadamente"}
+  examples:
+    - de: Das Ergebnis ist ungefähr zwanzig.
+      en: The result is about twenty.
+      es: El resultado es aproximadamente veinte.

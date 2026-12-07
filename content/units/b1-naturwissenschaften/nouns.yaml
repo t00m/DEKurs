@@ -1,0 +1,351 @@
+# Unit b1-naturwissenschaften "Chemie und Biologie" — nouns
+# Reused: noun.wasser, noun.klassenarbeit
+
+# --- Lesson 1: Das Teilchenmodell ---------------------------------------------
+- id: noun.teilchen
+  type: noun
+  level: B1
+  lemma: Teilchen
+  gender: n
+  plural: Teilchen
+  translations: {en: particle, es: partícula}
+  examples:
+    - de: Alle Stoffe bestehen aus kleinen Teilchen.
+      en: All substances consist of tiny particles.
+      es: Todas las sustancias están formadas por partículas diminutas.
+
+- id: noun.stoff
+  type: noun
+  level: B1
+  lemma: Stoff
+  gender: m
+  plural: Stoffe
+  translations: {en: "substance; fabric", es: "sustancia; tela"}
+  notes: "In chemistry *der Stoff* is a substance (*der Reinstoff*, *das Stoffgemisch*); in everyday language it is also cloth."
+  examples:
+    - de: Wasser ist ein Stoff.
+      en: Water is a substance.
+      es: El agua es una sustancia.
+
+- id: noun.modell
+  type: noun
+  level: B1
+  lemma: Modell
+  gender: n
+  plural: Modelle
+  translations: {en: model, es: modelo}
+  examples:
+    - de: Ein Modell zeigt nicht alles.
+      en: A model does not show everything.
+      es: Un modelo no lo muestra todo.
+
+- id: noun.bewegung
+  type: noun
+  level: B1
+  lemma: Bewegung
+  gender: f
+  plural: Bewegungen
+  translations: {en: "movement, motion", es: movimiento}
+  examples:
+    - de: Die Teilchen sind ständig in Bewegung.
+      en: The particles are constantly moving.
+      es: Las partículas están en movimiento constante.
+
+- id: noun.abstand
+  type: noun
+  level: B1
+  lemma: Abstand
+  gender: m
+  plural: Abstände
+  translations: {en: distance, es: distancia}
+  examples:
+    - de: Im Gas ist der Abstand sehr groß.
+      en: In a gas the distance is very large.
+      es: En un gas la distancia es muy grande.
+
+- id: noun.temperatur
+  type: noun
+  level: A2
+  lemma: Temperatur
+  gender: f
+  plural: Temperaturen
+  translations: {en: temperature, es: temperatura}
+  examples:
+    - de: Die Temperatur steigt langsam.
+      en: The temperature is rising slowly.
+      es: La temperatura sube despacio.
+
+# --- Lesson 2: Aggregatzustände ------------------------------------------------
+- id: noun.aggregatzustand
+  type: noun
+  level: B1
+  lemma: Aggregatzustand
+  gender: m
+  plural: Aggregatzustände
+  translations: {en: "state of matter", es: "estado de agregación"}
+  notes: "The three *Aggregatzustände*: *fest, flüssig, gasförmig*."
+  examples:
+    - de: Wasser hat drei Aggregatzustände.
+      en: Water has three states of matter.
+      es: El agua tiene tres estados de agregación.
+
+- id: noun.gas
+  type: noun
+  level: B1
+  lemma: Gas
+  gender: n
+  plural: Gase
+  translations: {en: gas, es: gas}
+  notes: "Not petrol! Petrol is *das Benzin*."
+  examples:
+    - de: Luft ist ein Gemisch aus Gasen.
+      en: Air is a mixture of gases.
+      es: El aire es una mezcla de gases.
+
+- id: noun.fluessigkeit
+  type: noun
+  level: B1
+  lemma: Flüssigkeit
+  gender: f
+  plural: Flüssigkeiten
+  translations: {en: liquid, es: líquido}
+  examples:
+    - de: Eine Flüssigkeit hat keine feste Form.
+      en: A liquid has no fixed shape.
+      es: Un líquido no tiene forma fija.
+
+- id: noun.dampf
+  type: noun
+  level: B1
+  lemma: Dampf
+  gender: m
+  plural: Dämpfe
+  translations: {en: "steam, vapour", es: vapor}
+  examples:
+    - de: Über dem Topf steigt Dampf auf.
+      en: Steam rises above the pot.
+      es: Sobre la olla sube vapor.
+
+- id: noun.eis
+  type: noun
+  level: A1
+  lemma: Eis
+  gender: n
+  plural: null
+  translations: {en: "ice; ice cream", es: "hielo; helado"}
+  examples:
+    - de: Bei null Grad wird Wasser zu Eis.
+      en: At zero degrees water turns into ice.
+      es: A cero grados el agua se convierte en hielo.
+
+# --- Lesson 3: Das Blut --------------------------------------------------------
+- id: noun.blut
+  type: noun
+  level: A2
+  lemma: Blut
+  gender: n
+  plural: null
+  translations: {en: blood, es: sangre}
+  examples:
+    - de: Das Blut fließt durch den ganzen Körper.
+      en: Blood flows through the whole body.
+      es: La sangre circula por todo el cuerpo.
+
+- id: noun.blutplasma
+  type: noun
+  level: B1
+  lemma: Blutplasma
+  gender: n
+  plural: null
+  translations: {en: blood plasma, es: plasma sanguíneo}
+  examples:
+    - de: Das Blutplasma besteht vor allem aus Wasser.
+      en: Blood plasma consists mainly of water.
+      es: El plasma sanguíneo se compone sobre todo de agua.
+
+- id: noun.blutkoerperchen
+  type: noun
+  level: B1
+  lemma: Blutkörperchen
+  gender: n
+  plural: Blutkörperchen
+  translations: {en: blood cell, es: glóbulo}
+  notes: "*rote Blutkörperchen* (Erythrozyten) carry oxygen; *weiße Blutkörperchen* (Leukozyten) fight germs. Also: *die Blutzelle*."
+  examples:
+    - de: Rote Blutkörperchen transportieren Sauerstoff.
+      en: Red blood cells carry oxygen.
+      es: Los glóbulos rojos transportan oxígeno.
+
+- id: noun.blutplaettchen
+  type: noun
+  level: B1
+  lemma: Blutplättchen
+  gender: n
+  plural: Blutplättchen
+  translations: {en: platelet, es: plaqueta}
+  notes: "Technical term: *die Thrombozyten*."
+  examples:
+    - de: Blutplättchen verschließen kleine Wunden.
+      en: Platelets close small wounds.
+      es: Las plaquetas cierran heridas pequeñas.
+
+- id: noun.blutgefaess
+  type: noun
+  level: B1
+  lemma: Blutgefäß
+  gender: n
+  plural: Blutgefäße
+  translations: {en: blood vessel, es: vaso sanguíneo}
+  examples:
+    - de: Die Blutgefäße sind sehr dünn.
+      en: The blood vessels are very thin.
+      es: Los vasos sanguíneos son muy finos.
+
+- id: noun.sauerstoff
+  type: noun
+  level: B1
+  lemma: Sauerstoff
+  gender: m
+  plural: null
+  translations: {en: oxygen, es: oxígeno}
+  examples:
+    - de: Unsere Zellen brauchen Sauerstoff.
+      en: Our cells need oxygen.
+      es: Nuestras células necesitan oxígeno.
+
+- id: noun.kohlenstoffdioxid
+  type: noun
+  level: B1
+  lemma: Kohlenstoffdioxid
+  gender: n
+  plural: null
+  translations: {en: carbon dioxide, es: dióxido de carbono}
+  notes: "Short forms: *CO₂*, in everyday speech *das Kohlendioxid*."
+  examples:
+    - de: Wir atmen Kohlenstoffdioxid aus.
+      en: We breathe out carbon dioxide.
+      es: Exhalamos dióxido de carbono.
+
+- id: noun.krankheitserreger
+  type: noun
+  level: B1
+  lemma: Krankheitserreger
+  gender: m
+  plural: Krankheitserreger
+  translations: {en: "pathogen, germ", es: "patógeno, germen"}
+  examples:
+    - de: Weiße Blutkörperchen bekämpfen Krankheitserreger.
+      en: White blood cells fight pathogens.
+      es: Los glóbulos blancos combaten los patógenos.
+
+- id: noun.wunde
+  type: noun
+  level: A2
+  lemma: Wunde
+  gender: f
+  plural: Wunden
+  translations: {en: wound, es: herida}
+  examples:
+    - de: Die Wunde ist schon zu.
+      en: The wound has already closed.
+      es: La herida ya está cerrada.
+
+- id: noun.zelle
+  type: noun
+  level: B1
+  lemma: Zelle
+  gender: f
+  plural: Zellen
+  translations: {en: cell, es: célula}
+  examples:
+    - de: Der Körper besteht aus Milliarden Zellen.
+      en: The body consists of billions of cells.
+      es: El cuerpo está formado por miles de millones de células.
+
+# --- Lesson 4: Die Atmung ------------------------------------------------------
+- id: noun.atmung
+  type: noun
+  level: B1
+  lemma: Atmung
+  gender: f
+  plural: null
+  translations: {en: "breathing, respiration", es: respiración}
+  examples:
+    - de: Beim Sport wird die Atmung schneller.
+      en: During exercise, breathing gets faster.
+      es: Al hacer deporte la respiración se acelera.
+
+- id: noun.lunge
+  type: noun
+  level: B1
+  lemma: Lunge
+  gender: f
+  plural: Lungen
+  translations: {en: lung, es: pulmón}
+  notes: "German usually says *die Lunge* (singular) for both lungs: *Die Lunge hat zwei Lungenflügel.*"
+  examples:
+    - de: Die Luft kommt in die Lunge.
+      en: The air goes into the lungs.
+      es: El aire entra en los pulmones.
+
+- id: noun.luft
+  type: noun
+  level: A2
+  lemma: Luft
+  gender: f
+  plural: null
+  translations: {en: air, es: aire}
+  notes: "The plural *die Lüfte* exists only in poetic language."
+  examples:
+    - de: Die Luft im Zimmer ist schlecht.
+      en: The air in the room is stuffy.
+      es: El aire de la habitación está cargado.
+
+- id: noun.koerper
+  type: noun
+  level: A2
+  lemma: Körper
+  gender: m
+  plural: Körper
+  translations: {en: body, es: cuerpo}
+  examples:
+    - de: Der Körper braucht Energie.
+      en: The body needs energy.
+      es: El cuerpo necesita energía.
+
+- id: noun.herz
+  type: noun
+  level: A2
+  lemma: Herz
+  gender: n
+  plural: Herzen
+  translations: {en: heart, es: corazón}
+  notes: "Irregular declension: *das Herz, des Herzens, dem Herzen, das Herz*."
+  examples:
+    - de: Das Herz pumpt das Blut.
+      en: The heart pumps the blood.
+      es: El corazón bombea la sangre.
+
+- id: noun.organ
+  type: noun
+  level: B1
+  lemma: Organ
+  gender: n
+  plural: Organe
+  translations: {en: organ, es: órgano}
+  examples:
+    - de: Die Lunge ist ein wichtiges Organ.
+      en: The lungs are an important organ.
+      es: El pulmón es un órgano importante.
+
+- id: noun.energie
+  type: noun
+  level: A2
+  lemma: Energie
+  gender: f
+  plural: Energien
+  translations: {en: energy, es: energía}
+  examples:
+    - de: Die Zellen gewinnen Energie aus Zucker.
+      en: Cells get energy from sugar.
+      es: Las células obtienen energía del azúcar.

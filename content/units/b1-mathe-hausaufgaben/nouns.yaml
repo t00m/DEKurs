@@ -1,0 +1,337 @@
+# Unit b1-mathe-hausaufgaben "Mathe-Hausaufgaben" — nouns
+# Reused: noun.ergebnis, noun.fehler, noun.liter, noun.klassenarbeit
+
+# --- Lesson 1: Terme und Gleichungen -----------------------------------------
+- id: noun.term
+  type: noun
+  level: B1
+  lemma: Term
+  gender: m
+  plural: Terme
+  translations: {en: "term, algebraic expression", es: "término, expresión algebraica"}
+  notes: "Not to be confused with *die Therme* (thermal baths). In maths: *Terme zusammenfassen* = to simplify expressions."
+  examples:
+    - de: Heute fassen wir Terme zusammen.
+      en: Today we are simplifying terms.
+      es: Hoy simplificamos términos.
+
+- id: noun.gleichung
+  type: noun
+  level: B1
+  lemma: Gleichung
+  gender: f
+  plural: Gleichungen
+  translations: {en: equation, es: ecuación}
+  examples:
+    - de: Die Gleichung hat genau eine Lösung.
+      en: The equation has exactly one solution.
+      es: La ecuación tiene exactamente una solución.
+
+- id: noun.variable
+  type: noun
+  level: B1
+  lemma: Variable
+  gender: f
+  plural: Variablen
+  translations: {en: variable, es: variable}
+  examples:
+    - de: Die Variable heißt hier x.
+      en: The variable is called x here.
+      es: Aquí la variable se llama x.
+
+- id: noun.loesung
+  type: noun
+  level: A2
+  lemma: Lösung
+  gender: f
+  plural: Lösungen
+  translations: {en: solution, es: solución}
+  examples:
+    - de: Die Lösung steht hinten im Buch.
+      en: The solution is at the back of the book.
+      es: La solución está al final del libro.
+
+- id: noun.probe
+  type: noun
+  level: B1
+  lemma: Probe
+  gender: f
+  plural: Proben
+  translations: {en: "check (of a result), test", es: "comprobación, prueba"}
+  notes: "*die Probe machen* = to check a solution by substituting it back. Outside maths *die Probe* is also a rehearsal."
+  examples:
+    - de: Mach am Ende die Probe.
+      en: Check your answer at the end.
+      es: Haz la comprobación al final.
+
+- id: noun.klammer
+  type: noun
+  level: B1
+  lemma: Klammer
+  gender: f
+  plural: Klammern
+  translations: {en: bracket, es: paréntesis}
+  examples:
+    - de: Zuerst rechnest du die Klammer aus.
+      en: First you work out the bracket.
+      es: Primero calculas el paréntesis.
+
+- id: noun.zahl
+  type: noun
+  level: A1
+  lemma: Zahl
+  gender: f
+  plural: Zahlen
+  translations: {en: number, es: número}
+  examples:
+    - de: Sieben ist eine ungerade Zahl.
+      en: Seven is an odd number.
+      es: Siete es un número impar.
+
+# --- Lesson 2: Binomische Formeln und Umformungen ----------------------------
+- id: noun.formel
+  type: noun
+  level: B1
+  lemma: Formel
+  gender: f
+  plural: Formeln
+  translations: {en: formula, es: fórmula}
+  examples:
+    - de: Es gibt drei binomische Formeln.
+      en: There are three binomial formulas.
+      es: Hay tres fórmulas binómicas.
+
+- id: noun.vorzeichen
+  type: noun
+  level: B1
+  lemma: Vorzeichen
+  gender: n
+  plural: Vorzeichen
+  translations: {en: "sign (plus or minus)", es: "signo (más o menos)"}
+  examples:
+    - de: Achte auf das Vorzeichen.
+      en: Pay attention to the sign.
+      es: Fíjate en el signo.
+
+- id: noun.seite
+  type: noun
+  level: A2
+  lemma: Seite
+  gender: f
+  plural: Seiten
+  translations: {en: "side; page", es: "lado; página"}
+  examples:
+    - de: Ein Quadrat hat vier gleiche Seiten.
+      en: A square has four equal sides.
+      es: Un cuadrado tiene cuatro lados iguales.
+
+- id: noun.umformung
+  type: noun
+  level: B1
+  lemma: Umformung
+  gender: f
+  plural: Umformungen
+  translations: {en: "transformation (of an equation)", es: "transformación (de una ecuación)"}
+  notes: "*die Äquivalenzumformung*: a step that changes an equation without changing its solution (the same operation on both sides)."
+  examples:
+    - de: Schreib jede Umformung in eine neue Zeile.
+      en: Write each step on a new line.
+      es: Escribe cada transformación en una línea nueva.
+
+# --- Lesson 3: Geometrie -----------------------------------------------------
+- id: noun.umfang
+  type: noun
+  level: B1
+  lemma: Umfang
+  gender: m
+  plural: Umfänge
+  translations: {en: "perimeter; circumference", es: "perímetro; circunferencia"}
+  examples:
+    - de: Berechne den Umfang des Rechtecks.
+      en: Calculate the perimeter of the rectangle.
+      es: Calcula el perímetro del rectángulo.
+
+- id: noun.flaeche
+  type: noun
+  level: B1
+  lemma: Fläche
+  gender: f
+  plural: Flächen
+  translations: {en: "area; surface", es: "superficie, área"}
+  notes: "In school maths the size of a surface is *der Flächeninhalt*; *die Fläche* is the shape itself, but people often use it for both."
+  examples:
+    - de: Die Fläche ist zwölf Quadratmeter groß.
+      en: The area is twelve square metres.
+      es: La superficie mide doce metros cuadrados.
+
+- id: noun.volumen
+  type: noun
+  level: B1
+  lemma: Volumen
+  gender: n
+  plural: Volumen
+  translations: {en: volume, es: volumen}
+  notes: "Plural *die Volumen* or *die Volumina*; both are correct."
+  examples:
+    - de: Der Würfel hat ein Volumen von acht Kubikzentimetern.
+      en: The cube has a volume of eight cubic centimetres.
+      es: El cubo tiene un volumen de ocho centímetros cúbicos.
+
+- id: noun.dreieck
+  type: noun
+  level: A2
+  lemma: Dreieck
+  gender: n
+  plural: Dreiecke
+  translations: {en: triangle, es: triángulo}
+  examples:
+    - de: Zeichne ein rechtwinkliges Dreieck.
+      en: Draw a right-angled triangle.
+      es: Dibuja un triángulo rectángulo.
+
+- id: noun.rechteck
+  type: noun
+  level: A2
+  lemma: Rechteck
+  gender: n
+  plural: Rechtecke
+  translations: {en: rectangle, es: rectángulo}
+  examples:
+    - de: Das Rechteck ist fünf Zentimeter lang.
+      en: The rectangle is five centimetres long.
+      es: El rectángulo mide cinco centímetros de largo.
+
+- id: noun.quadrat
+  type: noun
+  level: A2
+  lemma: Quadrat
+  gender: n
+  plural: Quadrate
+  translations: {en: square, es: cuadrado}
+  examples:
+    - de: Jedes Quadrat ist auch ein Rechteck.
+      en: Every square is also a rectangle.
+      es: Todo cuadrado es también un rectángulo.
+
+- id: noun.kreis
+  type: noun
+  level: A2
+  lemma: Kreis
+  gender: m
+  plural: Kreise
+  translations: {en: circle, es: círculo}
+  examples:
+    - de: Der Kreis hat einen Radius von drei Zentimetern.
+      en: The circle has a radius of three centimetres.
+      es: El círculo tiene un radio de tres centímetros.
+
+- id: noun.wuerfel
+  type: noun
+  level: A2
+  lemma: Würfel
+  gender: m
+  plural: Würfel
+  translations: {en: "cube; dice", es: "cubo; dado"}
+  examples:
+    - de: Ein Würfel hat sechs gleiche Flächen.
+      en: A cube has six equal faces.
+      es: Un cubo tiene seis caras iguales.
+
+- id: noun.winkel
+  type: noun
+  level: B1
+  lemma: Winkel
+  gender: m
+  plural: Winkel
+  translations: {en: angle, es: ángulo}
+  examples:
+    - de: Ein rechter Winkel hat neunzig Grad.
+      en: A right angle has ninety degrees.
+      es: Un ángulo recto tiene noventa grados.
+
+- id: noun.winkelsumme
+  type: noun
+  level: B1
+  lemma: Winkelsumme
+  gender: f
+  plural: Winkelsummen
+  translations: {en: angle sum, es: suma de los ángulos}
+  notes: "*der Winkelsummensatz* = the angle sum theorem (one word): *Winkelsummensatz im Dreieck*."
+  examples:
+    - de: Die Winkelsumme im Dreieck beträgt 180 Grad.
+      en: The angles in a triangle add up to 180 degrees.
+      es: La suma de los ángulos de un triángulo es 180 grados.
+
+# --- Lesson 4: Einheiten umrechnen -------------------------------------------
+- id: noun.einheit
+  type: noun
+  level: B1
+  lemma: Einheit
+  gender: f
+  plural: Einheiten
+  translations: {en: unit, es: unidad}
+  examples:
+    - de: Vergiss die Einheit nicht.
+      en: Don't forget the unit.
+      es: No olvides la unidad.
+
+- id: noun.meter
+  type: noun
+  level: A1
+  lemma: Meter
+  gender: m
+  plural: Meter
+  translations: {en: metre, es: metro}
+  notes: "Standard German also allows *das Meter*; *der Meter* is the usual form."
+  examples:
+    - de: Das Zimmer ist vier Meter breit.
+      en: The room is four metres wide.
+      es: La habitación mide cuatro metros de ancho.
+
+- id: noun.zentimeter
+  type: noun
+  level: A2
+  lemma: Zentimeter
+  gender: m
+  plural: Zentimeter
+  translations: {en: centimetre, es: centímetro}
+  examples:
+    - de: Ein Meter hat hundert Zentimeter.
+      en: A metre has a hundred centimetres.
+      es: Un metro tiene cien centímetros.
+
+- id: noun.quadratmeter
+  type: noun
+  level: A2
+  lemma: Quadratmeter
+  gender: m
+  plural: Quadratmeter
+  translations: {en: square metre, es: metro cuadrado}
+  examples:
+    - de: Die Wohnung hat achtzig Quadratmeter.
+      en: The flat is eighty square metres.
+      es: El piso tiene ochenta metros cuadrados.
+
+- id: noun.kubikmeter
+  type: noun
+  level: B1
+  lemma: Kubikmeter
+  gender: m
+  plural: Kubikmeter
+  translations: {en: cubic metre, es: metro cúbico}
+  examples:
+    - de: Ein Kubikmeter sind tausend Liter.
+      en: One cubic metre is a thousand litres.
+      es: Un metro cúbico son mil litros.
+
+- id: noun.milliliter
+  type: noun
+  level: A2
+  lemma: Milliliter
+  gender: m
+  plural: Milliliter
+  translations: {en: millilitre, es: mililitro}
+  examples:
+    - de: Die Flasche hat 500 Milliliter.
+      en: The bottle holds 500 millilitres.
+      es: La botella tiene 500 mililitros.

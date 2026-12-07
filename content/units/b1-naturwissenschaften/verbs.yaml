@@ -1,0 +1,227 @@
+# Unit b1-naturwissenschaften "Chemie und Biologie" — verbs
+
+- id: verb.bestehen
+  type: verb
+  level: B1
+  infinitive: bestehen
+  auxiliary: haben
+  partizip2: bestanden
+  praeteritum: bestand
+  present: {ich: bestehe, du: bestehst, er: besteht, wir: bestehen, ihr: besteht, sie: bestehen}
+  irregular: true
+  governs: "aus + dat"
+  translations: {en: "to consist (of); to pass (an exam)", es: "constar (de), estar formado (por); aprobar"}
+  notes: "*bestehen aus* + dative = to consist of. Without *aus*: *eine Prüfung bestehen* = to pass an exam."
+  examples:
+    - de: Wasser besteht aus kleinen Teilchen.
+      en: Water consists of tiny particles.
+      es: El agua está formada por partículas diminutas.
+
+- id: verb.sich-bewegen
+  type: verb
+  level: B1
+  infinitive: sich bewegen
+  auxiliary: haben
+  partizip2: bewegt
+  praeteritum: bewegte sich
+  reflexive: true
+  present: {ich: bewege mich, du: bewegst dich, er: bewegt sich, wir: bewegen uns, ihr: bewegt euch, sie: bewegen sich}
+  irregular: false
+  translations: {en: "to move", es: moverse}
+  examples:
+    - de: Im Gas bewegen sich die Teilchen schnell.
+      en: In a gas the particles move fast.
+      es: En un gas las partículas se mueven deprisa.
+
+- id: verb.schmelzen
+  type: verb
+  level: B1
+  infinitive: schmelzen
+  auxiliary: sein
+  partizip2: geschmolzen
+  praeteritum: schmolz
+  present: {ich: schmelze, du: schmilzt, er: schmilzt, wir: schmelzen, ihr: schmelzt, sie: schmelzen}
+  irregular: true
+  translations: {en: "to melt", es: "derretirse, fundirse"}
+  examples:
+    - de: Das Eis schmilzt in der Sonne.
+      en: The ice is melting in the sun.
+      es: El hielo se derrite al sol.
+
+- id: verb.verdampfen
+  type: verb
+  level: B1
+  infinitive: verdampfen
+  auxiliary: sein
+  partizip2: verdampft
+  praeteritum: verdampfte
+  present: {ich: verdampfe, du: verdampfst, er: verdampft, wir: verdampfen, ihr: verdampft, sie: verdampfen}
+  irregular: false
+  translations: {en: "to evaporate", es: evaporarse}
+  examples:
+    - de: Bei hundert Grad verdampft das Wasser.
+      en: At a hundred degrees the water evaporates.
+      es: A cien grados el agua se evapora.
+
+- id: verb.kondensieren
+  type: verb
+  level: B1
+  infinitive: kondensieren
+  auxiliary: sein
+  partizip2: kondensiert
+  praeteritum: kondensierte
+  present: {ich: kondensiere, du: kondensierst, er: kondensiert, wir: kondensieren, ihr: kondensiert, sie: kondensieren}
+  irregular: false
+  translations: {en: "to condense", es: condensarse}
+  notes: "Duden also allows *hat kondensiert*; for the change of state *ist kondensiert* is usual."
+  examples:
+    - de: Der Dampf kondensiert am kalten Fenster.
+      en: The steam condenses on the cold window.
+      es: El vapor se condensa en la ventana fría.
+
+- id: verb.erstarren
+  type: verb
+  level: B1
+  infinitive: erstarren
+  auxiliary: sein
+  partizip2: erstarrt
+  praeteritum: erstarrte
+  present: {ich: erstarre, du: erstarrst, er: erstarrt, wir: erstarren, ihr: erstarrt, sie: erstarren}
+  irregular: false
+  translations: {en: "to solidify, to freeze", es: solidificarse}
+  examples:
+    - de: Flüssiges Wachs erstarrt schnell.
+      en: Liquid wax solidifies quickly.
+      es: La cera líquida se solidifica rápido.
+
+- id: verb.transportieren
+  type: verb
+  level: B1
+  infinitive: transportieren
+  auxiliary: haben
+  partizip2: transportiert
+  praeteritum: transportierte
+  present: {ich: transportiere, du: transportierst, er: transportiert, wir: transportieren, ihr: transportiert, sie: transportieren}
+  irregular: false
+  governs: akk
+  translations: {en: "to transport, to carry", es: transportar}
+  examples:
+    - de: Das Blut transportiert Nährstoffe.
+      en: The blood carries nutrients.
+      es: La sangre transporta nutrientes.
+
+- id: verb.bekaempfen
+  type: verb
+  level: B1
+  infinitive: bekämpfen
+  auxiliary: haben
+  partizip2: bekämpft
+  praeteritum: bekämpfte
+  present: {ich: bekämpfe, du: bekämpfst, er: bekämpft, wir: bekämpfen, ihr: bekämpft, sie: bekämpfen}
+  irregular: false
+  governs: akk
+  translations: {en: "to fight, to combat", es: combatir}
+  examples:
+    - de: Der Körper bekämpft die Krankheitserreger.
+      en: The body fights the pathogens.
+      es: El cuerpo combate los patógenos.
+
+- id: verb.enthalten
+  type: verb
+  level: B1
+  infinitive: enthalten
+  auxiliary: haben
+  partizip2: enthalten
+  praeteritum: enthielt
+  present: {ich: enthalte, du: enthältst, er: enthält, wir: enthalten, ihr: enthaltet, sie: enthalten}
+  irregular: true
+  governs: akk
+  translations: {en: "to contain", es: contener}
+  examples:
+    - de: Das Plasma enthält Wasser und Salze.
+      en: The plasma contains water and salts.
+      es: El plasma contiene agua y sales.
+
+- id: verb.atmen
+  type: verb
+  level: A2
+  infinitive: atmen
+  auxiliary: haben
+  partizip2: geatmet
+  praeteritum: atmete
+  present: {ich: atme, du: atmest, er: atmet, wir: atmen, ihr: atmet, sie: atmen}
+  irregular: false
+  translations: {en: "to breathe", es: respirar}
+  examples:
+    - de: Atme ruhig durch die Nase.
+      en: Breathe calmly through your nose.
+      es: Respira tranquilo por la nariz.
+
+- id: verb.einatmen
+  type: verb
+  level: B1
+  infinitive: einatmen
+  separable_prefix: ein
+  auxiliary: haben
+  partizip2: eingeatmet
+  praeteritum: atmete ein
+  present: {ich: atme ein, du: atmest ein, er: atmet ein, wir: atmen ein, ihr: atmet ein, sie: atmen ein}
+  irregular: false
+  governs: akk
+  translations: {en: "to breathe in, to inhale", es: "inspirar, inhalar"}
+  examples:
+    - de: Wir atmen Sauerstoff ein.
+      en: We breathe in oxygen.
+      es: Inspiramos oxígeno.
+
+- id: verb.ausatmen
+  type: verb
+  level: B1
+  infinitive: ausatmen
+  separable_prefix: aus
+  auxiliary: haben
+  partizip2: ausgeatmet
+  praeteritum: atmete aus
+  present: {ich: atme aus, du: atmest aus, er: atmet aus, wir: atmen aus, ihr: atmet aus, sie: atmen aus}
+  irregular: false
+  governs: akk
+  translations: {en: "to breathe out, to exhale", es: "espirar, exhalar"}
+  examples:
+    - de: Jetzt atmest du langsam aus.
+      en: Now breathe out slowly.
+      es: Ahora espira despacio.
+
+- id: verb.aufnehmen
+  type: verb
+  level: B1
+  infinitive: aufnehmen
+  separable_prefix: auf
+  auxiliary: haben
+  partizip2: aufgenommen
+  praeteritum: nahm auf
+  present: {ich: nehme auf, du: nimmst auf, er: nimmt auf, wir: nehmen auf, ihr: nehmt auf, sie: nehmen auf}
+  irregular: true
+  governs: akk
+  translations: {en: "to take in, to absorb; to record", es: "absorber, recibir; grabar"}
+  examples:
+    - de: Das Blut nimmt in der Lunge Sauerstoff auf.
+      en: The blood takes in oxygen in the lungs.
+      es: La sangre recoge oxígeno en los pulmones.
+
+- id: verb.abgeben
+  type: verb
+  level: B1
+  infinitive: abgeben
+  separable_prefix: ab
+  auxiliary: haben
+  partizip2: abgegeben
+  praeteritum: gab ab
+  present: {ich: gebe ab, du: gibst ab, er: gibt ab, wir: geben ab, ihr: gebt ab, sie: geben ab}
+  irregular: true
+  governs: akk
+  translations: {en: "to give off, to release; to hand in", es: "liberar, ceder; entregar"}
+  notes: "At school also: *die Hausaufgaben abgeben* = to hand in homework."
+  examples:
+    - de: Die Zellen geben Kohlenstoffdioxid ab.
+      en: The cells give off carbon dioxide.
+      es: Las células liberan dióxido de carbono.
