@@ -1,0 +1,140 @@
+# Unit b1-beileid "Beileid" — other words and phrases
+
+# --- Lesson 1 --------------------------------------------------------------------
+- id: word.traurig
+  type: word
+  pos: adjective
+  level: A2
+  lemma: traurig
+  translations: {en: sad, es: triste}
+  comparison: {comparative: trauriger, superlative: am traurigsten}
+  examples:
+    - de: Die Nachricht ist sehr traurig.
+      en: The news is very sad.
+      es: La noticia es muy triste.
+
+- id: word.hilfsbereit
+  type: word
+  pos: adjective
+  level: B1
+  lemma: hilfsbereit
+  translations: {en: "helpful, always ready to help", es: servicial}
+  examples:
+    - de: Er war immer freundlich und hilfsbereit.
+      en: He was always kind and helpful.
+      es: Siempre fue amable y servicial.
+
+- id: word.anschliessend
+  type: word
+  pos: adverb
+  level: B1
+  lemma: anschließend
+  translations: {en: "afterwards, then", es: "a continuación, después"}
+  examples:
+    - de: Anschließend gehen alle zum Friedhof.
+      en: Afterwards everybody goes to the cemetery.
+      es: A continuación todos van al cementerio.
+
+# --- Lesson 2: in person ---------------------------------------------------------
+- id: word.mein-herzliches-beileid
+  type: word
+  pos: phrase
+  level: B1
+  lemma: Mein herzliches Beileid.
+  translations: {en: "My deepest condolences. / I'm so sorry for your loss.", es: Mi más sentido pésame.}
+  notes: "The standard phrase, said with a handshake. Shorter: *Herzliches Beileid.*"
+
+- id: word.es-tut-mir-so-leid
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Es tut mir so leid.
+  translations: {en: "I'm so sorry.", es: Lo siento mucho.}
+
+- id: word.ich-habe-es-gerade-erst-gehoert
+  type: word
+  pos: phrase
+  level: B1
+  lemma: Ich habe es gerade erst gehört.
+  translations: {en: "I've only just heard.", es: Me acabo de enterar.}
+
+- id: word.sagen-sie-bescheid-wenn-sie-etwas-brauchen
+  type: word
+  pos: phrase
+  level: B1
+  lemma: Sagen Sie Bescheid, wenn Sie etwas brauchen.
+  translations: {en: "Let me know if you need anything.", es: "Avíseme si necesita algo."}
+  notes: "With *du*: *Sag Bescheid, wenn du etwas brauchst.*"
+
+# --- Lesson 3: the card ----------------------------------------------------------
+- id: word.in-stiller-anteilnahme
+  type: word
+  pos: phrase
+  level: B1
+  lemma: In stiller Anteilnahme
+  translations: {en: "With deepest sympathy (closing of a condolence card)", es: "Le acompaño en el sentimiento (despedida de una tarjeta de pésame)"}
+  notes: "The classic closing line, just before the signature."
+
+- id: word.mit-aufrichtigem-beileid
+  type: word
+  pos: phrase
+  level: B1
+  lemma: Mit aufrichtigem Beileid
+  translations: {en: "With sincere condolences", es: Con mi más sincero pésame}
+
+- id: word.in-gedanken-bei-ihnen
+  type: word
+  pos: phrase
+  level: B1
+  lemma: in Gedanken bei Ihnen
+  translations: {en: "thinking of you (our thoughts are with you)", es: pensando en usted}
+  examples:
+    - de: Wir sind in Gedanken bei Ihnen.
+      en: Our thoughts are with you.
+      es: Pensamos mucho en usted.
+
+- id: word.in-guter-erinnerung-behalten
+  type: word
+  pos: phrase
+  level: B1
+  lemma: in guter Erinnerung behalten
+  translations: {en: "to remember someone fondly", es: guardar un buen recuerdo de alguien}
+  examples:
+    - de: Wir werden ihn in guter Erinnerung behalten.
+      en: We will always remember him fondly.
+      es: Le guardaremos en nuestro recuerdo.
+
+# --- Lesson 4: customs -----------------------------------------------------------
+- id: word.in-tiefer-trauer
+  type: word
+  pos: phrase
+  level: B1
+  lemma: In tiefer Trauer
+  translations: {en: "In deep sorrow (written by the family only)", es: "Con profundo dolor (solo lo escribe la familia)"}
+  notes: "Opens a death notice and is signed by the family. Do **not** use it in your own card — write *In stiller Anteilnahme* instead."
+
+- id: word.dunkel
+  type: word
+  pos: adjective
+  level: A2
+  lemma: dunkel
+  translations: {en: dark, es: oscuro}
+  comparison: {comparative: dunkler, superlative: am dunkelsten}
+  notes: "Loses the *e* when inflected: *dunkle Kleidung, ein dunkler Anzug*."
+  examples:
+    - de: Die Kleidung ist meistens dunkel.
+      en: The clothes are usually dark.
+      es: La ropa suele ser oscura.
+
+- id: word.statt
+  type: word
+  pos: preposition
+  level: B1
+  lemma: statt
+  governs: gen
+  translations: {en: instead of, es: en lugar de}
+  notes: "Also *anstatt*. In death notices without article: *Statt Blumen bitten wir um eine Spende.*"
+  examples:
+    - de: Statt Blumen bitten wir um eine Spende.
+      en: Instead of flowers we ask for a donation.
+      es: En lugar de flores, rogamos un donativo.

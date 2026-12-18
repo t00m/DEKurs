@@ -1,0 +1,281 @@
+# Unit b1-beileid "Beileid" — nouns
+# Reused: noun.zeitung, noun.kind, noun.karte, noun.mutter, noun.vater, noun.spende
+
+# --- Lesson 1: Die traurige Nachricht ------------------------------------------
+- id: noun.tod
+  type: noun
+  level: B1
+  lemma: Tod
+  gender: m
+  plural: null
+  translations: {en: death, es: muerte}
+  notes: "*vom Tod* = *von dem Tod*. Genitive: *des Todes*."
+  examples:
+    - de: Wir haben vom Tod Ihres Mannes erfahren.
+      en: We have heard of your husband's death.
+      es: Nos hemos enterado de la muerte de su marido.
+
+- id: noun.traueranzeige
+  type: noun
+  level: B1
+  lemma: Traueranzeige
+  gender: f
+  plural: Traueranzeigen
+  translations: {en: "death notice, obituary (in the newspaper)", es: esquela}
+  notes: "Written by the family. It gives the date of the funeral and often wishes such as *Statt Blumen …*."
+  examples:
+    - de: Die Traueranzeige steht heute in der Zeitung.
+      en: The death notice is in the newspaper today.
+      es: La esquela sale hoy en el periódico.
+
+- id: noun.beerdigung
+  type: noun
+  level: B1
+  lemma: Beerdigung
+  gender: f
+  plural: Beerdigungen
+  translations: {en: "funeral, burial", es: entierro}
+  examples:
+    - de: Die Beerdigung ist am Freitag.
+      en: The funeral is on Friday.
+      es: El entierro es el viernes.
+
+- id: noun.trauerfeier
+  type: noun
+  level: B1
+  lemma: Trauerfeier
+  gender: f
+  plural: Trauerfeiern
+  translations: {en: "funeral service, memorial service", es: "funeral, ceremonia fúnebre"}
+  examples:
+    - de: Die Trauerfeier findet in der Kirche statt.
+      en: The funeral service takes place in the church.
+      es: El funeral se celebra en la iglesia.
+
+- id: noun.kirche
+  type: noun
+  level: A2
+  lemma: Kirche
+  gender: f
+  plural: Kirchen
+  translations: {en: church, es: iglesia}
+  examples:
+    - de: Die Kirche steht mitten im Dorf.
+      en: The church is in the middle of the village.
+      es: La iglesia está en medio del pueblo.
+
+- id: noun.friedhof
+  type: noun
+  level: B1
+  lemma: Friedhof
+  gender: m
+  plural: Friedhöfe
+  translations: {en: cemetery, es: cementerio}
+  examples:
+    - de: Nach der Feier gehen alle zum Friedhof.
+      en: After the service everybody goes to the cemetery.
+      es: Después del funeral todos van al cementerio.
+
+- id: noun.grab
+  type: noun
+  level: B1
+  lemma: Grab
+  gender: n
+  plural: Gräber
+  translations: {en: grave, es: tumba}
+  examples:
+    - de: Am Grab liegen viele Blumen.
+      en: There are many flowers on the grave.
+      es: Sobre la tumba hay muchas flores.
+
+- id: noun.nachbar
+  type: noun
+  level: A2
+  lemma: Nachbar
+  gender: m
+  plural: Nachbarn
+  translations: {en: neighbour, es: vecino}
+  notes: "A weak noun: *den / dem / des Nachbarn*."
+  declension:
+    nom: {sg: der Nachbar, pl: die Nachbarn}
+    akk: {sg: den Nachbarn, pl: die Nachbarn}
+    dat: {sg: dem Nachbarn, pl: den Nachbarn}
+    gen: {sg: des Nachbarn, pl: der Nachbarn}
+  examples:
+    - de: Herr Wagner war ein sehr netter Nachbar.
+      en: Mr Wagner was a very nice neighbour.
+      es: El señor Wagner era un vecino muy amable.
+
+- id: noun.nachbarin
+  type: noun
+  level: A2
+  lemma: Nachbarin
+  gender: f
+  plural: Nachbarinnen
+  translations: {en: neighbour (woman), es: vecina}
+  examples:
+    - de: Meine Nachbarin hat es mir erzählt.
+      en: My neighbour told me.
+      es: Me lo ha contado mi vecina.
+
+- id: noun.briefkasten
+  type: noun
+  level: A2
+  lemma: Briefkasten
+  gender: m
+  plural: Briefkästen
+  translations: {en: "letterbox, mailbox", es: buzón}
+  examples:
+    - de: Ich werfe die Karte in den Briefkasten.
+      en: I'll put the card in the letterbox.
+      es: Echo la tarjeta en el buzón.
+
+# --- Lesson 2: Beileid aussprechen ---------------------------------------------
+- id: noun.beileid
+  type: noun
+  level: B1
+  lemma: Beileid
+  gender: n
+  plural: null
+  translations: {en: "condolences, sympathy", es: pésame}
+  notes: "*jemandem sein Beileid aussprechen* = to offer someone your condolences. Only singular."
+  examples:
+    - de: Ich möchte Ihnen mein Beileid aussprechen.
+      en: I'd like to offer you my condolences.
+      es: Quiero darle el pésame.
+
+- id: noun.hand
+  type: noun
+  level: A1
+  lemma: Hand
+  gender: f
+  plural: Hände
+  translations: {en: hand, es: mano}
+  notes: "*jemandem die Hand geben* = to shake hands with someone."
+  examples:
+    - de: Anna gibt Frau Wagner die Hand.
+      en: Anna shakes hands with Mrs Wagner.
+      es: Anna le da la mano a la señora Wagner.
+
+- id: noun.mann
+  type: noun
+  level: A1
+  lemma: Mann
+  gender: m
+  plural: Männer
+  translations: {en: "man; husband", es: "hombre; marido"}
+  notes: "*Ihr Mann / mein Mann* = your / my husband. Genitive: *des Mannes*."
+  declension:
+    nom: {sg: der Mann, pl: die Männer}
+    akk: {sg: den Mann, pl: die Männer}
+    dat: {sg: dem Mann, pl: den Männern}
+    gen: {sg: des Mannes, pl: der Männer}
+  examples:
+    - de: Ihr Mann war immer sehr freundlich.
+      en: Your husband was always very kind.
+      es: Su marido siempre fue muy amable.
+
+# --- Lesson 3: Die Trauerkarte -------------------------------------------------
+- id: noun.trauerkarte
+  type: noun
+  level: B1
+  lemma: Trauerkarte
+  gender: f
+  plural: Trauerkarten
+  translations: {en: "condolence card, sympathy card", es: tarjeta de pésame}
+  notes: "Also *die Beileidskarte*. Traditionally white with a black or grey border."
+  examples:
+    - de: Ich schreibe heute noch eine Trauerkarte.
+      en: I'm going to write a condolence card today.
+      es: Hoy mismo escribo una tarjeta de pésame.
+
+- id: noun.anteilnahme
+  type: noun
+  level: B1
+  lemma: Anteilnahme
+  gender: f
+  plural: null
+  translations: {en: "sympathy, sharing in someone's grief", es: "condolencia, acompañamiento en el sentimiento"}
+  examples:
+    - de: Vielen Dank für Ihre Anteilnahme.
+      en: Thank you very much for your sympathy.
+      es: Muchas gracias por sus condolencias.
+
+- id: noun.erinnerung
+  type: noun
+  level: B1
+  lemma: Erinnerung
+  gender: f
+  plural: Erinnerungen
+  translations: {en: "memory, remembrance", es: recuerdo}
+  examples:
+    - de: Wir haben viele schöne Erinnerungen an ihn.
+      en: We have many happy memories of him.
+      es: Tenemos muchos buenos recuerdos de él.
+
+- id: noun.gedanke
+  type: noun
+  level: B1
+  lemma: Gedanke
+  gender: m
+  plural: Gedanken
+  translations: {en: thought, es: pensamiento}
+  notes: "*in Gedanken bei jemandem sein* = to be thinking of someone. Genitive: *des Gedankens*."
+  declension:
+    nom: {sg: der Gedanke, pl: die Gedanken}
+    akk: {sg: den Gedanken, pl: die Gedanken}
+    dat: {sg: dem Gedanken, pl: den Gedanken}
+    gen: {sg: des Gedankens, pl: der Gedanken}
+  examples:
+    - de: Wir sind in Gedanken bei Ihnen.
+      en: Our thoughts are with you.
+      es: Pensamos mucho en usted.
+
+- id: noun.umschlag
+  type: noun
+  level: A2
+  lemma: Umschlag
+  gender: m
+  plural: Umschläge
+  translations: {en: envelope, es: sobre}
+  examples:
+    - de: Die Karte steckt in einem weißen Umschlag.
+      en: The card is in a white envelope.
+      es: La tarjeta va en un sobre blanco.
+
+# --- Lesson 4: Bräuche auf dem Dorf --------------------------------------------
+- id: noun.blume
+  type: noun
+  level: A1
+  lemma: Blume
+  gender: f
+  plural: Blumen
+  translations: {en: flower, es: flor}
+  examples:
+    - de: Wir bringen Blumen zur Beerdigung.
+      en: We bring flowers to the funeral.
+      es: Llevamos flores al entierro.
+
+- id: noun.kranz
+  type: noun
+  level: B1
+  lemma: Kranz
+  gender: m
+  plural: Kränze
+  translations: {en: wreath, es: corona (de flores)}
+  examples:
+    - de: Die Nachbarn schicken einen Kranz.
+      en: The neighbours send a wreath.
+      es: Los vecinos envían una corona.
+
+- id: noun.kleidung
+  type: noun
+  level: A2
+  lemma: Kleidung
+  gender: f
+  plural: null
+  translations: {en: clothes, es: ropa}
+  examples:
+    - de: Zur Beerdigung trägt man dunkle Kleidung.
+      en: People wear dark clothes to a funeral.
+      es: Al entierro se va con ropa oscura.

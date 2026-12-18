@@ -1,0 +1,132 @@
+# Unit b1-beileid "Beileid" — verbs
+# Reused: verb.stattfinden, verb.brauchen, verb.geben, verb.werfen
+
+- id: verb.sterben
+  type: verb
+  level: A2
+  infinitive: sterben
+  auxiliary: sein
+  partizip2: gestorben
+  praeteritum: starb
+  present: {ich: sterbe, du: stirbst, er: stirbt, wir: sterben, ihr: sterbt, sie: sterben}
+  irregular: true
+  translations: {en: to die, es: morir}
+  examples:
+    - de: Herr Wagner ist am Sonntag gestorben.
+      en: Mr Wagner died on Sunday.
+      es: El señor Wagner murió el domingo.
+
+- id: verb.vermissen
+  type: verb
+  level: A2
+  infinitive: vermissen
+  auxiliary: haben
+  partizip2: vermisst
+  praeteritum: vermisste
+  present: {ich: vermisse, du: vermisst, er: vermisst, wir: vermissen, ihr: vermisst, sie: vermissen}
+  irregular: false
+  governs: akk
+  translations: {en: to miss (someone), es: echar de menos}
+  examples:
+    - de: Wir werden ihn sehr vermissen.
+      en: We will miss him very much.
+      es: Le echaremos mucho de menos.
+
+- id: verb.aussprechen
+  type: verb
+  level: B1
+  infinitive: aussprechen
+  separable_prefix: aus
+  auxiliary: haben
+  partizip2: ausgesprochen
+  praeteritum: sprach aus
+  present: {ich: spreche aus, du: sprichst aus, er: spricht aus, wir: sprechen aus, ihr: sprecht aus, sie: sprechen aus}
+  irregular: true
+  governs: akk
+  translations: {en: "to express, to offer (condolences); to pronounce", es: "expresar, dar (el pésame); pronunciar"}
+  examples:
+    - de: Sie spricht der Familie ihr Beileid aus.
+      en: She offers the family her condolences.
+      es: Le da el pésame a la familia.
+
+- id: verb.helfen
+  type: verb
+  level: A1
+  infinitive: helfen
+  auxiliary: haben
+  partizip2: geholfen
+  praeteritum: half
+  present: {ich: helfe, du: hilfst, er: hilft, wir: helfen, ihr: helft, sie: helfen}
+  irregular: true
+  governs: dat
+  translations: {en: to help, es: ayudar}
+  examples:
+    - de: Er hat allen gern geholfen.
+      en: He was always glad to help everyone.
+      es: Siempre ayudaba a todos con gusto.
+
+- id: verb.denken
+  type: verb
+  level: A2
+  infinitive: denken
+  auxiliary: haben
+  partizip2: gedacht
+  praeteritum: dachte
+  present: {ich: denke, du: denkst, er: denkt, wir: denken, ihr: denkt, sie: denken}
+  irregular: true
+  governs: "an + akk"
+  translations: {en: "to think (of)", es: "pensar (en)"}
+  examples:
+    - de: Wir denken an Sie und Ihre Familie.
+      en: We are thinking of you and your family.
+      es: Pensamos en usted y en su familia.
+
+- id: verb.erfahren
+  type: verb
+  level: B1
+  infinitive: erfahren
+  auxiliary: haben
+  partizip2: erfahren
+  praeteritum: erfuhr
+  present: {ich: erfahre, du: erfährst, er: erfährt, wir: erfahren, ihr: erfahrt, sie: erfahren}
+  irregular: true
+  governs: "von + dat"
+  translations: {en: "to learn, to hear (news)", es: enterarse}
+  examples:
+    - de: Ich habe es aus der Zeitung erfahren.
+      en: I learned it from the newspaper.
+      es: Me he enterado por el periódico.
+
+- id: verb.behalten
+  type: verb
+  level: B1
+  infinitive: behalten
+  auxiliary: haben
+  partizip2: behalten
+  praeteritum: behielt
+  present: {ich: behalte, du: behältst, er: behält, wir: behalten, ihr: behaltet, sie: behalten}
+  irregular: true
+  governs: akk
+  translations: {en: to keep, es: guardar}
+  examples:
+    - de: Wir werden ihn in guter Erinnerung behalten.
+      en: We will always remember him fondly.
+      es: Le guardaremos en nuestro recuerdo.
+
+- id: verb.absehen
+  type: verb
+  level: B2
+  infinitive: absehen
+  separable_prefix: ab
+  auxiliary: haben
+  partizip2: abgesehen
+  praeteritum: sah ab
+  present: {ich: sehe ab, du: siehst ab, er: sieht ab, wir: sehen ab, ihr: seht ab, sie: sehen ab}
+  irregular: true
+  governs: "von + dat"
+  translations: {en: "to refrain (from)", es: abstenerse (de)}
+  notes: "Formal. In death notices: *Von Beileidsbekundungen am Grab bitten wir abzusehen* = please do not offer condolences at the graveside."
+  examples:
+    - de: Wir sehen von einem Besuch ab.
+      en: We will refrain from visiting.
+      es: Renunciamos a hacer una visita.

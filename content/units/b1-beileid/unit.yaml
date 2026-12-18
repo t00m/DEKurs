@@ -1,0 +1,109 @@
+id: b1-beileid
+level: B1
+order: 30   # position within the level (10, 20, 30 …)
+title: {de: "Beileid: Trauer in der Nachbarschaft", en: "Condolences: a death in the neighbourhood", es: "El pésame: un fallecimiento en el vecindario"}
+lessons:
+  - id: b1-beileid-l1
+    title: {de: Die traurige Nachricht, en: The sad news, es: La triste noticia}
+    items:
+      - noun.tod
+      - noun.traueranzeige
+      - noun.beerdigung
+      - noun.trauerfeier
+      - noun.kirche
+      - noun.friedhof
+      - noun.grab
+      - noun.nachbar
+      - noun.nachbarin
+      - noun.briefkasten
+      - noun.zeitung
+      - verb.sterben
+      - verb.vermissen
+      - verb.stattfinden
+      - word.traurig
+      - word.hilfsbereit
+      - word.anschliessend
+      - text.b1-beileid-die-nachricht
+      - exercise.b1-beileid-cloze-1
+      - exercise.b1-beileid-cloze-2
+      - exercise.b1-beileid-cloze-3
+
+  - id: b1-beileid-l2
+    title: {de: Beileid persönlich aussprechen, en: Offering condolences in person, es: Dar el pésame en persona}
+    items:
+      - noun.beileid
+      - noun.hand
+      - noun.mann
+      - noun.kind
+      - verb.aussprechen
+      - verb.helfen
+      - verb.denken
+      - verb.brauchen
+      - verb.geben
+      - word.mein-herzliches-beileid
+      - word.es-tut-mir-so-leid
+      - word.ich-habe-es-gerade-erst-gehoert
+      - word.sagen-sie-bescheid-wenn-sie-etwas-brauchen
+      - text.b1-beileid-auf-der-strasse
+      - exercise.b1-beileid-cloze-4
+      - exercise.b1-beileid-cloze-5
+      - exercise.b1-beileid-cloze-6
+      - exercise.b1-beileid-cloze-7
+      - exercise.b1-beileid-choice-1
+      - exercise.b1-beileid-write-1
+      - exercise.b1-beileid-write-2
+
+  - id: b1-beileid-l3
+    title: {de: Die Trauerkarte, en: The condolence card, es: La tarjeta de pésame}
+    items:
+      - noun.trauerkarte
+      - noun.karte
+      - noun.anteilnahme
+      - noun.erinnerung
+      - noun.gedanke
+      - noun.umschlag
+      - noun.mutter
+      - noun.vater
+      - verb.erfahren
+      - verb.behalten
+      - word.in-stiller-anteilnahme
+      - word.mit-aufrichtigem-beileid
+      - word.in-gedanken-bei-ihnen
+      - word.in-guter-erinnerung-behalten
+      - grammar.genitiv-attribut
+      - grammar.adjektiv-ohne-artikel
+      - text.b1-beileid-trauerkarte
+      - exercise.b1-beileid-cloze-8
+      - exercise.b1-beileid-cloze-9
+      - exercise.b1-beileid-cloze-10
+      - exercise.b1-beileid-cloze-11
+      - exercise.b1-beileid-cloze-12
+      - exercise.b1-beileid-cloze-13
+      - exercise.b1-beileid-choice-2
+      - exercise.b1-beileid-write-3
+
+  - id: b1-beileid-l4
+    title: {de: Bräuche auf dem Dorf, en: Customs in the village, es: Costumbres en el pueblo}
+    items:
+      - noun.blume
+      - noun.kranz
+      - noun.kleidung
+      - noun.spende
+      - verb.werfen
+      - verb.absehen
+      - word.dunkel
+      - word.statt
+      - word.in-tiefer-trauer
+      - text.b1-beileid-traueranzeige
+      - text.b1-beileid-braeuche
+      - exercise.b1-beileid-cloze-14
+      - exercise.b1-beileid-choice-3
+      - exercise.b1-beileid-choice-4
+      - exercise.b1-beileid-choice-5
+
+  - id: b1-beileid-l5
+    title: {de: Alles auf einen Blick, en: Everything at a glance, es: Todo de un vistazo}
+    items:
+      - text.b1-beileid-spickzettel
+      - exercise.b1-beileid-choice-6
+      - exercise.b1-beileid-write-4
