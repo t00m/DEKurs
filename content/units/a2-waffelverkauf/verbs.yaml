@@ -1,0 +1,225 @@
+# Unit a2-waffelverkauf "Waffeln gegen Spende" — verbs
+# Reused: verb.mitbringen, verb.helfen, verb.zahlen, verb.werfen
+# present: er = er/sie/es, sie = sie/Sie
+
+# --- Setting up and shifts -------------------------------------------------------------
+- id: verb.aufbauen
+  type: verb
+  level: A2
+  infinitive: aufbauen
+  separable_prefix: auf
+  auxiliary: haben
+  partizip2: aufgebaut
+  praeteritum: baute auf
+  present: {ich: baue auf, du: baust auf, er: baut auf, wir: bauen auf, ihr: baut auf, sie: bauen auf}
+  irregular: false
+  governs: akk
+  translations: {en: to set up, es: montar}
+  examples:
+    - de: Wir bauen den Stand um neun Uhr auf.
+      en: We set up the stand at nine o'clock.
+      es: Montamos el puesto a las nueve.
+
+- id: verb.abbauen
+  type: verb
+  level: A2
+  infinitive: abbauen
+  separable_prefix: ab
+  auxiliary: haben
+  partizip2: abgebaut
+  praeteritum: baute ab
+  present: {ich: baue ab, du: baust ab, er: baut ab, wir: bauen ab, ihr: baut ab, sie: bauen ab}
+  irregular: false
+  governs: akk
+  translations: {en: "to take down, to dismantle", es: desmontar}
+  examples:
+    - de: Um vier Uhr bauen wir alles ab.
+      en: At four o'clock we take everything down.
+      es: A las cuatro lo desmontamos todo.
+
+- id: verb.abloesen
+  type: verb
+  level: B1
+  infinitive: ablösen
+  separable_prefix: ab
+  auxiliary: haben
+  partizip2: abgelöst
+  praeteritum: löste ab
+  present: {ich: löse ab, du: löst ab, er: löst ab, wir: lösen ab, ihr: löst ab, sie: lösen ab}
+  irregular: false
+  governs: akk
+  translations: {en: "to take over from, to relieve (someone on a shift)", es: "relevar, sustituir (en un turno)"}
+  examples:
+    - de: Um zwölf löse ich dich ab.
+      en: I'll take over from you at twelve.
+      es: A las doce te relevo.
+
+- id: verb.uebernehmen
+  type: verb
+  level: A2
+  infinitive: übernehmen
+  auxiliary: haben
+  partizip2: übernommen
+  praeteritum: übernahm
+  present: {ich: übernehme, du: übernimmst, er: übernimmt, wir: übernehmen, ihr: übernehmt, sie: übernehmen}
+  irregular: true
+  governs: akk
+  translations: {en: "to take over, to take on", es: "encargarse de, asumir"}
+  notes: Not separable — *ich übernehme*, *ich habe übernommen*.
+  examples:
+    - de: Wer übernimmt die nächste Schicht?
+      en: Who's taking the next shift?
+      es: "¿Quién se encarga del siguiente turno?"
+
+# --- Selling ---------------------------------------------------------------------------
+- id: verb.ansprechen
+  type: verb
+  level: A2
+  infinitive: ansprechen
+  separable_prefix: an
+  auxiliary: haben
+  partizip2: angesprochen
+  praeteritum: sprach an
+  present: {ich: spreche an, du: sprichst an, er: spricht an, wir: sprechen an, ihr: sprecht an, sie: sprechen an}
+  irregular: true
+  governs: akk
+  translations: {en: "to approach, to speak to (someone)", es: "dirigirse a, abordar (a alguien)"}
+  examples:
+    - de: Ich spreche die Leute freundlich an.
+      en: I speak to people in a friendly way.
+      es: Me dirijo a la gente con amabilidad.
+
+- id: verb.anbieten
+  type: verb
+  level: A2
+  infinitive: anbieten
+  separable_prefix: an
+  auxiliary: haben
+  partizip2: angeboten
+  praeteritum: bot an
+  present: {ich: biete an, du: bietest an, er: bietet an, wir: bieten an, ihr: bietet an, sie: bieten an}
+  irregular: true
+  governs: dat + akk
+  translations: {en: to offer, es: ofrecer}
+  examples:
+    - de: Wir bieten heute frische Waffeln an.
+      en: Today we're offering fresh waffles.
+      es: Hoy ofrecemos gofres recién hechos.
+
+- id: verb.probieren
+  type: verb
+  level: A2
+  infinitive: probieren
+  auxiliary: haben
+  partizip2: probiert
+  praeteritum: probierte
+  present: {ich: probiere, du: probierst, er: probiert, wir: probieren, ihr: probiert, sie: probieren}
+  irregular: false
+  governs: akk
+  translations: {en: "to try, to taste", es: probar}
+  examples:
+    - de: Möchten Sie mal probieren?
+      en: Would you like to try one?
+      es: "¿Quiere probar?"
+
+- id: verb.unterstuetzen
+  type: verb
+  level: A2
+  infinitive: unterstützen
+  auxiliary: haben
+  partizip2: unterstützt
+  praeteritum: unterstützte
+  present: {ich: unterstütze, du: unterstützt, er: unterstützt, wir: unterstützen, ihr: unterstützt, sie: unterstützen}
+  irregular: false
+  governs: akk
+  translations: {en: to support, es: apoyar}
+  notes: Not separable — *ich unterstütze*, *ich habe unterstützt*.
+  examples:
+    - de: Damit unterstützen Sie unseren Verein.
+      en: That way you support our club.
+      es: Así apoya a nuestro club.
+
+# --- Donations -------------------------------------------------------------------------
+- id: verb.sammeln
+  type: verb
+  level: A2
+  infinitive: sammeln
+  auxiliary: haben
+  partizip2: gesammelt
+  praeteritum: sammelte
+  present: {ich: sammle, du: sammelst, er: sammelt, wir: sammeln, ihr: sammelt, sie: sammeln}
+  irregular: false
+  governs: akk
+  translations: {en: "to collect, to raise (money)", es: "recaudar, juntar (dinero)"}
+  examples:
+    - de: Wir sammeln Geld für die Mannschaftsfahrt.
+      en: We're raising money for the team trip.
+      es: Recaudamos dinero para el viaje del equipo.
+
+- id: verb.spenden
+  type: verb
+  level: A2
+  infinitive: spenden
+  auxiliary: haben
+  partizip2: gespendet
+  praeteritum: spendete
+  present: {ich: spende, du: spendest, er: spendet, wir: spenden, ihr: spendet, sie: spenden}
+  irregular: false
+  governs: akk
+  translations: {en: to donate, es: donar}
+  examples:
+    - de: Viele Kunden spenden mehr als zwei Euro.
+      en: Many customers donate more than two euros.
+      es: Muchos clientes donan más de dos euros.
+
+# --- Small talk ------------------------------------------------------------------------
+- id: verb.mitfahren
+  type: verb
+  level: A2
+  infinitive: mitfahren
+  separable_prefix: mit
+  auxiliary: sein
+  partizip2: mitgefahren
+  praeteritum: fuhr mit
+  present: {ich: fahre mit, du: fährst mit, er: fährt mit, wir: fahren mit, ihr: fahrt mit, sie: fahren mit}
+  irregular: true
+  translations: {en: "to come along, to go too (by car, bus …)", es: "ir también, acompañar (en coche, autobús…)"}
+  examples:
+    - de: Ich fahre als Betreuer mit.
+      en: I'm going along as a chaperone.
+      es: Voy de acompañante.
+
+- id: verb.aufpassen
+  type: verb
+  level: A2
+  infinitive: aufpassen
+  separable_prefix: auf
+  auxiliary: haben
+  partizip2: aufgepasst
+  praeteritum: passte auf
+  present: {ich: passe auf, du: passt auf, er: passt auf, wir: passen auf, ihr: passt auf, sie: passen auf}
+  irregular: false
+  governs: auf + akk
+  translations: {en: "to keep an eye on, to look after", es: "vigilar, cuidar de"}
+  examples:
+    - de: Kannst du kurz auf die Dose aufpassen?
+      en: Can you keep an eye on the tin for a moment?
+      es: "¿Puedes vigilar la hucha un momento?"
+
+- id: verb.sich-freuen
+  type: verb
+  level: A2
+  infinitive: sich freuen
+  auxiliary: haben
+  partizip2: gefreut
+  praeteritum: freute sich
+  reflexive: true
+  present: {ich: freue mich, du: freust dich, er: freut sich, wir: freuen uns, ihr: freut euch, sie: freuen sich}
+  irregular: false
+  governs: auf + akk
+  translations: {en: "to look forward to (auf); to be happy about (über)", es: "tener ganas de (auf); alegrarse de (über)"}
+  notes: "*sich freuen **auf*** = something in the future: *Ich freue mich auf Spanien.* — *sich freuen **über*** = something now or past: *Wir freuen uns über jede Spende.*"
+  examples:
+    - de: Die Kinder freuen sich auf Spanien.
+      en: The children are looking forward to Spain.
+      es: Los niños tienen muchas ganas de ir a España.

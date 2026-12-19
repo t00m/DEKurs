@@ -1,0 +1,167 @@
+# Unit a2-waffelverkauf "Waffeln gegen Spende" — nouns
+# Reused: noun.stand, noun.supermarkt, noun.waffel, noun.kunde, noun.kundin,
+# noun.puderzucker, noun.sahne, noun.verein, noun.spende, noun.betrag, noun.spanien,
+# noun.kleingeld, noun.betreuer, noun.strand, noun.turnier, noun.sohn
+
+# --- Setting up the stand --------------------------------------------------------------
+- id: noun.waffeleisen
+  type: noun
+  level: A2
+  lemma: Waffeleisen
+  gender: n
+  plural: Waffeleisen
+  translations: {en: waffle iron, es: gofrera}
+  examples:
+    - de: Das Waffeleisen ist schon heiß.
+      en: The waffle iron is already hot.
+      es: La gofrera ya está caliente.
+
+- id: noun.teig
+  type: noun
+  level: A2
+  lemma: Teig
+  gender: m
+  plural: Teige
+  translations: {en: "batter, dough", es: "masa, mezcla"}
+  notes: "*Der Teig ist alle.* (colloquial) = The batter has run out."
+  examples:
+    - de: Wir brauchen bald mehr Teig.
+      en: We'll need more batter soon.
+      es: Pronto necesitaremos más masa.
+
+- id: noun.steckdose
+  type: noun
+  level: A2
+  lemma: Steckdose
+  gender: f
+  plural: Steckdosen
+  translations: {en: "socket, power outlet", es: enchufe}
+  examples:
+    - de: Gibt es hier eine Steckdose?
+      en: Is there a socket here?
+      es: "¿Hay un enchufe aquí?"
+
+- id: noun.verlaengerungskabel
+  type: noun
+  level: A2
+  lemma: Verlängerungskabel
+  gender: n
+  plural: Verlängerungskabel
+  translations: {en: extension cable, es: alargador}
+  examples:
+    - de: Ich habe ein Verlängerungskabel dabei.
+      en: I've brought an extension cable.
+      es: He traído un alargador.
+
+- id: noun.schild
+  type: noun
+  level: A2
+  lemma: Schild
+  gender: n
+  plural: Schilder
+  translations: {en: sign, es: "cartel, letrero"}
+  notes: "*das Schild* (sign) — not to be confused with *der Schild* (shield)."
+  examples:
+    - de: Das Schild hängt vorne am Tisch.
+      en: The sign hangs at the front of the table.
+      es: El cartel cuelga en la parte delantera de la mesa.
+
+- id: noun.spendendose
+  type: noun
+  level: A2
+  lemma: Spendendose
+  gender: f
+  plural: Spendendosen
+  translations: {en: "donation tin, collection box", es: hucha para donativos}
+  examples:
+    - de: Die Spendendose steht neben dem Waffeleisen.
+      en: The donation tin is next to the waffle iron.
+      es: La hucha está al lado de la gofrera.
+
+- id: noun.schicht
+  type: noun
+  level: A2
+  lemma: Schicht
+  gender: f
+  plural: Schichten
+  translations: {en: shift, es: turno}
+  examples:
+    - de: Meine Schicht beginnt um zehn Uhr.
+      en: My shift starts at ten o'clock.
+      es: Mi turno empieza a las diez.
+
+- id: noun.marktleiter
+  type: noun
+  level: B1
+  lemma: Marktleiter
+  gender: m
+  plural: Marktleiter
+  translations: {en: "store manager (supermarket)", es: "encargado, gerente (del supermercado)"}
+  notes: "Female: *die Marktleiterin*. Ask him or her before you set up a stand in front of the shop."
+  examples:
+    - de: Der Marktleiter hat den Stand erlaubt.
+      en: The store manager has allowed the stand.
+      es: El encargado ha permitido el puesto.
+
+# --- Donations -----------------------------------------------------------------------
+- id: noun.zweck
+  type: noun
+  level: A2
+  lemma: Zweck
+  gender: m
+  plural: Zwecke
+  translations: {en: purpose, es: "fin, propósito"}
+  examples:
+    - de: Das Geld ist für einen guten Zweck.
+      en: The money is for a good cause.
+      es: El dinero es para una buena causa.
+
+- id: noun.unterstuetzung
+  type: noun
+  level: A2
+  lemma: Unterstützung
+  gender: f
+  plural: null
+  translations: {en: support, es: apoyo}
+  examples:
+    - de: Danke für Ihre Unterstützung!
+      en: Thank you for your support!
+      es: "¡Gracias por su apoyo!"
+
+- id: noun.mannschaftsfahrt
+  type: noun
+  level: A2
+  lemma: Mannschaftsfahrt
+  gender: f
+  plural: Mannschaftsfahrten
+  translations: {en: team trip, es: viaje del equipo}
+  examples:
+    - de: Die Mannschaftsfahrt geht nach Spanien.
+      en: The team trip is to Spain.
+      es: El viaje del equipo es a España.
+
+# --- Small talk ------------------------------------------------------------------------
+- id: noun.pause
+  type: noun
+  level: A1
+  lemma: Pause
+  gender: f
+  plural: Pausen
+  translations: {en: break, es: "descanso, pausa"}
+  notes: "*Pause machen* = to take a break (no article)."
+  examples:
+    - de: Ich mache jetzt kurz Pause.
+      en: I'm taking a short break now.
+      es: Ahora hago un pequeño descanso.
+
+- id: noun.jugendherberge
+  type: noun
+  level: A2
+  lemma: Jugendherberge
+  gender: f
+  plural: Jugendherbergen
+  translations: {en: youth hostel, es: albergue juvenil}
+  examples:
+    - de: Die Kinder schlafen in einer Jugendherberge.
+      en: The children sleep in a youth hostel.
+      es: Los niños duermen en un albergue juvenil.
