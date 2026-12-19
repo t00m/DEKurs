@@ -1,0 +1,136 @@
+id: a2-waffelverkauf
+level: A2
+order: 60   # position within the level (10, 20, 30 …)
+title: {de: "Waffeln gegen Spende: Verkaufen und Smalltalk", en: "Waffles for a donation: selling and small talk", es: "Gofres a cambio de un donativo: vender y charlar"}
+lessons:
+  - id: a2-waffelverkauf-l1
+    title: {de: Wir bauen den Stand auf, en: Setting up the stand, es: Montamos el puesto}
+    items:
+      - noun.stand
+      - noun.supermarkt
+      - noun.waffel
+      - noun.waffeleisen
+      - noun.teig
+      - noun.steckdose
+      - noun.verlaengerungskabel
+      - noun.schild
+      - noun.spendendose
+      - noun.schicht
+      - noun.marktleiter
+      - verb.aufbauen
+      - verb.abbauen
+      - verb.abloesen
+      - verb.uebernehmen
+      - verb.mitbringen
+      - verb.helfen
+      - word.ich-bin-der-papa-von
+      - word.ich-bin-die-mama-von
+      - word.freut-mich
+      - word.sag-ruhig-du
+      - word.kannst-du-kurz-uebernehmen
+      - word.da-hinten
+      - text.a2-waffelverkauf-aufbau
+      - exercise.a2-waffelverkauf-cloze-1
+      - exercise.a2-waffelverkauf-cloze-2
+      - exercise.a2-waffelverkauf-cloze-3
+      - exercise.a2-waffelverkauf-cloze-4
+      - exercise.a2-waffelverkauf-choice-1
+      - exercise.a2-waffelverkauf-write-1
+
+  - id: a2-waffelverkauf-l2
+    title: {de: Kunden ansprechen, en: Approaching customers, es: Dirigirse a los clientes}
+    items:
+      - noun.kunde
+      - noun.kundin
+      - noun.puderzucker
+      - noun.sahne
+      - noun.verein
+      - verb.ansprechen
+      - verb.anbieten
+      - verb.probieren
+      - verb.unterstuetzen
+      - word.frische-waffeln
+      - word.selbst-gebacken
+      - word.nein-danke-heute-nicht
+      - word.vielleicht-nachher
+      - word.kein-problem
+      - word.einen-schoenen-tag-noch
+      - word.vorsicht-heiss
+      - word.lecker
+      - grammar.hoefliche-bitten
+      - text.a2-waffelverkauf-ansprechen
+      - exercise.a2-waffelverkauf-cloze-5
+      - exercise.a2-waffelverkauf-cloze-6
+      - exercise.a2-waffelverkauf-cloze-7
+      - exercise.a2-waffelverkauf-choice-2
+      - exercise.a2-waffelverkauf-choice-3
+      - exercise.a2-waffelverkauf-write-2
+
+  - id: a2-waffelverkauf-l3
+    title: {de: "Zahlen, was man möchte", en: Pay what you want, es: Pagar lo que uno quiera}
+    items:
+      - noun.spende
+      - noun.betrag
+      - noun.zweck
+      - noun.unterstuetzung
+      - noun.mannschaftsfahrt
+      - noun.spanien
+      - noun.kleingeld
+      - verb.sammeln
+      - verb.spenden
+      - verb.zahlen
+      - verb.werfen
+      - word.auf-spendenbasis
+      - word.es-gibt-keinen-festen-preis
+      - word.zahlen-sie-was-sie-moechten
+      - word.jeder-betrag-hilft
+      - word.fuer-einen-guten-zweck
+      - word.grosszuegig
+      - word.vielen-dank-fuer-ihre-unterstuetzung
+      - word.freiwillig
+      - word.bar
+      - grammar.um-zu-und-damit
+      - text.a2-waffelverkauf-spende
+      - exercise.a2-waffelverkauf-cloze-8
+      - exercise.a2-waffelverkauf-cloze-9
+      - exercise.a2-waffelverkauf-cloze-10
+      - exercise.a2-waffelverkauf-cloze-11
+      - exercise.a2-waffelverkauf-choice-4
+      - exercise.a2-waffelverkauf-choice-5
+      - exercise.a2-waffelverkauf-write-3
+      - exercise.a2-waffelverkauf-write-4
+
+  - id: a2-waffelverkauf-l4
+    title: {de: Smalltalk mit anderen Eltern, en: Small talk with other parents, es: Charla con otros padres}
+    items:
+      - noun.pause
+      - noun.jugendherberge
+      - noun.betreuer
+      - noun.strand
+      - noun.turnier
+      - noun.sohn
+      - verb.mitfahren
+      - verb.aufpassen
+      - verb.sich-freuen
+      - word.wie-laeufts
+      - word.hier-ist-viel-los
+      - word.ruhig
+      - word.wie-viel-ist-schon-drin
+      - word.bis-spaeter
+      - word.ungefaehr
+      - word.ich-bin-dabei
+      - word.aufgeregt
+      - word.klar
+      - grammar.du-oder-sie
+      - text.a2-waffelverkauf-smalltalk
+      - exercise.a2-waffelverkauf-cloze-12
+      - exercise.a2-waffelverkauf-cloze-13
+      - exercise.a2-waffelverkauf-cloze-14
+      - exercise.a2-waffelverkauf-choice-6
+      - exercise.a2-waffelverkauf-choice-7
+      - exercise.a2-waffelverkauf-write-5
+
+  - id: a2-waffelverkauf-l5
+    title: {de: Alles auf einen Blick, en: Everything at a glance, es: Todo de un vistazo}
+    items:
+      - text.a2-waffelverkauf-spickzettel

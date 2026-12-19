@@ -1,0 +1,169 @@
+# Unit a2-waffelverkauf "Waffeln gegen Spende" — other words and phrases
+# Reused: word.freut-mich, word.sag-ruhig-du, word.da-hinten, word.selbst-gebacken,
+# word.kein-problem, word.einen-schoenen-tag-noch, word.vorsicht-heiss, word.lecker,
+# word.freiwillig, word.bar, word.ungefaehr, word.ich-bin-dabei, word.aufgeregt, word.klar
+
+# --- Meeting the other parents ---------------------------------------------------------
+- id: word.ich-bin-der-papa-von
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Ich bin der Papa von …
+  translations: {en: "I'm …'s dad.", es: "Soy el padre de …"}
+  notes: "Among parents at school or the club, people introduce themselves through their child: *Ich bin der Papa von Leon.* More formal: *der Vater von …*"
+  examples:
+    - de: Hallo, ich bin der Papa von Leon.
+      en: Hello, I'm Leon's dad.
+      es: Hola, soy el padre de Leon.
+
+- id: word.ich-bin-die-mama-von
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Ich bin die Mama von …
+  translations: {en: "I'm …'s mum.", es: "Soy la madre de …"}
+  examples:
+    - de: Freut mich, ich bin die Mama von Mia.
+      en: Nice to meet you, I'm Mia's mum.
+      es: Encantada, soy la madre de Mia.
+
+- id: word.kannst-du-kurz-uebernehmen
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Kannst du kurz übernehmen?
+  translations: {en: "Can you take over for a moment?", es: "¿Puedes encargarte un momento?"}
+  notes: "Answer: *Klar, mach ruhig!* (Sure, go ahead!)"
+
+# --- Approaching customers -------------------------------------------------------------
+- id: word.frische-waffeln
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Frische Waffeln!
+  translations: {en: "Fresh waffles!", es: "¡Gofres recién hechos!"}
+  notes: "Short calls work best: *Frische Waffeln! Selbst gebacken!*"
+
+- id: word.nein-danke-heute-nicht
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Nein danke, heute nicht.
+  translations: {en: "No thanks, not today.", es: "No, gracias, hoy no."}
+  notes: "A polite no. Answer it with a smile: *Kein Problem, einen schönen Tag noch!*"
+
+- id: word.vielleicht-nachher
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Vielleicht nachher.
+  translations: {en: "Maybe later.", es: "Quizá luego."}
+  notes: "Customers often say it on the way in. Answer: *Gern! Wir sind bis vier Uhr hier.*"
+
+# --- Pay what you want -----------------------------------------------------------------
+- id: word.auf-spendenbasis
+  type: word
+  pos: phrase
+  level: B1
+  lemma: auf Spendenbasis
+  translations: {en: "for a donation, pay what you want", es: "a cambio de un donativo, la voluntad"}
+  examples:
+    - de: Wir verkaufen die Waffeln auf Spendenbasis.
+      en: We sell the waffles for a donation.
+      es: Vendemos los gofres a cambio de un donativo.
+
+- id: word.es-gibt-keinen-festen-preis
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Es gibt keinen festen Preis.
+  translations: {en: "There's no fixed price.", es: "No hay precio fijo."}
+
+- id: word.zahlen-sie-was-sie-moechten
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Zahlen Sie, was Sie möchten.
+  translations: {en: "Pay what you like.", es: "Pague lo que quiera."}
+  notes: "To other parents or children: *Zahl, was du möchtest.* A nice alternative: *Jeder gibt, was er möchte.*"
+
+- id: word.jeder-betrag-hilft
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Jeder Betrag hilft.
+  translations: {en: "Every amount helps.", es: "Cualquier cantidad ayuda."}
+
+- id: word.fuer-einen-guten-zweck
+  type: word
+  pos: phrase
+  level: A2
+  lemma: für einen guten Zweck
+  translations: {en: for a good cause, es: para una buena causa}
+  examples:
+    - de: Die Waffeln sind für einen guten Zweck.
+      en: The waffles are for a good cause.
+      es: Los gofres son para una buena causa.
+
+- id: word.grosszuegig
+  type: word
+  pos: adjective
+  level: A2
+  lemma: großzügig
+  comparison: {comparative: großzügiger, superlative: am großzügigsten}
+  translations: {en: generous, es: generoso}
+  examples:
+    - de: Das ist sehr großzügig von Ihnen!
+      en: That's very generous of you!
+      es: "¡Es muy generoso por su parte!"
+
+- id: word.vielen-dank-fuer-ihre-unterstuetzung
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Vielen Dank für Ihre Unterstützung!
+  translations: {en: "Thank you very much for your support!", es: "¡Muchas gracias por su apoyo!"}
+
+# --- Small talk ------------------------------------------------------------------------
+- id: word.wie-laeufts
+  type: word
+  pos: phrase
+  level: A2
+  lemma: "Wie läuft's?"
+  translations: {en: "How's it going?", es: "¿Qué tal va?"}
+  notes: "*läuft's* = *läuft es*. Answers: *Gut!* — *Super, es läuft!* — *Geht so.*"
+
+- id: word.hier-ist-viel-los
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Hier ist viel los.
+  translations: {en: "It's busy here.", es: "Aquí hay mucho movimiento."}
+  notes: "The opposite: *Hier ist nichts los.* (Nothing's happening here.) — Question: *Was ist los?* (What's the matter?)"
+
+- id: word.ruhig
+  type: word
+  pos: adjective
+  level: A2
+  lemma: ruhig
+  comparison: {comparative: ruhiger, superlative: am ruhigsten}
+  translations: {en: "quiet, calm", es: "tranquilo"}
+  examples:
+    - de: Am Morgen war es noch ruhig.
+      en: In the morning it was still quiet.
+      es: Por la mañana todavía estaba tranquilo.
+
+- id: word.wie-viel-ist-schon-drin
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Wie viel ist schon drin?
+  translations: {en: "How much is in there already?", es: "¿Cuánto hay ya dentro?"}
+  notes: "*drin* = *darin* (in it), here: in the donation tin."
+
+- id: word.bis-spaeter
+  type: word
+  pos: phrase
+  level: A1
+  lemma: Bis später!
+  translations: {en: "See you later!", es: "¡Hasta luego!"}
