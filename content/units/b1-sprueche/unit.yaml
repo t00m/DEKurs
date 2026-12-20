@@ -1,0 +1,89 @@
+id: b1-sprueche
+level: B1
+order: 40   # position within the level (10, 20, 30 …)
+title: {de: "Sprüche an Häusern und Vereinen", en: "Sayings on buildings and clubs", es: "Lemas en edificios y asociaciones"}
+lessons:
+  - id: b1-sprueche-l1
+    title: {de: Am Feuerwehrhaus, en: At the fire station, es: En el parque de bomberos}
+    items:
+      - noun.feuerwehr
+      - noun.feuerwehrhaus
+      - noun.gott
+      - noun.ehre
+      - noun.wehr
+      - noun.naechste
+      - noun.brand
+      - noun.schutzpatron
+      - noun.sankt-florian-prinzip
+      - verb.schuetzen
+      - verb.loeschen
+      - verb.verschonen
+      - verb.anzuenden
+      - word.gott-zur-ehr-dem-naechsten-zur-wehr
+      - word.heiliger-sankt-florian
+      - grammar.zu-dativ-zweck
+      - text.b1-sprueche-am-feuerwehrhaus
+      - exercise.b1-sprueche-cloze-1
+      - exercise.b1-sprueche-cloze-2
+      - exercise.b1-sprueche-cloze-3
+      - exercise.b1-sprueche-cloze-4
+      - exercise.b1-sprueche-choice-1
+      - exercise.b1-sprueche-write-1
+
+  - id: b1-sprueche-l2
+    title: {de: Am Fachwerkhaus, en: At the half-timbered house, es: En la casa de entramado}
+    items:
+      - noun.fachwerkhaus
+      - noun.balken
+      - noun.inschrift
+      - noun.spruch
+      - noun.strasse
+      - verb.bauen
+      - verb.reden
+      - verb.lassen
+      - verb.bedeuten
+      - word.wer-will-bauen-an-die-strassen
+      - grammar.lassen-mit-infinitiv
+      - grammar.alte-formen-in-spruechen
+      - text.b1-sprueche-am-fachwerkhaus
+      - exercise.b1-sprueche-cloze-5
+      - exercise.b1-sprueche-cloze-6
+      - exercise.b1-sprueche-cloze-7
+      - exercise.b1-sprueche-cloze-8
+      - exercise.b1-sprueche-choice-2
+      - exercise.b1-sprueche-write-2
+
+  - id: b1-sprueche-l3
+    title: {de: Vereine und ihre Mottos, en: Clubs and their mottos, es: Las asociaciones y sus lemas}
+    items:
+      - noun.verein
+      - noun.turnverein
+      - noun.schuetzenfest
+      - noun.motto
+      - noun.fahne
+      - noun.bergwerk
+      - noun.bergmann
+      - noun.glueck
+      - noun.glaube
+      - noun.sitte
+      - noun.heimat
+      - word.frisch
+      - word.frei
+      - word.fromm
+      - word.froehlich
+      - word.glueck-auf
+      - word.frisch-fromm-froehlich-frei
+      - word.glaube-sitte-heimat
+      - text.b1-sprueche-vereine
+      - exercise.b1-sprueche-cloze-9
+      - exercise.b1-sprueche-cloze-10
+      - exercise.b1-sprueche-cloze-11
+      - exercise.b1-sprueche-choice-3
+      - exercise.b1-sprueche-choice-4
+
+  - id: b1-sprueche-l4
+    title: {de: Alles auf einen Blick, en: Everything at a glance, es: Todo de un vistazo}
+    items:
+      - text.b1-sprueche-spickzettel
+      - exercise.b1-sprueche-choice-5
+      - exercise.b1-sprueche-write-3

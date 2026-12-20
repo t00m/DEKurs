@@ -1,0 +1,307 @@
+# Unit b1-sprueche "Sprüche an Häusern und Vereinen" — nouns
+
+# --- Lesson 1: Am Feuerwehrhaus ---------------------------------------------------
+- id: noun.feuerwehr
+  type: noun
+  level: A2
+  lemma: Feuerwehr
+  gender: f
+  plural: Feuerwehren
+  translations: {en: "fire brigade, fire department", es: bomberos}
+  notes: "*Die Freiwillige Feuerwehr* is the volunteer fire brigade of a village or small town."
+  examples:
+    - de: Die Feuerwehr löscht den Brand.
+      en: The fire brigade puts out the fire.
+      es: Los bomberos apagan el incendio.
+
+- id: noun.feuerwehrhaus
+  type: noun
+  level: B1
+  lemma: Feuerwehrhaus
+  gender: n
+  plural: Feuerwehrhäuser
+  translations: {en: fire station, es: parque de bomberos}
+  examples:
+    - de: Das Feuerwehrhaus steht neben der Kirche.
+      en: The fire station is next to the church.
+      es: El parque de bomberos está al lado de la iglesia.
+
+- id: noun.gott
+  type: noun
+  level: A2
+  lemma: Gott
+  gender: m
+  plural: Götter
+  translations: {en: God, es: Dios}
+  examples:
+    - de: Meine Oma sagt oft „Grüß Gott“.
+      en: My grandma often says "Grüß Gott".
+      es: Mi abuela dice a menudo «Grüß Gott».
+
+- id: noun.ehre
+  type: noun
+  level: B1
+  lemma: Ehre
+  gender: f
+  plural: Ehren
+  translations: {en: "honour, glory", es: "honor, gloria"}
+  notes: "In old sayings it is often shortened to *Ehr*: *Gott zur Ehr*."
+  examples:
+    - de: Es ist mir eine große Ehre.
+      en: It is a great honour for me.
+      es: Es un gran honor para mí.
+
+- id: noun.wehr
+  type: noun
+  level: B1
+  lemma: Wehr
+  gender: f
+  plural: Wehren
+  translations: {en: "defence, protection; short for fire brigade", es: "defensa, protección; abreviatura de bomberos"}
+  notes: "*Sich zur Wehr setzen* means to defend yourself. In villages *die Wehr* is also short for *die Feuerwehr*. Do not mix it up with *das Wehr* (a weir in a river)."
+  examples:
+    - de: Die Wehr hat heute Abend eine Übung.
+      en: The fire brigade has a drill this evening.
+      es: Los bomberos tienen un simulacro esta tarde.
+
+- id: noun.naechste
+  type: noun
+  level: B1
+  lemma: Nächste
+  gender: m
+  plural: Nächsten
+  translations: {en: "neighbour, fellow man (in the biblical sense)", es: prójimo}
+  notes: "A noun made from the adjective *nächst-*, so it is declined like an adjective. In everyday German *der Nächste, bitte!* simply means \"next, please!\"."
+  declension:
+    nom: {sg: der Nächste, pl: die Nächsten}
+    akk: {sg: den Nächsten, pl: die Nächsten}
+    dat: {sg: dem Nächsten, pl: den Nächsten}
+    gen: {sg: des Nächsten, pl: der Nächsten}
+  examples:
+    - de: Liebe deinen Nächsten wie dich selbst.
+      en: Love your neighbour as yourself.
+      es: Ama a tu prójimo como a ti mismo.
+
+- id: noun.brand
+  type: noun
+  level: B1
+  lemma: Brand
+  gender: m
+  plural: Brände
+  translations: {en: "fire (that burns a building or a forest)", es: incendio}
+  notes: "*Das Feuer* is any fire; *der Brand* is a fire that causes damage."
+  examples:
+    - de: Der Brand war schnell gelöscht.
+      en: The fire was quickly put out.
+      es: El incendio se apagó rápidamente.
+
+- id: noun.schutzpatron
+  type: noun
+  level: B1
+  lemma: Schutzpatron
+  gender: m
+  plural: Schutzpatrone
+  translations: {en: patron saint, es: santo patrón}
+  examples:
+    - de: Der heilige Florian ist der Schutzpatron der Feuerwehr.
+      en: Saint Florian is the patron saint of the fire brigade.
+      es: San Florián es el santo patrón de los bomberos.
+
+- id: noun.sankt-florian-prinzip
+  type: noun
+  level: B1
+  lemma: Sankt-Florian-Prinzip
+  gender: n
+  plural: null
+  translations: {en: "the Saint Florian principle (not in my backyard)", es: "el principio de San Florián (sí, pero no en mi casa)"}
+  notes: "From the ironic prayer *Heiliger Sankt Florian, verschon mein Haus, zünd andre an!*: a problem is fine as long as it lands on somebody else."
+  examples:
+    - de: Das ist doch das Sankt-Florian-Prinzip!
+      en: That's just the Saint Florian principle!
+      es: ¡Eso es el principio de San Florián!
+
+# --- Lesson 2: Am Fachwerkhaus -----------------------------------------------------
+- id: noun.fachwerkhaus
+  type: noun
+  level: B1
+  lemma: Fachwerkhaus
+  gender: n
+  plural: Fachwerkhäuser
+  translations: {en: half-timbered house, es: casa de entramado de madera}
+  examples:
+    - de: Das Fachwerkhaus ist über dreihundert Jahre alt.
+      en: The half-timbered house is over three hundred years old.
+      es: La casa de entramado tiene más de trescientos años.
+
+- id: noun.balken
+  type: noun
+  level: B1
+  lemma: Balken
+  gender: m
+  plural: Balken
+  translations: {en: beam (of wood), es: viga}
+  examples:
+    - de: Der Spruch steht auf dem Balken.
+      en: The saying is written on the beam.
+      es: El lema está escrito en la viga.
+
+- id: noun.inschrift
+  type: noun
+  level: B1
+  lemma: Inschrift
+  gender: f
+  plural: Inschriften
+  translations: {en: inscription, es: inscripción}
+  examples:
+    - de: Über der Tür steht eine alte Inschrift.
+      en: There is an old inscription above the door.
+      es: Sobre la puerta hay una inscripción antigua.
+
+- id: noun.spruch
+  type: noun
+  level: B1
+  lemma: Spruch
+  gender: m
+  plural: Sprüche
+  translations: {en: "saying, motto", es: "dicho, lema"}
+  examples:
+    - de: Mein Opa kennt viele alte Sprüche.
+      en: My grandpa knows lots of old sayings.
+      es: Mi abuelo conoce muchos dichos antiguos.
+
+- id: noun.strasse
+  type: noun
+  level: A1
+  lemma: Straße
+  gender: f
+  plural: Straßen
+  translations: {en: "street, road", es: calle}
+  examples:
+    - de: Das Haus steht direkt an der Straße.
+      en: The house is right on the street.
+      es: La casa está justo junto a la calle.
+
+# --- Lesson 3: Vereine und ihre Mottos -----------------------------------------------
+- id: noun.turnverein
+  type: noun
+  level: B1
+  lemma: Turnverein
+  gender: m
+  plural: Turnvereine
+  translations: {en: gymnastics club, es: club de gimnasia}
+  examples:
+    - de: Meine Tochter turnt im Turnverein.
+      en: My daughter does gymnastics at the gymnastics club.
+      es: Mi hija hace gimnasia en el club de gimnasia.
+
+- id: noun.schuetzenfest
+  type: noun
+  level: B1
+  lemma: Schützenfest
+  gender: n
+  plural: Schützenfeste
+  translations: {en: marksmen's festival, es: fiesta de los tiradores}
+  notes: "A village festival of the marksmen's club (*Schützenverein*), with a parade, music and a shooting contest for the title of *Schützenkönig*."
+  examples:
+    - de: Im Juli feiert das Dorf das Schützenfest.
+      en: In July the village celebrates the marksmen's festival.
+      es: En julio el pueblo celebra la fiesta de los tiradores.
+
+- id: noun.motto
+  type: noun
+  level: B1
+  lemma: Motto
+  gender: n
+  plural: Mottos
+  translations: {en: motto, es: lema}
+  examples:
+    - de: Jeder Verein hat sein eigenes Motto.
+      en: Every club has its own motto.
+      es: Cada asociación tiene su propio lema.
+
+- id: noun.fahne
+  type: noun
+  level: A2
+  lemma: Fahne
+  gender: f
+  plural: Fahnen
+  translations: {en: "flag, banner", es: "bandera, estandarte"}
+  examples:
+    - de: Auf der Fahne steht das Motto.
+      en: The motto is written on the banner.
+      es: El lema está escrito en el estandarte.
+
+- id: noun.bergwerk
+  type: noun
+  level: B1
+  lemma: Bergwerk
+  gender: n
+  plural: Bergwerke
+  translations: {en: mine, es: mina}
+  examples:
+    - de: Das letzte Bergwerk ist schon lange geschlossen.
+      en: The last mine closed a long time ago.
+      es: La última mina cerró hace mucho tiempo.
+
+- id: noun.bergmann
+  type: noun
+  level: B1
+  lemma: Bergmann
+  gender: m
+  plural: Bergleute
+  translations: {en: miner, es: minero}
+  notes: "The usual plural is *Bergleute*; *Bergmänner* also exists but is rare."
+  examples:
+    - de: Mein Uropa war Bergmann im Saarland.
+      en: My great-grandfather was a miner in the Saarland.
+      es: Mi bisabuelo fue minero en el Sarre.
+
+- id: noun.glueck
+  type: noun
+  level: A2
+  lemma: Glück
+  gender: n
+  plural: null
+  translations: {en: "luck, happiness", es: "suerte, felicidad"}
+  examples:
+    - de: Wir hatten großes Glück mit dem Wetter.
+      en: We were very lucky with the weather.
+      es: Tuvimos mucha suerte con el tiempo.
+
+- id: noun.glaube
+  type: noun
+  level: B1
+  lemma: Glaube
+  gender: m
+  plural: null
+  translations: {en: "faith, belief", es: "fe, creencia"}
+  notes: "Irregular in the genitive: *der Glaube, den Glauben, dem Glauben, des Glaubens*."
+  examples:
+    - de: Der Glaube ist ihr sehr wichtig.
+      en: Her faith is very important to her.
+      es: La fe es muy importante para ella.
+
+- id: noun.sitte
+  type: noun
+  level: B1
+  lemma: Sitte
+  gender: f
+  plural: Sitten
+  translations: {en: "custom, tradition", es: "costumbre, tradición"}
+  examples:
+    - de: Das ist bei uns eine alte Sitte.
+      en: That is an old custom here.
+      es: Aquí es una costumbre antigua.
+
+- id: noun.heimat
+  type: noun
+  level: B1
+  lemma: Heimat
+  gender: f
+  plural: null
+  translations: {en: "home, homeland (the place where you feel you belong)", es: "patria chica, tierra natal"}
+  notes: "*Heimat* has no exact English word: it is the place, region or country you feel you belong to. The plural *Heimaten* exists but is rare."
+  examples:
+    - de: Die Eifel ist jetzt meine zweite Heimat.
+      en: The Eifel is now my second home.
+      es: El Eifel es ahora mi segunda tierra.

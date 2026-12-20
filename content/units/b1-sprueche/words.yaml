@@ -1,0 +1,76 @@
+# Unit b1-sprueche "Sprüche an Häusern und Vereinen" — other words and phrases
+
+# --- Lesson 1: Am Feuerwehrhaus ---------------------------------------------------
+- id: word.gott-zur-ehr-dem-naechsten-zur-wehr
+  type: word
+  pos: phrase
+  level: B1
+  lemma: Gott zur Ehr, dem Nächsten zur Wehr.
+  translations: {en: "To God for glory, to our neighbour for protection.", es: "Para honra de Dios, para defensa del prójimo."}
+  notes: "The traditional motto of German fire brigades, written on fire stations and their flags. *Ehr* is an old short form of *Ehre*, cut to rhyme with *Wehr*."
+
+- id: word.heiliger-sankt-florian
+  type: word
+  pos: phrase
+  level: B1
+  lemma: Heiliger Sankt Florian, verschon mein Haus, zünd andre an!
+  translations: {en: "Holy Saint Florian, spare my house, set the others on fire!", es: "¡San Florián bendito, salva mi casa y quema las de los demás!"}
+  notes: "An old ironic prayer to the patron saint of firefighters. It makes fun of selfish people and gave us the *Sankt-Florian-Prinzip*."
+
+# --- Lesson 2: Am Fachwerkhaus -----------------------------------------------------
+- id: word.wer-will-bauen-an-die-strassen
+  type: word
+  pos: phrase
+  level: B1
+  lemma: Wer will bauen an die Straßen, muss die Leute reden lassen.
+  translations: {en: "Whoever builds by the road has to let people talk.", es: "Quien construye junto a la calle tiene que dejar que la gente hable."}
+  notes: "One of the most common inscriptions on half-timbered houses. Modern word order: *Wer an der Straße bauen will, muss die Leute reden lassen.*"
+
+# --- Lesson 3: Vereine und ihre Mottos -----------------------------------------------
+- id: word.fromm
+  type: word
+  pos: adjective
+  level: B1
+  lemma: fromm
+  translations: {en: "pious, devout", es: "piadoso, devoto"}
+  notes: "Both comparative forms are correct: *frommer* and *frömmer*."
+  examples:
+    - de: Meine Oma ist sehr fromm.
+      en: My grandma is very devout.
+      es: Mi abuela es muy devota.
+
+- id: word.froehlich
+  type: word
+  pos: adjective
+  level: A2
+  lemma: fröhlich
+  translations: {en: "cheerful, merry", es: alegre}
+  comparison: {comparative: fröhlicher, superlative: am fröhlichsten}
+  examples:
+    - de: Die Kinder singen ein fröhliches Lied.
+      en: The children are singing a cheerful song.
+      es: Los niños cantan una canción alegre.
+
+- id: word.glueck-auf
+  type: word
+  pos: phrase
+  level: A2
+  lemma: Glück auf!
+  translations: {en: "Good luck! (the miners' greeting)", es: "¡Suerte! (el saludo de los mineros)"}
+  notes: "The greeting of miners: it wishes that the vein opens up (*auf*) and that the miner comes back up safely. The answer is the same: *Glück auf!*"
+
+- id: word.frisch-fromm-froehlich-frei
+  type: word
+  pos: phrase
+  level: B1
+  lemma: Frisch, fromm, fröhlich, frei.
+  translations: {en: "Fresh, pious, cheerful, free. (motto of gymnastics clubs)", es: "Fresco, piadoso, alegre, libre. (lema de los clubes de gimnasia)"}
+  notes: "The motto of German gymnastics clubs, from Friedrich Ludwig Jahn in the 19th century. The four F's are often drawn as a cross, the *Turnerkreuz*."
+
+- id: word.glaube-sitte-heimat
+  type: word
+  pos: phrase
+  level: B1
+  lemma: Glaube, Sitte, Heimat.
+  translations: {en: "Faith, custom, homeland. (motto of the marksmen's brotherhoods)", es: "Fe, costumbre, tierra. (lema de las cofradías de tiradores)"}
+  notes: "The motto of the historic marksmen's brotherhoods (*Schützenbruderschaften*), common in the Rhineland and Westphalia."
