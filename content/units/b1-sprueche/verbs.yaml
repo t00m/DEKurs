@@ -1,0 +1,133 @@
+# Unit b1-sprueche "Sprüche an Häusern und Vereinen" — verbs
+
+# --- Lesson 1 ------------------------------------------------------------------------
+- id: verb.schuetzen
+  type: verb
+  level: B1
+  infinitive: schützen
+  auxiliary: haben
+  partizip2: geschützt
+  praeteritum: schützte
+  present: {ich: schütze, du: schützt, er: schützt, wir: schützen, ihr: schützt, sie: schützen}
+  irregular: false
+  governs: akk
+  translations: {en: to protect, es: proteger}
+  examples:
+    - de: Die Feuerwehr schützt die Menschen im Dorf.
+      en: The fire brigade protects the people in the village.
+      es: Los bomberos protegen a la gente del pueblo.
+
+- id: verb.loeschen
+  type: verb
+  level: B1
+  infinitive: löschen
+  auxiliary: haben
+  partizip2: gelöscht
+  praeteritum: löschte
+  present: {ich: lösche, du: löschst, er: löscht, wir: löschen, ihr: löscht, sie: löschen}
+  irregular: false
+  governs: akk
+  translations: {en: "to put out (a fire); to delete", es: "apagar (un fuego); borrar"}
+  examples:
+    - de: Die Feuerwehrleute löschen das Feuer.
+      en: The firefighters put out the fire.
+      es: Los bomberos apagan el fuego.
+
+- id: verb.verschonen
+  type: verb
+  level: B2
+  infinitive: verschonen
+  auxiliary: haben
+  partizip2: verschont
+  praeteritum: verschonte
+  present: {ich: verschone, du: verschonst, er: verschont, wir: verschonen, ihr: verschont, sie: verschonen}
+  irregular: false
+  governs: akk
+  translations: {en: to spare, es: librar}
+  notes: "In the old saying the imperative is shortened: *verschon mein Haus* instead of *verschone mein Haus*."
+  examples:
+    - de: Das Gewitter hat unser Dorf verschont.
+      en: The storm spared our village.
+      es: La tormenta libró a nuestro pueblo.
+
+- id: verb.anzuenden
+  type: verb
+  level: B1
+  infinitive: anzünden
+  separable_prefix: an
+  auxiliary: haben
+  partizip2: angezündet
+  praeteritum: zündete an
+  present: {ich: zünde an, du: zündest an, er: zündet an, wir: zünden an, ihr: zündet an, sie: zünden an}
+  irregular: false
+  governs: akk
+  translations: {en: "to light, to set on fire", es: "encender, prender fuego"}
+  examples:
+    - de: Wir zünden die Kerzen an.
+      en: We light the candles.
+      es: Encendemos las velas.
+
+# --- Lesson 2 ------------------------------------------------------------------------
+- id: verb.bauen
+  type: verb
+  level: A2
+  infinitive: bauen
+  auxiliary: haben
+  partizip2: gebaut
+  praeteritum: baute
+  present: {ich: baue, du: baust, er: baut, wir: bauen, ihr: baut, sie: bauen}
+  irregular: false
+  governs: akk
+  translations: {en: to build, es: construir}
+  examples:
+    - de: Unsere Nachbarn bauen ein neues Haus.
+      en: Our neighbours are building a new house.
+      es: Nuestros vecinos construyen una casa nueva.
+
+- id: verb.reden
+  type: verb
+  level: A2
+  infinitive: reden
+  auxiliary: haben
+  partizip2: geredet
+  praeteritum: redete
+  present: {ich: rede, du: redest, er: redet, wir: reden, ihr: redet, sie: reden}
+  irregular: false
+  governs: über + akk
+  translations: {en: "to talk, to speak", es: hablar}
+  examples:
+    - de: Die Leute reden über das neue Haus.
+      en: People are talking about the new house.
+      es: La gente habla de la casa nueva.
+
+- id: verb.lassen
+  type: verb
+  level: A2
+  infinitive: lassen
+  auxiliary: haben
+  partizip2: gelassen
+  praeteritum: ließ
+  present: {ich: lasse, du: lässt, er: lässt, wir: lassen, ihr: lasst, sie: lassen}
+  irregular: true
+  governs: akk
+  translations: {en: "to let, to leave; to have something done", es: "dejar; mandar hacer algo"}
+  notes: "With another infinitive, the Perfekt uses *lassen* instead of *gelassen*: *Ich habe das Auto reparieren lassen.*"
+  examples:
+    - de: Wir lassen die Leute einfach reden.
+      en: We just let people talk.
+      es: Simplemente dejamos hablar a la gente.
+
+- id: verb.bedeuten
+  type: verb
+  level: A2
+  infinitive: bedeuten
+  auxiliary: haben
+  partizip2: bedeutet
+  praeteritum: bedeutete
+  present: {ich: bedeute, du: bedeutest, er: bedeutet, wir: bedeuten, ihr: bedeutet, sie: bedeuten}
+  irregular: false
+  translations: {en: to mean, es: significar}
+  examples:
+    - de: Was bedeutet dieser Spruch?
+      en: What does this saying mean?
+      es: ¿Qué significa este dicho?
