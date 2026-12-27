@@ -29,6 +29,7 @@ glossary:
   - verb.bekommen
   - word.per-e-mail
   - noun.e-mail
+  - verb.melden
 translations:
   en: |
     **Mr Becker:** Who informs our electricity supplier about the new heating system — you or us?
