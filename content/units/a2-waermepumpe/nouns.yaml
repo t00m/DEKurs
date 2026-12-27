@@ -309,3 +309,145 @@
     - de: Bitte schicken Sie uns die Absprachen per E-Mail.
       en: Please send us what we agreed by email.
       es: "Mándennos por correo lo que hemos acordado, por favor."
+
+# --- Lesson 6: Eine Störung melden ------------------------------------------------
+# Reused: noun.notfall, noun.wasser, noun.feuerwehr
+- id: noun.stoerung
+  type: noun
+  level: B1
+  lemma: Störung
+  gender: f
+  plural: Störungen
+  translations: {en: "fault, malfunction, disruption", es: "avería, fallo"}
+  notes: "*eine Störung melden* = to report a fault. In other contexts also *disturbance*: *Entschuldigen Sie die Störung.*"
+  examples:
+    - de: "Ich möchte eine Störung melden."
+      en: "I'd like to report a fault."
+      es: "Quiero comunicar una avería."
+
+- id: noun.anlage
+  type: noun
+  level: B1
+  lemma: Anlage
+  gender: f
+  plural: Anlagen
+  translations: {en: "system, installation; attachment (in an email)", es: "instalación, equipo; archivo adjunto"}
+  notes: "Technicians often say *die Anlage* for the whole heating system. In an email, *in der Anlage* means *attached*."
+  examples:
+    - de: "Die Anlage zeigt einen Fehler an."
+      en: "The system is showing an error."
+      es: "El equipo muestra un error."
+
+- id: noun.heizkoerper
+  type: noun
+  level: A2
+  lemma: Heizkörper
+  gender: m
+  plural: Heizkörper
+  translations: {en: "radiator", es: "radiador"}
+  examples:
+    - de: "Alle Heizkörper sind kalt."
+      en: "All the radiators are cold."
+      es: "Todos los radiadores están fríos."
+
+- id: noun.warmwasser
+  type: noun
+  level: A2
+  lemma: Warmwasser
+  gender: n
+  plural: null
+  translations: {en: "hot water", es: "agua caliente"}
+  notes: "Compound of *warm* + *das Wasser*. No plural."
+  examples:
+    - de: "Warum haben wir kein Warmwasser?"
+      en: "Why don't we have any hot water?"
+      es: "¿Por qué no tenemos agua caliente?"
+
+- id: noun.druck
+  type: noun
+  level: B1
+  lemma: Druck
+  gender: m
+  plural: null
+  translations: {en: "pressure", es: "presión"}
+  notes: "In this meaning only singular. The unit is *Bar*: *Der Druck liegt bei 1,5 Bar.*"
+  examples:
+    - de: "Der Druck ist zu niedrig."
+      en: "The pressure is too low."
+      es: "La presión es demasiado baja."
+
+- id: noun.leck
+  type: noun
+  level: B1
+  lemma: Leck
+  gender: n
+  plural: Lecks
+  translations: {en: "leak", es: "fuga"}
+  notes: "Everyday alternative: *Da läuft Wasser aus.*"
+  examples:
+    - de: "Wo ist das Leck?"
+      en: "Where is the leak?"
+      es: "¿Dónde está la fuga?"
+
+- id: noun.fehlermeldung
+  type: noun
+  level: B1
+  lemma: Fehlermeldung
+  gender: f
+  plural: Fehlermeldungen
+  translations: {en: "error message", es: "mensaje de error"}
+  examples:
+    - de: "Was steht in der Fehlermeldung?"
+      en: "What does the error message say?"
+      es: "¿Qué pone en el mensaje de error?"
+
+- id: noun.techniker
+  type: noun
+  level: A2
+  lemma: Techniker
+  gender: m
+  plural: Techniker
+  translations: {en: "technician", es: "técnico"}
+  notes: "Feminine: *die Technikerin, die Technikerinnen*."
+  examples:
+    - de: "Wann kommt der Techniker?"
+      en: "When is the technician coming?"
+      es: "¿Cuándo viene el técnico?"
+
+- id: noun.kundennummer
+  type: noun
+  level: A2
+  lemma: Kundennummer
+  gender: f
+  plural: Kundennummern
+  translations: {en: "customer number", es: "número de cliente"}
+  examples:
+    - de: "Wie ist Ihre Kundennummer?"
+      en: "What is your customer number?"
+      es: "¿Cuál es su número de cliente?"
+
+- id: noun.rueckruf
+  type: noun
+  level: B1
+  lemma: Rückruf
+  gender: m
+  plural: Rückrufe
+  translations: {en: "call back, return call", es: "llamada de vuelta"}
+  notes: "*um einen Rückruf bitten* = to ask someone to call back."
+  examples:
+    - de: "Ich bitte um einen Rückruf."
+      en: "Please call me back."
+      es: "Le ruego que me devuelva la llamada."
+
+- id: noun.stromausfall
+  type: noun
+  level: B1
+  lemma: Stromausfall
+  gender: m
+  plural: Stromausfälle
+  translations: {en: "power cut", es: "corte de luz, apagón"}
+  notes: "Compound of *der Strom* + *der Ausfall*."
+  examples:
+    - de: "Wie lange dauert der Stromausfall?"
+      en: "How long will the power cut last?"
+      es: "¿Cuánto dura el corte de luz?"

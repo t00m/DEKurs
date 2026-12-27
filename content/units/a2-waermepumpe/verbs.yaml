@@ -263,3 +263,135 @@
     - de: Ich fasse die Absprachen kurz zusammen.
       en: I'll briefly summarize what we agreed.
       es: Resumo brevemente lo que hemos acordado.
+
+# --- Lesson 6 ----------------------------------------------------------------------
+# Reused: verb.ausfallen, verb.erreichen
+- id: verb.melden
+  type: verb
+  level: A2
+  infinitive: melden
+  auxiliary: haben
+  partizip2: gemeldet
+  praeteritum: meldete
+  governs: akk
+  present: {ich: melde, du: meldest, er: meldet, wir: melden, ihr: meldet, sie: melden}
+  translations: {en: "to report; (sich melden) to get in touch", es: "comunicar, avisar de; (sich melden) ponerse en contacto"}
+  notes: "*Ich melde mich morgen.* = I'll get in touch tomorrow."
+  examples:
+    - de: "Wo kann ich eine Störung melden?"
+      en: "Where can I report a fault?"
+      es: "¿Dónde puedo comunicar una avería?"
+
+- id: verb.auslaufen
+  type: verb
+  level: B1
+  infinitive: auslaufen
+  separable_prefix: aus
+  auxiliary: sein
+  partizip2: ausgelaufen
+  praeteritum: lief aus
+  irregular: true
+  present: {ich: laufe aus, du: läufst aus, er: läuft aus, wir: laufen aus, ihr: lauft aus, sie: laufen aus}
+  translations: {en: "to leak, to run out; to expire (contract)", es: "salirse (un líquido); vencer (un contrato)"}
+  examples:
+    - de: "Wo läuft das Wasser aus?"
+      en: "Where is the water leaking?"
+      es: "¿Por dónde sale el agua?"
+
+- id: verb.sinken
+  type: verb
+  level: B1
+  infinitive: sinken
+  auxiliary: sein
+  partizip2: gesunken
+  praeteritum: sank
+  irregular: true
+  present: {ich: sinke, du: sinkst, er: sinkt, wir: sinken, ihr: sinkt, sie: sinken}
+  translations: {en: "to fall, to drop, to sink", es: "bajar, hundirse"}
+  notes: "The opposite is *steigen*."
+  examples:
+    - de: "Der Druck sinkt immer wieder."
+      en: "The pressure keeps dropping."
+      es: "La presión baja una y otra vez."
+
+- id: verb.anzeigen
+  type: verb
+  level: B1
+  infinitive: anzeigen
+  separable_prefix: an
+  auxiliary: haben
+  partizip2: angezeigt
+  praeteritum: zeigte an
+  governs: akk
+  present: {ich: zeige an, du: zeigst an, er: zeigt an, wir: zeigen an, ihr: zeigt an, sie: zeigen an}
+  translations: {en: "to show, to display; to report (to the police)", es: "mostrar, indicar; denunciar"}
+  examples:
+    - de: "Die App zeigt einen Fehler an."
+      en: "The app is showing an error."
+      es: "La app muestra un error."
+
+- id: verb.nachfuellen
+  type: verb
+  level: B1
+  infinitive: nachfüllen
+  separable_prefix: nach
+  auxiliary: haben
+  partizip2: nachgefüllt
+  praeteritum: füllte nach
+  governs: akk
+  present: {ich: fülle nach, du: füllst nach, er: füllt nach, wir: füllen nach, ihr: füllt nach, sie: füllen nach}
+  translations: {en: "to top up, to refill", es: "rellenar"}
+  examples:
+    - de: "Bitte füllen Sie kein Wasser mehr nach."
+      en: "Please don't top up any more water."
+      es: "No rellene más agua, por favor."
+
+- id: verb.ausschalten
+  type: verb
+  level: A2
+  infinitive: ausschalten
+  separable_prefix: aus
+  auxiliary: haben
+  partizip2: ausgeschaltet
+  praeteritum: schaltete aus
+  governs: akk
+  present: {ich: schalte aus, du: schaltest aus, er: schaltet aus, wir: schalten aus, ihr: schaltet aus, sie: schalten aus}
+  translations: {en: "to switch off", es: "apagar"}
+  notes: "The opposite is *einschalten* (to switch on)."
+  examples:
+    - de: "Bitte schalten Sie die Anlage nicht aus."
+      en: "Please do not switch the system off."
+      es: "No apague el equipo, por favor."
+
+- id: verb.zurueckrufen
+  type: verb
+  level: A2
+  infinitive: zurückrufen
+  separable_prefix: zurück
+  auxiliary: haben
+  partizip2: zurückgerufen
+  praeteritum: rief zurück
+  irregular: true
+  governs: akk
+  present: {ich: rufe zurück, du: rufst zurück, er: ruft zurück, wir: rufen zurück, ihr: ruft zurück, sie: rufen zurück}
+  translations: {en: "to call back", es: "devolver la llamada"}
+  examples:
+    - de: "Können Sie mich bitte zurückrufen?"
+      en: "Can you call me back, please?"
+      es: "¿Me puede devolver la llamada, por favor?"
+
+- id: verb.vorbeikommen
+  type: verb
+  level: A2
+  infinitive: vorbeikommen
+  separable_prefix: vorbei
+  auxiliary: sein
+  partizip2: vorbeigekommen
+  praeteritum: kam vorbei
+  irregular: true
+  present: {ich: komme vorbei, du: kommst vorbei, er: kommt vorbei, wir: kommen vorbei, ihr: kommt vorbei, sie: kommen vorbei}
+  translations: {en: "to come by, to drop in", es: "pasarse, venir"}
+  examples:
+    - de: "Wann kann jemand vorbeikommen?"
+      en: "When can someone come by?"
+      es: "¿Cuándo puede venir alguien?"

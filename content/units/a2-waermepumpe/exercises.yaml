@@ -202,3 +202,95 @@
   prompt: {de: "Fragen Sie, wer den Stromanbieter informiert: die Firma oder Sie.", en: "Ask who informs the electricity supplier: the company or you.", es: "Pregunta quién informa a la compañía eléctrica: la empresa o vosotros."}
   model_answer: Wer informiert unseren Stromanbieter, Sie oder wir?
   items: [verb.informieren, noun.stromanbieter]
+
+# --- Lesson 6: Eine Störung melden ---------------------------------------------------------
+- id: exercise.a2-waermepumpe-cloze-17
+  type: exercise
+  kind: cloze
+  level: B1
+  text: "Guten Tag, ich möchte eine Störung {{melden}}."
+  translations: {en: "Hello, I'd like to report a fault.", es: "Buenos días, quiero comunicar una avería."}
+  items: [verb.melden, noun.stoerung]
+
+- id: exercise.a2-waermepumpe-cloze-18
+  type: exercise
+  kind: cloze
+  level: A2
+  text: "Wir haben {{seit}} gestern kein Warmwasser."
+  translations: {en: "We haven't had any hot water since yesterday.", es: "No tenemos agua caliente desde ayer."}
+  items: [word.seit, noun.warmwasser, grammar.seit-wann]
+
+- id: exercise.a2-waermepumpe-cloze-19
+  type: exercise
+  kind: cloze
+  level: B1
+  text: "An der Inneneinheit läuft Wasser {{aus}}."
+  translations: {en: "Water is leaking from the indoor unit.", es: "Sale agua de la unidad interior."}
+  items: [verb.auslaufen, noun.wasser]
+
+- id: exercise.a2-waermepumpe-cloze-20
+  type: exercise
+  kind: cloze
+  level: B1
+  text: "Der Druck {{sinkt}} immer wieder. Gestern waren es noch 1,8 Bar."
+  translations: {en: "The pressure keeps dropping. Yesterday it was still 1.8 bar.", es: "La presión baja una y otra vez. Ayer todavía eran 1,8 bar."}
+  items: [verb.sinken, noun.druck]
+
+- id: exercise.a2-waermepumpe-cloze-21
+  type: exercise
+  kind: cloze
+  level: B1
+  text: "Die App zeigt eine Fehlermeldung {{an}}."
+  translations: {en: "The app is showing an error message.", es: "La app muestra un mensaje de error."}
+  items: [verb.anzeigen, noun.fehlermeldung]
+
+- id: exercise.a2-waermepumpe-cloze-22
+  type: exercise
+  kind: cloze
+  level: A2
+  text: "Können Sie mich bitte {{zurückrufen}}?"
+  translations: {en: "Can you call me back, please?", es: "¿Me puede devolver la llamada, por favor?"}
+  items: [verb.zurueckrufen]
+
+- id: exercise.a2-waermepumpe-choice-6
+  type: exercise
+  kind: choice
+  level: A2
+  prompt: {de: "Die Heizung ist kalt. Was sagen Sie am Telefon?", en: "The heating is cold. What do you say on the phone?", es: "La calefacción está fría. ¿Qué dices por teléfono?"}
+  options: ["Die Heizung ist ausgefallen.", "Die Heizung ist abgeholt.", "Die Heizung ist angemeldet."]
+  answer: 0
+  items: [verb.ausfallen, noun.heizung]
+
+- id: exercise.a2-waermepumpe-choice-7
+  type: exercise
+  kind: choice
+  level: B1
+  prompt: {de: "Seit wann haben Sie kein Warmwasser? – Seit ___ Tagen.", en: "How long have you had no hot water? – For ___ days.", es: "¿Desde cuándo no tienen agua caliente? – Desde hace ___ días."}
+  options: ["zwei", "zweite", "zweiten"]
+  answer: 0
+  items: [word.seit, noun.warmwasser]
+
+- id: exercise.a2-waermepumpe-choice-8
+  type: exercise
+  kind: choice
+  level: B1
+  prompt: {de: "Sie verstehen die Person am Telefon nicht, sie spricht zu schnell. Was sagen Sie?", en: "You don't understand the person on the phone because they speak too fast. What do you say?", es: "No entiendes a la persona al teléfono porque habla demasiado rápido. ¿Qué dices?"}
+  options: ["Können Sie bitte langsamer sprechen?", "Können Sie bitte vorbeikommen?", "Können Sie bitte die Anlage ausschalten?"]
+  answer: 0
+  items: [word.koennen-sie-langsamer-sprechen]
+
+- id: exercise.a2-waermepumpe-write-4
+  type: exercise
+  kind: free_text
+  level: B1
+  prompt: {de: "Ihre Wärmepumpe ist seit heute Morgen ausgefallen. Melden Sie die Störung in zwei Sätzen.", en: "Your heat pump has been out since this morning. Report the fault in two sentences.", es: "Tu bomba de calor no funciona desde esta mañana. Comunica la avería en dos frases."}
+  model_answer: "Guten Tag, ich möchte eine Störung melden. Unsere Wärmepumpe ist seit heute Morgen ausgefallen."
+  items: [noun.stoerung, verb.melden, verb.ausfallen]
+
+- id: exercise.a2-waermepumpe-write-5
+  type: exercise
+  kind: free_text
+  level: B1
+  prompt: {de: "Fragen Sie, wann ein Techniker vorbeikommen kann.", en: "Ask when a technician can come by.", es: "Pregunta cuándo puede venir un técnico."}
+  model_answer: "Wann kann ein Techniker vorbeikommen?"
+  items: [noun.techniker, verb.vorbeikommen]

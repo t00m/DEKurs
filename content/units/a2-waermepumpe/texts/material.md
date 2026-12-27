@@ -22,6 +22,7 @@ glossary:
   - word.per-e-mail
   - verb.laufen
   - noun.adresse
+  - word.seit
 translations:
   en: |
     **Ms Klein:** Good morning, Mr Becker! This is Ms Klein from customer support. How is the new heat pump working?

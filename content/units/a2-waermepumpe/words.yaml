@@ -108,3 +108,61 @@
   lemma: Lohnt sich das?
   translations: {en: "Is it worth it?", es: "¿Merece la pena?"}
   notes: "Answers: *Ja, das lohnt sich.* / *Nein, das lohnt sich nicht.*"
+
+# --- Lesson 6 ---------------------------------------------------------------------
+# Reused: word.seit, word.koennten-sie-das-wiederholen
+- id: word.dringend
+  type: word
+  pos: adjective
+  level: B1
+  lemma: "dringend"
+  translations: {en: "urgent, urgently", es: "urgente, urgentemente"}
+  notes: "*Es ist dringend.* = It's urgent."
+  examples:
+    - de: "Wir brauchen dringend einen Techniker."
+      en: "We urgently need a technician."
+      es: "Necesitamos un técnico urgentemente."
+
+- id: word.kalt
+  type: word
+  pos: adjective
+  level: A1
+  lemma: "kalt"
+  comparison: {comparative: kälter, superlative: am kältesten}
+  translations: {en: "cold", es: "frío"}
+  notes: "The opposite is *warm* or *heiß*."
+  examples:
+    - de: "Das Wasser bleibt kalt."
+      en: "The water stays cold."
+      es: "El agua sigue fría."
+
+- id: word.sofort
+  type: word
+  pos: adverb
+  level: A2
+  lemma: "sofort"
+  translations: {en: "immediately, right away", es: "enseguida, inmediatamente"}
+  examples:
+    - de: "Ich rufe Sie sofort zurück."
+      en: "I'll call you back right away."
+      es: "Le devuelvo la llamada enseguida."
+
+- id: word.undicht
+  type: word
+  pos: adjective
+  level: B1
+  lemma: "undicht"
+  translations: {en: "leaking, not watertight", es: "que tiene una fuga, que pierde"}
+  notes: "The opposite is *dicht* (tight, sealed)."
+  examples:
+    - de: "Die Leitung ist undicht."
+      en: "The pipe is leaking."
+      es: "La tubería pierde agua."
+
+- id: word.koennen-sie-langsamer-sprechen
+  type: word
+  pos: phrase
+  level: A2
+  lemma: "Können Sie bitte langsamer sprechen?"
+  translations: {en: "Can you speak more slowly, please?", es: "¿Puede hablar más despacio, por favor?"}
+  notes: "Even more polite: *Könnten Sie bitte etwas langsamer sprechen?*"

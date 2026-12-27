@@ -111,6 +111,55 @@ lessons:
       - exercise.a2-waermepumpe-cloze-15
       - exercise.a2-waermepumpe-choice-5
 
+  - id: a2-waermepumpe-l6
+    title: {de: Eine Störung melden, en: Reporting a fault, es: Comunicar una avería}
+    items:
+      - noun.stoerung
+      - noun.anlage
+      - noun.heizkoerper
+      - noun.warmwasser
+      - noun.druck
+      - noun.leck
+      - noun.fehlermeldung
+      - noun.techniker
+      - noun.kundennummer
+      - noun.rueckruf
+      - noun.stromausfall
+      - noun.notfall
+      - noun.feuerwehr
+      - noun.wasser
+      - verb.melden
+      - verb.auslaufen
+      - verb.sinken
+      - verb.anzeigen
+      - verb.nachfuellen
+      - verb.ausschalten
+      - verb.zurueckrufen
+      - verb.vorbeikommen
+      - verb.ausfallen
+      - verb.erreichen
+      - word.dringend
+      - word.kalt
+      - word.sofort
+      - word.undicht
+      - word.koennen-sie-langsamer-sprechen
+      - word.seit
+      - word.koennten-sie-das-wiederholen
+      - grammar.seit-wann
+      - text.a2-waermepumpe-stoerung-melden
+      - text.a2-waermepumpe-spickzettel-stoerung
+      - exercise.a2-waermepumpe-cloze-17
+      - exercise.a2-waermepumpe-cloze-18
+      - exercise.a2-waermepumpe-cloze-19
+      - exercise.a2-waermepumpe-cloze-20
+      - exercise.a2-waermepumpe-cloze-21
+      - exercise.a2-waermepumpe-cloze-22
+      - exercise.a2-waermepumpe-choice-6
+      - exercise.a2-waermepumpe-choice-7
+      - exercise.a2-waermepumpe-choice-8
+      - exercise.a2-waermepumpe-write-4
+      - exercise.a2-waermepumpe-write-5
+
   - id: a2-waermepumpe-l5
     title: {de: Alles auf einen Blick, en: Everything at a glance, es: Todo de un vistazo}
     items:
