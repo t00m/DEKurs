@@ -1,0 +1,166 @@
+# Unit a2-buergerbuero "Notdienst im Bürgerbüro" — other words and phrases
+# Reused: word.dringend, word.sofort
+- id: word.nur
+  type: word
+  pos: adverb
+  level: A2
+  lemma: nur
+  translations: {en: "only, just", es: "solo"}
+  notes: "Stands directly before the part it limits: *nur heute*, *nur für Notfälle*."
+  examples:
+    - de: "Ich habe nur eine Frage."
+      en: "I only have one question."
+      es: "Solo tengo una pregunta."
+
+- id: word.geoeffnet
+  type: word
+  pos: adjective
+  level: A2
+  lemma: geöffnet
+  translations: {en: "open", es: "abierto"}
+  notes: "On signs and in formal German; people often say *offen* or *auf*."
+  examples:
+    - de: "Ist das Bürgerbüro heute geöffnet?"
+      en: "Is the citizens' office open today?"
+      es: "¿Está abierta hoy la oficina de atención ciudadana?"
+
+- id: word.geschlossen
+  type: word
+  pos: adjective
+  level: A2
+  lemma: geschlossen
+  translations: {en: "closed", es: "cerrado"}
+  notes: "People often say *zu*: *Das Amt ist zu.*"
+  examples:
+    - de: "Warum ist das Amt geschlossen?"
+      en: "Why is the office closed?"
+      es: "¿Por qué está cerrada la oficina?"
+
+- id: word.gueltig
+  type: word
+  pos: adjective
+  level: A2
+  lemma: gültig
+  translations: {en: "valid", es: "válido, en vigor"}
+  notes: "Opposite: *ungültig*."
+  examples:
+    - de: "Ist Ihr Reisepass noch gültig?"
+      en: "Is your passport still valid?"
+      es: "¿Su pasaporte sigue en vigor?"
+
+- id: word.abgelaufen
+  type: word
+  pos: adjective
+  level: A2
+  lemma: abgelaufen
+  translations: {en: "expired", es: "caducado"}
+  notes: "From *ablaufen* (to expire)."
+  examples:
+    - de: "Mein Ausweis ist abgelaufen."
+      en: "My ID card has expired."
+      es: "Mi documento de identidad está caducado."
+
+- id: word.moeglich
+  type: word
+  pos: adjective
+  level: A2
+  lemma: möglich
+  translations: {en: "possible", es: "posible"}
+  examples:
+    - de: "Das ist leider nicht möglich."
+      en: "Unfortunately that's not possible."
+      es: "Lamentablemente no es posible."
+
+- id: word.ausschliesslich
+  type: word
+  pos: adverb
+  level: A2
+  lemma: ausschließlich
+  translations: {en: "exclusively, only", es: "exclusivamente"}
+  notes: "The official word for *nur*."
+  examples:
+    - de: "Der Notdienst ist ausschließlich für Notfälle."
+      en: "The emergency service is exclusively for emergencies."
+      es: "El servicio de urgencia es exclusivamente para urgencias."
+
+- id: word.erforderlich
+  type: word
+  pos: adjective
+  level: A2
+  lemma: erforderlich
+  translations: {en: "required, necessary", es: "necesario"}
+  notes: "The official word for *nötig*."
+  examples:
+    - de: "Ist ein Termin erforderlich?"
+      en: "Is an appointment required?"
+      es: "¿Es necesario pedir cita?"
+
+- id: word.nur-in-dringenden-faellen
+  type: word
+  pos: phrase
+  level: A2
+  lemma: "Nur in dringenden Fällen!"
+  translations: {en: "Only in urgent cases!", es: "¡Solo en casos urgentes!"}
+  notes: "*in* + dative plural: *in dringend**en** Fälle**n***."
+  examples:
+    - de: "Rufen Sie nur in dringenden Fällen an!"
+      en: "Call only in urgent cases!"
+      es: "¡Llame solo en casos urgentes!"
+
+- id: word.wann-liegt-ein-notfall-vor
+  type: word
+  pos: phrase
+  level: A2
+  lemma: "Wann liegt ein Notfall vor?"
+  translations: {en: "When does something count as an emergency?", es: "¿Cuándo se considera que hay una urgencia?"}
+  notes: "Official style, from *vorliegen*. Simpler: *Was ist ein Notfall?*"
+  examples:
+    - de: "Wann liegt ein Notfall vor?"
+      en: "When does something count as an emergency?"
+      es: "¿Cuándo se considera que hay una urgencia?"
+
+- id: word.vielen-dank-fuer-ihr-verstaendnis
+  type: word
+  pos: phrase
+  level: A2
+  lemma: "Vielen Dank für Ihr Verständnis!"
+  translations: {en: "Thank you for your understanding!", es: "¡Gracias por su comprensión!"}
+  notes: "The usual last line of a notice with bad news."
+  examples:
+    - de: "Wir haben heute geschlossen. Vielen Dank für Ihr Verständnis!"
+      en: "We are closed today. Thank you for your understanding!"
+      es: "Hoy está cerrado. ¡Gracias por su comprensión!"
+
+- id: word.was-kann-ich-fuer-sie-tun
+  type: word
+  pos: phrase
+  level: A2
+  lemma: "Was kann ich für Sie tun?"
+  translations: {en: "What can I do for you?", es: "¿En qué puedo ayudarle?"}
+  examples:
+    - de: "Guten Tag, was kann ich für Sie tun?"
+      en: "Hello, what can I do for you?"
+      es: "Buenos días, ¿en qué puedo ayudarle?"
+
+- id: word.ist-das-ein-notfall
+  type: word
+  pos: phrase
+  level: A2
+  lemma: "Ist das ein Notfall?"
+  translations: {en: "Is this an emergency?", es: "¿Es una urgencia?"}
+  examples:
+    - de: "Ist das ein Notfall?"
+      en: "Is this an emergency?"
+      es: "¿Es una urgencia?"
+
+- id: word.auf-wiederhoeren
+  type: word
+  pos: phrase
+  level: A2
+  lemma: "Auf Wiederhören!"
+  translations: {en: "Goodbye! (on the phone)", es: "¡Adiós! (por teléfono)"}
+  notes: "Only on the phone (*hören* = to hear). Face to face: *Auf Wiedersehen!*"
+  examples:
+    - de: "Vielen Dank und auf Wiederhören!"
+      en: "Thank you very much and goodbye!"
+      es: "¡Muchas gracias y adiós!"

@@ -1,0 +1,104 @@
+id: a2-buergerbuero
+level: A2
+order: 70
+title: {de: "Notdienst im Bürgerbüro", en: "At the citizens' office: emergencies only!", es: "En la oficina de atención ciudadana: ¡solo urgencias!"}
+lessons:
+  - id: a2-buergerbuero-l1
+    title: {de: "Im Bürgerbüro", en: "At the citizens' office", es: "En la oficina de atención ciudadana"}
+    items:
+      - noun.buergerbuero
+      - noun.amt
+      - noun.einwohnermeldeamt
+      - noun.oeffnungszeit
+      - noun.ausweis
+      - noun.personalausweis
+      - noun.reisepass
+      - noun.fuehrerschein
+      - noun.meldebescheinigung
+      - noun.telefonnummer
+      - verb.beantragen
+      - verb.anmelden
+      - verb.abmelden
+      - verb.verlaengern
+      - word.geoeffnet
+      - word.geschlossen
+      - grammar.zusammengesetzte-nomen
+      - text.a2-buergerbuero-was-macht-das-buergerbuero
+      - exercise.a2-buergerbuero-choice-1
+      - exercise.a2-buergerbuero-choice-2
+      - exercise.a2-buergerbuero-cloze-1
+      - exercise.a2-buergerbuero-cloze-2
+      - exercise.a2-buergerbuero-cloze-3
+      - exercise.a2-buergerbuero-choice-3
+
+  - id: a2-buergerbuero-l2
+    title: {de: "Der Aushang: Nur für Notfälle!", en: "The notice: emergencies only!", es: "El aviso: ¡solo para urgencias!"}
+    items:
+      - noun.aushang
+      - noun.notdienst
+      - noun.notfall
+      - noun.fall
+      - noun.sterbefall
+      - noun.angelegenheit
+      - verb.vorliegen
+      - word.nur
+      - word.ausschliesslich
+      - word.dringend
+      - word.nur-in-dringenden-faellen
+      - word.wann-liegt-ein-notfall-vor
+      - word.vielen-dank-fuer-ihr-verstaendnis
+      - grammar.sprache-auf-schildern
+      - grammar.datum-und-zeitraum
+      - text.a2-buergerbuero-aushang
+      - exercise.a2-buergerbuero-choice-4
+      - exercise.a2-buergerbuero-cloze-4
+      - exercise.a2-buergerbuero-cloze-5
+      - exercise.a2-buergerbuero-cloze-6
+      - exercise.a2-buergerbuero-cloze-7
+      - exercise.a2-buergerbuero-choice-5
+      - exercise.a2-buergerbuero-write-1
+
+  - id: a2-buergerbuero-l3
+    title: {de: "Ein Anruf beim Notdienst", en: "A call to the emergency service", es: "Una llamada al servicio de urgencia"}
+    items:
+      - verb.anrufen
+      - verb.bereithalten
+      - verb.mitbringen
+      - noun.reise
+      - noun.flug
+      - noun.buchung
+      - noun.nachweis
+      - word.gueltig
+      - word.abgelaufen
+      - word.sofort
+      - word.was-kann-ich-fuer-sie-tun
+      - word.ist-das-ein-notfall
+      - word.auf-wiederhoeren
+      - grammar.trennbare-verben
+      - text.a2-buergerbuero-anruf-beim-notdienst
+      - exercise.a2-buergerbuero-cloze-8
+      - exercise.a2-buergerbuero-cloze-9
+      - exercise.a2-buergerbuero-cloze-10
+      - exercise.a2-buergerbuero-choice-6
+      - exercise.a2-buergerbuero-write-2
+
+  - id: a2-buergerbuero-l4
+    title: {de: "Das ist leider kein Notfall", en: "I'm afraid that's not an emergency", es: "Lo siento, no es una urgencia"}
+    items:
+      - verb.abholen
+      - verb.brauchen
+      - noun.termin
+      - word.moeglich
+      - word.erforderlich
+      - grammar.es-gibt-und-kein
+      - text.a2-buergerbuero-kein-notfall
+      - exercise.a2-buergerbuero-cloze-11
+      - exercise.a2-buergerbuero-cloze-12
+      - exercise.a2-buergerbuero-choice-7
+      - exercise.a2-buergerbuero-cloze-13
+      - exercise.a2-buergerbuero-write-3
+
+  - id: a2-buergerbuero-l5
+    title: {de: "Alles auf einen Blick", en: "Everything at a glance", es: "Todo de un vistazo"}
+    items:
+      - text.a2-buergerbuero-spickzettel

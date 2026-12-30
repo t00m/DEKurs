@@ -1,0 +1,89 @@
+# Unit a2-buergerbuero "Notdienst im Bürgerbüro" — verbs
+# Reused: verb.anmelden, verb.beantragen, verb.abholen, verb.mitbringen, verb.brauchen
+# present: er = er/sie/es, sie = sie/Sie
+- id: verb.anrufen
+  type: verb
+  level: A2
+  infinitive: anrufen
+  separable_prefix: an
+  auxiliary: haben
+  partizip2: angerufen
+  praeteritum: rief an
+  present: {ich: rufe an, du: rufst an, er: ruft an, wir: rufen an, ihr: ruft an, sie: rufen an}
+  irregular: true
+  governs: akk
+  translations: {en: "to call, to phone", es: "llamar (por teléfono)"}
+  notes: "With the accusative, unlike Spanish *llamar a*: *Ich rufe **den** Notdienst an.*"
+  examples:
+    - de: "Rufen Sie bitte zuerst an!"
+      en: "Please call first!"
+      es: "¡Llame primero, por favor!"
+
+- id: verb.vorliegen
+  type: verb
+  level: A2
+  infinitive: vorliegen
+  separable_prefix: vor
+  auxiliary: haben
+  partizip2: vorgelegen
+  praeteritum: lag vor
+  present: {ich: liege vor, du: liegst vor, er: liegt vor, wir: liegen vor, ihr: liegt vor, sie: liegen vor}
+  irregular: true
+  translations: {en: "to exist, to be present (official language)", es: "existir, darse (lenguaje oficial)"}
+  notes: "Formal, nearly always *es liegt … vor* / *es liegen … vor*. Everyday German: *Das ist ein Notfall.*"
+  examples:
+    - de: "Hier liegt kein Notfall vor."
+      en: "This is not an emergency."
+      es: "Aquí no se da ninguna urgencia."
+
+- id: verb.bereithalten
+  type: verb
+  level: A2
+  infinitive: bereithalten
+  separable_prefix: bereit
+  auxiliary: haben
+  partizip2: bereitgehalten
+  praeteritum: hielt bereit
+  present: {ich: halte bereit, du: hältst bereit, er: hält bereit, wir: halten bereit, ihr: haltet bereit, sie: halten bereit}
+  irregular: true
+  governs: akk
+  translations: {en: "to have ready, to keep ready", es: "tener preparado"}
+  examples:
+    - de: "Halten Sie bitte Ihren Ausweis bereit!"
+      en: "Please have your ID ready!"
+      es: "¡Tenga preparado su documento de identidad, por favor!"
+
+- id: verb.verlaengern
+  type: verb
+  level: A2
+  infinitive: verlängern
+  auxiliary: haben
+  partizip2: verlängert
+  praeteritum: verlängerte
+  present: {ich: verlängere, du: verlängerst, er: verlängert, wir: verlängern, ihr: verlängert, sie: verlängern}
+  irregular: false
+  governs: akk
+  translations: {en: "to extend, to renew", es: "prorrogar, renovar"}
+  notes: "A German ID card cannot be extended; you apply for a new one: *einen neuen Ausweis beantragen*."
+  examples:
+    - de: "Kann ich den Vertrag verlängern?"
+      en: "Can I extend the contract?"
+      es: "¿Puedo prorrogar el contrato?"
+
+- id: verb.abmelden
+  type: verb
+  level: A2
+  infinitive: abmelden
+  separable_prefix: ab
+  auxiliary: haben
+  partizip2: abgemeldet
+  praeteritum: meldete ab
+  present: {ich: melde ab, du: meldest ab, er: meldet ab, wir: melden ab, ihr: meldet ab, sie: melden ab}
+  irregular: false
+  governs: akk
+  translations: {en: "to deregister, to cancel a registration", es: "dar de baja"}
+  notes: "*sich abmelden* = to deregister yourself, e.g. when you move abroad."
+  examples:
+    - de: "Ich möchte mein Auto abmelden."
+      en: "I would like to deregister my car."
+      es: "Quiero dar de baja mi coche."

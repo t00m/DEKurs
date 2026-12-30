@@ -1,0 +1,181 @@
+# Unit a2-buergerbuero "Notdienst im Bürgerbüro" — nouns
+# Reused: noun.ausweis, noun.personalausweis, noun.reisepass,
+# noun.notfall, noun.reise, noun.flug, noun.termin
+- id: noun.buergerbuero
+  type: noun
+  level: A2
+  lemma: Bürgerbüro
+  gender: n
+  plural: Bürgerbüros
+  translations: {en: "citizens' office", es: "oficina de atención ciudadana"}
+  notes: "The municipal office for ID cards, passports and registering your address."
+  examples:
+    - de: "Das Bürgerbüro ist heute geschlossen."
+      en: "The citizens' office is closed today."
+      es: "La oficina de atención ciudadana está cerrada hoy."
+
+- id: noun.amt
+  type: noun
+  level: A2
+  lemma: Amt
+  gender: n
+  plural: Ämter
+  translations: {en: "public office, authority", es: "oficina pública, organismo oficial"}
+  notes: "*auf dem Amt* = at the (government) office."
+  examples:
+    - de: "Ich war gestern auf dem Amt."
+      en: "I was at the public office yesterday."
+      es: "Ayer estuve en la oficina pública."
+
+- id: noun.einwohnermeldeamt
+  type: noun
+  level: A2
+  lemma: Einwohnermeldeamt
+  gender: n
+  plural: Einwohnermeldeämter
+  translations: {en: "residents' registration office", es: "oficina de empadronamiento"}
+  notes: "der Einwohner (resident) + melden (to report) + das Amt (office). In many towns it is part of the *Bürgerbüro*."
+  examples:
+    - de: "Wo ist hier das Einwohnermeldeamt?"
+      en: "Where is the residents' registration office here?"
+      es: "¿Dónde está aquí la oficina de empadronamiento?"
+
+- id: noun.oeffnungszeit
+  type: noun
+  level: A2
+  lemma: Öffnungszeit
+  gender: f
+  plural: Öffnungszeiten
+  translations: {en: "opening time; opening hours (plural)", es: "horario de apertura"}
+  notes: "Almost always plural: *die Öffnungszeiten*."
+  examples:
+    - de: "Wie sind die Öffnungszeiten?"
+      en: "What are the opening hours?"
+      es: "¿Cuál es el horario de apertura?"
+
+- id: noun.fuehrerschein
+  type: noun
+  level: A2
+  lemma: Führerschein
+  gender: m
+  plural: Führerscheine
+  translations: {en: "driving licence", es: "permiso de conducir"}
+  examples:
+    - de: "Haben Sie einen Führerschein?"
+      en: "Do you have a driving licence?"
+      es: "¿Tiene usted permiso de conducir?"
+
+- id: noun.meldebescheinigung
+  type: noun
+  level: A2
+  lemma: Meldebescheinigung
+  gender: f
+  plural: Meldebescheinigungen
+  translations: {en: "certificate of registration (proof of address)", es: "certificado de empadronamiento"}
+  notes: "die Bescheinigung = certificate. It confirms where you are registered."
+  examples:
+    - de: "Ich brauche eine Meldebescheinigung."
+      en: "I need a certificate of registration."
+      es: "Necesito un certificado de empadronamiento."
+
+- id: noun.aushang
+  type: noun
+  level: A2
+  lemma: Aushang
+  gender: m
+  plural: Aushänge
+  translations: {en: "notice (put up on a door or board)", es: "aviso, cartel"}
+  examples:
+    - de: "An der Tür hängt ein Aushang."
+      en: "There is a notice on the door."
+      es: "En la puerta hay un aviso."
+
+- id: noun.notdienst
+  type: noun
+  level: A2
+  lemma: Notdienst
+  gender: m
+  plural: Notdienste
+  translations: {en: "emergency service, on-call service", es: "servicio de urgencia, servicio de guardia"}
+  notes: "die Not (need, emergency) + der Dienst (service). Pharmacies, doctors and plumbers have one too."
+  examples:
+    - de: "Welche Apotheke hat heute Notdienst?"
+      en: "Which pharmacy is on call today?"
+      es: "¿Qué farmacia está de guardia hoy?"
+
+- id: noun.fall
+  type: noun
+  level: A2
+  lemma: Fall
+  gender: m
+  plural: Fälle
+  translations: {en: "case", es: "caso"}
+  notes: "*in diesem Fall* = in this case; *auf jeden Fall* = definitely."
+  examples:
+    - de: "Das ist ein dringender Fall."
+      en: "This is an urgent case."
+      es: "Es un caso urgente."
+
+- id: noun.sterbefall
+  type: noun
+  level: A2
+  lemma: Sterbefall
+  gender: m
+  plural: Sterbefälle
+  translations: {en: "death, bereavement (official word)", es: "defunción, fallecimiento"}
+  notes: "sterben (to die) + der Fall (case). A neutral word used by offices."
+  examples:
+    - de: "Es gibt einen Sterbefall in der Familie."
+      en: "There has been a death in the family."
+      es: "Ha habido un fallecimiento en la familia."
+
+- id: noun.angelegenheit
+  type: noun
+  level: A2
+  lemma: Angelegenheit
+  gender: f
+  plural: Angelegenheiten
+  translations: {en: "matter, affair", es: "asunto"}
+  notes: "Formal. In everyday speech people say *die Sache*."
+  examples:
+    - de: "Das ist eine dringende Angelegenheit."
+      en: "This is an urgent matter."
+      es: "Es un asunto urgente."
+
+- id: noun.telefonnummer
+  type: noun
+  level: A2
+  lemma: Telefonnummer
+  gender: f
+  plural: Telefonnummern
+  translations: {en: "phone number", es: "número de teléfono"}
+  examples:
+    - de: "Wie ist Ihre Telefonnummer?"
+      en: "What is your phone number?"
+      es: "¿Cuál es su número de teléfono?"
+
+- id: noun.buchung
+  type: noun
+  level: A2
+  lemma: Buchung
+  gender: f
+  plural: Buchungen
+  translations: {en: "booking, reservation", es: "reserva"}
+  notes: "From *buchen* (to book)."
+  examples:
+    - de: "Haben Sie Ihre Buchung dabei?"
+      en: "Do you have your booking with you?"
+      es: "¿Lleva consigo su reserva?"
+
+- id: noun.nachweis
+  type: noun
+  level: A2
+  lemma: Nachweis
+  gender: m
+  plural: Nachweise
+  translations: {en: "proof, supporting document", es: "justificante"}
+  notes: "A paper that proves something, e.g. a booking or a rental contract."
+  examples:
+    - de: "Haben Sie einen Nachweis?"
+      en: "Do you have any proof?"
+      es: "¿Tiene algún justificante?"
