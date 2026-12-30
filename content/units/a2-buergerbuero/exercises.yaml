@@ -1,0 +1,191 @@
+# Unit a2-buergerbuero "Notdienst im Bürgerbüro" — hand-written exercises
+- id: exercise.a2-buergerbuero-choice-1
+  type: exercise
+  kind: choice
+  level: A2
+  prompt: {de: "Welcher Artikel passt? ___ Bürgerbüro", en: "Which article fits? ___ Bürgerbüro", es: "¿Qué artículo corresponde? ___ Bürgerbüro"}
+  options: ["der", "die", "das"]
+  answer: 2
+  items: [noun.buergerbuero]
+
+- id: exercise.a2-buergerbuero-choice-2
+  type: exercise
+  kind: choice
+  level: A2
+  prompt: {de: "Sie brauchen ein Papier mit Ihrer Adresse vom Amt. Was ist das?", en: "You need a paper from the office that shows your address. What is it?", es: "Necesitas un papel oficial con tu dirección. ¿Qué es?"}
+  options: ["der Führerschein", "die Meldebescheinigung", "die Buchung"]
+  answer: 1
+  items: [noun.meldebescheinigung]
+
+- id: exercise.a2-buergerbuero-cloze-1
+  type: exercise
+  kind: cloze
+  level: A2
+  text: "Das Bürgerbüro ist von 8 bis 16 Uhr {{geöffnet|offen|auf}}."
+  translations: {en: "The citizens' office is open from 8 am to 4 pm.", es: "La oficina de atención ciudadana está abierta de 8 a 16 h."}
+  items: [word.geoeffnet, noun.oeffnungszeit]
+
+- id: exercise.a2-buergerbuero-cloze-2
+  type: exercise
+  kind: cloze
+  level: A2
+  text: "Ich möchte einen neuen Reisepass {{beantragen}}."
+  translations: {en: "I would like to apply for a new passport.", es: "Quiero solicitar un pasaporte nuevo."}
+  items: [verb.beantragen, noun.reisepass]
+
+- id: exercise.a2-buergerbuero-cloze-3
+  type: exercise
+  kind: cloze
+  level: A2
+  text: "Wir ziehen nach Spanien und {{melden}} uns in Deutschland {{ab}}."
+  translations: {en: "We are moving to Spain and deregistering in Germany.", es: "Nos mudamos a España y nos damos de baja del padrón en Alemania."}
+  items: [verb.abmelden]
+
+- id: exercise.a2-buergerbuero-choice-3
+  type: exercise
+  kind: choice
+  level: A2
+  prompt: {de: "das Telefon + die Nummer = ___ Telefonnummer", en: "das Telefon + die Nummer = ___ Telefonnummer (which article?)", es: "das Telefon + die Nummer = ___ Telefonnummer (¿qué artículo?)"}
+  options: ["das", "die", "der"]
+  answer: 1
+  items: [grammar.zusammengesetzte-nomen, noun.telefonnummer]
+
+- id: exercise.a2-buergerbuero-choice-4
+  type: exercise
+  kind: choice
+  level: A2
+  prompt: {de: "Auf dem Aushang steht: „Nur für Notfälle“. Was heißt das?", en: "The notice says: \"Nur für Notfälle\". What does that mean?", es: "En el aviso pone: «Nur für Notfälle». ¿Qué significa?"}
+  options: ["Alle können kommen.", "Heute ist alles geschlossen.", "Man kann nur mit einem Notfall kommen."]
+  answer: 2
+  items: [noun.notdienst, word.nur]
+
+- id: exercise.a2-buergerbuero-cloze-4
+  type: exercise
+  kind: cloze
+  level: A2
+  text: "Nur in dringenden {{Fällen}}!"
+  translations: {en: "Only in urgent cases!", es: "¡Solo en casos urgentes!"}
+  items: [word.nur-in-dringenden-faellen]
+
+- id: exercise.a2-buergerbuero-cloze-5
+  type: exercise
+  kind: cloze
+  level: A2
+  text: "Wann {{liegt}} ein Notfall {{vor}}?"
+  translations: {en: "When does something count as an emergency?", es: "¿Cuándo se considera que hay una urgencia?"}
+  items: [word.wann-liegt-ein-notfall-vor, verb.vorliegen]
+
+- id: exercise.a2-buergerbuero-cloze-6
+  type: exercise
+  kind: cloze
+  level: A2
+  text: "Der Notdienst ist am 2. Januar {{von}} 10 {{bis}} 12 Uhr da."
+  translations: {en: "The emergency service is there on 2 January from 10 am to 12 noon.", es: "El servicio de urgencia atiende el 2 de enero de 10 a 12 h."}
+  items: [grammar.datum-und-zeitraum]
+
+- id: exercise.a2-buergerbuero-cloze-7
+  type: exercise
+  kind: cloze
+  level: A2
+  text: "Vielen Dank für Ihr {{Verständnis}}!"
+  translations: {en: "Thank you for your understanding!", es: "¡Gracias por su comprensión!"}
+  items: [word.vielen-dank-fuer-ihr-verstaendnis]
+
+- id: exercise.a2-buergerbuero-choice-5
+  type: exercise
+  kind: choice
+  level: A2
+  prompt: {de: "Auf dem Schild steht: „Bitte Ausweis bereithalten!“ Wie sagt man das im Gespräch?", en: "The sign says: \"Bitte Ausweis bereithalten!\" How do you say that in conversation?", es: "En el cartel pone: «Bitte Ausweis bereithalten!». ¿Cómo se dice en una conversación?"}
+  options: ["Halten Sie bitte Ihren Ausweis bereit!", "Haben Sie keinen Ausweis?", "Holen Sie bitte Ihren Ausweis ab!"]
+  answer: 0
+  items: [grammar.sprache-auf-schildern]
+
+- id: exercise.a2-buergerbuero-write-1
+  type: exercise
+  kind: free_text
+  level: A2
+  prompt: {de: "Schreiben Sie einen kurzen Aushang: Ihr Büro ist morgen geschlossen. In Notfällen soll man anrufen.", en: "Write a short notice: your office is closed tomorrow. In an emergency, people should call.", es: "Escribe un aviso breve: tu oficina está cerrada mañana. En caso de urgencia hay que llamar."}
+  model_answer: "Das Büro ist morgen geschlossen. In Notfällen bitte anrufen. Vielen Dank für Ihr Verständnis!"
+  items: [grammar.sprache-auf-schildern, noun.notdienst]
+
+- id: exercise.a2-buergerbuero-cloze-8
+  type: exercise
+  kind: cloze
+  level: A2
+  text: "{{Rufen}} Sie bitte zuerst {{an}}!"
+  translations: {en: "Please call first!", es: "¡Llame primero, por favor!"}
+  items: [verb.anrufen]
+
+- id: exercise.a2-buergerbuero-cloze-9
+  type: exercise
+  kind: cloze
+  level: A2
+  text: "Mein Reisepass ist nicht mehr gültig. Er ist {{abgelaufen}}."
+  translations: {en: "My passport is no longer valid. It has expired.", es: "Mi pasaporte ya no es válido. Está caducado."}
+  items: [word.abgelaufen, noun.reisepass]
+
+- id: exercise.a2-buergerbuero-cloze-10
+  type: exercise
+  kind: cloze
+  level: A2
+  text: "{{Halten}} Sie bitte alle Nachweise {{bereit}}!"
+  translations: {en: "Please have all supporting documents ready!", es: "¡Tenga preparados todos los justificantes, por favor!"}
+  items: [verb.bereithalten, noun.nachweis]
+
+- id: exercise.a2-buergerbuero-choice-6
+  type: exercise
+  kind: choice
+  level: A2
+  prompt: {de: "Sie telefonieren mit dem Amt. Was sagen Sie am Ende?", en: "You are on the phone with the office. What do you say at the end?", es: "Hablas por teléfono con la oficina. ¿Qué dices al final?"}
+  options: ["Guten Tag!", "Auf Wiederhören!", "Herzlich willkommen!"]
+  answer: 1
+  items: [word.auf-wiederhoeren]
+
+- id: exercise.a2-buergerbuero-write-2
+  type: exercise
+  kind: free_text
+  level: A2
+  prompt: {de: "Sie rufen den Notdienst an. Ihr Flug geht morgen, aber Ihr Ausweis ist abgelaufen. Was sagen Sie?", en: "You call the emergency service. Your flight is tomorrow, but your ID card has expired. What do you say?", es: "Llamas al servicio de urgencia. Tu vuelo sale mañana, pero tu documento de identidad está caducado. ¿Qué dices?"}
+  model_answer: "Guten Tag, mein Name ist Paul Klein. Mein Ausweis ist abgelaufen und mein Flug geht morgen. Können Sie mir helfen?"
+  items: [word.abgelaufen, noun.flug]
+
+- id: exercise.a2-buergerbuero-cloze-11
+  type: exercise
+  kind: cloze
+  level: A2
+  text: "Das ist heute leider nicht {{möglich}}."
+  translations: {en: "Unfortunately that's not possible today.", es: "Lamentablemente hoy no es posible."}
+  items: [word.moeglich]
+
+- id: exercise.a2-buergerbuero-cloze-12
+  type: exercise
+  kind: cloze
+  level: A2
+  text: "Ich möchte meinen neuen Führerschein {{abholen}}."
+  translations: {en: "I would like to pick up my new driving licence.", es: "Quiero recoger mi nuevo permiso de conducir."}
+  items: [noun.fuehrerschein, verb.abholen]
+
+- id: exercise.a2-buergerbuero-choice-7
+  type: exercise
+  kind: choice
+  level: A2
+  prompt: {de: "Was ist für das Bürgerbüro ein Notfall?", en: "What counts as an emergency for the citizens' office?", es: "¿Qué es una urgencia para la oficina de atención ciudadana?"}
+  options: ["Ich möchte meinen Führerschein abholen.", "Mein Flug geht morgen und mein Reisepass ist abgelaufen.", "Ich bin umgezogen und möchte mich anmelden."]
+  answer: 1
+  items: [noun.notfall]
+
+- id: exercise.a2-buergerbuero-cloze-13
+  type: exercise
+  kind: cloze
+  level: A2
+  text: "Brauche ich {{einen}} Termin?"
+  translations: {en: "Do I need an appointment?", es: "¿Necesito cita?"}
+  items: [noun.termin, verb.brauchen]
+
+- id: exercise.a2-buergerbuero-write-3
+  type: exercise
+  kind: free_text
+  level: A2
+  prompt: {de: "Fragen Sie: Wann ist das Bürgerbüro wieder geöffnet, und was müssen Sie mitbringen?", en: "Ask when the citizens' office is open again and what you need to bring.", es: "Pregunta cuándo vuelve a abrir la oficina y qué tienes que llevar."}
+  model_answer: "Wann ist das Bürgerbüro wieder geöffnet? Und was muss ich mitbringen?"
+  items: [word.geoeffnet, noun.oeffnungszeit]
